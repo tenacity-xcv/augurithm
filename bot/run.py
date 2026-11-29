@@ -454,6 +454,17 @@ def cmd_probe(args: argparse.Namespace) -> int:
     """Dry run on built-in practice questions with the real models. Needs no Metaculus
     token, submits nothing, and shows what a configuration costs."""
     cfg = load_config()
+    if args.forecast_effort:
+        # try another effort level for the forecasters without touching config.toml
+        from dataclasses import replace
+
+        cfg = replace(
+            cfg,
+            tiers=tuple(
+                replace(t, forecasters=tuple(replace(f, effort=args.forecast_effort) for f in t.forecasters))
+                for t in cfg.tiers
+            ),
+        )
     ctx = build_context(args, cfg, publish=False, need_metaculus=False)
     ctx.show = True
     ctx.reforecast = True
@@ -654,6 +665,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--tier", default=None)
     p.add_argument("--max-tier", default=None)
     p.add_argument("--budget-override", type=float, default=None)
+    p.add_argument("--forecast-effort", default=None, choices=["low", "medium", "high", "xhigh", "max"])
     p.set_defaults(func=cmd_probe)
 
     p = sub.add_parser("housekeeping")

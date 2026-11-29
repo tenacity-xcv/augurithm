@@ -350,6 +350,9 @@ def interpret(q: Q, text: str) -> tuple[Any, bool] | None:
 
 MAX_WIDTHS_OUTSIDE_RANGE = 10.0
 
+# Thinking counts towards max_tokens, so the deepest effort levels need more room.
+FORECAST_MAX_TOKENS = {"xhigh": 64000, "max": 64000}
+
 
 def check_magnitude(q: Q, declared: dict[float, float]) -> None:
     """Catch answers in the wrong unit (thousands instead of units, and the like).
@@ -398,7 +401,7 @@ async def run_one(
             system=prompts.FORECAST_SYSTEM,
             user=user_prompt,
             effort=spec.effort,
-            max_tokens=32000,
+            max_tokens=FORECAST_MAX_TOKENS.get(spec.effort, 32000),
             cache_user_prompt=cache,
             timeout=cfg.forecast_timeout_seconds,
             meta={**meta, "stage": "forecast"},
