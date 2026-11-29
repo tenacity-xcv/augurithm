@@ -196,6 +196,9 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
                 user=question_block(q, now) + "\n\n" + search_budget_line(attempt),
                 effort=attempt.effort,
                 tools=web_tools(attempt.max_searches, attempt.max_fetches),
+                # With caching switched on, the API caches the search results between the
+                # steps of one research turn instead of charging them in full at every step.
+                cache_user_prompt=True,
                 max_tokens=24000,
                 timeout=cfg.research_timeout_seconds,
                 meta={**meta, "stage": "research"},
