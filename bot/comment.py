@@ -10,10 +10,12 @@ from .forecast import Research, Run
 from .numeric import format_value, quantiles_from_cdf
 from .questions import Q
 
-MAX_COMMENT_CHARS = 28000
-MAIN_RATIONALE_CHARS = 7000
-OTHER_RATIONALE_CHARS = 1500
-RESEARCH_CHARS = 7000
+# Metaculus asks bots to keep comments within reasonable limits, also private ones. The
+# comment carries the reasoning of the run closest to the combined forecast and the
+# research report; the full record of every run is kept in the bot's own state.
+MAX_COMMENT_CHARS = 9500
+MAIN_RATIONALE_CHARS = 4000
+RESEARCH_CHARS = 4000
 
 
 def _clip(text: str, limit: int) -> str:
@@ -88,13 +90,6 @@ def build_comment(q: Q, final: Final, runs: list[Run], research: Research, tier:
         )
     if research.report:
         parts.append("**Research report**\n\n" + _clip(research.report, RESEARCH_CHARS))
-    others = [r for r in ok if r is not main]
-    if others:
-        blocks = [
-            f"*{_short_model(r.model)}: {describe_run(q, r)}*\n\n" + _clip(r.rationale, OTHER_RATIONALE_CHARS)
-            for r in others
-        ]
-        parts.append("**Other runs (shortened)**\n\n" + "\n\n---\n\n".join(blocks))
     text = "\n\n".join(parts)
     return _clip(text, MAX_COMMENT_CHARS)
 
