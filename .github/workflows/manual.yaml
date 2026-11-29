@@ -18,7 +18,7 @@ on:
       args:
         description: "Arguments, e.g. --show --types binary --tier T1-lean --limit 1 --dry-run --budget-override 0.30 (for url: the question URLs; for adjust: --usd 3.20 --note already-used)"
         required: false
-        default: "--show"
+        default: ""
 
 concurrency:
   group: bot-state
