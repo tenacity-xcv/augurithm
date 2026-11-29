@@ -184,7 +184,10 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
     last_error = "unknown"
     total_usd = 0.0
     started = time.monotonic()
-    for attempt in attempts:
+    retried_without_search = False
+    queue = list(attempts)
+    while queue:
+        attempt = queue.pop(0)
         model = cfg.model_id(attempt.model)
         try:
             result: LLMResult = await llm.call(
@@ -207,6 +210,16 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
         report = extract_report(result.text)
         if len(report) < MIN_REPORT_CHARS:
             last_error = f"report too short ({len(report)} chars)"
+            logger.warning(
+                "research with %s gave no usable report: %d chars, %d searches, stop reason %s",
+                attempt.model, len(report), len(result.search_queries), result.stop_reason,
+            )
+            if q.tournament in ("probe", "test"):
+                logger.warning("unusable report text (practice question): %s", " ".join(result.text.split())[:400])
+            if not result.search_queries and not retried_without_search:
+                # the model answered without searching (cheap failure): give the same model one more try
+                retried_without_search = True
+                queue.insert(0, attempt)
             continue
         return Research(
             ok=True,

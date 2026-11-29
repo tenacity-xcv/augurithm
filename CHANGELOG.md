@@ -9,4 +9,6 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   (numeric, discrete, date). Details in `BOT_DESCRIPTION.md`.
 - Budget brake with five configurations ("tiers") from minimal to maximal.
 - Probabilities limited to 1%–99% (same as the Metaculus template bot).
-- Prompt version `2026-11-29.1`.
+- Research covers current state, upcoming events, base rates and market expectations with
+  separate searches; the strongest models forecast at the deepest reasoning level.
+- Prompt version `2026-11-29.3`.

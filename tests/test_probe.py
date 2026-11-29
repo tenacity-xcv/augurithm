@@ -32,3 +32,29 @@ def test_practice_questions_cover_every_type_and_submit_nothing(tmp_path):
     assert all(o.get("shown") for o in outcomes)
     assert metaculus.forecasts == {}
     assert ctx.brake.spent(__import__("bot.state", fromlist=["utcnow"]).utcnow()) > 0
+
+
+def test_research_retries_the_same_model_once_when_it_did_not_search(tmp_path):
+    from bot.config import ResearchSpec
+    from bot.forecast import run_research
+    from bot.llm import LLMResult, Usage
+    from bot.state import utcnow
+
+    cfg = load_config()
+    q = probe_questions()[0]
+    calls = []
+
+    class Lazy:
+        async def call(self, *, model, **kwargs):
+            calls.append(model)
+            if len(calls) == 1:  # first answer: a plan instead of a report, no search
+                return LLMResult(text="I will search for the latest decision.", stop_reason="end_turn",
+                                 model=model, usage=Usage(), usd=0.01)
+            return LLMResult(text="<report>CURRENT STATE\n" + "fact " * 80 + "</report>", stop_reason="end_turn",
+                             model=model, usage=Usage(), usd=0.1, search_queries=["a", "b"])
+
+    spec = ResearchSpec("sonnet", 8, 3, "high")
+    research = asyncio.run(run_research(Lazy(), cfg, q, spec, utcnow(), {}))
+    assert research.ok
+    assert calls == [cfg.model_id("sonnet"), cfg.model_id("sonnet")]  # retried, no fallback to the small model
+    assert abs(research.usd - 0.11) < 1e-9

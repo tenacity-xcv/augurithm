@@ -3,7 +3,7 @@ belongs in CHANGELOG.md."""
 
 from __future__ import annotations
 
-PROMPT_VERSION = "2026-11-29.2"
+PROMPT_VERSION = "2026-11-29.3"
 
 # The percentiles the forecaster is asked for on numeric / date questions.
 NUMERIC_PERCENTILES: tuple[float, ...] = (1, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99)
@@ -27,14 +27,16 @@ or official forecasts, polls. Quote the number and its date.
 5. Evidence on both sides, and anything suggesting the question is already effectively decided.
 
 How to search:
-- Plan first: for each of the five points decide what you need to know, then run separate, specific \
-searches. One or two searches are rarely enough. Your budget of searches and page fetches is stated below \
-the question; use as much of it as you need for a complete picture.
+- Cover each of the five points with its own specific searches. One or two searches are rarely enough. \
+Your budget of searches and page fetches is stated below the question; use as much of it as you need for \
+a complete picture.
 - Search explicitly for the newest developments (put the current month and year in the query), not only \
 for the topic in general.
 - For the latest value of a quantity, open the primary source with the fetch tool instead of trusting a \
 search snippet.
 - Stop when further searching no longer changes the picture, not when you have a first plausible answer.
+- Work in one go: start searching right away, do not present a plan or ask questions, and always finish \
+with the report.
 
 Rules:
 - Prefer the newest sources and say how old each key fact is. Today's date is given below.
