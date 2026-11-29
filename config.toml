@@ -100,24 +100,24 @@ forecasters = [["sonnet", 1, "high"]]
 
 [[tier]]
 name = "T1-lean"
-est_usd = 0.18
+est_usd = 0.24
 research = ["haiku", 8, 2, "high"]
 forecasters = [["sonnet", 2, "high"], ["opus", 1, "high"]]
 
 [[tier]]
 name = "T2-standard"
-est_usd = 0.55
+est_usd = 0.40
 research = ["sonnet", 8, 3, "high"]
 forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"]]
 
 [[tier]]
 name = "T3-thorough"
-est_usd = 0.80
+est_usd = 0.65
 research = ["sonnet", 10, 3, "high"]
 forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 2, "xhigh"]]
 
 [[tier]]
 name = "T4-max"
-est_usd = 1.50
+est_usd = 1.25
 research = ["opus", 12, 4, "high"]
 forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 3, "xhigh"]]
