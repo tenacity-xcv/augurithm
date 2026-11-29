@@ -226,7 +226,9 @@ class AnthropicLLM:
                     _block_summary(message.content or []),
                 )
                 if not pending:
-                    break
+                    # nothing for us to answer: let the API go on with the same turn, as after a pause
+                    messages = messages + [{"role": "assistant", "content": message.content}]
+                    continue
                 answers = [
                     {
                         "type": "tool_result",
