@@ -1,26 +1,26 @@
 {
- "attempts": 1,
+ "attempts": 2,
  "close_time": "2027-05-27T21:00:00+00:00",
  "comment_posted": true,
- "cost_usd": 0.25744,
- "duration_s": 94.0,
+ "cost_usd": 0.51508,
+ "duration_s": 87.1,
  "first_seen": "2026-11-29T23:04:48+00:00",
  "forecast_posted": true,
- "forecast_ts": "2026-11-29T23:07:32+00:00",
- "last_attempt": "2026-11-29T23:06:00+00:00",
+ "forecast_ts": "2026-11-29T23:16:26+00:00",
+ "last_attempt": "2026-11-29T23:15:00+00:00",
  "method": "mixture",
- "n_runs_failed": 1,
- "n_runs_ok": 2,
+ "n_runs_failed": 0,
+ "n_runs_ok": 3,
  "open_time": "2026-04-27T15:08:00+00:00",
  "parse_fallbacks": 0,
  "plan": {
-  "allowance_usd": 0.9782,
+  "allowance_usd": 0.981,
   "expected_cost_usd": 0.65,
   "reason": "capped by command line",
-  "remaining_usd": 86.1882,
+  "remaining_usd": 86.4207,
   "stop": false,
   "tier": "T1-lean",
-  "weighted_demand": 43.56
+  "weighted_demand": 43.55
  },
  "post_id": 43324,
  "question_id": 43326,
@@ -29,7 +29,8 @@
  "research_searches": 8,
  "run_models": [
   "claude-sonnet-5-5",
-  "claude-sonnet-5-5"
+  "claude-sonnet-5-5",
+  "claude-opus-5-5"
  ],
  "scheduled_resolve_time": "2027-05-28T21:00:00+00:00",
  "sealed": true,
