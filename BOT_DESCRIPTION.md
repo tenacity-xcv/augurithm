@@ -21,8 +21,9 @@ kept current; significant changes are dated in [CHANGELOG.md](CHANGELOG.md).
 4. **Parse.** The final answer is read from the text by fixed patterns. If that fails,
    a small model extracts it into a JSON schema. A run without a clear final answer is
    discarded; it is never replaced by a default value. The same holds for a percentile
-   list that contradicts itself or lies far outside the question's range (a sign of an
-   answer in the wrong unit).
+   list that contradicts itself, lies far beyond a closed bound, or has its median more
+   than ten range-widths outside the question's range (a sign of an answer in the wrong
+   unit). Beyond an open bound a forecast may reach as far as the model states.
 5. **Aggregate.** Binary: median of the runs, then limited to the range in
    `config.toml`. Multiple choice: mean per option, a small floor per option,
    renormalised. Numeric, discrete and date: each run's percentiles are turned into a
