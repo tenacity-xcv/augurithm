@@ -1,0 +1,25 @@
+{
+ "attempts": 1,
+ "close_time": "2026-12-31T00:00:00+00:00",
+ "first_seen": "2026-11-29T23:04:48+00:00",
+ "last_attempt": "2026-11-29T23:04:50+00:00",
+ "open_time": "2026-04-27T15:03:00+00:00",
+ "plan": {
+  "allowance_usd": 0.9993,
+  "expected_cost_usd": 0.65,
+  "reason": "capped by command line",
+  "remaining_usd": 88.0516,
+  "stop": false,
+  "tier": "T1-lean",
+  "weighted_demand": 43.56
+ },
+ "post_id": 43323,
+ "question_id": 43325,
+ "question_weight": 1.0,
+ "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+ "status": "new",
+ "tier": "T1-lean",
+ "tournament": "test",
+ "type": "numeric",
+ "url": "https://www.metaculus.com/questions/43323"
+}
