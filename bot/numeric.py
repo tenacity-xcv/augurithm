@@ -37,15 +37,64 @@ def percentiles_to_cdf(q: Q, declared: dict[float, float]) -> list[float]:
         raise NumericError("non-finite percentile value")
     if any(p <= 0 or p >= 100 for p in pcts):
         raise NumericError("percentiles must lie strictly between 0 and 100")
+    check_against_bounds(q, pcts, vals)
     try:
-        dist = NumericDistribution.from_question(
-            [Percentile(percentile=p / 100.0, value=v) for p, v in zip(pcts, vals)], q.ft
+        # The library's own check of the declared percentiles also rejects honest
+        # forecasts whose tail lies far beyond an OPEN bound (typical for "when will X
+        # happen" questions). That one check is replaced by check_against_bounds above;
+        # everything else, including the library's check of the finished CDF, stays.
+        dist = NumericDistribution(
+            declared_percentiles=[Percentile(percentile=p / 100.0, value=v) for p, v in zip(pcts, vals)],
+            open_upper_bound=bool(q.open_upper_bound),
+            open_lower_bound=bool(q.open_lower_bound),
+            upper_bound=float(q.upper_bound),
+            lower_bound=float(q.lower_bound),
+            zero_point=q.zero_point,
+            cdf_size=q.cdf_size,
+            is_date=q.qtype == "date",
+            strict_validation=False,
         )
+        dist._check_percentile_spacing()
+        dist.declared_percentiles = dist._check_and_update_repeating_values(dist.declared_percentiles)
         cdf = [float(point.percentile) for point in dist.get_cdf()]
+    except NumericError:
+        raise
     except Exception as exc:  # the library raises ValueError / ValidationError
         raise NumericError(_short(str(exc))) from exc
     validate_cdf(q, cdf)
     return cdf
+
+
+# A median this many range-widths outside the range is a unit mix-up, not a forecast.
+MAX_WIDTHS_OUTSIDE_RANGE = 10.0
+
+
+def check_against_bounds(q: Q, pcts: list[float], vals: list[float]) -> None:
+    """Reject declared values that cannot be a sensible answer to this question.
+
+    Beyond a closed bound nothing can happen, so values far beyond it mean the question
+    was misread. Beyond an open bound anything can happen: the tail may reach as far as
+    the forecaster likes, and the whole forecast may lie there. Only a median that is
+    many range-widths away (thousands instead of units, and the like) is rejected.
+    """
+    lo, hi = float(q.lower_bound), float(q.upper_bound)
+    width = hi - lo
+    if width <= 0:
+        raise NumericError("question range is empty")
+    if q.qtype != "date":
+        median = vals[min(range(len(pcts)), key=lambda i: abs(pcts[i] - 50.0))]
+        if median > hi + MAX_WIDTHS_OUTSIDE_RANGE * width or median < lo - MAX_WIDTHS_OUTSIDE_RANGE * width:
+            raise NumericError("values far outside the question's range (unit mix-up?)")
+    if not q.open_upper_bound and max(vals) > hi + 2 * width:
+        raise NumericError("values far beyond the closed upper bound")
+    if not q.open_lower_bound and min(vals) < lo - 2 * width:
+        raise NumericError("values far beyond the closed lower bound")
+    near = [v for v in vals if lo - 0.25 * width <= v <= hi + 0.25 * width]
+    if not near:
+        all_above_open = q.open_upper_bound and all(v > hi for v in vals)
+        all_below_open = q.open_lower_bound and all(v < lo for v in vals)
+        if not (all_above_open or all_below_open):
+            raise NumericError("no declared value is near the question's range")
 
 
 def _short(text: str, limit: int = 240) -> str:

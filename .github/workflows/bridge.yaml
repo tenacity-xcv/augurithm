@@ -1,0 +1,52 @@
+name: Bridge
+
+# Temporary trigger. GitHub can take a long time before it starts the schedules of a
+# new repository. Until they run, this workflow starts the forecasting workflow about
+# every 20 minutes and then starts itself again. It ends by itself as soon as the real
+# schedule works, and at the deadline given when it was started (with an alarm).
+
+on:
+  workflow_dispatch:
+    inputs:
+      until:
+        description: "Stop at this UTC time, e.g. 2026-12-03T00:00:00Z"
+        required: true
+
+concurrency:
+  group: bridge
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  issues: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      UNTIL: ${{ inputs.until }}
+      OWNER: ${{ github.repository_owner }}
+    steps:
+      - name: Start a forecasting run, wait, hand over to the next link
+        run: |
+          since=$(date -u -d '-90 minutes' +%Y-%m-%dT%H:%M:%SZ)
+          scheduled=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/forecast.yaml/runs" \
+            -f event=schedule -f "created=>=$since" -f per_page=1 --jq '.total_count')
+          echo "scheduled forecasting runs in the last 90 minutes: $scheduled"
+          if [ "$scheduled" -ge 3 ]; then
+            echo "GitHub's schedule works: the bridge ends"
+            exit 0
+          fi
+          if [ "$(date -u +%s)" -ge "$(date -u -d "$UNTIL" +%s)" ]; then
+            echo "deadline reached: the bridge ends"
+            title="Bot alarm: GitHub's schedule does not start the bot"
+            gh label create bot-alarm --color B60205 --description "Raised by the bot" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label bot-alarm \
+              --body "@$OWNER GitHub still does not start the scheduled workflows of this repository, and the temporary trigger (workflow Bridge) has reached its deadline. The bot is not running. Start the workflow Bridge again with a later deadline, or set up another trigger."
+            exit 0
+          fi
+          gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY"
+          sleep 1140
+          gh workflow run bridge.yaml --repo "$GITHUB_REPOSITORY" -f until="$UNTIL"

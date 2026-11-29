@@ -13,6 +13,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 |---|---|---|
 | `forecast.yaml` | every 20 minutes | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
 | `watchdog.yaml` | every 30 minutes | Starts a forecasting run if the schedule is more than 30 minutes late, re-enables the schedules if GitHub switched them off, raises an alarm if nothing ran for 90 minutes while the bot is live |
+| `bridge.yaml` | by hand, then by itself | Temporary: starts `forecast.yaml` about every 20 minutes while GitHub does not yet run the schedules of this new repository. Ends by itself once the schedule works, or at its deadline (with an alarm) |
 | `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping |
 
 Questions are open for about three hours, so a run every 20 minutes leaves room for

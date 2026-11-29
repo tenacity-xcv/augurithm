@@ -11,4 +11,8 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
 - Probabilities limited to 1%–99% (same as the Metaculus template bot).
 - Research covers current state, upcoming events, base rates and market expectations with
   separate searches; the strongest models forecast at the deepest reasoning level.
+- Numeric and date questions: a tail that reaches far beyond an open bound, or a forecast
+  that lies entirely beyond it, is kept (the template library discards such runs). Values
+  far beyond a closed bound, or a median more than ten range-widths outside the range,
+  still discard the run.
 - Prompt version `2026-11-29.3`.
