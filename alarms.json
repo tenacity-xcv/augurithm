@@ -1,11 +1,12 @@
 {
  "alarm-test": {
+  "cleared": "2026-11-29T23:17:37+00:00",
   "count": 1,
   "first_seen": "2026-11-29T23:16:58+00:00",
   "issue": 1,
   "last_comment": "2026-11-29T23:16:58+00:00",
   "last_seen": "2026-11-29T23:16:58+00:00",
-  "open": true,
+  "open": false,
   "title": "test of the alert path"
  }
 }
