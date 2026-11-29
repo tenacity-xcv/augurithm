@@ -94,7 +94,7 @@ parser = "claude-haiku-5-5"
 # ---------------------------------------------------------------------------------
 [[tier]]
 name = "T0-minimal"
-est_usd = 0.07
+est_usd = 0.09
 research = ["haiku", 4, 1, "medium"]
 forecasters = [["sonnet", 1, "high"]]
 
