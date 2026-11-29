@@ -355,7 +355,8 @@ async def forecast_round(
     previous = state.load_json("status.json", {})
     previous_ts = parse_iso(previous.get("updated")) if previous else None
     stale = previous_ts is None or (utcnow() - previous_ts) > STATUS_HEARTBEAT
-    if something_happened or stale:
+    switched = bool(previous) and previous.get("live") is not None and bool(previous.get("live")) != bool(cfg.live)
+    if something_happened or stale or switched:
         state.save_json("status.json", status)
         state.save_text("STATUS.md", housekeeping.status_markdown(status))
         state.sync(f"run {mode}: {forecasted} forecast(s)")
