@@ -73,8 +73,13 @@ def canned_answer(q: Q, variant: int = 0) -> str:
     if q.qtype == "binary":
         return f"(a) ... (e) ...\n\nProbability: {30 + 5 * shift}%"
     if q.qtype == "multiple_choice":
-        base = [50 + 5 * shift, 30 - 5 * shift, 20]
-        return "analysis\n\n" + "\n".join(f"{o}: {p}%" for o, p in zip(q.options or [], base))
+        options = q.options or []
+        if len(options) == 3:
+            base = [50 + 5 * shift, 30 - 5 * shift, 20]
+        else:
+            rest = round((60 - 5 * shift) / max(1, len(options) - 1), 2)
+            base = [40 + 5 * shift] + [rest] * (len(options) - 1)
+        return "analysis\n\n" + "\n".join(f"{o}: {p}%" for o, p in zip(options, base))
     if q.qtype == "date":
         days = [20, 40, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 350]
         start = datetime(2027, 1, 1, tzinfo=UTC) + timedelta(days=5 * shift)

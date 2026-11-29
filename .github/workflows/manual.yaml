@@ -12,6 +12,7 @@ on:
           - test
           - url
           - housekeeping
+          - probe
           - alarm-test
           - adjust
           - selftest

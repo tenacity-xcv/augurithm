@@ -8,6 +8,7 @@
     python -m bot.run check           online smoke test of secrets, models and web tools (a few cents)
     python -m bot.run alarm-test      raise a test alarm to prove the alert path
     python -m bot.run adjust          book a correction in the spend ledger
+    python -m bot.run probe           dry run on practice questions (no Metaculus needed)
 """
 
 from __future__ import annotations
@@ -449,6 +450,44 @@ def cmd_url(args: argparse.Namespace) -> int:
     return asyncio.run(run())
 
 
+def cmd_probe(args: argparse.Namespace) -> int:
+    """Dry run on built-in practice questions with the real models. Needs no Metaculus
+    token, submits nothing, and shows what a configuration costs."""
+    cfg = load_config()
+    ctx = build_context(args, cfg, publish=False, need_metaculus=False)
+    ctx.show = True
+    ctx.reforecast = True
+    if not ctx.force_tier and not ctx.max_tier:
+        ctx.max_tier = cfg.tiers[min(1, len(cfg.tiers) - 1)].name  # practice stays cheap unless told otherwise
+
+    async def run() -> int:
+        from .probe import probe_questions
+
+        questions = probe_questions()
+        if args.types:
+            wanted = {t.strip() for t in args.types.split(",")}
+            questions = [q for q in questions if q.qtype in wanted]
+        if args.limit:
+            questions = questions[: args.limit]
+        failed = 0
+        for q in questions:
+            record = new_record(q)
+            outcome = await process_question(ctx, q, record)
+            if outcome.get("shown"):
+                print(outcome["shown"])
+            print({k: v for k, v in outcome.items() if k != "shown"})
+            if outcome.get("result") not in ("dry-run", "forecasted"):
+                failed += 1
+            # practice questions leave nothing behind except their cost in the ledger
+            (ctx.state.root / "questions" / f"{q.question_id}.json").unlink(missing_ok=True)
+            (ctx.state.root / "sealed" / f"{q.question_id}.bin").unlink(missing_ok=True)
+        print(f"spend so far this cycle: ${ctx.brake.spent(utcnow()):.3f}")
+        ctx.state.sync("practice run")
+        return 1 if failed else 0
+
+    return asyncio.run(run())
+
+
 def cmd_housekeeping(args: argparse.Namespace) -> int:
     cfg = load_config()
     ctx = build_context(args, cfg, publish=False)
@@ -608,6 +647,14 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--max-tier", default=None)
     p.add_argument("--budget-override", type=float, default=None)
     p.set_defaults(func=cmd_url)
+
+    p = sub.add_parser("probe")
+    p.add_argument("--types", default=None, help="comma separated: binary,multiple_choice,numeric,discrete,date")
+    p.add_argument("--limit", type=int, default=None)
+    p.add_argument("--tier", default=None)
+    p.add_argument("--max-tier", default=None)
+    p.add_argument("--budget-override", type=float, default=None)
+    p.set_defaults(func=cmd_probe)
 
     p = sub.add_parser("housekeeping")
     p.set_defaults(func=cmd_housekeeping)

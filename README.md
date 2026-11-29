@@ -13,7 +13,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 |---|---|---|
 | `forecast.yaml` | every 20 minutes | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
 | `watchdog.yaml` | every hour | Checks that `forecast.yaml` is still running, re-enables it if GitHub switched it off, raises an alarm otherwise |
-| `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions, housekeeping |
+| `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping |
 
 Questions are open for about three hours, so a run every 20 minutes leaves room for
 delays. An idle run takes about a minute and costs nothing.
@@ -97,6 +97,8 @@ Rules that matter when changing the bot (tournament rules):
 - Do not look at open or upcoming tournament questions and then change the bot, and
   do not re-run the bot on a question because its forecast looks wrong.
 - Test only in the bot testing area, on closed questions, or on main-site questions.
+  The command `probe` uses built-in practice questions that are not on Metaculus; it
+  submits nothing and exists to check costs and the reading of real model answers.
 - Record every significant change in `CHANGELOG.md`.
 
 While a question is open, nothing about the bot's forecast for it appears in this
