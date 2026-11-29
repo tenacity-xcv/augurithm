@@ -18,7 +18,7 @@ max_share_of_remaining = 0.25
 [run]
 # Master switch for the scheduled forecasting on tournament questions. While false the
 # scheduled workflow does nothing; tests in the bot testing area work either way.
-live = false
+live = true
 max_parallel_questions = 3
 max_parallel_llm_calls = 5
 # Skip a question that closes sooner than this (cannot finish in time).

@@ -2,7 +2,7 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
-## 2026-11-29: first version
+## 2026-11-29: first version (live since 2026-11-29 23:20 UTC)
 
 - Pipeline: web research, several independent forecasts from models of different
   strength, median (binary), mean (multiple choice), mixture of distributions
