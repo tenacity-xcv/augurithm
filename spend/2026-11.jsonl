@@ -122,3 +122,5 @@
 {"model":"claude-sonnet-5-5","qid":900005,"stage":"forecast","tier":"T1-lean","tournament":"probe","ts":"2026-11-29T22:08:25+00:00","usage":{"cr":0,"cw":4626,"fetch":0,"in":4,"out":782,"search":0,"think":0},"usd":0.019393}
 {"model":"claude-sonnet-5-5","qid":900005,"stage":"forecast","tier":"T1-lean","tournament":"probe","ts":"2026-11-29T22:08:31+00:00","usage":{"cr":4626,"cw":0,"fetch":0,"in":4,"out":790,"search":0,"think":0},"usd":0.008371}
 {"model":"claude-opus-5-5","qid":900005,"stage":"forecast","tier":"T1-lean","tournament":"probe","ts":"2026-11-29T22:08:32+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":4630,"out":1272,"search":0,"think":338},"usd":0.04396}
+{"model":"claude-haiku-5-5","qid":900001,"stage":"research","tier":"T0-minimal","tournament":"probe","ts":"2026-11-29T22:19:58+00:00","usage":{"cr":64271,"cw":37421,"fetch":1,"in":10,"out":4822,"search":4,"think":1529},"usd":0.078662}
+{"model":"claude-sonnet-5-5","qid":900001,"stage":"forecast","tier":"T0-minimal","tournament":"probe","ts":"2026-11-29T22:20:03+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":3940,"out":601,"search":0,"think":0},"usd":0.01389}
