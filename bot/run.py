@@ -568,6 +568,21 @@ def cmd_check(args: argparse.Namespace) -> int:
                 for q in parsed:
                     kinds[q.qtype] = kinds.get(q.qtype, 0) + 1
             print(f"Metaculus: testing area has {len(posts)} open posts, question types: {kinds}")
+            # Do the configured tournaments exist under these names? Counts and dates only.
+            for t in cfg.tournaments:
+                if not t.enabled:
+                    continue
+                open_posts = await asyncio.to_thread(ctx.metaculus.list_posts, t.id, ["open"])
+                upcoming = await asyncio.to_thread(ctx.metaculus.list_posts, t.id, ["upcoming"], {"limit": 5})
+                recent = await asyncio.to_thread(ctx.metaculus.list_posts, t.id, ["closed", "resolved"], {"limit": 5})
+                newest = max((str(post.get("published_at") or "") for post in recent), default="")
+                print(
+                    f"Metaculus: tournament {t.key}: {len(open_posts)} open, {len(upcoming)} upcoming (first page), "
+                    f"{len(recent)} closed or resolved (first page), newest of those published {newest[:16] or 'n/a'}"
+                )
+                if not open_posts and not recent and not upcoming:
+                    failures += 1
+                    print(f"Metaculus: FAILED tournament {t.key} has no posts under this name")
         except Exception as exc:  # noqa: BLE001
             failures += 1
             print(f"Metaculus: FAILED {type(exc).__name__}: {str(exc)[:300]}")
