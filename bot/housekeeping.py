@@ -227,6 +227,7 @@ def build_status(state: State, brake: Brake, alarms: Alarms, cfg: Config, now: d
         last_forecast = iso(now)
     return {
         "updated": iso(now),
+        "live": bool(cfg.live),
         "last_run": run_info,
         "last_forecast_ts": last_forecast,
         "budget": brake.summary(now),
@@ -249,6 +250,13 @@ def status_markdown(status: dict[str, Any]) -> str:
         f"Updated: {status['updated']}",
         f"Last forecast submitted: {status.get('last_forecast_ts') or 'none yet'}",
         "",
+    ]
+    idle = (status.get("last_run") or {}).get("mode")
+    if status.get("live") is False:
+        lines += ["**Not live:** forecasting on tournament questions is switched off (`live = false` in `config.toml`).", ""]
+    elif idle == "paused":
+        lines += ["**Paused:** the repository variable `BOT_PAUSED` is set.", ""]
+    lines += [
         "## Budget (current billing cycle)",
         "",
         f"- Cycle: {b['cycle_start']} to {b['cycle_end']} ({b['days_left']} days left)",
@@ -276,12 +284,13 @@ def status_markdown(status: dict[str, Any]) -> str:
     else:
         lines.append("None.")
     run = status.get("last_run") or {}
-    lines += [
-        "",
-        "## Last run",
-        "",
-        f"- Mode: {run.get('mode')}, open questions seen: {run.get('seen')}, forecast now: {run.get('forecasted')}, "
-        f"failed: {run.get('failed')}, spend: ${run.get('usd', 0):.2f}, duration: {run.get('seconds', 0):.0f}s",
-        "",
-    ]
+    lines += ["", "## Last run", ""]
+    if run.get("mode") in ("not live", "paused"):
+        lines += [f"- Nothing done: {run.get('mode')}.", ""]
+    else:
+        lines += [
+            f"- Mode: {run.get('mode')}, open questions seen: {run.get('seen')}, forecast now: {run.get('forecasted')}, "
+            f"failed: {run.get('failed')}, spend: ${run.get('usd', 0):.2f}, duration: {run.get('seconds', 0):.0f}s",
+            "",
+        ]
     return "\n".join(lines)

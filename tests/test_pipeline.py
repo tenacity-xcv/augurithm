@@ -190,3 +190,22 @@ def test_unsupported_type_is_skipped_with_alarm(tmp_path):
     assert questions[0].question_id not in metaculus.forecasts
     assert "unsupported-type" in ctx.alarms.raised_now
     assert len(metaculus.forecasts) == len(questions) - 1
+
+
+def test_status_page_says_when_the_bot_is_switched_off(tmp_path, monkeypatch):
+    from dataclasses import replace
+
+    from bot import run as run_module
+
+    monkeypatch.setenv("BOT_STATE_DIR", str(tmp_path))
+    monkeypatch.setattr(run_module, "_state_dir", lambda: str(tmp_path))
+    cfg = replace(load_config(), live=False)
+    run_module._write_idle_status(cfg, "not live")
+    text = (tmp_path / "STATUS.md").read_text()
+    assert "**Not live:**" in text
+    assert "Nothing done: not live." in text
+    assert "Spent: $0.00 of $100.00" in text
+    # written once per heartbeat, not on every idle run
+    before = (tmp_path / "status.json").read_text()
+    run_module._write_idle_status(cfg, "not live")
+    assert (tmp_path / "status.json").read_text() == before

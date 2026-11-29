@@ -372,13 +372,30 @@ async def forecast_round(
 
 
 # ---------------------------------------------------------------------------- commands
+def _write_idle_status(cfg: Config, mode: str) -> None:
+    """Keep STATUS.md truthful while the bot is switched off (budget, alarms, why it is idle)."""
+    state = State(_state_dir(), seal_secret=None)
+    now = utcnow()
+    previous = state.load_json("status.json", {})
+    previous_ts = parse_iso(previous.get("updated")) if previous else None
+    same_mode = (previous.get("last_run") or {}).get("mode") == mode
+    if previous_ts is not None and same_mode and (now - previous_ts) <= STATUS_HEARTBEAT:
+        return
+    status = housekeeping.build_status(state, Brake(cfg, state), Alarms(state), cfg, now, {"mode": mode, "ts": iso(now)})
+    state.save_json("status.json", status)
+    state.save_text("STATUS.md", housekeeping.status_markdown(status))
+    state.sync(f"status: {mode}")
+
+
 def cmd_forecast(args: argparse.Namespace) -> int:
     cfg = load_config()
     if not cfg.live:
         print("Not live (config.toml: [run] live = false): nothing to do.")
+        _write_idle_status(cfg, "not live")
         return 0
     if os.getenv("BOT_PAUSED", "").strip().lower() in ("1", "true", "yes"):
         print("BOT_PAUSED is set: nothing to do.")
+        _write_idle_status(cfg, "paused")
         return 0
     ctx = build_context(args, cfg, publish=not args.dry_run)
     targets = [(t.id, t.key) for t in cfg.tournaments if t.enabled]
