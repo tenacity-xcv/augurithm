@@ -82,6 +82,16 @@ def _block_get(block: Any, name: str, default: Any = None) -> Any:
     return getattr(block, name, default)
 
 
+def _block_summary(content: list[Any]) -> str:
+    """Types and tool names of the response blocks, without any of their content."""
+    parts = []
+    for block in content:
+        btype = str(_block_get(block, "type"))
+        name = _block_get(block, "name")
+        parts.append(f"{btype}:{name}" if name else btype)
+    return ",".join(parts)[:600]
+
+
 def digest_blocks(content: list[Any], result: LLMResult) -> str:
     """Collect text, search queries, fetched URLs and sources from response blocks."""
     texts: list[str] = []
@@ -201,10 +211,37 @@ class AnthropicLLM:
                 self._on_spend(entry)
             texts.append(digest_blocks(list(message.content or []), result))
             result.stop_reason = str(message.stop_reason or "")
-            if result.stop_reason != "pause_turn":
-                break
-            # A long server-tool turn was paused: send the assistant turn back unchanged.
-            messages = messages + [{"role": "assistant", "content": message.content}]
+            if result.stop_reason == "pause_turn":
+                # A long server-tool turn was paused: send the assistant turn back unchanged.
+                messages = messages + [{"role": "assistant", "content": message.content}]
+                continue
+            if result.stop_reason == "tool_use":
+                # The model asked for something the API does not run by itself. Answer every
+                # such call so the turn (and any web search waiting in the same group) goes on.
+                pending = [b for b in (message.content or []) if _block_get(b, "type") == "tool_use"]
+                logger.warning(
+                    "%s stopped for tool calls: %s; blocks: %s",
+                    model,
+                    sorted({str(_block_get(b, "name")) for b in pending}),
+                    _block_summary(message.content or []),
+                )
+                if not pending:
+                    break
+                answers = [
+                    {
+                        "type": "tool_result",
+                        "tool_use_id": _block_get(b, "id"),
+                        "content": "This tool is not available here. Use web_search and web_fetch, then write the report.",
+                        "is_error": True,
+                    }
+                    for b in pending
+                ]
+                messages = messages + [
+                    {"role": "assistant", "content": message.content},
+                    {"role": "user", "content": answers},
+                ]
+                continue
+            break
 
         result.text = "".join(texts)
         if result.stop_reason == "refusal":
@@ -213,6 +250,8 @@ class AnthropicLLM:
             raise LLMTruncated(f"{model} hit max_tokens")
         if result.stop_reason == "pause_turn":
             raise LLMTransientError(f"{model} still paused after {MAX_PAUSE_CONTINUATIONS} continuations")
+        if result.stop_reason == "tool_use":
+            raise LLMTransientError(f"{model} kept asking for tools that are not available")
         return result
 
     async def _request_with_retries(self, params: dict[str, Any], messages: list[dict[str, Any]], timeout: float) -> Any:
