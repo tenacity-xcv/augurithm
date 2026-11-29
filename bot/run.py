@@ -487,7 +487,15 @@ def cmd_probe(args: argparse.Namespace) -> int:
             if outcome.get("shown"):
                 print(outcome["shown"])
             print({k: v for k, v in outcome.items() if k != "shown"})
-            if outcome.get("result") not in ("dry-run", "forecasted"):
+            plan = record.get("plan") or {}
+            if plan:
+                print(
+                    f"brake: tier {plan.get('tier')}, allowance ${plan.get('allowance_usd', 0):.2f}, "
+                    f"remaining ${plan.get('remaining_usd', 0):.2f} ({plan.get('reason')})"
+                )
+            if outcome.get("result") == "budget-stop":
+                print(f"brake: stopped, ${ctx.brake.remaining(utcnow()):.2f} left of ${ctx.brake.budget():.2f}")
+            elif outcome.get("result") not in ("dry-run", "forecasted"):
                 failed += 1
             # practice questions leave nothing behind except their cost in the ledger
             (ctx.state.root / "questions" / f"{q.question_id}.json").unlink(missing_ok=True)
