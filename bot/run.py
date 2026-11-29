@@ -52,10 +52,13 @@ def _setup_logging() -> None:
         logging.getLogger(noisy).setLevel(logging.WARNING)
 
 
-def build_context(args: argparse.Namespace, cfg: Config, *, publish: bool) -> Context:
+def build_context(args: argparse.Namespace, cfg: Config, *, publish: bool, need_metaculus: bool = True) -> Context:
     token = _env("METACULUS_TOKEN")
     api_key = _env("ANTHROPIC_API_KEY")
     missing = [n for n, v in (("METACULUS_TOKEN", token), ("ANTHROPIC_API_KEY", api_key)) if not v]
+    if not need_metaculus and "METACULUS_TOKEN" in missing:
+        missing.remove("METACULUS_TOKEN")
+        token = ""
     if missing:
         print("Missing secrets: " + ", ".join(missing))
         sys.exit(2)
@@ -63,7 +66,7 @@ def build_context(args: argparse.Namespace, cfg: Config, *, publish: bool) -> Co
     from .llm import AnthropicLLM
     from .metaculus import Metaculus
 
-    state = State(_state_dir(), seal_secret=token)
+    state = State(_state_dir(), seal_secret=token or None)
     alarms = Alarms(state)
     brake = Brake(cfg, state, budget_override_usd=getattr(args, "budget_override", None))
     ctx = Context(
@@ -469,7 +472,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     """Online smoke test: do the secrets work, does every model answer, do the web tools work?
     Costs a few cents. Submits nothing."""
     cfg = load_config()
-    ctx = build_context(args, cfg, publish=False)
+    ctx = build_context(args, cfg, publish=False, need_metaculus=False)
     failures = 0
 
     async def run() -> int:
@@ -477,6 +480,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         from .llm import web_tools
 
         try:
+            if not _env("METACULUS_TOKEN"):
+                raise RuntimeError("the secret METACULUS_TOKEN is not set")
             me = await asyncio.to_thread(ctx.metaculus.me)
             print(f"Metaculus: token ok, bot account id {me.get('id')}, is_bot={me.get('is_bot')}")
             posts = await asyncio.to_thread(ctx.metaculus.list_posts, cfg.test_tournament, ["open"])
