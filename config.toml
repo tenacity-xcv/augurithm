@@ -93,29 +93,29 @@ parser = "claude-haiku-5-5"
 [[tier]]
 name = "T0-minimal"
 est_usd = 0.06
-research = ["haiku", 3, 1, "medium"]
-forecasters = [["sonnet", 1, "medium"]]
+research = ["haiku", 4, 1, "medium"]
+forecasters = [["sonnet", 1, "high"]]
 
 [[tier]]
 name = "T1-lean"
 est_usd = 0.18
-research = ["haiku", 6, 2, "medium"]
+research = ["haiku", 8, 2, "high"]
 forecasters = [["sonnet", 2, "high"], ["opus", 1, "high"]]
 
 [[tier]]
 name = "T2-standard"
 est_usd = 0.45
-research = ["sonnet", 8, 3, "medium"]
+research = ["sonnet", 8, 3, "high"]
 forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"]]
 
 [[tier]]
 name = "T3-thorough"
 est_usd = 0.80
-research = ["sonnet", 10, 3, "medium"]
-forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"], ["fable", 1, "high"]]
+research = ["sonnet", 10, 3, "high"]
+forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 1, "xhigh"]]
 
 [[tier]]
 name = "T4-max"
 est_usd = 1.60
-research = ["opus", 12, 4, "medium"]
-forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"], ["fable", 2, "high"]]
+research = ["opus", 12, 4, "high"]
+forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 2, "xhigh"]]

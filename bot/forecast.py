@@ -172,6 +172,10 @@ def extract_report(text: str) -> str:
     return (text or "").strip()
 
 
+def search_budget_line(spec: ResearchSpec) -> str:
+    return f"SEARCH BUDGET: up to {spec.max_searches} web searches and {spec.max_fetches} page fetches."
+
+
 async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: datetime, meta: dict[str, Any]) -> Research:
     """One research pass with web search. Falls back to the cheapest model once."""
     attempts = [spec]
@@ -186,7 +190,7 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
             result: LLMResult = await llm.call(
                 model=model,
                 system=prompts.RESEARCH_SYSTEM,
-                user=question_block(q, now),
+                user=question_block(q, now) + "\n\n" + search_budget_line(attempt),
                 effort=attempt.effort,
                 tools=web_tools(attempt.max_searches, attempt.max_fetches),
                 max_tokens=24000,
