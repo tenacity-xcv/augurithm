@@ -1,0 +1,200 @@
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+from bot.budget import Brake, cycle_bounds
+from bot.config import load_config
+from bot.state import State, iso
+
+UTC = timezone.utc
+
+
+def dt(*args):
+    return datetime(*args, tzinfo=UTC)
+
+
+def make(tmp_path, **overrides):
+    cfg = load_config()
+    if overrides:
+        from dataclasses import replace
+
+        cfg = replace(cfg, **overrides)
+    state = State(tmp_path)
+    return cfg, state, Brake(cfg, state)
+
+
+def add_question(state, qid, tournament, first_seen, status="forecasted", tier=None, cost=None):
+    state.save_question(
+        {"question_id": qid, "tournament": tournament, "first_seen": iso(first_seen), "status": status,
+         "tier": tier, "cost_usd": cost}
+    )
+
+
+def spend(state, when, usd):
+    state.record_spend({"ts": iso(when), "usd": usd, "model": "m"})
+
+
+# ----------------------------------------------------------------------------- cycles
+def test_cycle_bounds_inside_and_across_months():
+    assert cycle_bounds(dt(2026, 12, 20), 14) == (dt(2026, 12, 14), dt(2027, 1, 14))
+    assert cycle_bounds(dt(2026, 12, 5), 14) == (dt(2026, 11, 14), dt(2026, 12, 14))
+    assert cycle_bounds(dt(2026, 12, 14), 14) == (dt(2026, 12, 14), dt(2027, 1, 14))
+    assert cycle_bounds(dt(2027, 1, 3), 28) == (dt(2026, 12, 28), dt(2027, 1, 28))
+
+
+def test_spend_counts_only_the_current_cycle(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    spend(state, dt(2026, 12, 10), 30.0)  # previous cycle
+    spend(state, dt(2026, 12, 15), 12.5)
+    spend(state, dt(2026, 12, 20), 2.5)
+    now = dt(2026, 12, 21)
+    assert brake.spent(now) == pytest.approx(15.0)
+    assert brake.remaining(now) == pytest.approx(cfg.monthly_budget_usd - 15.0)
+
+
+def test_safety_factor_scales_spend(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14, cost_safety_factor=1.2)
+    spend(state, dt(2026, 12, 15), 10.0)
+    assert brake.spent(dt(2026, 12, 16)) == pytest.approx(12.0)
+
+
+# ------------------------------------------------------------------- expected questions
+def test_poisson_prior_then_evidence(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    main = cfg.tournament("fall-futureeval-2026")
+    now = dt(2026, 12, 4)
+    until = dt(2026, 12, 14)
+    # nothing observed yet: the prior decides (3 per day for 10 days)
+    assert brake.expected_poisson(main, [], now, until) == pytest.approx(30.0)
+    # ten days of observation with only one question a day pull the rate down
+    records = [
+        {"tournament": main.key, "first_seen": iso(now - timedelta(days=d, hours=1))} for d in range(10)
+    ]
+    expected = brake.expected_poisson(main, records, now, until)
+    assert 15 < expected < 25
+
+
+def test_rounds_calendar_before_anything_was_seen(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    mb = cfg.tournament("minibench")
+    # 2026-11-30 is a round start by the configured calendar (2026-06-01 + 13 * 14 days)
+    now = dt(2026, 11, 30, 6)
+    until = dt(2026, 12, 14)
+    expected = brake.expected_rounds(mb, [], now, until)
+    assert 50 < expected <= 60  # almost the whole round is still to come, the next round starts at the cycle end
+    # between rounds nothing is expected until the next round starts
+    assert brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 14)) == pytest.approx(0.0)
+    # a round that starts two days before the cycle ends counts partly
+    partly = brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 16))
+    assert partly == pytest.approx(60 * 2 / 6)
+
+
+def test_rounds_follow_the_data_not_the_calendar(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=28)
+    mb = cfg.tournament("minibench")
+    # the real round started 2026-12-03, which contradicts the configured calendar
+    start = dt(2026, 12, 3, 9)
+    records = [{"tournament": mb.key, "first_seen": iso(start + timedelta(hours=3 * i))} for i in range(20)]
+    now = dt(2026, 12, 5, 21)
+    expected = brake.expected_rounds(mb, records, now, dt(2026, 12, 28))
+    # 40 left in the running round, plus the round expected two weeks after the observed start
+    assert expected == pytest.approx(40 + 60)
+    # after the arrival window the running round is considered finished
+    late = brake.expected_rounds(mb, records, dt(2026, 12, 11), dt(2026, 12, 15))
+    assert late == pytest.approx(0.0)
+
+
+# ------------------------------------------------------------------------- the decision
+def test_rich_tier_when_budget_is_plentiful(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    plan = brake.plan("minibench", dt(2026, 12, 13, 12))
+    assert not plan.stop
+    assert plan.tier.name == cfg.tiers[-1].name  # half a day left, full budget: spend it
+
+
+def test_tier_falls_as_budget_shrinks(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    now = dt(2026, 11, 30, 6)  # a MiniBench round is starting, two weeks of cycle left
+    names = [t.name for t in cfg.tiers]
+    seen = []
+    for spent in (0, 60, 85, 95, 99.2):
+        state2 = State(tmp_path / f"s{spent}")
+        b = Brake(cfg, state2)
+        if spent:
+            spend(state2, dt(2026, 11, 20), spent)
+        plan = b.plan("minibench", now)
+        seen.append(names.index(plan.tier.name))
+    assert seen == sorted(seen, reverse=True)  # never a richer tier with less money
+    assert seen[0] > seen[-1]
+    assert seen[-1] == 0
+
+
+def test_stop_when_nothing_is_left(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    spend(state, dt(2026, 12, 1), cfg.monthly_budget_usd - 0.01)
+    plan = brake.plan("minibench", dt(2026, 12, 2))
+    assert plan.stop
+
+
+def test_reserve_keeps_every_expected_question_affordable(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    now = dt(2026, 11, 30, 6)
+    spend(state, dt(2026, 11, 20), 92.0)  # 8 USD left for roughly 100 questions
+    plan = brake.plan("minibench", now)
+    assert not plan.stop
+    assert plan.tier.name == cfg.tiers[0].name
+    assert plan.allowance_usd <= 0.2
+
+
+def test_higher_weight_gets_more(tmp_path):
+    from dataclasses import replace
+
+    cfg = load_config()
+    tournaments = tuple(replace(t, weight=1.0) if t.key == "fall-futureeval-2026" else t for t in cfg.tournaments)
+    cfg = replace(cfg, tournaments=tournaments, cycle_day=14)
+    state = State(tmp_path)
+    brake = Brake(cfg, state)
+    spend(state, dt(2026, 11, 20), 70.0)
+    now = dt(2026, 11, 30, 6)
+    main = brake.plan("fall-futureeval-2026", now)
+    mini = brake.plan("minibench", now)
+    assert main.allowance_usd > mini.allowance_usd * 1.5
+
+
+def test_rush_uses_a_fast_tier(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    plan = brake.plan("minibench", dt(2026, 12, 13, 12), minutes_to_close=10)
+    assert plan.tier.name in (cfg.tiers[0].name, cfg.tiers[1].name)
+
+
+def test_real_costs_replace_the_configured_estimate(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    name = cfg.tiers[2].name
+    before = brake.expected_tier_costs()[name]
+    for i in range(12):
+        add_question(state, 1000 + i, "minibench", dt(2026, 12, 1), tier=name, cost=cfg.tiers[2].est_usd * 3)
+    after = brake.expected_tier_costs()
+    assert after[name] > before * 2
+    assert list(after.values()) == sorted(after.values())  # ladder stays monotone
+
+
+def test_budget_override_counts_only_this_run(tmp_path):
+    cfg = load_config()
+    state = State(tmp_path)
+    spend(state, datetime.now(UTC), 50.0)  # real spend must not matter for the demonstration
+    brake = Brake(cfg, state, budget_override_usd=0.30)
+    now = datetime.now(UTC)
+    first = brake.plan("test", now)
+    assert not first.stop and first.tier.name == cfg.tiers[0].name
+    brake.note_spend(0.28)
+    second = brake.plan("test", now)
+    assert second.stop
+
+
+def test_parallel_commitments_reduce_the_allowance(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    spend(state, dt(2026, 12, 1), 97.0)
+    now = dt(2026, 12, 13, 12)
+    free = brake.plan("minibench", now)
+    busy = brake.plan("minibench", now, committed_usd=2.5)
+    assert busy.allowance_usd < free.allowance_usd

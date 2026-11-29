@@ -1,0 +1,192 @@
+import asyncio
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+from bot import housekeeping
+from bot.alarm import Alarms
+from bot.budget import Brake
+from bot.config import load_config
+from bot.fakes import FakeLLM, FakeMetaculus, sample_questions
+from bot.pipeline import Context, new_record, process_question
+from bot.run import forecast_round
+from bot.state import State, iso
+
+UTC = timezone.utc
+
+
+def make_ctx(tmp_path, questions=None, *, publish=True, budget_override=None, seal="secret"):
+    cfg = load_config()
+    questions = questions if questions is not None else sample_questions()
+    state = State(tmp_path, seal_secret=seal)
+    metaculus = FakeMetaculus(questions)
+    ctx = Context(
+        cfg=cfg, state=state, brake=Brake(cfg, state, budget_override_usd=budget_override),
+        alarms=Alarms(state), llm=None, metaculus=metaculus, publish=publish,
+    )
+    ctx.alarms.repo = None
+    ctx.llm = FakeLLM(on_spend=ctx.on_spend, questions=questions)
+    return ctx, questions, metaculus
+
+
+def run(coro):
+    return asyncio.run(coro)
+
+
+def binary(questions):
+    return next(q for q in questions if q.qtype == "binary")
+
+
+def test_all_types_are_forecast_with_comment_and_sealed_detail(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    for q in questions:
+        outcome = run(process_question(ctx, q, new_record(q)))
+        assert outcome["result"] == "forecasted", outcome
+        assert q.question_id in metaculus.forecasts
+        assert len(metaculus.comments[q.post_id]) == 1
+        record = ctx.state.load_question(q.question_id)
+        assert record["status"] == "forecasted" and record["comment_posted"] and record["sealed"]
+        assert record["cost_usd"] > 0
+        # nothing about the forecast itself is in the public record while the question is open
+        assert "final" not in record and "summary" not in record and "title" not in record
+    assert 0.01 <= metaculus.forecasts[binary(questions).question_id] <= 0.99
+
+
+def test_dry_run_submits_nothing(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path, publish=False)
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "dry-run"
+    assert metaculus.forecasts == {} and metaculus.comments == {}
+
+
+def test_failed_runs_never_become_a_default_forecast(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    ctx.llm.fail_models = set(ctx.cfg.models.values())  # every model answers without a forecast
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "failed"
+    assert q.question_id not in metaculus.forecasts  # no 50% fallback, nothing submitted
+    record = ctx.state.load_question(q.question_id)
+    assert record["status"] == "failed" and "all forecast runs failed" in record["last_error"]
+
+
+def test_partial_failure_still_forecasts_from_the_good_runs(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    ctx.llm.fail_models = {ctx.cfg.model_id("fable")}
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "forecasted"
+    record = ctx.state.load_question(q.question_id)
+    assert record["n_runs_failed"] >= 1 and record["n_runs_ok"] >= 1
+
+
+def test_provider_block_stops_cleanly(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    ctx.llm.block_after_calls = 0
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "provider-blocked"
+    assert ctx.provider_blocked == "credit"
+    assert metaculus.forecasts == {}
+
+
+def test_comment_failure_is_retried_later(tmp_path):
+    from bot.run import retry_pending_comments
+
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    metaculus.fail_comment = True
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "forecasted"
+    record = ctx.state.load_question(q.question_id)
+    assert record["forecast_posted"] and record["comment_posted"] is False
+    metaculus.fail_comment = False
+    assert run(retry_pending_comments(ctx)) == 1
+    assert len(metaculus.comments[q.post_id]) == 1
+    assert ctx.state.load_question(q.question_id)["comment_posted"] is True
+
+
+def test_question_about_to_close_is_not_started(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    q = binary(questions)
+    q.close_time = datetime.now(UTC) + timedelta(minutes=1)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "missed"
+    assert metaculus.forecasts == {}
+
+
+def test_budget_override_brakes_and_then_stops(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path, budget_override=0.25)
+    tiers = []
+    results = []
+    for q in questions:
+        outcome = run(process_question(ctx, q, new_record(q)))
+        results.append(outcome["result"])
+        tiers.append(outcome.get("tier"))
+    assert results[0] == "forecasted" and tiers[0] == ctx.cfg.tiers[0].name  # cheapest tier under a tiny budget
+    assert "budget-stop" in results  # and a hard stop once it is used up
+    assert results.index("budget-stop") >= 1
+    assert all(r == "budget-stop" for r in results[results.index("budget-stop"):])
+    assert ctx.budget_stopped
+
+
+def test_round_skips_what_is_already_forecast_and_records_status(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    targets = [("fake", "minibench")]
+    run(forecast_round(ctx, targets, mode="forecast", limit=None, types=None))
+    assert len(metaculus.forecasts) == len(questions)
+    calls_after_first = len(ctx.llm.calls)
+    # second round: everything is already forecast, no model call may happen
+    run(forecast_round(ctx, targets, mode="forecast", limit=None, types=None))
+    assert len(ctx.llm.calls) == calls_after_first
+    assert all(len(c) == 1 for c in metaculus.comments.values())
+    status = ctx.state.load_json("status.json", {})
+    assert status["tournaments"]["minibench"]["forecasted"] == len(questions)
+    assert status["budget"]["spent_usd"] > 0
+    assert (tmp_path / "STATUS.md").read_text().startswith("# Bot status")
+
+
+def test_missed_questions_raise_an_alarm_and_details_unseal_after_close(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    q = binary(questions)
+    run(process_question(ctx, q, new_record(q)))
+    # a second question was seen but never forecast and has closed meanwhile
+    other = questions[1]
+    record = new_record(other)
+    record["tournament"] = "minibench"
+    record["close_time"] = iso(datetime.now(UTC) - timedelta(minutes=5))
+    ctx.state.save_question(record)
+    missed = housekeeping.mark_missed(ctx.state, datetime.now(UTC))
+    assert [m["question_id"] for m in missed] == [other.question_id]
+
+    # details stay sealed while the question is open ...
+    assert housekeeping.unseal_closed(ctx.state, datetime.now(UTC)) == 0
+    # ... and become readable once it has closed
+    later = datetime.now(UTC) + timedelta(hours=4)
+    assert housekeeping.unseal_closed(ctx.state, later) == 1
+    record = ctx.state.load_question(q.question_id)
+    assert record["sealed"] is False and record["title"] and record["summary"]
+    detail = ctx.state.load_json(f"details/{q.question_id}.json", None)
+    assert detail["runs"] and detail["research"]["report"]
+    assert not ctx.state.has_sealed(q.question_id)
+
+
+def test_sealed_detail_is_unreadable_without_the_secret(tmp_path):
+    ctx, questions, _ = make_ctx(tmp_path)
+    q = binary(questions)
+    run(process_question(ctx, q, new_record(q)))
+    blob = (tmp_path / "sealed" / f"{q.question_id}.bin").read_bytes()
+    assert b"Probability" not in blob and b"Synthetic" not in blob
+    stranger = State(tmp_path, seal_secret="another secret")
+    assert stranger.read_sealed(q.question_id) is None
+
+
+def test_unsupported_type_is_skipped_with_alarm(tmp_path):
+    questions = sample_questions()
+    questions[0].qtype = "conditional"
+    ctx, questions, metaculus = make_ctx(tmp_path, questions)
+    run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    assert questions[0].question_id not in metaculus.forecasts
+    assert "unsupported-type" in ctx.alarms.raised_now
+    assert len(metaculus.forecasts) == len(questions) - 1

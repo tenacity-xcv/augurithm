@@ -1,0 +1,96 @@
+name: Forecast on new tournament questions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,27,47 * * * *" # every 20 minutes; questions stay open for about 3 hours
+
+# Only one run at a time: runs share the budget ledger on the `state` branch.
+concurrency:
+  group: bot-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write # push the ledger to the `state` branch
+  issues: write # raise alarms as issues
+  actions: read # look at earlier runs before raising the failure alarm
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+      - name: Check out state
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+      - name: Git identity for state commits
+        run: |
+          git -C state config user.name "github-actions[bot]"
+          git -C state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked --no-dev
+      - name: Offline self-test
+        run: uv run --no-sync python -m bot.run selftest
+      - name: Forecast
+        run: uv run --no-sync python -m bot.run forecast
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BOT_STATE_DIR: state
+          BOT_STATE_PUSH: "1"
+          BOT_MONTHLY_BUDGET_USD: ${{ vars.MONTHLY_BUDGET_USD }}
+          BOT_PAUSED: ${{ vars.BOT_PAUSED }}
+      - name: Save state
+        if: always()
+        run: |
+          cd state
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "state after run ${{ github.run_id }}"
+            git push -q || (git pull -q --rebase && git push -q)
+          fi
+      - name: Raise an alarm if runs keep failing
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          # One failed run can be a short outage. Two failed runs before this one mean about
+          # an hour without forecasts: that needs a human.
+          earlier=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow forecast.yaml --status completed --limit 8 --json conclusion \
+            --jq '[.[] | select(.conclusion == "failure" or .conclusion == "success")][0:2] | map(select(.conclusion == "failure")) | length' || echo 2)
+          echo "failed runs directly before this one: ${earlier:-0}"
+          if [ "${earlier:-0}" -lt 2 ]; then exit 0; fi
+          title="Bot alarm: scheduled runs keep failing"
+          gh label create bot-alarm --color B60205 --description "Raised by the bot" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label bot-alarm --json number,title \
+            --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          if [ -z "$open" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label bot-alarm \
+              --body "@$OWNER Three runs of the forecasting workflow in a row have failed. No forecasts are submitted while this lasts. Latest run: $RUN_URL"
+          fi
+      - name: Close the failure alarm after a good run
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Bot alarm: scheduled runs keep failing"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label bot-alarm --json number,title \
+            --jq "[.[] | select(.title == \"$title\")][0].number // empty" 2>/dev/null || true)
+          if [ -n "$open" ]; then
+            gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "Resolved: the latest run succeeded."
+          fi

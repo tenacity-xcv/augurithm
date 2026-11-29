@@ -1,0 +1,12 @@
+# Changelog
+
+Significant changes to how the bot forecasts, newest first. Dates are UTC.
+
+## 2026-11-29: first version
+
+- Pipeline: web research, several independent forecasts from models of different
+  strength, median (binary), mean (multiple choice), mixture of distributions
+  (numeric, discrete, date). Details in `BOT_DESCRIPTION.md`.
+- Budget brake with five configurations ("tiers") from minimal to maximal.
+- Probabilities limited to 1%–99% (same as the Metaculus template bot).
+- Prompt version `2026-11-29.1`.

@@ -1,0 +1,221 @@
+"""Loads config.toml into typed objects. Environment variables can override a few
+operational settings so that they can be changed without a commit."""
+
+from __future__ import annotations
+
+import os
+import tomllib
+from dataclasses import dataclass, field
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_CONFIG_PATH = REPO_ROOT / "config.toml"
+
+EFFORTS = ("low", "medium", "high", "xhigh", "max")
+
+
+@dataclass(frozen=True)
+class ResearchSpec:
+    model: str  # alias from [models]
+    max_searches: int
+    max_fetches: int
+    effort: str
+
+
+@dataclass(frozen=True)
+class ForecasterSpec:
+    model: str  # alias from [models]
+    runs: int
+    effort: str
+
+
+@dataclass(frozen=True)
+class Tier:
+    name: str
+    est_usd: float
+    research: ResearchSpec
+    forecasters: tuple[ForecasterSpec, ...]
+
+    @property
+    def total_runs(self) -> int:
+        return sum(f.runs for f in self.forecasters)
+
+
+@dataclass(frozen=True)
+class Tournament:
+    id: str | int
+    name: str
+    enabled: bool
+    weight: float
+    model: str  # "poisson" or "rounds"
+    prior_per_day: float = 0.0
+    slug: str | None = None
+
+    @property
+    def key(self) -> str:
+        return str(self.slug or self.id)
+
+
+@dataclass(frozen=True)
+class Config:
+    monthly_budget_usd: float
+    cycle_day: int
+    cost_safety_factor: float
+    max_usd_per_question: float
+    max_share_of_remaining: float
+
+    live: bool
+    max_parallel_questions: int
+    max_parallel_llm_calls: int
+    min_minutes_before_close: float
+    rush_minutes_before_close: float
+    per_question_timeout_minutes: float
+    research_timeout_seconds: float
+    forecast_timeout_seconds: float
+    max_attempts_per_question: int
+
+    p_min: float
+    p_max: float
+    mc_floor: float
+    binary_aggregation: str
+    mc_aggregation: str
+
+    tournaments: tuple[Tournament, ...]
+    minibench_round_anchor: date
+    minibench_round_days: int
+    minibench_questions_per_round: int
+    minibench_arrival_window_days: int
+    test_tournament: str
+
+    models: dict[str, str] = field(default_factory=dict)
+    tiers: tuple[Tier, ...] = ()
+
+    def model_id(self, alias: str) -> str:
+        return self.models.get(alias, alias)
+
+    def tier(self, name: str) -> Tier:
+        for t in self.tiers:
+            if t.name == name:
+                return t
+        raise KeyError(f"unknown tier {name!r}")
+
+    def tournament(self, key: str | int) -> Tournament | None:
+        for t in self.tournaments:
+            if str(t.id) == str(key) or (t.slug and t.slug == str(key)):
+                return t
+        return None
+
+
+def _env_float(name: str) -> float | None:
+    raw = os.getenv(name)
+    if raw is None or not raw.strip():
+        return None
+    return float(raw)
+
+
+def _env_int(name: str) -> int | None:
+    raw = os.getenv(name)
+    if raw is None or not raw.strip():
+        return None
+    return int(raw)
+
+
+def load_config(path: str | os.PathLike[str] | None = None) -> Config:
+    path = Path(path or os.getenv("BOT_CONFIG") or DEFAULT_CONFIG_PATH)
+    with open(path, "rb") as fh:
+        raw: dict[str, Any] = tomllib.load(fh)
+
+    b, r, p = raw["budget"], raw["run"], raw["postprocess"]
+    mb = raw["minibench"]
+
+    tiers = []
+    for t in raw["tier"]:
+        rm, rs, rf, re_ = t["research"]
+        forecasters = tuple(ForecasterSpec(m, int(n), e) for m, n, e in t["forecasters"])
+        tiers.append(
+            Tier(
+                name=t["name"],
+                est_usd=float(t["est_usd"]),
+                research=ResearchSpec(rm, int(rs), int(rf), re_),
+                forecasters=forecasters,
+            )
+        )
+
+    tournaments = tuple(
+        Tournament(
+            id=t["id"],
+            name=t.get("name", str(t["id"])),
+            enabled=bool(t.get("enabled", True)),
+            weight=float(t.get("weight", 1.0)),
+            model=t.get("model", "poisson"),
+            prior_per_day=float(t.get("prior_per_day", 0.0)),
+            slug=t.get("slug"),
+        )
+        for t in raw["tournament"]
+    )
+
+    cfg = Config(
+        monthly_budget_usd=_env_float("BOT_MONTHLY_BUDGET_USD") or float(b["monthly_budget_usd"]),
+        cycle_day=_env_int("BOT_CYCLE_DAY") or int(b["cycle_day"]),
+        cost_safety_factor=float(b.get("cost_safety_factor", 1.0)),
+        max_usd_per_question=float(b["max_usd_per_question"]),
+        max_share_of_remaining=float(b["max_share_of_remaining"]),
+        live=bool(r.get("live", False)),
+        max_parallel_questions=int(r["max_parallel_questions"]),
+        max_parallel_llm_calls=int(r["max_parallel_llm_calls"]),
+        min_minutes_before_close=float(r["min_minutes_before_close"]),
+        rush_minutes_before_close=float(r["rush_minutes_before_close"]),
+        per_question_timeout_minutes=float(r["per_question_timeout_minutes"]),
+        research_timeout_seconds=float(r["research_timeout_seconds"]),
+        forecast_timeout_seconds=float(r["forecast_timeout_seconds"]),
+        max_attempts_per_question=int(r["max_attempts_per_question"]),
+        p_min=float(p["p_min"]),
+        p_max=float(p["p_max"]),
+        mc_floor=float(p["mc_floor"]),
+        binary_aggregation=p["binary_aggregation"],
+        mc_aggregation=p["mc_aggregation"],
+        tournaments=tournaments,
+        minibench_round_anchor=date.fromisoformat(mb["round_anchor"]),
+        minibench_round_days=int(mb["round_days"]),
+        minibench_questions_per_round=int(mb["questions_per_round"]),
+        minibench_arrival_window_days=int(mb["arrival_window_days"]),
+        test_tournament=str(raw["test"]["tournament"]),
+        models=dict(raw["models"]),
+        tiers=tuple(tiers),
+    )
+    validate_config(cfg)
+    return cfg
+
+
+def validate_config(cfg: Config) -> None:
+    if not cfg.tiers:
+        raise ValueError("config: at least one tier is required")
+    if not (0 < cfg.p_min < cfg.p_max < 1):
+        raise ValueError("config: need 0 < p_min < p_max < 1")
+    if not (1 <= cfg.cycle_day <= 28):
+        raise ValueError("config: cycle_day must be between 1 and 28")
+    if cfg.monthly_budget_usd < 0:
+        raise ValueError("config: monthly_budget_usd must not be negative")
+    costs = [t.est_usd for t in cfg.tiers]
+    if costs != sorted(costs):
+        raise ValueError("config: tiers must be listed from cheapest to most expensive")
+    for t in cfg.tiers:
+        if t.total_runs < 1:
+            raise ValueError(f"config: tier {t.name} has no forecast runs")
+        specs = [(t.research.model, t.research.effort)] + [(f.model, f.effort) for f in t.forecasters]
+        for model, effort in specs:
+            if model not in cfg.models:
+                raise ValueError(f"config: tier {t.name} uses unknown model alias {model!r}")
+            if effort not in EFFORTS:
+                raise ValueError(f"config: tier {t.name} uses unknown effort {effort!r}")
+    for t in cfg.tournaments:
+        if t.model not in ("poisson", "rounds"):
+            raise ValueError(f"config: tournament {t.key}: unknown model {t.model!r}")
+        if t.weight <= 0:
+            raise ValueError(f"config: tournament {t.key}: weight must be positive")
+    if cfg.binary_aggregation not in ("median", "mean"):
+        raise ValueError("config: binary_aggregation must be 'median' or 'mean'")
+    if cfg.mc_aggregation not in ("median", "mean"):
+        raise ValueError("config: mc_aggregation must be 'median' or 'mean'")

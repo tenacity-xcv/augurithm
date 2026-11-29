@@ -1,0 +1,121 @@
+# All tunable settings of the bot live in this one file.
+# Every change here should get a line in CHANGELOG.md (needed for the tournament's
+# winner verification: "significant updates made during the competition").
+
+[budget]
+# The single monthly budget setting (USD). Spend is tracked per billing cycle.
+monthly_budget_usd = 100.0
+# Day of month on which the API credit renews (start of a budget cycle), UTC.
+cycle_day = 9
+# Multiplier applied to our own cost estimates before comparing against the budget.
+# 1.0 = trust the token accounting; raise it if the provider's billing page shows more.
+cost_safety_factor = 1.0
+# Never plan a single question above this amount, however much budget is left.
+max_usd_per_question = 4.00
+# Spend at most this share of the remaining budget on one question.
+max_share_of_remaining = 0.25
+
+[run]
+# Master switch for the scheduled forecasting on tournament questions. While false the
+# scheduled workflow does nothing; tests in the bot testing area work either way.
+live = false
+max_parallel_questions = 3
+max_parallel_llm_calls = 5
+# Skip a question that closes sooner than this (cannot finish in time).
+min_minutes_before_close = 4
+# Use the fastest tier when a question closes sooner than this.
+rush_minutes_before_close = 25
+per_question_timeout_minutes = 22
+research_timeout_seconds = 540
+forecast_timeout_seconds = 420
+# Stop retrying a question after this many failed attempts (alarm is raised).
+max_attempts_per_question = 5
+
+[postprocess]
+# Probabilities are clamped into [p_min, p_max] before submission (binary).
+p_min = 0.01
+p_max = 0.99
+# Floor per option for multiple choice before renormalising.
+mc_floor = 0.005
+# Aggregation: "median" or "mean" (binary); numeric always uses the mixture (mean of CDFs).
+binary_aggregation = "median"
+mc_aggregation = "mean"
+
+# ---------------------------------------------------------------------------------
+# Tournaments. "weight" is the relative value of one question for the budget brake.
+# "prior_per_day" is the expected number of new questions per day (prior, updated
+# from what the bot actually sees). MiniBench arrives in rounds, see [minibench].
+# ---------------------------------------------------------------------------------
+[[tournament]]
+id = "minibench"
+name = "MiniBench"
+enabled = true
+weight = 0.5
+model = "rounds"
+
+[[tournament]]
+id = 33121
+slug = "fall-futureeval-2026"
+name = "FutureEval Fall 2026"
+enabled = true
+weight = 0.5
+model = "poisson"
+prior_per_day = 3.0
+
+[minibench]
+# A known first day of a round (Monday) and the round length in days.
+round_anchor = "2026-06-01"
+round_days = 14
+questions_per_round = 60
+# Questions of a round arrive within this many days after the round starts.
+arrival_window_days = 6
+
+[test]
+tournament = "bot-testing-area"
+
+# ---------------------------------------------------------------------------------
+# Models (provider "anthropic"). Prices live in bot/pricing.py.
+# ---------------------------------------------------------------------------------
+[models]
+haiku = "claude-haiku-5-5"
+sonnet = "claude-sonnet-5-5"
+opus = "claude-opus-5-5"
+fable = "claude-fable-5-2"
+parser = "claude-haiku-5-5"
+
+# ---------------------------------------------------------------------------------
+# Tiers, cheapest first. The brake picks the richest tier whose expected cost fits
+# the allowance of a question. "est_usd" is only a prior; real costs from the ledger
+# replace it as soon as a tier has been used a few times.
+#   research = [model, max_searches, max_fetches, effort]
+#   forecasters = list of [model, runs, effort]
+# ---------------------------------------------------------------------------------
+[[tier]]
+name = "T0-minimal"
+est_usd = 0.06
+research = ["haiku", 3, 1, "medium"]
+forecasters = [["sonnet", 1, "medium"]]
+
+[[tier]]
+name = "T1-lean"
+est_usd = 0.18
+research = ["haiku", 6, 2, "medium"]
+forecasters = [["sonnet", 2, "high"], ["opus", 1, "high"]]
+
+[[tier]]
+name = "T2-standard"
+est_usd = 0.45
+research = ["sonnet", 8, 3, "medium"]
+forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"]]
+
+[[tier]]
+name = "T3-thorough"
+est_usd = 0.80
+research = ["sonnet", 10, 3, "medium"]
+forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"], ["fable", 1, "high"]]
+
+[[tier]]
+name = "T4-max"
+est_usd = 1.60
+research = ["opus", 12, 4, "medium"]
+forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"], ["fable", 2, "high"]]

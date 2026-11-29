@@ -1,0 +1,78 @@
+name: Manual run (tests, dry runs, housekeeping)
+
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "What to run"
+        type: choice
+        default: test
+        options:
+          - check
+          - test
+          - url
+          - housekeeping
+          - alarm-test
+          - adjust
+          - selftest
+      args:
+        description: "Arguments, e.g. --show --types binary --tier T1-lean --limit 1 --dry-run --budget-override 0.30 (for url: the question URLs; for adjust: --usd 3.20 --note already-used)"
+        required: false
+        default: "--show"
+
+concurrency:
+  group: bot-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  manual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+      - name: Check out state
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+      - name: Git identity for state commits
+        run: |
+          git -C state config user.name "github-actions[bot]"
+          git -C state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Unit tests
+        if: inputs.command == 'selftest'
+        run: uv run --no-sync python -m pytest -q
+      - name: Run
+        run: uv run --no-sync python -m bot.run $COMMAND $ARGS
+        env:
+          COMMAND: ${{ inputs.command }}
+          ARGS: ${{ inputs.args }}
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BOT_STATE_DIR: state
+          BOT_STATE_PUSH: "1"
+      - name: Save state
+        if: always()
+        run: |
+          cd state
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "state after manual run ${{ github.run_id }}"
+            git push -q || (git pull -q --rebase && git push -q)
+          fi

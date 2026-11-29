@@ -1,0 +1,104 @@
+# Forecasting bot for the Metaculus bot tournaments
+
+An autonomous bot that forecasts every new question in the Metaculus FutureEval bot
+tournament and in MiniBench. It runs on GitHub Actions on a schedule, without a human
+in the loop, and keeps its spending inside a fixed monthly budget.
+
+How the bot forecasts is described in [BOT_DESCRIPTION.md](BOT_DESCRIPTION.md).
+Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## What runs when
+
+| Workflow | When | What it does |
+|---|---|---|
+| `forecast.yaml` | every 20 minutes | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
+| `watchdog.yaml` | every hour | Checks that `forecast.yaml` is still running, re-enables it if GitHub switched it off, raises an alarm otherwise |
+| `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions, housekeeping |
+
+Questions are open for about three hours, so a run every 20 minutes leaves room for
+delays. An idle run takes about a minute and costs nothing.
+
+## Where to look
+
+- **Status**: [`STATUS.md` on the `state` branch](../../blob/state/STATUS.md): budget,
+  number of forecasts, scores, open alarms.
+- **Problems**: [issues with the label `bot-alarm`](../../issues?q=is%3Aissue+label%3Abot-alarm).
+  Every problem that needs a human opens an issue and mentions the repository owner.
+- **Runs**: the [Actions tab](../../actions).
+
+## How to stop and start
+
+- **Master switch**: `live` in [`config.toml`](config.toml). While it is `false` the
+  scheduled workflow runs but does nothing. Tests in the bot testing area work either way.
+- **Pause without a commit**: set the repository variable `BOT_PAUSED` to `true`
+  (Settings → Secrets and variables → Actions → Variables). Remove it to resume.
+- **Stop completely**: Actions → *Forecast on new tournament questions* → `…` →
+  *Disable workflow*. Also disable *Watchdog*, otherwise it switches forecasting back
+  on within the hour.
+- **Start again**: undo the above. Questions that closed in the meantime are lost,
+  open ones are picked up.
+
+## Settings
+
+Everything tunable is in [`config.toml`](config.toml). The monthly budget is the
+single value `monthly_budget_usd`; the repository variable `MONTHLY_BUDGET_USD`
+overrides it without a commit. If the provider's billing page shows a different
+amount spent than the bot's ledger, book the difference with the manual workflow
+(command `adjust`, arguments `--usd 3.20 --note reason`).
+
+Secrets (Settings → Secrets and variables → Actions → Secrets):
+
+| Name | Purpose |
+|---|---|
+| `METACULUS_TOKEN` | API token of the bot account on Metaculus |
+| `ANTHROPIC_API_KEY` | API key for the models |
+
+The keys exist only as repository secrets. They are never written to logs, commits
+or the state branch.
+
+## The budget brake
+
+Before each question the bot computes what is left of the monthly budget, how many
+more questions it expects until the budget renews, and how much a question of this
+tournament is worth relative to the others. From that it derives an allowance and
+picks the richest configuration ("tier": which models, how many independent
+forecasts, how much research) whose real average cost fits the allowance. Real costs
+come from the ledger, so the plan corrects itself. If the budget is used up, the bot
+stops forecasting and raises an alarm; it never continues on credit.
+
+## If something goes wrong
+
+| Alarm | Meaning | What to do |
+|---|---|---|
+| *scheduled runs keep failing* | Three runs in a row crashed (about an hour) | Open the linked run, read the failing step. A failed self-test means the last code change is broken: revert it |
+| *Metaculus rejects the bot's token* | Invalid or revoked Metaculus token | Store a valid token in the secret `METACULUS_TOKEN` |
+| *forecasting workflow is not running* | No run for 90 minutes | The watchdog already re-enabled it. If the alarm stays, check the Actions tab for a GitHub outage or disabled Actions |
+| *questions closed without a forecast* | A question was missed | See `questions/<id>.json` on the `state` branch, field `last_error` |
+| *questions that keep failing* | The same question failed five times | Same file; usually an unusual question format |
+| *question type the bot cannot forecast* | A new question type appeared | Needs a code change |
+| *the model API has no credit left* | The provider's credit ran out before the ledger expected it | Raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews |
+| *monthly budget used up* | The ledger reached the budget | Wait for the next cycle or raise the budget |
+| *the model API rejects the key* | Invalid or revoked API key | Store a valid key in the secret `ANTHROPIC_API_KEY` |
+
+An alarm closes itself when the problem no longer occurs.
+
+## Development
+
+```bash
+uv sync
+uv run python -m pytest -q            # unit tests, no network
+uv run python -m bot.run selftest     # the whole pipeline on synthetic questions, no network
+uv run python -m bot.analyze state    # report on resolved questions (needs a checkout of the state branch in ./state)
+```
+
+Rules that matter when changing the bot (tournament rules):
+
+- No human in the loop: forecasts and comments are made by the bot through the API.
+- Do not look at open or upcoming tournament questions and then change the bot, and
+  do not re-run the bot on a question because its forecast looks wrong.
+- Test only in the bot testing area, on closed questions, or on main-site questions.
+- Record every significant change in `CHANGELOG.md`.
+
+While a question is open, nothing about the bot's forecast for it appears in this
+repository or in the logs. Details are stored encrypted and published on the `state`
+branch after the question has closed.
