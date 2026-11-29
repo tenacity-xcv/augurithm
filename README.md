@@ -12,7 +12,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 | Workflow | When | What it does |
 |---|---|---|
 | `forecast.yaml` | every 20 minutes | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
-| `watchdog.yaml` | every hour | Checks that `forecast.yaml` is still running, re-enables it if GitHub switched it off, raises an alarm otherwise |
+| `watchdog.yaml` | every 30 minutes | Starts a forecasting run if the schedule is more than 30 minutes late, re-enables the schedules if GitHub switched them off, raises an alarm if nothing ran for 90 minutes while the bot is live |
 | `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping |
 
 Questions are open for about three hours, so a run every 20 minutes leaves room for
@@ -34,7 +34,7 @@ delays. An idle run takes about a minute and costs nothing.
   (Settings → Secrets and variables → Actions → Variables). Remove it to resume.
 - **Stop completely**: Actions → *Forecast on new tournament questions* → `…` →
   *Disable workflow*. Also disable *Watchdog*, otherwise it switches forecasting back
-  on within the hour.
+  on within half an hour.
 - **Start again**: undo the above. Questions that closed in the meantime are lost,
   open ones are picked up.
 
@@ -72,7 +72,7 @@ stops forecasting and raises an alarm; it never continues on credit.
 |---|---|---|
 | *scheduled runs keep failing* | Three runs in a row crashed (about an hour) | Open the linked run, read the failing step. A failed self-test means the last code change is broken: revert it |
 | *Metaculus rejects the bot's token* | Invalid or revoked Metaculus token | Store a valid token in the secret `METACULUS_TOKEN` |
-| *forecasting workflow is not running* | No run for 90 minutes | The watchdog already re-enabled it. If the alarm stays, check the Actions tab for a GitHub outage or disabled Actions |
+| *forecasting workflow is not running* | Nothing started a run for 90 minutes | The watchdog already re-enabled the schedule and started a run. If the alarm stays, check the Actions tab for a GitHub outage or disabled Actions |
 | *questions closed without a forecast* | A question was missed | See `questions/<id>.json` on the `state` branch, field `last_error` |
 | *questions that keep failing* | The same question failed five times | Same file; usually an unusual question format |
 | *question type the bot cannot forecast* | A new question type appeared | Needs a code change |

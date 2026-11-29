@@ -6,7 +6,7 @@ name: Watchdog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "37 * * * *"
+    - cron: "12,42 * * * *"
 
 permissions:
   actions: write
@@ -37,16 +37,23 @@ jobs:
           fi
           age=$(( now - $(date -u -d "$last" +%s) ))
           echo "last forecasting run started ${age}s ago"
+          # GitHub delays or drops scheduled runs at times. If the forecasting schedule is
+          # more than 30 minutes late, start a run from here.
+          if [ "$age" -gt 1800 ]; then
+            echo "starting a forecasting run"
+            gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
+          fi
+          # The alarm is only useful while the bot is live.
+          live=$(gh api "repos/$GITHUB_REPOSITORY/contents/config.toml" --jq '.content' | base64 -d | grep -cE '^live *= *true' || true)
           title="Bot alarm: forecasting workflow is not running"
           gh label create bot-alarm --color B60205 --description "Raised by the bot" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
           open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label bot-alarm --json number,title \
             --jq "[.[] | select(.title == \"$title\")][0].number // empty")
-          if [ "$age" -gt 5400 ]; then
-            gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
+          if [ "$age" -gt 5400 ] && [ "$live" = "1" ]; then
             if [ -z "$open" ]; then
               gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label bot-alarm \
-                --body "@$OWNER The forecasting workflow has not started for $(( age / 60 )) minutes. The watchdog re-enabled it and started a run. If this issue stays open, check the Actions tab."
+                --body "@$OWNER Nothing started the forecasting workflow for $(( age / 60 )) minutes. The watchdog re-enabled it and started a run. If this issue stays open, check the Actions tab."
             fi
-          elif [ -n "$open" ]; then
+          elif [ "$age" -le 5400 ] && [ -n "$open" ]; then
             gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "Resolved: the forecasting workflow is running again."
           fi
