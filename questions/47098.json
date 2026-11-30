@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.61237,
  "duration_s": 87.0,
+ "final": 0.18,
+ "final_raw": 0.18,
  "first_seen": "2026-11-30T18:54:33+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T18:56:03+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01948,
+   "value": 0.18
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0648,
+   "value": 0.21
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03364,
+   "value": 0.22
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14256,
+   "value": 0.12
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.06585,
+   "value": 0.14
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "18.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46840"
