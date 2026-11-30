@@ -3,7 +3,9 @@ name: Forecast on new tournament questions
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,27,47 * * * *" # every 20 minutes; questions stay open for about 3 hours
+    # Every 10 minutes; questions stay open for about 3 hours. GitHub drops many scheduled
+    # runs of this repository, so more slots mean more runs that actually happen.
+    - cron: "4,14,24,34,44,54 * * * *"
 
 # Only one run at a time: runs share the budget ledger on the `state` branch.
 concurrency:
