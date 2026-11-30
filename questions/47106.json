@@ -1,0 +1,25 @@
+{
+ "attempts": 1,
+ "close_time": "2026-12-01T00:42:18+00:00",
+ "first_seen": "2026-11-30T21:47:14+00:00",
+ "last_attempt": "2026-11-30T21:47:18+00:00",
+ "open_time": "2026-11-30T21:42:18+00:00",
+ "plan": {
+  "allowance_usd": 0.9579,
+  "expected_cost_usd": 0.9346,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 66.6032,
+  "stop": false,
+  "tier": "T3-thorough",
+  "weighted_demand": 34.27
+ },
+ "post_id": 46848,
+ "question_id": 47106,
+ "question_weight": 1.0,
+ "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+ "status": "new",
+ "tier": "T3-thorough",
+ "tournament": "minibench",
+ "type": "numeric",
+ "url": "https://www.metaculus.com/questions/46848"
+}
