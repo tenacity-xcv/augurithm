@@ -6,7 +6,7 @@
   "cycle_start": "2026-11-09",
   "days_left": 8.1,
   "expected_questions": {
-   "fall-futureeval-2026": 25.7,
+   "fall-futureeval-2026": 25.6,
    "minibench": 45.0
   },
   "remaining_usd": 67.54,
@@ -41,11 +41,11 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 1.8,
-  "seen": 12,
+  "seconds": 2.2,
+  "seen": 10,
   "to_forecast": 0,
-  "ts": "2026-11-30T21:08:48+00:00",
-  "unsealed": 1,
+  "ts": "2026-11-30T21:27:51+00:00",
+  "unsealed": 2,
   "usd": 0
  },
  "live": true,
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-11-30T21:08:50+00:00"
+ "updated": "2026-11-30T21:27:53+00:00"
 }

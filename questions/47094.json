@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.94381,
  "duration_s": 143.4,
+ "final": 0.36,
+ "final_raw": 0.36,
  "first_seen": "2026-11-30T18:35:23+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T18:37:48+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01685,
+   "value": 0.33
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.07051,
+   "value": 0.37
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05057,
+   "value": 0.35
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.18281,
+   "value": 0.37
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.17909,
+   "value": 0.36
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T07:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "36.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46836"
