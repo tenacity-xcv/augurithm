@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.58408,
  "duration_s": 73.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-30T18:10:27+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T18:11:40+00:00",
@@ -34,10 +36,84 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01784,
+   "value": {
+    "1": 8.968993684559782,
+    "25": 23.958628724237762,
+    "5": 15.6104383775006,
+    "50": 28.994273189158886,
+    "75": 34.54183172701225,
+    "95": 45.34838469781303,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05847,
+   "value": {
+    "1": 6.855062025975434,
+    "25": 22.44693431153864,
+    "5": 13.593875059795288,
+    "50": 27.99822271359907,
+    "75": 34.54183172701225,
+    "95": 45.410510076248386,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02597,
+   "value": {
+    "1": 8.287476036553088,
+    "25": 22.44693431153864,
+    "5": 14.626259132116571,
+    "50": 27.99822271359907,
+    "75": 33.54774433766643,
+    "95": 44.40440160399042,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12794,
+   "value": {
+    "1": 8.287476036553088,
+    "25": 22.96257824976045,
+    "5": 15.560455676184809,
+    "50": 27.99822271359907,
+    "75": 33.54774433766643,
+    "95": 43.42655778583731,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.06216,
+   "value": {
+    "1": 7.583217938664706,
+    "25": 22.44693431153864,
+    "5": 14.577165367590048,
+    "50": 27.16767732029058,
+    "75": 32.55365695133603,
+    "95": 43.45624208180369,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 28.0, 50% interval 22.9 to 33.8, 90% interval 14.7 to 44.6",
  "tier": "T3-thorough",
+ "title": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10–11 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46834"
