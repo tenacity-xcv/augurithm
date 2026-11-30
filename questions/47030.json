@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.88784,
  "duration_s": 151.0,
+ "final": 0.84,
+ "final_raw": 0.84,
  "first_seen": "2026-11-30T15:17:50+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T15:20:22+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02151,
+   "value": 0.86
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0554,
+   "value": 0.84
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03514,
+   "value": 0.82
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.26416,
+   "value": 0.84
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.18982,
+   "value": 0.84
+  }
+ ],
  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "84.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46773"
