@@ -1,0 +1,152 @@
+{
+ "comment": "**Forecast: Zero: 58.4%; One: 29.2%; Two: 9.2%; Greater than two: 3.2%**\n\nMethod: web research (sonnet-5-5, 4 searches), then 5 independent forecasts combined by mean. Configuration: T3-thorough.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Zero 59%, One 29%, Two 9%, Greater than two 3%\n- opus-5-5 (xhigh): Zero 57%, One 30%, Two 9%, Greater than two 4%\n- opus-5-5 (xhigh): Zero 57%, One 31%, Two 9%, Greater than two 3%\n- fable-5-2 (xhigh): Zero 58%, One 29%, Two 10%, Greater than two 3%\n- fable-5-2 (xhigh): Zero 61%, One 27%, Two 9%, Greater than two 3%\n\n**Reasoning** (the run closest to the combined forecast, sonnet-5-5)\n\n(a) The month of December is the whole window. The outcome is known by Dec 31 and the question resolves Jan 1, 2027. Nothing has happened yet in December, so all 31 days are still open.\n\n(b) The status quo is zero failures. Most months have none, and no bank is publicly expected to close.\n\n(c) The 2026 rate is about 0.64 failures per month, with 6 of 11 months having at least one. A Poisson model gives P(0) near 53%. Failures cluster, which pushes slightly more weight onto both zero and multiple failures than Poisson does. The longer-run base rate is lower, at roughly 2 to 5 failures a year in 2023–2025, or about 0.2 to 0.4 per month. Problem banks have fallen to 39, and industry earnings are strong. However, 2026 has been a busier year, and failures in Q3 and November show some activity. Blending the 2026 rate with the longer-run rate gives about 0.5 per month, so P(0) is about 58–60%. December has often had year-end closings, because regulators like to close banks at quarter or year end, but that effect is mild.\n\n(d) A surprise would be a cluster like July 2026, when two banks closed a week apart. It could also be a second failure from the same stress as United Fidelity, which was a bad-loan failure. A larger-bank failure could trigger others. A resolution lag in updating the FDIC list is a small technical risk, and it would bias toward undercounting.\n\nZero: 59%\nOne: 29%\nTwo: 9%\nGreater than two: 3%\n\n**Research report**\n\n**CURRENT STATE**\n- I could not open the FDIC Failed Bank List page directly (fetch error). Everything below comes from search results and secondary sources.\n- A cached FDIC list page (fdic.gov/bank-failures/failed-bank-list?combine=) showed Nano Banc (Sept 25, 2026) as the top entry. That snapshot is older than the latest failure.\n- A newer failure has happened since: **United Fidelity Bank, fsb (Evansville, IN) closed Nov 27, 2026.**\n  - The OCC closed it and the FDIC was named receiver. First-Citizens Bank & Trust assumed substantially all deposits and assets.\n  - The FDIC has its own page for this failure: https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb\n  - Reported size: about $5.9B in assets and $5.4B in deposits. The estimated cost to the Deposit Insurance Fund is $1.83B.\n  - This is the largest failure since Republic First, April 2024. Sources: Yahoo/AP-type coverage, UPI, Bloomberg (Nov 28–29, 2026).\n- The question background (\"most recent = Nano Banc, Sept 25\") is therefore stale. United Fidelity is November, so it does not count toward December.\n- **2026 failures (7 in total)**, per FDIC-sourced lists (bankregreports.com, Yahoo, Forbes, cryptoslate):\n  - Jan 30: Metropolitan Capital Bank & Trust (Chicago)\n  - May 1: Community Bank and Trust – West Georgia\n  - Jul 10: Kentland Federal S&L (IN)\n  - Jul 17: Small Business Bank (Lenexa, KS)\n  - Aug 21: Tioga-Franklin Savings Bank (Philadelphia)\n  - Sep 25: Nano Banc (Irvine, CA)\n  - Nov 27: United Fidelity Bank\n- As of Nov 30, 2026, **zero failures with a December 2026 closing date** appear in any source I found. A December search turned up no December-dated failure.\n\n**SCHEDULED / UPCOMING**\n- No scheduled bank-failure events exist. The FDIC says no advance notice is given when a bank closes. Closures usually happen on Friday evenings.\n- December 2026 Fridays are Dec 4, 11, 18 and 25. Dec 25 is a holiday, so Dec 24 is also a possible date. Dec 31 is a Thursday.\n- On Nov 30, Sen. Jim Banks was due to receive a briefing on United Fidelity.\n- The next FDIC Quarterly Banking Profile (Q4 2026) is not due until roughly February 2027.\n\n**HISTORY AND BASE RATES**\n- Annual failure counts: 2020 = 4; 2021 = 0; 2022 = 0; 2023 = 5; 2024 = 2; 2025 = 2 (cryptoslate; the \"2 in 2025\" figure is also in Yahoo/FDIC coverage). 2026 has 7 through Nov 30, the most in almost a decade.\n- Months in 2026 with at least one failure: Jan, May, Jul (2 failures), Aug, Sep, Nov. That is 6 of 11 months. Five of the 11 months (Feb, Mar, Apr, Jun, Oct) had none.\n- Average 2026 rate is about 0.64 failures per month. A naive Poisson model on that rate gives roughly P(0) ≈ 53%, P(1) ≈ 34%, P(2) ≈ 11%, P(>2) ≈ 2–3%. This is my arithmetic, not a sourced forecast. Failures tend to cluster (July had two a week apart).\n- Q3 2026 had 4 failures (Kentland, Small Business Bank, Tioga-Franklin, Nano), per the FDIC Quarterly Banking Profile (QBP).\n- Historical context: Dec 2009 had many failures (e.g. First Federal Bank of California, Dec 18, 2009). That was a crisis era and is not comparable.\n\n**MARKETS AND OTHER FORECASTS**\n- I did not search for or find prediction-market prices for this specific question (Polymarket, Kalshi, Manifold or Metaculus).\n- FDIC Q3 2026 QBP (released Nov 24, 2026):\n  - There were 39 problem banks, down from 47 in Q2 and a peak of 68 in Q3 2024. That is 0.9% of banks.\n  - The Deposit Insurance Fund reserve ratio is 1.50%.\n  - There are 4,205 insured institutions.\n  - Unrealized securities losses rose 48.8% quarter over quarter to $486B.\n  - Sources: https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026 and ABA Banking Journal.\n\n**EVIDENCE EACH WAY**\n- Toward more failures:\n  - 2026 is a higher-than-recent failure year, with failures in 6 of 11 months.\n  - Q3 had 4 failures.\n  - Unrealized securities losses jumped in Q3.\n  - United Fidelity's failure was apparently driven by bad loans, with a high bad-loan ratio and a 2023 OC […]",
+ "final": {
+  "Greater than two": 0.032,
+  "One": 0.292,
+  "Two": 0.092,
+  "Zero": 0.5840000000000001
+ },
+ "final_raw": {
+  "Greater than two": 0.032,
+  "One": 0.292,
+  "Two": 0.092,
+  "Zero": 0.584
+ },
+ "method": "mean",
+ "options": [
+  "Zero",
+  "One",
+  "Two",
+  "Greater than two"
+ ],
+ "plan": {
+  "allowance_usd": 0.9882,
+  "expected_cost_usd": 0.65,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 86.15,
+  "stop": false,
+  "tier": "T3-thorough",
+  "weighted_demand": 43.09
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 39,
+  "ok": true,
+  "queries": [
+   "FDIC bank failure November 2026",
+   "2026 bank failures list FDIC Nano Banc seven failures this year",
+   "FDIC problem banks Quarterly Banking Profile third quarter 2026",
+   "bank closed FDIC receiver December 2026"
+  ],
+  "report": "**CURRENT STATE**\n- I could not open the FDIC Failed Bank List page directly (fetch error). Everything below comes from search results and secondary sources.\n- A cached FDIC list page (fdic.gov/bank-failures/failed-bank-list?combine=) showed Nano Banc (Sept 25, 2026) as the top entry. That snapshot is older than the latest failure.\n- A newer failure has happened since: **United Fidelity Bank, fsb (Evansville, IN) closed Nov 27, 2026.**\n  - The OCC closed it and the FDIC was named receiver. First-Citizens Bank & Trust assumed substantially all deposits and assets.\n  - The FDIC has its own page for this failure: https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb\n  - Reported size: about $5.9B in assets and $5.4B in deposits. The estimated cost to the Deposit Insurance Fund is $1.83B.\n  - This is the largest failure since Republic First, April 2024. Sources: Yahoo/AP-type coverage, UPI, Bloomberg (Nov 28–29, 2026).\n- The question background (\"most recent = Nano Banc, Sept 25\") is therefore stale. United Fidelity is November, so it does not count toward December.\n- **2026 failures (7 in total)**, per FDIC-sourced lists (bankregreports.com, Yahoo, Forbes, cryptoslate):\n  - Jan 30: Metropolitan Capital Bank & Trust (Chicago)\n  - May 1: Community Bank and Trust – West Georgia\n  - Jul 10: Kentland Federal S&L (IN)\n  - Jul 17: Small Business Bank (Lenexa, KS)\n  - Aug 21: Tioga-Franklin Savings Bank (Philadelphia)\n  - Sep 25: Nano Banc (Irvine, CA)\n  - Nov 27: United Fidelity Bank\n- As of Nov 30, 2026, **zero failures with a December 2026 closing date** appear in any source I found. A December search turned up no December-dated failure.\n\n**SCHEDULED / UPCOMING**\n- No scheduled bank-failure events exist. The FDIC says no advance notice is given when a bank closes. Closures usually happen on Friday evenings.\n- December 2026 Fridays are Dec 4, 11, 18 and 25. Dec 25 is a holiday, so Dec 24 is also a possible date. Dec 31 is a Thursday.\n- On Nov 30, Sen. Jim Banks was due to receive a briefing on United Fidelity.\n- The next FDIC Quarterly Banking Profile (Q4 2026) is not due until roughly February 2027.\n\n**HISTORY AND BASE RATES**\n- Annual failure counts: 2020 = 4; 2021 = 0; 2022 = 0; 2023 = 5; 2024 = 2; 2025 = 2 (cryptoslate; the \"2 in 2025\" figure is also in Yahoo/FDIC coverage). 2026 has 7 through Nov 30, the most in almost a decade.\n- Months in 2026 with at least one failure: Jan, May, Jul (2 failures), Aug, Sep, Nov. That is 6 of 11 months. Five of the 11 months (Feb, Mar, Apr, Jun, Oct) had none.\n- Average 2026 rate is about 0.64 failures per month. A naive Poisson model on that rate gives roughly P(0) ≈ 53%, P(1) ≈ 34%, P(2) ≈ 11%, P(>2) ≈ 2–3%. This is my arithmetic, not a sourced forecast. Failures tend to cluster (July had two a week apart).\n- Q3 2026 had 4 failures (Kentland, Small Business Bank, Tioga-Franklin, Nano), per the FDIC Quarterly Banking Profile (QBP).\n- Historical context: Dec 2009 had many failures (e.g. First Federal Bank of California, Dec 18, 2009). That was a crisis era and is not comparable.\n\n**MARKETS AND OTHER FORECASTS**\n- I did not search for or find prediction-market prices for this specific question (Polymarket, Kalshi, Manifold or Metaculus).\n- FDIC Q3 2026 QBP (released Nov 24, 2026):\n  - There were 39 problem banks, down from 47 in Q2 and a peak of 68 in Q3 2024. That is 0.9% of banks.\n  - The Deposit Insurance Fund reserve ratio is 1.50%.\n  - There are 4,205 insured institutions.\n  - Unrealized securities losses rose 48.8% quarter over quarter to $486B.\n  - Sources: https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026 and ABA Banking Journal.\n\n**EVIDENCE EACH WAY**\n- Toward more failures:\n  - 2026 is a higher-than-recent failure year, with failures in 6 of 11 months.\n  - Q3 had 4 failures.\n  - Unrealized securities losses jumped in Q3.\n  - United Fidelity's failure was apparently driven by bad loans, with a high bad-loan ratio and a 2023 OCC consent order. Analyses say there was no deposit run.\n  - The 39 problem banks are the pool for near-term failures, and those problem-bank ratings are as of Sept 30.\n- Toward zero failures:\n  - The problem-bank list has fallen three straight quarters and is below the normal non-crisis range.\n  - Industry earnings are strong (ROA 1.28%), deposits are growing and loan growth is 7.5%.\n  - Most 2026 failures were tiny banks.\n  - A failure just occurred on Nov 27, and failures are lumpy.\n  - Failures have been about 0.6 per month on average, so zero is the single most likely count on the base rate.\n\n**RESOLUTION DETAILS TO WATCH**\n- The count is the number of banks on the FDIC Failed Bank List with a Closing Date in December 2026. United Fidelity (Nov 27) does not count.\n- The list can lag by a day or more. The question resolves Jan 1, 2027, so a failure on Dec 31 should be listed by then, but a lagging update is possible. The resolver's check date matters.\n- A bank closed late on Friday Dec 4, 11 or 18 gets that date as its closing date. Closing dates are not shifted by when the FDIC posts them.\n- The list includes only FDIC-insured institutions that failed (resolution type \"failure\"). Assisted mergers or voluntary mergers do not appear.\n- The question text's \"Nano Banc\" background is outdated, but that does not change the resolution.\n\n**NOT FOUND**\n- A direct read of the live FDIC Failed Bank List (fetch failed).\n- Prediction-market odds for December failures.\n- Any report of a specific bank expected to close in December, or a list of named problem banks.\n- Whether United Fidelity was on the problem-bank list before it failed (the source said this was unknown).",
+  "seconds": 25.2,
+  "usd": 0.17353
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) The month of December is the whole window. The outcome is known by Dec 31 and the question resolves Jan 1, 2027. Nothing has happened yet in December, so all 31 days are still open.\n\n(b) The status quo is zero failures. Most months have none, and no bank is publicly expected to close.\n\n(c) The 2026 rate is about 0.64 failures per month, with 6 of 11 months having at least one. A Poisson model gives P(0) near 53%. Failures cluster, which pushes slightly more weight onto both zero and multiple failures than Poisson does. The longer-run base rate is lower, at roughly 2 to 5 failures a year in 2023–2025, or about 0.2 to 0.4 per month. Problem banks have fallen to 39, and industry earnings are strong. However, 2026 has been a busier year, and failures in Q3 and November show some activity. Blending the 2026 rate with the longer-run rate gives about 0.5 per month, so P(0) is about 58–60%. December has often had year-end closings, because regulators like to close banks at quarter or year end, but that effect is mild.\n\n(d) A surprise would be a cluster like July 2026, when two banks closed a week apart. It could also be a second failure from the same stress as United Fidelity, which was a bad-loan failure. A larger-bank failure could trigger others. A resolution lag in updating the FDIC list is a small technical risk, and it would bias toward undercounting.\n\nZero: 59%\nOne: 29%\nTwo: 9%\nGreater than two: 3%",
+   "repaired": false,
+   "seconds": 5.0,
+   "usd": 0.01228,
+   "value": {
+    "Greater than two": 0.03,
+    "One": 0.29,
+    "Two": 0.09,
+    "Zero": 0.59
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The outcome window is all of December 2026, about 31 days. The answer will be known when the FDIC list is checked around January 1, 2027. Bank closures come with no advance notice and usually happen on Friday evenings. The likely dates are Dec 4, 11 and 18, plus Dec 24 or 31 around the holidays.\n\n**(b) Status quo.** No bank with a December 2026 closing date is on the list yet. If nothing unusual happens, the answer is Zero. The latest failure, United Fidelity Bank on Nov 27, falls in November and does not count.\n\n**(c) Base rates.**\n- 2026 has had 7 failures in 11 months, about 0.64 per month, and 6 of 11 months had at least one failure.\n- A plain Poisson model at that rate gives roughly 53% for zero, 34% for one, 11% for two and 2–3% for more than two.\n- Failures cluster, as in July 2026 with two failures a week apart. That spreads the distribution out: it raises the chance of zero slightly and fattens the tail.\n- December failures are historically uncommon in non-crisis years. Recent examples are Washington Federal in Dec 2017 and none in Dec 2020 or 2023–2025. That may reflect a holiday timing effect.\n- The problem-bank list fell to 39 from 47, which argues against an acceleration.\n- On the other side, unrealized securities losses jumped in Q3. The year is clearly running above the 2–5 failures per year of recent years, and United Fidelity's large, loan-driven failure suggests credit stress at some institutions.\n\n**(d) Surprise scenario.** Credit problems like United Fidelity's could spread to similar thrifts or community banks, especially those under existing consent orders. Regulators might then close two or more banks in December, possibly on the same Friday, as happened with multiple closures in October 2019. Alternatively, a year-end push by regulators to resolve weak banks before the new year could produce a cluster.\n\nOverall, I weight Zero slightly above the plain Poisson figure because of clustering and the holiday effect, and keep a reasonable tail on the higher options.\n\nZero: 57%\nOne: 30%\nTwo: 9%\nGreater than two: 4%",
+   "repaired": false,
+   "seconds": 13.5,
+   "usd": 0.0434,
+   "value": {
+    "Greater than two": 0.04,
+    "One": 0.3,
+    "Two": 0.09,
+    "Zero": 0.57
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The whole month of December is still ahead. The outcome will be known by about Jan 1, 2027. Possible closing dates are roughly four Fridays (Dec 4, 11, 18) plus Dec 24, since Dec 25 is a holiday.\n\n**(b) Status quo:** No failure has a December 2026 closing date yet. The latest failure, United Fidelity Bank, closed Nov 27 and does not count. If nothing changes, the answer is Zero.\n\n**(c) Outside view:**\n- 2026 has had 7 failures in 11 months, about 0.64 per month. That is high compared with 2021–2025, which ran 0 to 5 per year.\n- A Poisson model at this rate gives roughly 53% for zero, 34% for one, 11% for two and 2–3% for more than two.\n- Several things push toward zero:\n  - December has historically been a quiet month for failures. In recent years, failures have clustered in other months, mostly October/November.\n  - The holiday reduces the number of usable Fridays.\n  - The problem-bank list has fallen three quarters in a row, to 39.\n  - Industry earnings are strong.\n- Several things push toward more failures, and clustering (overdispersion) fattens the upper tail:\n  - 2026 failures have been elevated and have bunched together, with two in July a week apart.\n  - Unrealized securities losses rose sharply.\n  - The large, loan-driven United Fidelity failure may signal more stress among weak banks.\n\n**(d) Surprise scenario:** Credit stress could surface at more than one small problem bank, for example in commercial real estate or other bad-loan concentrations similar to United Fidelity's. That could produce two or more closings in December, as happened in July. In the other direction, a technicality could matter: a failure on Dec 31 might not appear on the list by the time the resolver checks. That would only push the count toward zero.\n\n**Weighting:** I put slightly more weight on zero than the naive Poisson model does, because of December seasonality and the improving problem-bank trend. I keep a meaningful tail because 2026 has been an elevated year.\n\nZero: 57%\nOne: 31%\nTwo: 9%\nGreater than two: 3%",
+   "repaired": false,
+   "seconds": 13.1,
+   "usd": 0.02533,
+   "value": {
+    "Greater than two": 0.03,
+    "One": 0.31,
+    "Two": 0.09,
+    "Zero": 0.57
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The window is the whole of December 2026, about 31 days, with resolution on Jan 1, 2027. Closures usually happen on Fridays, so the realistic dates are Dec 4, 11 and 18; Dec 25 is a holiday, which leaves fewer usable dates than a typical month.\n\n**(b) Status quo:** No December-dated failure exists yet. United Fidelity closed Nov 27, so it does not count. If nothing unusual happens, the answer is Zero.\n\n**(c) Base rates:** 2026 has had 7 failures in 11 months (about 0.64 per month), with 5 of 11 months at zero. The last five months ran hotter, at 5 failures (about 1 per month). The 2020–2025 average was far lower, around 0.18 per month. Blending these and trimming for the short holiday month gives a rate of roughly 0.5–0.6 per month. A Poisson model at that rate gives about 57% for zero, 31% for one, 9% for two and 2–3% for more, and I widen the tail slightly because failures cluster.\n\nEvidence pulls both ways on top of that. The problem-bank list has fallen to 39 and industry earnings are strong. Against that, unrealized securities losses jumped 48.8% in Q3 and a $5.9B bank has just failed on bad loans.\n\n**(d) Unexpected outcome:** United Fidelity's failure could expose related credit problems, or the rise in unrealized losses could push weak small banks over the edge, leading regulators to close two or three institutions before year-end. July 2026 already saw two failures a week apart. A late-December closure not yet posted when the question resolves is a smaller technical risk.\n\nZero: 58%\nOne: 29%\nTwo: 10%\nGreater than two: 3%",
+   "repaired": false,
+   "seconds": 19.7,
+   "usd": 0.10839,
+   "value": {
+    "Greater than two": 0.03,
+    "One": 0.29,
+    "Two": 0.1,
+    "Zero": 0.58
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: about one month. The window is closing dates in December 2026, and the question resolves Jan 1, 2027. Closures usually happen on Fridays, so realistically Dec 4, 11 and 18; Dec 25 is a holiday and closures near year-end are rare.\n\n(b) Status quo: no December-dated failure exists yet (it is Nov 30), so with nothing unusual the answer is Zero. The Nov 27 United Fidelity failure has a November closing date and does not count.\n\n(c) Base rates: 2026 has had 7 failures in 11 months (about 0.64 per month), with 5 of 11 months at zero. From July to November the pace was about 1 per month, but 2024 and 2025 had only 2 failures each, and the problem-bank list has fallen to 39. I can recall no December failure in 2020–2025, and December has only about three usable Fridays. I put the expected December count at about 0.5–0.6. Because failures cluster, I use an overdispersed count model rather than plain Poisson, which gives roughly 61% zero, 27% one, 9% two and 3% more than two.\n\n(d) Surprise scenario: United Fidelity's failure was driven by bad loans, and unrealized securities losses jumped in Q3. If regulators are clearing out other weak institutions before year-end, two or more small banks could close on the first three Fridays, as happened in July.\n\nZero: 61%\nOne: 27%\nTwo: 9%\nGreater than two: 3%",
+   "repaired": false,
+   "seconds": 14.0,
+   "usd": 0.05259,
+   "value": {
+    "Greater than two": 0.03,
+    "One": 0.27,
+    "Two": 0.09,
+    "Zero": 0.61
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.040000000000000036,
+ "summary": "Zero: 58.4%; One: 29.2%; Two: 9.2%; Greater than two: 3.2%",
+ "tier": "T3-thorough",
+ "title": "How many US banks will fail in December 2026?",
+ "type": "multiple_choice"
+}
