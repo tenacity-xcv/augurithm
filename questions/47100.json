@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.91891,
  "duration_s": 131.0,
+ "final": 0.51,
+ "final_raw": 0.51,
  "first_seen": "2026-11-30T19:32:57+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T19:35:08+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.0221,
+   "value": 0.42
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.07031,
+   "value": 0.52
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03787,
+   "value": 0.53
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.28093,
+   "value": 0.51
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.13875,
+   "value": 0.47
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "51.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46842"

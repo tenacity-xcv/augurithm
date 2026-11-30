@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.47717,
  "duration_s": 257.3,
+ "final": 0.47,
+ "final_raw": 0.47,
  "first_seen": "2026-11-30T19:52:17+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T19:56:35+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02566,
+   "value": 0.47
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.1121,
+   "value": 0.24
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.07815,
+   "value": 0.28
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.58411,
+   "value": 0.56
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.28191,
+   "value": 0.59
+  }
+ ],
  "scheduled_resolve_time": "2026-12-10T20:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "47.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46843"

@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.68949,
  "duration_s": 107.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-30T19:52:17+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T19:54:07+00:00",
@@ -34,10 +36,84 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01939,
+   "value": {
+    "1": null,
+    "25": 11.79858464888418,
+    "5": 11.575255887429229,
+    "50": 11.929850798217597,
+    "75": 12.05069206727123,
+    "95": 12.303764287647123,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0594,
+   "value": {
+    "1": null,
+    "25": 11.813629967285895,
+    "5": 11.612062578686562,
+    "50": 11.939801064290128,
+    "75": 12.060617651429782,
+    "95": 12.264656141412681,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03418,
+   "value": {
+    "1": null,
+    "25": 11.77397681103588,
+    "5": 11.554814735790114,
+    "50": 11.919337053945053,
+    "75": 12.04584976708913,
+    "95": 12.274761847746024,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.20492,
+   "value": {
+    "1": null,
+    "25": 11.808861437703351,
+    "5": 11.622031227587827,
+    "50": 11.919900532145064,
+    "75": 12.030840898954128,
+    "95": 12.246263445788992,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.17066,
+   "value": {
+    "1": null,
+    "25": 11.828712606057453,
+    "5": 11.649491056192714,
+    "50": 11.930583260451533,
+    "75": 12.035670574193116,
+    "95": 12.227869733510191,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 11.9, 50% interval 11.8 to 12.0, 90% interval 11.6 to 12.3",
  "tier": "T3-thorough",
+ "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46844"
