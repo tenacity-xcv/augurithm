@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.37954,
  "duration_s": 61.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-30T22:44:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T22:45:49+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01968,
+   "value": {
+    "1": 96.83501683501683,
+    "25": 128.88531187076583,
+    "5": 108.48787729806723,
+    "50": 138.0060544904015,
+    "75": 148.1327967812185,
+    "95": 167.9237536766253,
+    "99": 183.74315067754273
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05282,
+   "value": {
+    "1": 94.39711192078614,
+    "25": 125.90342052275018,
+    "5": 107.35166994505579,
+    "50": 136.5123550176625,
+    "75": 147.63581488988257,
+    "95": 168.11353711448206,
+    "99": 185.60288807921384
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02285,
+   "value": {
+    "1": 95.03900712212665,
+    "25": 126.41691842900302,
+    "5": 109.23566878980891,
+    "50": 136.0141200201857,
+    "75": 147.1388329985466,
+    "95": 167.15477923136075,
+    "99": 184.96099287787328
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 136.9, 50% interval 127.0 to 147.6, 90% interval 108.3 to 167.7",
  "tier": "T2-standard",
+ "title": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46849"
