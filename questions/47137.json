@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.3676,
  "duration_s": 47.3,
+ "final": 0.96,
+ "final_raw": 0.96,
  "first_seen": "2026-12-01T08:00:52+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T08:01:39+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01345,
+   "value": 0.95
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04016,
+   "value": 0.96
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02112,
+   "value": 0.96
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.08764,
+   "value": 0.975
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.05077,
+   "value": 0.97
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "96.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46879"
