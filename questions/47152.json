@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.59872,
  "duration_s": 86.5,
+ "final": 0.1,
+ "final_raw": 0.1,
  "first_seen": "2026-12-01T16:19:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T16:21:15+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01669,
+   "value": 0.17
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05275,
+   "value": 0.1
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03299,
+   "value": 0.11
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1639,
+   "value": 0.07
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07794,
+   "value": 0.08
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "10.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46894"
