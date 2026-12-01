@@ -1,0 +1,291 @@
+{
+ "comment": "**Forecast: median 1.48, 50% interval 0.676 to 2.5, 90% interval -0.244 to 4.35**\n\nMethod: web research (sonnet-5-5, 9 searches), then 5 independent forecasts combined by mixture. Configuration: T3-thorough.\n\n**Individual forecasts**\n- sonnet-5-5 (high): median 1.34 (90%: -0.299 to 4.14)\n- opus-5-5 (xhigh): median 1.64 (90%: -0.22 to 4.52)\n- opus-5-5 (xhigh): median 1.63 (90%: -0.156 to 4.28)\n- fable-5-2 (xhigh): median 1.43 (90%: -0.249 to 4.35)\n- fable-5-2 (xhigh): median 1.41 (90%: -0.257 to 4.35)\n\n**Reasoning** (the run closest to the combined forecast, fable-5-2)\n\n(a) **Time left:** The window opens in about 9 days (10 Dec 00:00 UTC) and closes at 12:00 UTC on 11 Dec; resolution is that evening. It is a 36-hour window.\n\n(b) **Current value / status quo:** No launches have occurred in the window yet. Only one mission is dated inside it: the Long March 12 SatNet flight on 10 Dec at about 07:00 UTC, still \"to be confirmed\" after slipping from about 24 Nov. If only that flew, the answer would be 1.\n\n(c) **Trend:** The 2026 average is about 0.85 launches per day, November ran about 0.93, and the last week about 1.3. That implies roughly 1.3 to 1.9 launches in 36 hours. December 2025 ran about 1.3 per day, so a year-end rush is plausible.\n\n(d) **Experts and markets:** No market exists. Aggregators agree on the Long March 12 date, citing NOTAMs. No Falcon 9, Electron or Russian launch is dated in the window yet, which is normal this far out because such missions are typically added one to two weeks ahead.\n\n(e) **Typical variation:** A 36-hour count is roughly Poisson with a mean near 1.3 to 1.6, somewhat overdispersed because launches cluster. Zero-launch windows of this length occur about a quarter of the time unconditionally.\n\n(f) **Surprise scenarios:**\n- Low: the Long March 12 slips again past 11 Dec 12:00 UTC and no Falcon 9 or other Chinese launch lands in the window, giving 0.\n- High: the Long March 12 flies, and a Vandenberg Falcon 9, a Cape Falcon 9, an Electron, another Chinese launch and an unannounced Russian military launch all cluster, giving 5 or more.\n\n**Model:** I give the Long March 12 about a 50–55% chance of lifting off inside the window; a one-day slip to 11 Dec morning UTC would still count. Other launches add an expected 1.0 to 1.1, split roughly as SpaceX 0.6, other Chinese 0.3, and everyone else 0.25. The overall mean is about 1.6.\n\n| Launches | Probability |\n|---|---|\n| 0 | 20% |\n| 1 | 33% |\n| 2 | 26% |\n| 3 | 13% |\n| 4 | 5% |\n| 5 | 2% |\n| 6 or more | 1% |\n\nThe percentiles below treat each integer k as the bin from k−0.5 to k+0.5, floored at 0.\n\nPercentile 1: 0.02\nPercentile 5: 0.1\nPercentile 10: 0.25\nPercentile 20: 0.5\nPercentile 30: 0.8\nPercentile 40: 1.11\nPercentile 50: 1.41\nPercentile 60: 1.77\nPercentile 70: 2.15\nPercentile 80: 2.58\nPercentile 90: 3.35\nPercentile 95: 4.1\nPercentile 99: 5.5\n\n**Research report**\n\n**CURRENT STATE**\n- The window is 00:00 UTC 10 Dec to 12:00 UTC 11 Dec 2026, which is 36 hours (1.5 days).\n- **Worldwide 2026 count.** Flight Atlas shows 283 orbital attempts as of 30 Nov 2026 (275 reached orbit; SpaceX 132, US 163, China 87). That is below the 289 recorded at the same point in 2025. Source: https://www.flightatlas.org/history/2026/statistics\n- **Weekly counts from the same page:**\n  - 1 Nov week: 6\n  - 8 Nov week: 6\n  - 15 Nov week: 4\n  - 22 Nov week: 8\n  - 29–30 Nov: 3 so far\n  - Flight Atlas's China tracker listed 257 worldwide attempts on 2 Nov (https://www.flightatlas.org/trackers/china), so about 26 launches in 28 days, roughly 0.93 per day.\n  - The year-to-date average is about 0.85 per day (283 in 334 days; my arithmetic).\n- **Wikipedia's 2026 in spaceflight** showed 276 launches, last on 26 Nov, when I retrieved it (https://en.wikipedia.org/wiki/2026_in_spaceflight). It lags Flight Atlas by a few days.\n- **SpaceX cadence is lower than in 2025.**\n  - Technology.org reports that SpaceX stopped flying Starlink on Falcon 9 from Florida in August 2026 (https://www.technology.org/2026/11/02/spacex-700th-falcon-9-launch-starlink-15-18-b1093/). Starlink is now flown mainly from Vandenberg.\n  - Space Launch Now lists USSF-266 on 24 Nov as the 130th SpaceX launch of 2026 (https://spacelaunchnow.app/launch/falcon-9-block-5-ussf-266).\n  - A USSF-380 Falcon 9 launched from Vandenberg on 29 Nov (https://gsmglobalnews.com/article/d20261129-ussf380.html).\n  - The Falcon 9 manifests I saw show few Starlink flights and many government and customer missions.\n- **Known launches inside the window: none confirmed.** The only mission dated within it is the Long March 12 / SatNet LEO Group (9 satellites) from Wenchang Commercial LC-2, listed for 10 Dec 07:00 UTC and marked \"To be confirmed\".\n  - Flight Atlas lists it as \"To be confirmed\" (https://www.flightatlas.org/future-launches).\n  - Rocketlaunch.org notes: \"Delayed to NET December 10 per new NOTAMs, TBC\" (https://rocketlaunch.org/launch-schedule).\n  - The Wikipedia Long March 12 page lists it as \"Planned\" for 10 Dec 07:00 (https://en.wikipedia.org/wiki/Long_March_12).\n  - The previous Long March 12 flew on 8–9 Nov (CGTN: 4:24 Beijing time on 9 Nov, i.e. 20:24 UTC on 8 Nov), so a roughly one-month turnaround is plausible: https://news.cgtn.com/news/2026-11-09/China-launches-29th-group-of-low-orbit-internet-satellites-1RVC1EvgKDC/share_amp.html\n- **Wikipedia page content.** The fetched copy of the Oct–Dec 2026 launch list was stale. Its main table ended around 16 Oct and had no entries for 10–11 Dec, so the table cannot be used for current status. Its December \"TBD\" items (not dated to the window) include:\n  - LVM3 GSAT-32\n  - Atlas V Starliner-1\n  - Falcon Heavy Griffin\n  - Vega-C IRIDE\n  - Many Q4 SDA Falcon 9 flights\n\n**SCHEDULED / UPCOMING**\n- Near-window dates from Flight Atlas and SpaceNexus (https://spacenexus.us/launches/worldwide/2026-12):\n  - 1 Dec 01:45 UTC: Kinetica 1, South China Sea (per wisevoter.com, https://wisevoter.com/world/2026/12/01/china-spacex-launches-december-2026). SpaceNexus lists Tiangang Group 01 on Kinetica 1 as already flown.\n  - 2 Dec 11:55 UTC: Kuaizhou 11, Jiuquan.\n  - 3 Dec 20:16 UTC: Falcon 9 NROL-132, Vandenberg. Other sources said 2 Dec 20:30 UTC.\n  - 4 Dec 12:55 UTC: Falcon 9 CHORUS, Cape Canaveral.\n  - 6 Dec 15:44 UTC: Falcon 9 OneWeb 21, Vandenberg (to be confirmed).\n  - 10 Dec 07:00 UTC: Long March 12 SatNet (to be confirmed). This is the only item dated in the window.\n  - 18 Dec 00:36 UTC: Ariane 62 Metop-SG B1 (Nextspaceflight says NET 17 Dec). This is outside the window.\n- Undated December items (date TBD) that could land in the window:\n  - Falcon 9: Starlink 15-21, NROL-195, Globalstar 2-R M2, Amazon Leo LF-04, SDA Tranche 1 Transport/Tracking Layer flights (D, F, C and others), USSF-31\n  - Vega-C IRIDE 1\n  - Electron: BlackSky Gen-3 6/7, LOXSAT 1, Leidos, iQPS 11 (from Mahia and Wallops)\n  - Korean ADD Mir demo (sea launch) […]",
+ "final": [
+  0.0,
+  0.1955728,
+  0.5055988184,
+  0.7511468303,
+  0.9001823695,
+  0.9590318095,
+  0.9865438974,
+  0.994055
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 1.0203,
+  "expected_cost_usd": 0.8952,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 55.9925,
+  "stop": false,
+  "tier": "T3-thorough",
+  "weighted_demand": 26.94
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://en.wikipedia.org/wiki/List_of_spaceflight_launches_in_October%E2%80%93December_2026",
+   "https://www.flightatlas.org/future-launches",
+   "https://spacenexus.us/launches/worldwide/2026-12"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 84,
+  "ok": true,
+  "queries": [
+   "launch schedule December 10 2026",
+   "Starlink launch December 2026 Falcon 9 schedule Cape Canaveral Vandenberg",
+   "China launch NOTAM December 2026 Long March Wenchang",
+   "NASASpaceFlight Launch Roundup December 2026",
+   "SpaceX Starlink launch November 2026 Falcon 9 lifts off",
+   "China launches satellites Long March December 1 2026",
+   "orbital launches November 2026 total month worldwide China SpaceX count",
+   "launch \"December 9\" OR \"December 10\" OR \"December 11\" 2026 Falcon 9 OR Electron OR Starship OR Vulcan",
+   "Starship Flight 15 result next flight December 2026"
+  ],
+  "report": "**CURRENT STATE**\n- The window is 00:00 UTC 10 Dec to 12:00 UTC 11 Dec 2026, which is 36 hours (1.5 days).\n- **Worldwide 2026 count.** Flight Atlas shows 283 orbital attempts as of 30 Nov 2026 (275 reached orbit; SpaceX 132, US 163, China 87). That is below the 289 recorded at the same point in 2025. Source: https://www.flightatlas.org/history/2026/statistics\n- **Weekly counts from the same page:**\n  - 1 Nov week: 6\n  - 8 Nov week: 6\n  - 15 Nov week: 4\n  - 22 Nov week: 8\n  - 29–30 Nov: 3 so far\n  - Flight Atlas's China tracker listed 257 worldwide attempts on 2 Nov (https://www.flightatlas.org/trackers/china), so about 26 launches in 28 days, roughly 0.93 per day.\n  - The year-to-date average is about 0.85 per day (283 in 334 days; my arithmetic).\n- **Wikipedia's 2026 in spaceflight** showed 276 launches, last on 26 Nov, when I retrieved it (https://en.wikipedia.org/wiki/2026_in_spaceflight). It lags Flight Atlas by a few days.\n- **SpaceX cadence is lower than in 2025.**\n  - Technology.org reports that SpaceX stopped flying Starlink on Falcon 9 from Florida in August 2026 (https://www.technology.org/2026/11/02/spacex-700th-falcon-9-launch-starlink-15-18-b1093/). Starlink is now flown mainly from Vandenberg.\n  - Space Launch Now lists USSF-266 on 24 Nov as the 130th SpaceX launch of 2026 (https://spacelaunchnow.app/launch/falcon-9-block-5-ussf-266).\n  - A USSF-380 Falcon 9 launched from Vandenberg on 29 Nov (https://gsmglobalnews.com/article/d20261129-ussf380.html).\n  - The Falcon 9 manifests I saw show few Starlink flights and many government and customer missions.\n- **Known launches inside the window: none confirmed.** The only mission dated within it is the Long March 12 / SatNet LEO Group (9 satellites) from Wenchang Commercial LC-2, listed for 10 Dec 07:00 UTC and marked \"To be confirmed\".\n  - Flight Atlas lists it as \"To be confirmed\" (https://www.flightatlas.org/future-launches).\n  - Rocketlaunch.org notes: \"Delayed to NET December 10 per new NOTAMs, TBC\" (https://rocketlaunch.org/launch-schedule).\n  - The Wikipedia Long March 12 page lists it as \"Planned\" for 10 Dec 07:00 (https://en.wikipedia.org/wiki/Long_March_12).\n  - The previous Long March 12 flew on 8–9 Nov (CGTN: 4:24 Beijing time on 9 Nov, i.e. 20:24 UTC on 8 Nov), so a roughly one-month turnaround is plausible: https://news.cgtn.com/news/2026-11-09/China-launches-29th-group-of-low-orbit-internet-satellites-1RVC1EvgKDC/share_amp.html\n- **Wikipedia page content.** The fetched copy of the Oct–Dec 2026 launch list was stale. Its main table ended around 16 Oct and had no entries for 10–11 Dec, so the table cannot be used for current status. Its December \"TBD\" items (not dated to the window) include:\n  - LVM3 GSAT-32\n  - Atlas V Starliner-1\n  - Falcon Heavy Griffin\n  - Vega-C IRIDE\n  - Many Q4 SDA Falcon 9 flights\n\n**SCHEDULED / UPCOMING**\n- Near-window dates from Flight Atlas and SpaceNexus (https://spacenexus.us/launches/worldwide/2026-12):\n  - 1 Dec 01:45 UTC: Kinetica 1, South China Sea (per wisevoter.com, https://wisevoter.com/world/2026/12/01/china-spacex-launches-december-2026). SpaceNexus lists Tiangang Group 01 on Kinetica 1 as already flown.\n  - 2 Dec 11:55 UTC: Kuaizhou 11, Jiuquan.\n  - 3 Dec 20:16 UTC: Falcon 9 NROL-132, Vandenberg. Other sources said 2 Dec 20:30 UTC.\n  - 4 Dec 12:55 UTC: Falcon 9 CHORUS, Cape Canaveral.\n  - 6 Dec 15:44 UTC: Falcon 9 OneWeb 21, Vandenberg (to be confirmed).\n  - 10 Dec 07:00 UTC: Long March 12 SatNet (to be confirmed). This is the only item dated in the window.\n  - 18 Dec 00:36 UTC: Ariane 62 Metop-SG B1 (Nextspaceflight says NET 17 Dec). This is outside the window.\n- Undated December items (date TBD) that could land in the window:\n  - Falcon 9: Starlink 15-21, NROL-195, Globalstar 2-R M2, Amazon Leo LF-04, SDA Tranche 1 Transport/Tracking Layer flights (D, F, C and others), USSF-31\n  - Vega-C IRIDE 1\n  - Electron: BlackSky Gen-3 6/7, LOXSAT 1, Leidos, iQPS 11 (from Mahia and Wallops)\n  - Korean ADD Mir demo (sea launch)\n  - Long March 10A and Long March 12A flight 2\n  - Gravity-2\n  - Isar Spectrum flight 3 (listed 31 Dec)\n  - ISRO LVM3 GSAT-32 or Gaganyaan (NET \"December\")\n  - Starship Flight 16 (no date; Flight 15 flew 13 Nov, and gaps between flights have been about 7–8 weeks)\n- Russia: no Russian launch is on the tracked December manifest. Angara A5/Tundra 7L and Rokot-M are both listed \"Q4 TBD\" per the task background. I did not verify this. Russian military launches are often unannounced.\n- Chinese launches are typically added only 1–2 weeks ahead. Examples from Nov: Long March 6A (27 Nov, 13:05 UTC), Long March 2D (26 Nov), Long March 6C (29 Nov, 03:53 UTC).\n\n**HISTORY AND BASE RATES**\n- Year-to-date average is 0.85 launches per day, which gives about 1.27 expected in 1.5 days. At the November pace (~0.93 per day) it is about 1.4. At the pace of the last 7 days cited in the task (about 1.3 per day) it is about 1.9. These are my arithmetic, not forecasts.\n- 2025 comparison: 289 launches by end-Nov and 329 for the full year. That implies about 40 in December 2025, or 1.3 per day (my arithmetic).\n- Dec 2025 had a Long March 12 on 11 Dec at 23:00 UTC (https://en.wikipedia.org/wiki/HICAL). That date is outside the equivalent window, shown only to illustrate that Chinese launches cluster.\n- Weekly counts in Nov 2026 ranged from 4 to 8, i.e. 0.6 to 1.1 per day. Launches are clumpy, so variance is probably above Poisson.\n- Many launch dates slip by days, and the Long March 12 has already slipped from about 24 Nov to 10 Dec.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting numbers on this question.\n- The aggregators agree on 10 Dec 07:00 UTC for the Long March 12 (Flight Atlas, Nextspaceflight, Rocketlaunch.org, SpaceNexus). Rocketlaunch.org cites NOTAMs. The status is still \"TBC\".\n\n**EVIDENCE EACH WAY**\n- Upward:\n  - The Long March 12 is listed on 10 Dec, about 7 hours into the window.\n  - Chinese launch tempo is high (about 8 per month in 2026).\n  - Falcon 9 from Vandenberg flies roughly every 2–5 days.\n  - Many undated December Falcon 9, Electron and Chinese missions could fall in the window.\n  - Unannounced Russian or Chinese military launches are possible.\n- Downward:\n  - Falcon 9 Starlink cadence is lower than in 2025, with Florida Starlink flights stopped since August.\n  - The 2026 total is slightly below 2025's pace.\n  - The Long March 12 date is unconfirmed, and its prior slip suggests it could move again.\n  - Starship Flight 16 is unlikely this soon.\n  - Only about 12–14 launches are firmly listed for all of December.\n  - No Falcon 9 mission is dated inside the window yet. As of 1 Dec, listed Falcon 9 dates run through 6 Dec, so SpaceX flights for 10–11 Dec would be added later.\n\n**RESOLUTION DETAILS TO WATCH**\n- Liftoff time in UTC decides inclusion. Where sources disagree, McDowell's GCAT log governs. Note that Chinese launches are reported in Beijing time (UTC+8), so a 10 Dec 07:00 UTC liftoff is 15:00 Beijing time. US evening launches can fall on the next UTC date. For example, 10 Dec 20:00 PST is 11 Dec 04:00 UTC, which is still inside the window until 12:00 UTC on 11 Dec.\n- The window runs from 00:00 UTC 10 Dec to before 12:00 UTC 11 Dec, so it is 1.5 days, not 2.\n- Only actual liftoffs count. Scrubs, pad explosions and suborbital flights do not. Failed orbital attempts that lift off do count.\n- The Wikipedia table is read at 23:59 UTC on 11 Dec, and missing launches are added from GCAT. The Wikipedia launch list can lag or omit launches, such as small Chinese commercial rockets and Russian military launches.\n- Starship flights are counted as orbital attempts in Wikipedia, but suborbital-trajectory flights may be classed differently. Flights 14 and 15 reached orbit.\n- Flight Atlas counts (283 by 30 Nov) differ from Wikipedia (276 by 26 Nov). Definitions and timing differ slightly between sources.\n\n**NOT FOUND**\n- No fetched confirmation that the Long March 12 on 10 Dec is firm. The only status is \"TBC\" from NOTAMs reported by an aggregator, and I could not read the NOTAM itself.\n- No Falcon 9, Electron or Russian launch with a specific date or time inside 10–11 Dec.\n- No current Wikipedia table entries for December (the fetched copy was stale).\n- No prediction-market quotes.\n- I did not open McDowell's GCAT log (page-fetch budget used up).\n- No December 2026 count for Chinese commercial vehicles (Zhuque, Kinetica, Ceres, Gravity and others) beyond the Kuaizhou 11 on 2 Dec and the Kinetica 1 on 1 Dec.",
+  "seconds": 42.8,
+  "usd": 0.44214
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.0,
+    0.2486786456,
+    0.5468071874,
+    0.746035739,
+    0.9205392882,
+    0.9664728571,
+    0.9893297619,
+    0.994055
+   ],
+   "declared": {
+    "1": 0.0,
+    "10": 0.0,
+    "20": 0.0,
+    "30": 1.0,
+    "40": 1.0,
+    "5": 0.0,
+    "50": 1.0,
+    "60": 2.0,
+    "70": 2.0,
+    "80": 3.0,
+    "90": 3.0,
+    "95": 4.0,
+    "99": 5.0
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "Analysis:\n\n(a) The window opens in 9 days and closes in about 10.5 days, so the outcome is known on 11 December.\n\n(b) Nothing is confirmed inside the window. Only the Long March 12 (10 Dec, 07:00 UTC, TBC) is dated there. If nothing changed, the count would be 1 or fewer. Undated missions will fill in, though.\n\n(c) The window is 1.5 days. At the year-to-date pace (0.85/day) the expected count is about 1.3. At the November pace (about 0.93/day) it is about 1.4. At the recent pace (about 1.3/day) it is about 1.9. December 2025 ran at about 1.3/day. I take a mean near 1.5 to 1.6. Launches are clumpy, so the spread is somewhat wider than Poisson.\n\n(d) I found no markets. Aggregators agree on the Long March 12 date, but it has already slipped once.\n\n(e) For a 36-hour window, counts typically run 0 to 4, with a standard deviation near 1.2.\n\n(f) Low scenario: the Long March 12 slips, Falcon 9 has a stand-down, and the count is 0. High scenario: several Chinese launches, two or three Falcon 9 flights and a Russian launch cluster, giving 5 or more.\n\nApproximate probabilities with mean 1.55: P(0) ≈ 0.22, P(1) ≈ 0.31, P(2) ≈ 0.25, P(3) ≈ 0.13, P(4) ≈ 0.06, P(5+) ≈ 0.03. The cumulative values are 0.22, 0.53, 0.78, 0.91, 0.97 and 1.0.\n\nPercentile 1: 0\nPercentile 5: 0\nPercentile 10: 0\nPercentile 20: 0\nPercentile 30: 1\nPercentile 40: 1\nPercentile 50: 1\nPercentile 60: 2\nPercentile 70: 2\nPercentile 80: 3\nPercentile 90: 3\nPercentile 95: 4\nPercentile 99: 5",
+   "repaired": false,
+   "seconds": 4.8,
+   "usd": 0.02084,
+   "value": {
+    "1": -0.4597874599329891,
+    "25": 0.5044321633615557,
+    "5": -0.29893729966494553,
+    "50": 1.3429966244848819,
+    "75": 2.5227173660259283,
+    "95": 4.14137650318741,
+    "99": 5.6418421856879535
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.1786244048,
+    0.4643904762,
+    0.7145675325,
+    0.8649080357,
+    0.9495185714,
+    0.9792042857,
+    0.994055
+   ],
+   "declared": {
+    "1": 0.0,
+    "10": 0.12,
+    "20": 0.6,
+    "30": 0.95,
+    "40": 1.3,
+    "5": 0.05,
+    "50": 1.6,
+    "60": 2.0,
+    "70": 2.4,
+    "80": 2.95,
+    "90": 3.75,
+    "95": 4.4,
+    "99": 5.8
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 9 days until the window opens, and the window itself runs 36 hours (10 Dec 00:00 UTC to 11 Dec 12:00 UTC). The result will be known by 11–12 Dec.\n\n**(b) Current value and the status-quo outcome.** The count is 0, since the window has not started. Only one mission is currently dated inside it: the Long March 12 / SatNet launch, listed for 10 Dec 07:00 UTC and marked \"TBC\" but backed by NOTAMs. It has already slipped once, from about 24 Nov, so I put roughly a 50–60% chance on it lifting off inside the window. If only the listed manifest flew, the answer would be 1 about 55% of the time and 0 otherwise.\n\n**(c) If the current trend continues.**\n- Worldwide cadence is about 0.85/day for the year to date, about 0.93/day in November, and about 1.3/day in the latest week.\n- December is usually busier, with China's year-end push; December 2025 averaged about 1.3/day.\n- Launches not yet on the manifest (Falcon 9 from Vandenberg or the Cape, Chinese state and commercial rockets, Electron, possibly an unannounced Russian launch) plausibly add a mean of about 1.2–1.4 in 1.5 days.\n- Adding the Long March 12 (about 0.55) gives a total mean of roughly 1.7–1.9.\n\n**(d) Experts and markets.** I found no markets on this. The aggregators all agree on the Long March 12 date, still TBC.\n\n**(e) Typical variation.** Launches are clumpy, with more spread than a simple Poisson count. Over 36 hours, the number has commonly been anywhere from 0 to 3, and occasionally 4 or more.\n\n**(f) Unexpected scenarios.**\n- Low: the Long March 12 slips again, weather or range conflicts ground Falcon 9, and China has a quiet stretch, giving 0.\n- High: China's year-end cluster (several Long March plus commercial launches), two Falcon 9s and an Electron or a Russian military launch, giving 4–5.\n\n**Distribution.** I use an over-dispersed count with mean about 1.8:\n\n| Launches | Probability |\n|---|---|\n| 0 | 0.17 |\n| 1 | 0.30 |\n| 2 | 0.26 |\n| 3 | 0.15 |\n| 4 | 0.07 |\n| 5 or more | 0.05 |\n\nThe percentiles below come from treating each whole number k as covering the interval from k − 0.5 to k + 0.5 (with 0 as the floor) and interpolating within it.\n\nPercentile 1: 0\nPercentile 5: 0.05\nPercentile 10: 0.12\nPercentile 20: 0.6\nPercentile 30: 0.95\nPercentile 40: 1.3\nPercentile 50: 1.6\nPercentile 60: 2.0\nPercentile 70: 2.4\nPercentile 80: 2.95\nPercentile 90: 3.75\nPercentile 95: 4.4\nPercentile 99: 5.8",
+   "repaired": false,
+   "seconds": 24.8,
+   "usd": 0.08747,
+   "value": {
+    "1": -0.4440166084181124,
+    "25": 0.7497693125370797,
+    "5": -0.22008304209056206,
+    "50": 1.642337288345494,
+    "75": 2.735681448084976,
+    "95": 4.516217517797778,
+    "99": 6.226949160957193
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.1452831169,
+    0.4643904762,
+    0.7405412698,
+    0.9040559524,
+    0.9631761905,
+    0.9888225824,
+    0.994055
+   ],
+   "declared": {
+    "1": 0.01,
+    "10": 0.35,
+    "20": 0.68,
+    "30": 1.0,
+    "40": 1.3,
+    "5": 0.15,
+    "50": 1.6,
+    "60": 1.95,
+    "70": 2.3,
+    "80": 2.75,
+    "90": 3.4,
+    "95": 4.0,
+    "99": 5.2
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The window opens in about 9 days (10 Dec 00:00 UTC) and closes at 11 Dec 12:00 UTC. Resolution reads the Wikipedia table on 11 Dec, with gaps filled from McDowell's GCAT log.\n\n**(b) Current value / status quo.** Nothing has launched in the window yet. Only one mission is dated inside it: the Long March 12 with SatNet satellites, 10 Dec 07:00 UTC, still \"TBC\". An aggregator cites NOTAMs for that date, but the launch has already slipped once. I put roughly 55% on it lifting off inside the window. If no other launches were added, the outcome would be 0 or 1.\n\n**(c) Trend continuation.** The November pace was about 0.93 launches per day, which gives about 1.4 for the 36-hour window. The year-to-date pace of 0.85 per day gives about 1.3. Two things push upward:\n- December usually brings an end-of-year Chinese surge; 2025 had about 40 launches in December.\n- Falcon 9 flies from Vandenberg every 2–5 days.\n\nLower Starlink cadence in 2026 pushes slightly the other way. My model is the Long March 12 as a coin flip at 0.55 plus about 1.2 other expected launches (a Poisson count). That gives a mean near 1.8:\n\n| Launches | Probability |\n|---|---|\n| 0 | ~14% |\n| 1 | ~33% |\n| 2 | ~30% |\n| 3 | ~16% |\n| 4 | ~6% |\n| 5 or more | ~2% |\n\n**(d) Experts and markets.** There are no markets on this. The aggregators all list only the Long March 12 in the window. Falcon 9, Electron and most Chinese launches for these dates would only be added about one to two weeks ahead.\n\n**(e) Typical variation.** Weekly counts in November ranged from 4 to 8. Launches are clumpy, so the spread is somewhat wider than a simple Poisson count, and any 36-hour period can plausibly hold anywhere from 0 to 4.\n\n**(f) Tail scenarios.**\n- Low: the Long March 12 slips again, a range or weather issue grounds Falcon 9, and China has a quiet stretch, giving 0.\n- High: a Chinese end-of-year cluster (the Long March 12 plus a commercial launch plus a Long March 2/6) coincides with a Falcon 9, an Electron and an unannounced Russian military launch from Plesetsk, giving 5 or more.\n\nPercentile 1: 0.01\nPercentile 5: 0.15\nPercentile 10: 0.35\nPercentile 20: 0.68\nPercentile 30: 1.0\nPercentile 40: 1.3\nPercentile 50: 1.6\nPercentile 60: 1.95\nPercentile 70: 2.3\nPercentile 80: 2.75\nPercentile 90: 3.4\nPercentile 95: 4.0\nPercentile 99: 5.2",
+   "repaired": false,
+   "seconds": 21.6,
+   "usd": 0.04968,
+   "value": {
+    "1": -0.4311688776137484,
+    "25": 0.8281556505926687,
+    "5": -0.1558443880687419,
+    "50": 1.6289495617078682,
+    "75": 2.557846366146449,
+    "95": 4.277128933788918,
+    "99": 5.725023629612438
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.1992285714,
+    0.5220821429,
+    0.7770857143,
+    0.9057042857,
+    0.9579957143,
+    0.9876814286,
+    0.994055
+   ],
+   "declared": {
+    "1": 0.02,
+    "10": 0.25,
+    "20": 0.5,
+    "30": 0.8,
+    "40": 1.11,
+    "5": 0.1,
+    "50": 1.41,
+    "60": 1.77,
+    "70": 2.15,
+    "80": 2.58,
+    "90": 3.35,
+    "95": 4.1,
+    "99": 5.5
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left:** The window opens in about 9 days (10 Dec 00:00 UTC) and closes at 12:00 UTC on 11 Dec; resolution is that evening. It is a 36-hour window.\n\n(b) **Current value / status quo:** No launches have occurred in the window yet. Only one mission is dated inside it: the Long March 12 SatNet flight on 10 Dec at about 07:00 UTC, still \"to be confirmed\" after slipping from about 24 Nov. If only that flew, the answer would be 1.\n\n(c) **Trend:** The 2026 average is about 0.85 launches per day, November ran about 0.93, and the last week about 1.3. That implies roughly 1.3 to 1.9 launches in 36 hours. December 2025 ran about 1.3 per day, so a year-end rush is plausible.\n\n(d) **Experts and markets:** No market exists. Aggregators agree on the Long March 12 date, citing NOTAMs. No Falcon 9, Electron or Russian launch is dated in the window yet, which is normal this far out because such missions are typically added one to two weeks ahead.\n\n(e) **Typical variation:** A 36-hour count is roughly Poisson with a mean near 1.3 to 1.6, somewhat overdispersed because launches cluster. Zero-launch windows of this length occur about a quarter of the time unconditionally.\n\n(f) **Surprise scenarios:**\n- Low: the Long March 12 slips again past 11 Dec 12:00 UTC and no Falcon 9 or other Chinese launch lands in the window, giving 0.\n- High: the Long March 12 flies, and a Vandenberg Falcon 9, a Cape Falcon 9, an Electron, another Chinese launch and an unannounced Russian military launch all cluster, giving 5 or more.\n\n**Model:** I give the Long March 12 about a 50–55% chance of lifting off inside the window; a one-day slip to 11 Dec morning UTC would still count. Other launches add an expected 1.0 to 1.1, split roughly as SpaceX 0.6, other Chinese 0.3, and everyone else 0.25. The overall mean is about 1.6.\n\n| Launches | Probability |\n|---|---|\n| 0 | 20% |\n| 1 | 33% |\n| 2 | 26% |\n| 3 | 13% |\n| 4 | 5% |\n| 5 | 2% |\n| 6 or more | 1% |\n\nThe percentiles below treat each integer k as the bin from k−0.5 to k+0.5, floored at 0.\n\nPercentile 1: 0.02\nPercentile 5: 0.1\nPercentile 10: 0.25\nPercentile 20: 0.5\nPercentile 30: 0.8\nPercentile 40: 1.11\nPercentile 50: 1.41\nPercentile 60: 1.77\nPercentile 70: 2.15\nPercentile 80: 2.58\nPercentile 90: 3.35\nPercentile 95: 4.1\nPercentile 99: 5.5",
+   "repaired": false,
+   "seconds": 44.4,
+   "usd": 0.24213,
+   "value": {
+    "1": -0.44980639609204165,
+    "25": 0.6572583768056597,
+    "5": -0.2490319804602082,
+    "50": 1.4316032255817865,
+    "75": 2.3937830001701697,
+    "95": 4.347093213666762,
+    "99": 5.863778995242762
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.2060492611,
+    0.5303238095,
+    0.7775038961,
+    0.9057042857,
+    0.9579957143,
+    0.9876814286,
+    0.994055
+   ],
+   "declared": {
+    "1": 0.0,
+    "10": 0.25,
+    "20": 0.48,
+    "30": 0.77,
+    "40": 1.08,
+    "5": 0.1,
+    "50": 1.38,
+    "60": 1.74,
+    "70": 2.14,
+    "80": 2.58,
+    "90": 3.35,
+    "95": 4.1,
+    "99": 5.5
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**Analysis**\n\n(a) Time left: the window opens in about 9 days (10 Dec 00:00 UTC) and closes 11 Dec 12:00 UTC; resolution is that night. The window is 36 hours.\n\n(b) Current value: zero launches are confirmed inside the window. The only dated candidate is the Long March 12 / SatNet flight on 10 Dec 07:00 UTC, marked \"to be confirmed\" and already slipped once from about 24 Nov. If nothing else were added and it flew on time, the answer would be 1.\n\n(c) Trend: the year-to-date pace of 0.85 per day gives about 1.3 launches in 1.5 days. The November pace (about 0.93 per day) gives about 1.4, and the last-week pace (about 1.3 per day) gives about 1.9. December usually sees a Chinese year-end surge, but SpaceX's Starlink cadence is lower than in 2025.\n\n(d) Experts and markets: no prediction markets were found. The aggregators agree on the Long March 12 date, citing NOTAMs, but none marks it firm. I put it at roughly 45–50% to lift off inside the window.\n\n(e) Typical movement: manifests this far out routinely miss Falcon 9, Chinese and Russian launches that are added one to two weeks ahead, and listed dates slip by days. I model the count as the Long March 12 (about 0.45) plus roughly 1.0–1.15 expected other launches, with some extra spread because launches cluster. The split of those others is roughly:\n- Falcon 9: about 0.45–0.6\n- other Chinese launches: about 0.4\n- Electron, Russia and everyone else: about 0.3\n\nThat gives a mean near 1.6.\n\n(f) Surprises: on the low side, the Long March 12 slips again, weather or stand-downs hit Falcon 9, and nothing flies, giving 0 (about 20%). On the high side, a Chinese year-end cluster plus two Falcon 9s, an Electron and an unannounced Russian military launch gives 5 or more (about 3%).\n\nMy probabilities:\n\n| Launches | Probability |\n|---|---|\n| 0 | 21% |\n| 1 | 33% |\n| 2 | 25% |\n| 3 | 13% |\n| 4 | 5% |\n| 5 | 2% |\n| 6 or more | 1% |\n\nPercentile 1: 0\nPercentile 5: 0.1\nPercentile 10: 0.25\nPercentile 20: 0.48\nPercentile 30: 0.77\nPercentile 40: 1.08\nPercentile 50: 1.38\nPercentile 60: 1.74\nPercentile 70: 2.14\nPercentile 80: 2.58\nPercentile 90: 3.35\nPercentile 95: 4.1\nPercentile 99: 5.5",
+   "repaired": false,
+   "seconds": 38.6,
+   "usd": 0.16418,
+   "value": {
+    "1": -0.4514679162321927,
+    "25": 0.6355355797020054,
+    "5": -0.25733958116096345,
+    "50": 1.4064872354317646,
+    "75": 2.3887293208837317,
+    "95": 4.347093213666762,
+    "99": 5.863778995242762
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 8,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "unit": "launches",
+  "upper_bound": 6.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 1.48, 50% interval 0.676 to 2.5, 90% interval -0.244 to 4.35",
+ "tier": "T3-thorough",
+ "title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+ "type": "discrete"
+}
