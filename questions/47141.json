@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.65548,
  "duration_s": 78.6,
+ "final": 0.06,
+ "final_raw": 0.06,
  "first_seen": "2026-12-01T10:53:32+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T10:54:50+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02082,
+   "value": 0.05
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06305,
+   "value": 0.08
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02761,
+   "value": 0.06
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14665,
+   "value": 0.08
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.08113,
+   "value": 0.06
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "6.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46883"
