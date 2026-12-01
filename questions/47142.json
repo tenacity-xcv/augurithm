@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.68827,
  "duration_s": 93.3,
+ "final": 0.04,
+ "final_raw": 0.04,
  "first_seen": "2026-12-01T11:51:12+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T11:52:45+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02191,
+   "value": 0.06
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05055,
+   "value": 0.04
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02862,
+   "value": 0.04
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1273,
+   "value": 0.03
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.0903,
+   "value": 0.04
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "4.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46884"
