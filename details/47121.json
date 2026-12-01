@@ -1,0 +1,154 @@
+{
+ "comment": "**Forecast: Kp 2.67 or lower: 51.8%; Kp 3.00, 3.33 or 3.67: 28.4%; Kp 4.00, 4.33 or 4.67: 14.2%; Kp 5.00 or higher: 5.6%**\n\nMethod: web research (sonnet-5-5, 4 searches), then 5 independent forecasts combined by mean. Configuration: T3-thorough.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Kp 2.67 or lower 40%, Kp 3.00, 3.33 or 3.67 33%, Kp 4.00, 4.33 or 4.67 20%, Kp 5.00 or higher 7%\n- opus-5-5 (xhigh): Kp 2.67 or lower 47%, Kp 3.00, 3.33 or 3.67 31%, Kp 4.00, 4.33 or 4.67 16%, Kp 5.00 or higher 6%\n- opus-5-5 (xhigh): Kp 2.67 or lower 46%, Kp 3.00, 3.33 or 3.67 31%, Kp 4.00, 4.33 or 4.67 16%, Kp 5.00 or higher 7%\n- fable-5-2 (xhigh): Kp 2.67 or lower 61%, Kp 3.00, 3.33 or 3.67 25%, Kp 4.00, 4.33 or 4.67 10%, Kp 5.00 or higher 4%\n- fable-5-2 (xhigh): Kp 2.67 or lower 65%, Kp 3.00, 3.33 or 3.67 22%, Kp 4.00, 4.33 or 4.67 9%, Kp 5.00 or higher 4%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** The target day is 10 December, 9 days away. The result will be fully known once the 21:00 UTC interval posts on 11 December, and the question resolves at 12:00 UTC on 11 December. No 3-day SWPC forecast covers the date yet, so the only official guidance is the 27-day outlook, which has low skill at this range.\n\n**(b) Status quo.** SWPC's 27-day outlook, in its latest three issues, does not flag 10 December. That implies a quiet day, around Kp 2. The matching days of the previous rotation (12–14 November) were very quiet, at Kp 0–1. The nearby recurrent streams map to other dates: 4–7 December and 15–16 December. Solar activity is very low, with C-class flares at most. If nothing unusual happens, the daily maximum most likely lands around 2.00–3.33.\n\n**(c) Outside view.**\n- In the 23–30 November sample, 5 of 8 days had a maximum of 2.33 or lower, 2 days reached 3.00–3.67, 1 day reached 4.67, and none reached 5 or higher.\n- In declining-phase years such as 2017–2018, the median daily maximum Kp is roughly 3. Active days (Kp 4 or higher) run about 20–25% of days, and G1 days about 5–8%.\n- Conditioning on an unflagged day with a quiet previous rotation shifts weight toward the lowest option.\n- A single 3-hour interval at 3.00–3.67 is still quite common even on \"quiet\" days, since the daily maximum is taken over eight intervals.\n\n**(d) Surprise scenario.** Coronal holes evolve between rotations, so a new or expanded hole could send a stream that arrives around 9–10 December. The forecast of high electron flux on 6–15 December hints at ongoing high-speed-stream influence. A trailing stream from the 4–5 December coronal hole could also linger. Separately, an unforecast CME from a small region could push Kp into the 4–5+ range. Each of these is a minority path, but together they are not negligible.\n\nKp 2.67 or lower: 47%\nKp 3.00, 3.33 or 3.67: 31%\nKp 4.00, 4.33 or 4.67: 16%\nKp 5.00 or higher: 6%\n\n**Research report**\n\n**CURRENT STATE** (as of 2026-12-01 ~03:00 UTC)\n- NOAA SWPC Kp feed (opened directly, https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json) covers 23 Nov to 30 Nov 12:00 UTC. The daily maxima I read from it:\n  - 23 Nov: 1.67\n  - 24 Nov: 1.67\n  - 25 Nov: 3.00\n  - 26 Nov: 2.33\n  - 27 Nov: 2.33\n  - 28 Nov: 4.67 (at 18:00 UTC)\n  - 29 Nov: 3.67 (at 03:00 UTC)\n  - 30 Nov: 2.00 (through the 12:00 UTC interval)\n- The feed shows no Kp of 5 or higher in that window. The peak was 4.67 on 28 Nov. SolarHam reports the G1 threshold was reached on 28 Nov at 20:59 UTC (https://www.solarham.com/), so this is a real-time/short-term measure at the threshold; the official 3-hour Kp in the feed stayed below 5.\n- Spaceweather.com (updated 30 Nov) showed a current Kp of 1.33 and a 24-hour maximum of 2.00 (https://spaceweather.com/?tab=news). Solar wind was about 346 km/s on 30 Nov at 15:00Z (SWPC Aurora Dashboard).\n- SWPC's 3-day forecast, issued 1 Dec at 00:30 UTC, puts the maximum Kp for 1–3 Dec at 1.67. It expects no G1 storms and no significant transient or recurrent features through 3 Dec (https://cosmicherald.com/article/quiet-sun-noaa-three-day-outlook-sky-watchers-december-2026).\n- The Met Office (30 Nov) sees no Earth-directed CMEs and no significant coronal-hole enhancements. Solar activity is very low (https://weather.metoffice.gov.uk/specialist-forecasts/space-weather).\n\n**SCHEDULED / UPCOMING**\n- The latest SWPC 27-day outlook was issued 30 Nov at 05:08 UTC and covers 30 Nov to 26 Dec (opened at https://forecast.weather.gov/product.php?site=NWS&product=WEK&issuedby=FOR). It says:\n  - G1 is likely on 4 Dec.\n  - Active conditions are likely on 5 Dec, 16 Dec and 25 Dec.\n  - Unsettled conditions are likely on 30 Nov, 6–7 Dec, 15 Dec and 26 Dec.\n  - All elevated levels come from recurrent CH HSSs; the rest of the period is \"mostly quiet\".\n  - **10 Dec is not flagged at all**, nor are 8–14 Dec apart from nothing in that range. The only elevated days near 10 Dec are 6–7 Dec (unsettled) and 15–16 Dec.\n  - Electron flux is expected to be high on 6–15 Dec, which points to a CH HSS influence in that span, but the outlook gives no geomagnetic flag for 8–14 Dec.\n- A secondary report of the same outlook says activity should stabilise 7–14 Dec, with Kp up to 4 on 15–16 Dec (https://www.newsminimalist.com/articles/magnetic-storms-in-december-2026-forecast-shows-calm-first-half-963039d9).\n- The previous 27-day outlooks (16 Nov and 23 Nov) likewise did not flag 10 Dec. They flagged 4 Dec (G1), 5 Dec (active), 6 Dec (unsettled) and 15–16 Dec.\n- Solen.info says coronal hole CH1413 (southern, negative polarity) crosses the central meridian on 30 Nov to 2 Dec, with quiet to minor-storm effects on 3–6 Dec (https://solen.info/solar/index.html). Spaceweather.com expects a stream with G1 storms on 3–4 Dec.\n- SWPC will update the 27-day outlook on Mondays, so 7 Dec is the next update and the one to watch. The 3-day forecast first covers 10 Dec when issued on about 7–8 Dec.\n- Nothing known is scheduled for 10 Dec itself. There is no known CME and no flagged recurrent stream.\n\n**HISTORY AND BASE RATES**\n- The 27-day recurrence logic points to 12–14 Nov. 10 Dec is 27 days after 13 Nov and 28 days after 12 Nov.\n  - EarthSky's November archive says conditions stayed very quiet on 13–15 Nov, with Kp 0–1 on 13 Nov and again on 14 Nov. It also says forecasters expected quiet through 15 Nov (https://earthsky.org/sun/sun-activity-archive-for-november-2026/).\n  - SWPC's 11 Nov 3-day forecast said the solar wind would return to nominal by 13 Nov (https://watchers.news/2026/11/11/coronal-hole-stream-g1-geomagnetic-storm-november-7-8-2026-more-g1-storms-forecast/).\n  - So the recurrence from the previous rotation points to a quiet 10 Dec.\n- Recent November events fall on days that map to the flagged December days:\n  - 7 Nov: Kp 5.33 (G1) from a negative-polarity CH HSS, which maps to about 4 Dec (watchers.news).\n  - 9 Nov: Kp 5 (EarthSky).\n  - 17–18 Nov: G1 fore […]",
+ "final": {
+  "Kp 2.67 or lower": 0.518,
+  "Kp 3.00, 3.33 or 3.67": 0.284,
+  "Kp 4.00, 4.33 or 4.67": 0.142,
+  "Kp 5.00 or higher": 0.05600000000000001
+ },
+ "final_raw": {
+  "Kp 2.67 or lower": 0.518,
+  "Kp 3.00, 3.33 or 3.67": 0.284,
+  "Kp 4.00, 4.33 or 4.67": 0.142,
+  "Kp 5.00 or higher": 0.05600000000000001
+ },
+ "method": "mean",
+ "options": [
+  "Kp 2.67 or lower",
+  "Kp 3.00, 3.33 or 3.67",
+  "Kp 4.00, 4.33 or 4.67",
+  "Kp 5.00 or higher"
+ ],
+ "plan": {
+  "allowance_usd": 1.0013,
+  "expected_cost_usd": 0.9161,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 57.0952,
+  "stop": false,
+  "tier": "T3-thorough",
+  "weighted_demand": 28.01
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://services.swpc.noaa.gov/text/27-day-outlook.txt",
+   "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+   "https://forecast.weather.gov/product.php?site=NWS&product=WEK&issuedby=FOR"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 36,
+  "ok": true,
+  "queries": [
+   "geomagnetic storm coronal hole forecast December 2026",
+   "27-day Space Weather Forecast issued 2026 Nov 30",
+   "27-day Space Weather Forecast 2026 Dec 14 December geomagnetic",
+   "geomagnetic Kp November 13 2026 solar wind"
+  ],
+  "report": "**CURRENT STATE** (as of 2026-12-01 ~03:00 UTC)\n- NOAA SWPC Kp feed (opened directly, https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json) covers 23 Nov to 30 Nov 12:00 UTC. The daily maxima I read from it:\n  - 23 Nov: 1.67\n  - 24 Nov: 1.67\n  - 25 Nov: 3.00\n  - 26 Nov: 2.33\n  - 27 Nov: 2.33\n  - 28 Nov: 4.67 (at 18:00 UTC)\n  - 29 Nov: 3.67 (at 03:00 UTC)\n  - 30 Nov: 2.00 (through the 12:00 UTC interval)\n- The feed shows no Kp of 5 or higher in that window. The peak was 4.67 on 28 Nov. SolarHam reports the G1 threshold was reached on 28 Nov at 20:59 UTC (https://www.solarham.com/), so this is a real-time/short-term measure at the threshold; the official 3-hour Kp in the feed stayed below 5.\n- Spaceweather.com (updated 30 Nov) showed a current Kp of 1.33 and a 24-hour maximum of 2.00 (https://spaceweather.com/?tab=news). Solar wind was about 346 km/s on 30 Nov at 15:00Z (SWPC Aurora Dashboard).\n- SWPC's 3-day forecast, issued 1 Dec at 00:30 UTC, puts the maximum Kp for 1–3 Dec at 1.67. It expects no G1 storms and no significant transient or recurrent features through 3 Dec (https://cosmicherald.com/article/quiet-sun-noaa-three-day-outlook-sky-watchers-december-2026).\n- The Met Office (30 Nov) sees no Earth-directed CMEs and no significant coronal-hole enhancements. Solar activity is very low (https://weather.metoffice.gov.uk/specialist-forecasts/space-weather).\n\n**SCHEDULED / UPCOMING**\n- The latest SWPC 27-day outlook was issued 30 Nov at 05:08 UTC and covers 30 Nov to 26 Dec (opened at https://forecast.weather.gov/product.php?site=NWS&product=WEK&issuedby=FOR). It says:\n  - G1 is likely on 4 Dec.\n  - Active conditions are likely on 5 Dec, 16 Dec and 25 Dec.\n  - Unsettled conditions are likely on 30 Nov, 6–7 Dec, 15 Dec and 26 Dec.\n  - All elevated levels come from recurrent CH HSSs; the rest of the period is \"mostly quiet\".\n  - **10 Dec is not flagged at all**, nor are 8–14 Dec apart from nothing in that range. The only elevated days near 10 Dec are 6–7 Dec (unsettled) and 15–16 Dec.\n  - Electron flux is expected to be high on 6–15 Dec, which points to a CH HSS influence in that span, but the outlook gives no geomagnetic flag for 8–14 Dec.\n- A secondary report of the same outlook says activity should stabilise 7–14 Dec, with Kp up to 4 on 15–16 Dec (https://www.newsminimalist.com/articles/magnetic-storms-in-december-2026-forecast-shows-calm-first-half-963039d9).\n- The previous 27-day outlooks (16 Nov and 23 Nov) likewise did not flag 10 Dec. They flagged 4 Dec (G1), 5 Dec (active), 6 Dec (unsettled) and 15–16 Dec.\n- Solen.info says coronal hole CH1413 (southern, negative polarity) crosses the central meridian on 30 Nov to 2 Dec, with quiet to minor-storm effects on 3–6 Dec (https://solen.info/solar/index.html). Spaceweather.com expects a stream with G1 storms on 3–4 Dec.\n- SWPC will update the 27-day outlook on Mondays, so 7 Dec is the next update and the one to watch. The 3-day forecast first covers 10 Dec when issued on about 7–8 Dec.\n- Nothing known is scheduled for 10 Dec itself. There is no known CME and no flagged recurrent stream.\n\n**HISTORY AND BASE RATES**\n- The 27-day recurrence logic points to 12–14 Nov. 10 Dec is 27 days after 13 Nov and 28 days after 12 Nov.\n  - EarthSky's November archive says conditions stayed very quiet on 13–15 Nov, with Kp 0–1 on 13 Nov and again on 14 Nov. It also says forecasters expected quiet through 15 Nov (https://earthsky.org/sun/sun-activity-archive-for-november-2026/).\n  - SWPC's 11 Nov 3-day forecast said the solar wind would return to nominal by 13 Nov (https://watchers.news/2026/11/11/coronal-hole-stream-g1-geomagnetic-storm-november-7-8-2026-more-g1-storms-forecast/).\n  - So the recurrence from the previous rotation points to a quiet 10 Dec.\n- Recent November events fall on days that map to the flagged December days:\n  - 7 Nov: Kp 5.33 (G1) from a negative-polarity CH HSS, which maps to about 4 Dec (watchers.news).\n  - 9 Nov: Kp 5 (EarthSky).\n  - 17–18 Nov: G1 forecast, mapping to about 14–15 Dec.\n  - 19 Nov: G1 (per the question background).\n  - 28 Nov: Kp 4.67 (feed).\n- Short-term persistence: 23–27 Nov daily maxima were all 3.00 or lower, so a quiet stretch can last several days between streams.\n- I did not find a statistic for the exact distribution of daily maximum Kp in the declining phase. The question background gives roughly 1–2 days per month with Kp≥5 and a few days per month with Kp≥4. Daily maxima in the 23–30 Nov sample were 2.33 or lower on 5 of 8 days, 3.00–3.67 on 2 days and 4.67 on 1 day, with none at 5 or higher (small sample).\n- Unforeseen CMEs from small, simple sunspot regions are a low-probability route to a higher Kp.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting numbers for the 10 Dec Kp.\n- The official SWPC 27-day outlook (30 Nov) is the only forecast covering the date. It implies a quiet, unflagged day.\n- The Alaska Geophysical Institute page mirrors the 27-day outlook with daily Kp values. A snippet showed \"2\" for 14 Dec, \"3\" for 15 Dec and \"4\" for 16 Dec. I could not see the values for 8–12 Dec in the snippet. The page is an older snapshot (about 11 days old), so it is not the latest outlook (https://www.gi.alaska.edu/monitors/aurora-forecast).\n- A \"tendency\" caveat: SWPC 27-day outlooks are low-skill at day 10+, and unflagged days still often reach Kp 3–4 in the declining phase.\n\n**EVIDENCE EACH WAY**\n- Towards low Kp (2.67 or lower, or 3–3.67):\n  - 10 Dec is unflagged in the three most recent 27-day outlooks.\n  - The previous rotation's corresponding days (12–14 Nov) were very quiet, at Kp 0–1.\n  - The Sun is at very low activity, with C-class flares at most.\n  - Forecasters expect quiet to mostly quiet conditions for the near term.\n- Towards higher Kp:\n  - Elevated electron flux is forecast for 6–15 Dec due to recurrent CH HSSs.\n  - There are active or unsettled days just before and after 10 Dec (6–7 Dec and 15–16 Dec).\n  - Coronal-hole geometry changes between rotations, and a new hole or a stray CME can raise Kp.\n  - Individual 3-hour intervals can reach Kp 4 even on days SWPC calls \"unsettled\".\n\n**RESOLUTION DETAILS TO WATCH**\n- The question uses the maximum of the eight 3-hour Kp values with time tags 00:00 to 21:00 UTC on 10 Dec, as shown in the SWPC JSON feed at 12:00 UTC on 11 Dec. Preliminary values count and later revisions do not.\n- Option boundaries: 2.67 or lower | 3.00–3.67 | 4.00–4.67 | 5.00 or higher.\n- The feed values are in thirds (e.g. 4.67, 5.33). The feed stores about a week of history, so the 10 Dec entries will still be there at resolution.\n- The fallback source, the Solar and Geophysical Activity Summary, prints whole-number indices. A printed \"4\" maps to the 4.00–4.67 option. The final interval may be marked pending in the 02:45 UTC issue.\n- SWPC's G1 definition is Kp 5.00 or more. The 28 Nov \"G1 reached at 20:59 UTC\" in SolarHam's report is a real-time estimate, not the official 3-hour Kp; the feed shows 4.67.\n- The feed was published with station_count 8 on all entries I read; this does not affect resolution.\n\n**NOT FOUND**\n- No prediction-market or betting odds for this question.\n- No SWPC 3-day forecast covering 10 Dec (it does not exist yet).\n- No numeric daily Kp predictions for 8–12 Dec in the Alaska Geophysical Institute 27-day table (not visible in the snippet).\n- No rigorous statistic for the distribution of daily maximum Kp in the current phase.\n- The page for the 27-day outlook text on services.swpc.noaa.gov could not be fetched directly. I used the forecast.weather.gov copy instead.",
+  "seconds": 33.2,
+  "usd": 0.20825
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: 9 days until 10 December begins, and 10 days until the day is complete. Only the 27-day outlook covers the date, and its skill at that range is low.\n\n(b) Status quo: 10 Dec is unflagged in the last three 27-day outlooks, and the previous rotation's matching days (12–14 Nov) were very quiet. That points to a quiet day, with a daily maximum around Kp 2–3.67.\n\n(c) Base rates: in the declining phase, the daily maximum Kp is roughly:\n- 2.67 or lower on about 40% of days\n- 3.00–3.67 on about 30%\n- 4.00–4.67 on about 20%\n- 5.00 or higher on about 8–10%\n\nThe 23–30 Nov sample fits this. The daily maxima were 2.33 or lower on 5 of 8 days, 3.00–3.67 on 2, and 4.67 on 1, with none at 5 or higher.\n\nBecause 10 Dec is unflagged and the Sun is quiet, I shift slightly toward quiet. Electron flux is forecast to be elevated on 6–15 Dec, which suggests some coronal-hole influence nearby. That keeps the 3.00–3.67 and 4.00–4.67 options meaningfully likely. Unflagged days at 9–10 days lead still often reach Kp 3–4.\n\n(d) Surprise scenario: a new or shifted coronal-hole stream arrives on 10 Dec. It could also be a stray CME from the small, simple sunspot regions, or a delayed arrival of the 6–7 Dec stream. Either could give Kp 5 or higher, though that is a minority outcome.\n\nKp 2.67 or lower: 40%\nKp 3.00, 3.33 or 3.67: 33%\nKp 4.00, 4.33 or 4.67: 20%\nKp 5.00 or higher: 7%",
+   "repaired": false,
+   "seconds": 4.5,
+   "usd": 0.01886,
+   "value": {
+    "Kp 2.67 or lower": 0.4,
+    "Kp 3.00, 3.33 or 3.67": 0.33,
+    "Kp 4.00, 4.33 or 4.67": 0.2,
+    "Kp 5.00 or higher": 0.07
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The target day is 10 December, 9 days away. The result will be fully known once the 21:00 UTC interval posts on 11 December, and the question resolves at 12:00 UTC on 11 December. No 3-day SWPC forecast covers the date yet, so the only official guidance is the 27-day outlook, which has low skill at this range.\n\n**(b) Status quo.** SWPC's 27-day outlook, in its latest three issues, does not flag 10 December. That implies a quiet day, around Kp 2. The matching days of the previous rotation (12–14 November) were very quiet, at Kp 0–1. The nearby recurrent streams map to other dates: 4–7 December and 15–16 December. Solar activity is very low, with C-class flares at most. If nothing unusual happens, the daily maximum most likely lands around 2.00–3.33.\n\n**(c) Outside view.**\n- In the 23–30 November sample, 5 of 8 days had a maximum of 2.33 or lower, 2 days reached 3.00–3.67, 1 day reached 4.67, and none reached 5 or higher.\n- In declining-phase years such as 2017–2018, the median daily maximum Kp is roughly 3. Active days (Kp 4 or higher) run about 20–25% of days, and G1 days about 5–8%.\n- Conditioning on an unflagged day with a quiet previous rotation shifts weight toward the lowest option.\n- A single 3-hour interval at 3.00–3.67 is still quite common even on \"quiet\" days, since the daily maximum is taken over eight intervals.\n\n**(d) Surprise scenario.** Coronal holes evolve between rotations, so a new or expanded hole could send a stream that arrives around 9–10 December. The forecast of high electron flux on 6–15 December hints at ongoing high-speed-stream influence. A trailing stream from the 4–5 December coronal hole could also linger. Separately, an unforecast CME from a small region could push Kp into the 4–5+ range. Each of these is a minority path, but together they are not negligible.\n\nKp 2.67 or lower: 47%\nKp 3.00, 3.33 or 3.67: 31%\nKp 4.00, 4.33 or 4.67: 16%\nKp 5.00 or higher: 6%",
+   "repaired": false,
+   "seconds": 17.2,
+   "usd": 0.06584,
+   "value": {
+    "Kp 2.67 or lower": 0.47,
+    "Kp 3.00, 3.33 or 3.67": 0.31,
+    "Kp 4.00, 4.33 or 4.67": 0.16,
+    "Kp 5.00 or higher": 0.06
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The outcome will be known about 10 days from now, when SWPC posts the 10 Dec Kp values (resolution 11 Dec, 12:00 UTC). Forecasts close within hours, so no further forecast updates will be available to me.\n\n**(b) Status quo:** SWPC's 27-day outlook covering 10 Dec does not flag it as unsettled, active or storm, in the latest issue or the two before it. That implies a quiet day, with a forecast maximum Kp of about 2. The same date one solar rotation earlier (about 12–14 Nov) was very quiet, with Kp 0–1. If nothing changes, the most likely result is a daily maximum of 2.67 or lower, with a decent chance that one interval reaches Kp 3.\n\n**(c) Outside view:**\n- In the declining phase of a cycle, daily maximum Kp roughly splits as follows:\n  - about 35–45% at 2.67 or lower;\n  - about 30% at 3–3.67;\n  - about 20% at 4–4.67;\n  - about 5–10% at 5 or higher.\n- The 23–30 Nov sample fits this loosely: 5 of 8 days at 2.33 or lower, 2 days at 3–3.67, 1 day at 4.67, none at storm level.\n- Conditioning on an unflagged day, a quiet previous rotation and very low flare activity shifts weight toward the low bins.\n- Against that:\n  - Electron flux is forecast to be high on 6–15 Dec, pointing to lingering high-speed-stream influence.\n  - Active or unsettled days are flagged nearby (6–7 Dec and 15–16 Dec).\n  - The 27-day outlook has little skill more than about 10 days out.\n  - Kp of 3 or more in a single interval is common even on \"quiet\" days.\n\n**(d) Surprise scenarios:**\n- A new or expanded coronal hole could put a high-speed stream, or a corotating interaction region ahead of one, at Earth on 10 Dec.\n- The stream flagged for 6–7 Dec could arrive late or last longer than expected.\n- An unforecast CME, though unlikely given small, simple sunspot regions, could push Kp to 4–5 or more.\n- A single noisy preliminary 3-hour estimate could also tick up a bin, since preliminary values count.\n\nKp 2.67 or lower: 46%\nKp 3.00, 3.33 or 3.67: 31%\nKp 4.00, 4.33 or 4.67: 16%\nKp 5.00 or higher: 7%",
+   "repaired": false,
+   "seconds": 16.0,
+   "usd": 0.03537,
+   "value": {
+    "Kp 2.67 or lower": 0.46,
+    "Kp 3.00, 3.33 or 3.67": 0.31,
+    "Kp 4.00, 4.33 or 4.67": 0.16,
+    "Kp 5.00 or higher": 0.07
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The day in question is 9–10 days away, and the outcome is known by 12:00 UTC on 11 December. No 3-day SWPC forecast covers 10 December yet, so the 27-day outlook is the only official guidance.\n\n**(b) Status quo:** If nothing changes, 10 December is a quiet day. SWPC's three most recent 27-day outlooks leave it unflagged (\"mostly quiet\"). The corresponding days of the previous solar rotation (12–14 November) had Kp of 0–1. The stream expected on 4 December (G1 likely) should have faded by then, as the 7–9 November stream had by 13 November.\n\n**(c) Outside view:** In the declining phase, I estimate from memory of comparable years that roughly half of all days peak at 2.67 or lower, about a quarter at 3.00–3.67, 15–20% at 4.00–4.67 and 5–8% at 5 or higher. The recent 23–30 November sample fits: 5 of 8 days at 2.67 or lower, 2 in the 3s, 1 at 4.67, none at 5 or higher. Conditioning on an unflagged day with a quiet prior rotation and very low solar activity (C-class flares at most, no Earth-directed CMEs) shifts weight toward the lowest bin. I do not go further because 27-day outlooks have low skill at this range, and a single 3-hour interval at Kp 3 is enough to leave the bottom bin.\n\n**(d) Surprise scenario:** The 4–7 December stream could linger, which the forecast of high electron flux through 15 December hints at. A new or changed coronal hole, an early arrival of the stream flagged for 15–16 December, or a CME from a filament eruption could each push Kp to 4 or higher. A G1 day would most likely need a CME or a newly developed coronal hole that the current outlook does not show.\n\nKp 2.67 or lower: 61%\nKp 3.00, 3.33 or 3.67: 25%\nKp 4.00, 4.33 or 4.67: 10%\nKp 5.00 or higher: 4%",
+   "repaired": false,
+   "seconds": 16.5,
+   "usd": 0.12979,
+   "value": {
+    "Kp 2.67 or lower": 0.61,
+    "Kp 3.00, 3.33 or 3.67": 0.25,
+    "Kp 4.00, 4.33 or 4.67": 0.1,
+    "Kp 5.00 or higher": 0.04
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 9 days until 10 December, and the outcome is known by 12:00 UTC on 11 December. That is beyond the range of SWPC's 3-day forecast, so only the 27-day outlook and recurrence logic apply.\n\n**(b) Status quo:** Conditions are quiet now, with Kp at 1–2 and SWPC forecasting a maximum of 1.67 through 3 December. The 30 November 27-day outlook does not flag 10 December at all; it sits in a \"mostly quiet\" gap between the 4–7 December stream and the 15–16 December stream. The matching days one solar rotation earlier (12–14 November) were very quiet, at Kp 0–1. If nothing changes, the day's maximum lands at 2.67 or lower.\n\n**(c) Base rates:** In the declining phase, an arbitrary day's maximum Kp is roughly 50% at 2.67 or lower, 25–28% at 3–3.67, 13–15% at 4–4.67 and 5–8% at 5 or higher. The recent 8-day sample fits this (5 quiet days, 2 at 3–3.67, 1 at 4.67, none at 5+). Because this day is unflagged and its recurrence analogue was very quiet, I shift weight toward the lowest bin. The 27-day outlook has limited skill at this lead, and a single 3-hour interval at Kp 3 is common even on \"quiet\" days, so the second bin keeps a meaningful share.\n\n**(d) Surprise scenarios:**\n- The 4 December stream arrives late or lingers longer than it did in November (high electron flux is forecast for 6–15 December), pushing an interval to Kp 3–4.\n- A new or changed coronal hole produces an unflagged stream.\n- A filament eruption or stray CME around 6–8 December arrives on the 10th.\n- The 15–16 December stream arrives several days early, which is unlikely.\n\nKp 2.67 or lower: 65%\nKp 3.00, 3.33 or 3.67: 22%\nKp 4.00, 4.33 or 4.67: 9%\nKp 5.00 or higher: 4%",
+   "repaired": false,
+   "seconds": 18.3,
+   "usd": 0.07364,
+   "value": {
+    "Kp 2.67 or lower": 0.65,
+    "Kp 3.00, 3.33 or 3.67": 0.22,
+    "Kp 4.00, 4.33 or 4.67": 0.09,
+    "Kp 5.00 or higher": 0.04
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.25,
+ "summary": "Kp 2.67 or lower: 51.8%; Kp 3.00, 3.33 or 3.67: 28.4%; Kp 4.00, 4.33 or 4.67: 14.2%; Kp 5.00 or higher: 5.6%",
+ "tier": "T3-thorough",
+ "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+ "type": "multiple_choice"
+}

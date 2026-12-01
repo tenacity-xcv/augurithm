@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.53175,
  "duration_s": 72.5,
+ "final": {
+  "Kp 2.67 or lower": 0.518,
+  "Kp 3.00, 3.33 or 3.67": 0.284,
+  "Kp 4.00, 4.33 or 4.67": 0.142,
+  "Kp 5.00 or higher": 0.05600000000000001
+ },
+ "final_raw": {
+  "Kp 2.67 or lower": 0.518,
+  "Kp 3.00, 3.33 or 3.67": 0.284,
+  "Kp 4.00, 4.33 or 4.67": 0.142,
+  "Kp 5.00 or higher": 0.05600000000000001
+ },
  "first_seen": "2026-12-01T03:13:22+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T03:14:34+00:00",
@@ -34,10 +46,69 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01886,
+   "value": {
+    "Kp 2.67 or lower": 0.4,
+    "Kp 3.00, 3.33 or 3.67": 0.33,
+    "Kp 4.00, 4.33 or 4.67": 0.2,
+    "Kp 5.00 or higher": 0.07
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06584,
+   "value": {
+    "Kp 2.67 or lower": 0.47,
+    "Kp 3.00, 3.33 or 3.67": 0.31,
+    "Kp 4.00, 4.33 or 4.67": 0.16,
+    "Kp 5.00 or higher": 0.06
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03537,
+   "value": {
+    "Kp 2.67 or lower": 0.46,
+    "Kp 3.00, 3.33 or 3.67": 0.31,
+    "Kp 4.00, 4.33 or 4.67": 0.16,
+    "Kp 5.00 or higher": 0.07
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12979,
+   "value": {
+    "Kp 2.67 or lower": 0.61,
+    "Kp 3.00, 3.33 or 3.67": 0.25,
+    "Kp 4.00, 4.33 or 4.67": 0.1,
+    "Kp 5.00 or higher": 0.04
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07364,
+   "value": {
+    "Kp 2.67 or lower": 0.65,
+    "Kp 3.00, 3.33 or 3.67": 0.22,
+    "Kp 4.00, 4.33 or 4.67": 0.09,
+    "Kp 5.00 or higher": 0.04
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Kp 2.67 or lower: 51.8%; Kp 3.00, 3.33 or 3.67: 28.4%; Kp 4.00, 4.33 or 4.67: 14.2%; Kp 5.00 or higher: 5.6%",
  "tier": "T3-thorough",
+ "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46863"
