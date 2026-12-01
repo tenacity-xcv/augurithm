@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.86486,
  "duration_s": 136.9,
+ "final": 0.22,
+ "final_raw": 0.22,
  "first_seen": "2026-12-01T16:19:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T16:22:04+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02013,
+   "value": 0.2
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06091,
+   "value": 0.28
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03254,
+   "value": 0.22
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19965,
+   "value": 0.17
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1989,
+   "value": 0.26
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T22:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "22.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46893"
