@@ -60,3 +60,4 @@
 {"model":"claude-opus-5-5","qid":47023,"stage":"forecast","tier":"T3-thorough","tournament":"fall-futureeval-2026","ts":"2026-12-01T03:14:22+00:00","usage":{"cr":4729,"cw":0,"fetch":0,"in":4,"out":1246,"search":0,"think":363},"usd":0.025882}
 {"model":"claude-opus-5-5","qid":47121,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T03:14:30+00:00","usage":{"cr":6260,"cw":0,"fetch":0,"in":4,"out":1705,"search":0,"think":844},"usd":0.035368}
 {"model":"claude-fable-5-2","qid":47121,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T03:14:32+00:00","usage":{"cr":6260,"cw":0,"fetch":0,"in":4,"out":1809,"search":0,"think":1089},"usd":0.073644}
+{"model":"claude-fable-5-2","qid":47023,"stage":"forecast","tier":"T3-thorough","tournament":"fall-futureeval-2026","ts":"2026-12-01T03:14:39+00:00","usage":{"cr":4729,"cw":0,"fetch":0,"in":4,"out":1683,"search":0,"think":879},"usd":0.068298}
