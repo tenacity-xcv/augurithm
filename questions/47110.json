@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.62213,
  "duration_s": 84.9,
+ "final": 0.38,
+ "final_raw": 0.38,
  "first_seen": "2026-12-01T00:20:45+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T00:22:10+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02041,
+   "value": 0.38
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06457,
+   "value": 0.39
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03067,
+   "value": 0.41
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14262,
+   "value": 0.36
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07109,
+   "value": 0.36
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "38.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46852"
