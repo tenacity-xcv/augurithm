@@ -38,15 +38,15 @@
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 2,
+  "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 127.9,
-  "seen": 6,
-  "to_forecast": 2,
-  "ts": "2026-12-01T09:17:37+00:00",
-  "unsealed": 0,
-  "usd": 1.495
+  "seconds": 2.1,
+  "seen": 5,
+  "to_forecast": 0,
+  "ts": "2026-12-01T09:36:45+00:00",
+  "unsealed": 1,
+  "usd": 0
  },
  "live": true,
  "tournaments": {
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-01T09:19:45+00:00"
+ "updated": "2026-12-01T09:36:47+00:00"
 }
