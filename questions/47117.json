@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.72716,
  "duration_s": 92.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-01T02:35:01+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T02:36:35+00:00",
@@ -34,10 +36,84 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01916,
+   "value": {
+    "1": 33.266953884433164,
+    "25": 128.08708809701497,
+    "5": 83.92721571216374,
+    "50": 160.72583201388656,
+    "75": 247.00899100884726,
+    "95": 461.8296901677367,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05878,
+   "value": {
+    "1": 21.28322757970044,
+    "25": 115.62481089258699,
+    "5": 66.82734236888628,
+    "50": 150.4538577912254,
+    "75": 213.27883652557674,
+    "95": 464.3869019702573,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0247,
+   "value": {
+    "1": 28.87391722810395,
+    "25": 117.1129791528843,
+    "5": 72.74956312872601,
+    "50": 150.42367182331608,
+    "75": 211.93283208869192,
+    "95": 435.34170694049874,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14452,
+   "value": {
+    "1": 33.266953884433164,
+    "25": 120.59727594149226,
+    "5": 83.92721571216374,
+    "50": 149.460868143329,
+    "75": 201.9752259792434,
+    "95": 445.28727345038317,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.11294,
+   "value": {
+    "1": 44.90177736202058,
+    "25": 122.08678102522703,
+    "5": 87.50638849747862,
+    "50": 150.36326942482341,
+    "75": 204.70145508129178,
+    "95": 448.77191645067813,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 152.4, 50% interval 120.8 to 213.0, 90% interval 75.7 to 451.6",
  "tier": "T3-thorough",
+ "title": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46859"
