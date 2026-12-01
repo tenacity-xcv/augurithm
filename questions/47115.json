@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.75744,
  "duration_s": 104.0,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-01T02:35:01+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T02:36:45+00:00",
@@ -34,10 +36,84 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02104,
+   "value": {
+    "1": 687.5925925925926,
+    "25": 895.7509117432531,
+    "5": 765.876887340302,
+    "50": 977.7379600715236,
+    "75": 1065.227935813275,
+    "95": null,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06079,
+   "value": {
+    "1": null,
+    "25": 875.585356939886,
+    "5": 740.1005025125628,
+    "50": 961.8154969371303,
+    "75": 1055.319110138585,
+    "95": null,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02937,
+   "value": {
+    "1": 678.6557587423805,
+    "25": 889.0500548045305,
+    "5": 764.959176428825,
+    "50": 964.8168162667155,
+    "75": 1047.84906005602,
+    "95": 1196.6562212684544,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14833,
+   "value": {
+    "1": 703.2113817089125,
+    "25": 907.6576395214707,
+    "5": 805.7047898682694,
+    "50": 972.8219508740181,
+    "75": 1043.3093235873764,
+    "95": 1170.7582293046737,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12197,
+   "value": {
+    "1": 703.2113817089125,
+    "25": 911.6349496867451,
+    "5": 805.7047898682694,
+    "50": 977.7766171853506,
+    "75": 1046.2895795255272,
+    "95": 1182.283998955886,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 971.4, 50% interval 897.7 to 1,051, 90% interval 771.2 to outside range",
  "tier": "T3-thorough",
+ "title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46857"
