@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.9991,
  "duration_s": 322.0,
+ "final": 0.45,
+ "final_raw": 0.45,
  "first_seen": "2026-12-01T07:03:21+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T07:08:42+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02628,
+   "value": 0.15
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.36962,
+   "value": 0.45
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.21064,
+   "value": 0.13
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.54387,
+   "value": 0.81
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.42218,
+   "value": 0.8
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "45.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46875"
