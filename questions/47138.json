@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.77453,
  "duration_s": 118.1,
+ "final": 0.39,
+ "final_raw": 0.39,
  "first_seen": "2026-12-01T09:17:39+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T09:19:36+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02021,
+   "value": 0.4
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.08757,
+   "value": 0.47
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05242,
+   "value": 0.36
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19278,
+   "value": 0.39
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1344,
+   "value": 0.37
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "39.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46880"
