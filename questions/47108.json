@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.67169,
  "duration_s": 89.9,
+ "final": 0.4,
+ "final_raw": 0.4,
  "first_seen": "2026-11-30T23:42:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T23:43:54+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01993,
+   "value": 0.4
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06055,
+   "value": 0.41
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03111,
+   "value": 0.42
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.16962,
+   "value": 0.4
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07815,
+   "value": 0.4
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T22:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "40.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46850"
