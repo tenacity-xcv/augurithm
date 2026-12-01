@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.70255,
  "duration_s": 84.2,
+ "final": 0.14,
+ "final_raw": 0.14,
  "first_seen": "2026-12-01T09:55:58+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T09:57:21+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02164,
+   "value": 0.14
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06349,
+   "value": 0.19
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02726,
+   "value": 0.15
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.15833,
+   "value": 0.09
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07655,
+   "value": 0.1
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "14.0% Yes",
  "tier": "T3-thorough",
+ "title": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46881"
