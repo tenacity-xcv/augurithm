@@ -40,3 +40,4 @@
 {"model":"claude-fable-5-2","qid":47115,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T02:36:10+00:00","usage":{"cr":0,"cw":6470,"fetch":0,"in":4,"out":2090,"search":0,"think":1102},"usd":0.148332}
 {"model":"claude-opus-5-5","qid":47115,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T02:36:12+00:00","usage":{"cr":6470,"cw":0,"fetch":0,"in":4,"out":1403,"search":0,"think":478},"usd":0.02937}
 {"model":"claude-fable-5-2","qid":47117,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T02:36:33+00:00","usage":{"cr":6137,"cw":0,"fetch":0,"in":4,"out":2792,"search":0,"think":2108},"usd":0.112939}
+{"model":"claude-fable-5-2","qid":47115,"stage":"forecast","tier":"T3-thorough","tournament":"minibench","ts":"2026-12-01T02:36:43+00:00","usage":{"cr":6470,"cw":0,"fetch":0,"in":4,"out":3016,"search":0,"think":2028},"usd":0.121966}
