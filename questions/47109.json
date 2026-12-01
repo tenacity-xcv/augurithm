@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.39533,
  "duration_s": 56.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-30T23:42:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-30T23:43:23+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01833,
+   "value": {
+    "1": 73.46499841087922,
+    "25": 131.80599435142796,
+    "5": 99.72406028816725,
+    "50": 155.05052329975547,
+    "75": 183.81235021792997,
+    "95": 239.18264371477966,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05036,
+   "value": {
+    "1": 67.30427889721324,
+    "25": 132.79998798998142,
+    "5": 97.32555214838156,
+    "50": 158.03568659162175,
+    "75": 188.76991133351848,
+    "95": 247.05484836812118,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02093,
+   "value": {
+    "1": 74.57574261028685,
+    "25": 134.30830094712,
+    "5": 101.67254878715465,
+    "50": 157.042028719646,
+    "75": 185.2821347943995,
+    "95": 244.369270606248,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T08:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 156.7, 50% interval 133.0 to 185.9, 90% interval 99.5 to 244.0",
  "tier": "T2-standard",
+ "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46851"
