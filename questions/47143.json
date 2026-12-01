@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.72891,
  "duration_s": 121.9,
+ "final": 0.58,
+ "final_raw": 0.58,
  "first_seen": "2026-12-01T12:10:13+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T12:12:15+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01853,
+   "value": 0.62
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06689,
+   "value": 0.6
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04677,
+   "value": 0.51
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.26901,
+   "value": 0.55
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12667,
+   "value": 0.58
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "58.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46885"
