@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.63298,
  "duration_s": 95.3,
+ "final": 0.37,
+ "final_raw": 0.37,
  "first_seen": "2026-12-01T16:00:39+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T16:02:13+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01846,
+   "value": 0.38
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0559,
+   "value": 0.37
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02727,
+   "value": 0.38
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12299,
+   "value": 0.29
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.07341,
+   "value": 0.29
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "37.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46891"

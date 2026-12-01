@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.18168,
  "duration_s": 181.1,
+ "final": 0.66,
+ "final_raw": 0.66,
  "first_seen": "2026-12-01T15:41:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T15:44:24+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02513,
+   "value": 0.7
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.08101,
+   "value": 0.59
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03879,
+   "value": 0.64
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.37465,
+   "value": 0.66
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.22877,
+   "value": 0.69
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "66.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46890"
