@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.36723,
  "duration_s": 212.2,
+ "final": 0.6,
+ "final_raw": 0.6,
  "first_seen": "2026-12-02T09:16:36+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-02T09:20:08+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02682,
+   "value": 0.5
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.12542,
+   "value": 0.6
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06568,
+   "value": 0.58
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.43139,
+   "value": 0.78
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.21061,
+   "value": 0.86
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "60.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46769"
