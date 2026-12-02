@@ -86,8 +86,8 @@ parser = "claude-haiku-5-5"
 # ---------------------------------------------------------------------------------
 # Tiers, cheapest first. The brake picks the richest tier whose expected cost fits
 # the allowance of a question. "est_usd" is only a prior (measured on practice
-# questions on 2026-11-29); real costs from the ledger replace it as soon as a tier
-# has been used a few times. Research is the main cost: every further search makes
+# questions on 2026-11-29, T3 from 66 tournament questions on 2026-12-02); real costs
+# from the ledger replace it as soon as a tier has been used a few times. Research is the main cost: every further search makes
 # the model re-read all earlier results.
 #   research = [model, max_searches, max_fetches, effort]
 #   forecasters = list of [model, runs, effort]
@@ -112,7 +112,7 @@ forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"]]
 
 [[tier]]
 name = "T3-thorough"
-est_usd = 0.65
+est_usd = 0.85
 research = ["sonnet", 10, 3, "high"]
 forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 2, "xhigh"]]
 
