@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.87066,
  "duration_s": 144.8,
+ "final": {
+  "April 1, 2027 or later": 0.038,
+  "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.27599999999999997,
+  "December 12–31, 2026": 0.068,
+  "February 2027": 0.10400000000000001,
+  "January 2027": 0.044,
+  "March 2027": 0.47
+ },
+ "final_raw": {
+  "April 1, 2027 or later": 0.038,
+  "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.27599999999999997,
+  "December 12–31, 2026": 0.068,
+  "February 2027": 0.10400000000000001,
+  "January 2027": 0.044,
+  "March 2027": 0.47000000000000003
+ },
  "first_seen": "2026-12-02T00:57:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-02T01:00:12+00:00",
@@ -34,10 +50,79 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02287,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.24,
+    "December 12–31, 2026": 0.04,
+    "February 2027": 0.15,
+    "January 2027": 0.06,
+    "March 2027": 0.47
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06765,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.28,
+    "December 12–31, 2026": 0.08,
+    "February 2027": 0.1,
+    "January 2027": 0.05,
+    "March 2027": 0.45
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03496,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.25,
+    "December 12–31, 2026": 0.09,
+    "February 2027": 0.09,
+    "January 2027": 0.04,
+    "March 2027": 0.49
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.26485,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.31,
+    "December 12–31, 2026": 0.07,
+    "February 2027": 0.09,
+    "January 2027": 0.03,
+    "March 2027": 0.46
+   }
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1918,
+   "value": {
+    "April 1, 2027 or later": 0.03,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.3,
+    "December 12–31, 2026": 0.06,
+    "February 2027": 0.09,
+    "January 2027": 0.04,
+    "March 2027": 0.48
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "March 2027: 47.0%; December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 27.6%; February 2027: 10.4%; December 12–31, 2026: 6.8%; January 2027: 4.4%; April 1, 2027 or later: 3.8%",
  "tier": "T3-thorough",
+ "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46900"

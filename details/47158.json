@@ -1,0 +1,169 @@
+{
+ "comment": "**Forecast: March 2027: 47.0%; December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 27.6%; February 2027: 10.4%; December 12–31, 2026: 6.8%; January 2027: 4.4%; April 1, 2027 or later: 3.8%**\n\nMethod: web research (sonnet-5-5, 7 searches), then 5 independent forecasts combined by mean. Configuration: T3-thorough.\n\n**Individual forecasts**\n- sonnet-5-5 (high): March 2027 47%, December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) 24%, February 2027 15%, January 2027 6%\n- opus-5-5 (xhigh): March 2027 45%, December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) 28%, February 2027 10%, December 12–31, 2026 8%\n- opus-5-5 (xhigh): March 2027 49%, December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) 25%, December 12–31, 2026 9%, February 2027 9%\n- fable-5-2 (xhigh): March 2027 46%, December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) 31%, February 2027 9%, December 12–31, 2026 7%\n- fable-5-2 (xhigh): March 2027 48%, December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026) 30%, February 2027 9%, December 12–31, 2026 6%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** About 10 days remain until the deadline at 11:59 p.m. ET on December 11. That is roughly 8–9 working days, with no CR text released yet.\n\n**(b) Status quo.** If nothing is enacted, the answer is \"December 11.\" The technicality matters here. If a bill passes late on Friday but is signed after midnight, the question still resolves \"December 11,\" even though the Kalshi and Polymarket shutdown contracts (judged at 10 a.m. or 11:59 p.m. on Dec 12) might count it as no shutdown. So this option should sit a bit above market shutdown odds.\n\n**(c) Outside view and markets.**\n- Kalshi priced a shutdown at about 26% and Polymarket at about 24% as of December 1. Both fell sharply after reports that a deal was coming together.\n- Lame-duck sessions after a midterm usually push the fight into the next year.\n- December has often produced short bridge CRs before an omnibus or a longer CR: 2015, 2017, 2018 and 2022.\n- On duration, the reporting has converged on March:\n  - The White House wants March 31.\n  - DeLauro, the likely incoming House Appropriations chair, moved from February to \"March 19.\"\n  - Rounds named February or March.\n  - Several reports say leaders of both parties are working toward March 31.\n- Conditional on a full-length CR passing, March is clearly the modal outcome. February is next, and January or April are less likely.\n\n**(d) Ways it could go differently.**\n- The Iran war-restriction language remains unresolved. Cole opposes it, and a bloc of Senate Democrats has said they will not vote for a CR without it. Either could stall talks past the deadline, giving a lapse.\n- Talks could instead end in a one- or two-week bridge to December 18 or 23 to finish the deal (\"December 12–31\").\n- A small chance exists that Democrats extract a shorter date (January or February) to maximize leverage for the new Congress.\n- A small chance exists that Republicans push the date into mid-April.\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 28%\nDecember 12–31, 2026: 8%\nJanuary 2027: 5%\nFebruary 2027: 10%\nMarch 2027: 45%\nApril 1, 2027 or later: 4%\n\n**Research report**\n\n**CURRENT STATE (as of Dec 1–2, 2026)**\n- P.L. 119-103 (H.R. 6500) funds all twelve FY2027 acts through 11:59 p.m. ET on Friday, Dec 11, 2026. A lapse would begin Dec 12. Sources:\n  - governmentshutdowntracker.com/funding-deadline/ says it verified this against the enacted law on Dec 1.\n  - congresscountdown.com says the same.\n- As of Dec 1, no new CR text had been released in either chamber. The length of the next stopgap was \"not settled,\" with February, March 31 and mid-April all mentioned (https://governmentshutdowntracker.com/). The White House list of bills signed through Nov 23 showed no new appropriations law.\n- The White House sent its CR \"anomalies\" on Nov 23. They include $5B for Golden Dome and about $2B for NASA Artemis. The list sets no end date, but Punchbowl reported the CR would notionally run through March 31 (governmentshutdowntracker.com/funding-deadline/). The Hill's Nov 30 and Dec 1 pieces say the White House wants a stopgap through March 31 and Democrats want it shorter (https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/).\n- Newest development, Dec 1: Senate Democrats (Duckworth, Kaine, Merkley) briefed their caucus on an amendment. It would bar CR funds from being used for offensive force against Iran until Congress authorizes it (https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/).\n  - Thune said Republicans are \"looking at it\" and hopes for a \"landing spot.\"\n  - Jack Reed called the language a \"great start.\"\n  - Kaine floated trading some non-Iran defense money for the language. The Fiscal Times says Democrats would agree to billions for Pentagon stockpile replenishment if Republicans accept the restriction (https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War).\n  - House Appropriations Chair Tom Cole reportedly said he would not support a bill that limits the president on Iran. A call among the four top appropriators was set for the night of Dec 1.\n- Van Hollen lost his leadership bid to Schumer (The World Signal, Dec 1, citing The Hill). The Dec 1 vote had been holding up Senate Democratic negotiators.\n- DeLauro, quoted Dec 1 (The Hill, via the Fiscal Times and Wisevoter), now says she wants a CR into mid-March: \"We've got March 19, and then we break for Easter.\" This is a shift from her earlier \"February\" position.\n  - Sources: https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War and https://wisevoter.com/world/us/2026/12/01/delauro-pushes-stopgap-funding-march.\n- Several outlets (Action Network, Kalshi page blurb, a Substack citing Politico/The Hill/La Voce) say leaders in both parties are working on a CR through March 31. The Kalshi page blurb is dated about Nov 30–Dec 1. Treat these as aggregator reports, not enacted or released text.\n\n**SCHEDULED / UPCOMING**\n- Deadline: Dec 11, 2026, 11:59 p.m. ET. About 9 weekdays remained as of Dec 1. Dec 12 is a Saturday.\n- The Senate needs 60 votes. One tracker says a CR needs roughly seven Senate Democrats (pmofedwatch).\n- The House has a slim GOP majority with attendance problems (HNGN, Nov 30).\n- The new Congress is sworn in Jan 3, 2027, with Democratic majorities.\n- Other year-end items: surface transportation authorities also expire Dec 11. Several health and TANF authorities expire Dec 31. The NDAA, farm bill and other items are also pending.\n- I found no scheduled floor votes or released CR text yet.\n\n**HISTORY AND BASE RATES**\n- Lame-duck CRs after midterms were punted into the next year:\n  - Feb 15, 2007.\n  - Mar 4, 2011.\n  - Dec 21, 2018 (this one ended in a shutdown).\n  - The question background lists these. I did not verify them independently.\n- Recent CR end dates in this Congress:\n  - Nov 2025 law: Jan 30, 2026.\n  - Sept 2, 2026 law: Dec 11, 2026 (72 days).\n  - 2024 CR: signed Dec 21, moved the deadline to Mar 14, 2025.\n- 2026 […]",
+ "final": {
+  "April 1, 2027 or later": 0.038,
+  "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.27599999999999997,
+  "December 12–31, 2026": 0.068,
+  "February 2027": 0.10400000000000001,
+  "January 2027": 0.044,
+  "March 2027": 0.47
+ },
+ "final_raw": {
+  "April 1, 2027 or later": 0.038,
+  "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.27599999999999997,
+  "December 12–31, 2026": 0.068,
+  "February 2027": 0.10400000000000001,
+  "January 2027": 0.044,
+  "March 2027": 0.47000000000000003
+ },
+ "method": "mean",
+ "options": [
+  "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+  "December 12–31, 2026",
+  "January 2027",
+  "February 2027",
+  "March 2027",
+  "April 1, 2027 or later"
+ ],
+ "plan": {
+  "allowance_usd": 1.2764,
+  "expected_cost_usd": 0.8712,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 30.6842,
+  "stop": false,
+  "tier": "T3-thorough",
+  "weighted_demand": 11.52
+ },
+ "research": {
+  "error": null,
+  "fetched": [],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 66,
+  "ok": true,
+  "queries": [
+   "continuing resolution December 11 deadline shutdown Congress December 2026",
+   "stopgap funding bill Iran war Senate Democrats Thune CR February March",
+   "CR length March 19 DeLauro Cole Collins appropriators call stopgap",
+   "Kalshi Polymarket government shutdown December 2026 odds",
+   "Thune Johnson continuing resolution vote schedule next week House Senate shutdown",
+   "stopgap \"March 31\" OR \"March 19\" OR \"February\" CR Republicans Democrats negotiators December 2",
+   "Polymarket Kalshi when will continuing resolution expire next funding deadline March 2027"
+  ],
+  "report": "**CURRENT STATE (as of Dec 1–2, 2026)**\n- P.L. 119-103 (H.R. 6500) funds all twelve FY2027 acts through 11:59 p.m. ET on Friday, Dec 11, 2026. A lapse would begin Dec 12. Sources:\n  - governmentshutdowntracker.com/funding-deadline/ says it verified this against the enacted law on Dec 1.\n  - congresscountdown.com says the same.\n- As of Dec 1, no new CR text had been released in either chamber. The length of the next stopgap was \"not settled,\" with February, March 31 and mid-April all mentioned (https://governmentshutdowntracker.com/). The White House list of bills signed through Nov 23 showed no new appropriations law.\n- The White House sent its CR \"anomalies\" on Nov 23. They include $5B for Golden Dome and about $2B for NASA Artemis. The list sets no end date, but Punchbowl reported the CR would notionally run through March 31 (governmentshutdowntracker.com/funding-deadline/). The Hill's Nov 30 and Dec 1 pieces say the White House wants a stopgap through March 31 and Democrats want it shorter (https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/).\n- Newest development, Dec 1: Senate Democrats (Duckworth, Kaine, Merkley) briefed their caucus on an amendment. It would bar CR funds from being used for offensive force against Iran until Congress authorizes it (https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/).\n  - Thune said Republicans are \"looking at it\" and hopes for a \"landing spot.\"\n  - Jack Reed called the language a \"great start.\"\n  - Kaine floated trading some non-Iran defense money for the language. The Fiscal Times says Democrats would agree to billions for Pentagon stockpile replenishment if Republicans accept the restriction (https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War).\n  - House Appropriations Chair Tom Cole reportedly said he would not support a bill that limits the president on Iran. A call among the four top appropriators was set for the night of Dec 1.\n- Van Hollen lost his leadership bid to Schumer (The World Signal, Dec 1, citing The Hill). The Dec 1 vote had been holding up Senate Democratic negotiators.\n- DeLauro, quoted Dec 1 (The Hill, via the Fiscal Times and Wisevoter), now says she wants a CR into mid-March: \"We've got March 19, and then we break for Easter.\" This is a shift from her earlier \"February\" position.\n  - Sources: https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War and https://wisevoter.com/world/us/2026/12/01/delauro-pushes-stopgap-funding-march.\n- Several outlets (Action Network, Kalshi page blurb, a Substack citing Politico/The Hill/La Voce) say leaders in both parties are working on a CR through March 31. The Kalshi page blurb is dated about Nov 30–Dec 1. Treat these as aggregator reports, not enacted or released text.\n\n**SCHEDULED / UPCOMING**\n- Deadline: Dec 11, 2026, 11:59 p.m. ET. About 9 weekdays remained as of Dec 1. Dec 12 is a Saturday.\n- The Senate needs 60 votes. One tracker says a CR needs roughly seven Senate Democrats (pmofedwatch).\n- The House has a slim GOP majority with attendance problems (HNGN, Nov 30).\n- The new Congress is sworn in Jan 3, 2027, with Democratic majorities.\n- Other year-end items: surface transportation authorities also expire Dec 11. Several health and TANF authorities expire Dec 31. The NDAA, farm bill and other items are also pending.\n- I found no scheduled floor votes or released CR text yet.\n\n**HISTORY AND BASE RATES**\n- Lame-duck CRs after midterms were punted into the next year:\n  - Feb 15, 2007.\n  - Mar 4, 2011.\n  - Dec 21, 2018 (this one ended in a shutdown).\n  - The question background lists these. I did not verify them independently.\n- Recent CR end dates in this Congress:\n  - Nov 2025 law: Jan 30, 2026.\n  - Sept 2, 2026 law: Dec 11, 2026 (72 days).\n  - 2024 CR: signed Dec 21, moved the deadline to Mar 14, 2025.\n- 2026 has already had two record shutdowns:\n  - A 43-day shutdown in Oct–Nov 2025.\n  - A 76-day DHS shutdown beginning Feb 2026.\n  - Kalshi counts 80–84 shutdown days in 2026.\n  - Last-minute CRs are the norm. Passing a CR on or just before the deadline is common.\n- Dec 2015 precedent: Congress passed two short extensions (to Dec 16, then Dec 22) before the omnibus. This is the only precedent I found for a very short \"laddered\" stopgap. It is unlikely in the current setting.\n\n**MARKETS AND OTHER FORECASTS**\n- Kalshi, \"Government shutdown on Dec 12\" (resolves on a shutdown in effect at 10:00 a.m. ET Dec 12): 26% as of Dec 1 (Yahoo/USA Today, 11 a.m. Dec 1). It was about 44% on Nov 25 and 46% on Sept 23 (https://kalshi.com/politics/government-shutdown-odds, https://www.yahoo.com/news/politics/articles/government-shutdown-december-2026-odds-164309430.html). Action Network showed YES 26¢, down 20.1 pts.\n- Polymarket (Dec 1): 24% for a shutdown by Dec 12 and 32% by Dec 31 (Yahoo). Another tracker shows Polymarket US at 27% by Dec 12 and 35% by Dec 31. These Polymarket contracts count any full or partial shutdown by 11:59 p.m. ET Dec 12, which differs from Kalshi's contract.\n- Kalshi's 2027 shutdown market was 76.6% about 18 days before Dec 2 (Kalshi news).\n- I found no prediction market on the CR end date.\n- Official or lawmaker positions:\n  - White House: March 31.\n  - DeLauro: now March 19 (earlier \"February\").\n  - Murray: January (per question background; I did not re-verify).\n  - Rounds: \"February or March.\"\n  - Roll Call, Nov 12: the administration is considering a stopgap through March.\n\n**EVIDENCE EACH WAY**\n- Toward \"March 2027\" (Mar 19 or 31):\n  - The White House wants Mar 31.\n  - DeLauro, the likely incoming House Appropriations chair, now says mid-March.\n  - Rounds named Feb or March.\n  - Reports describe bipartisan leaders converging on Mar 31.\n  - A March CR pushes the full-year fight to incoming Democratic appropriators.\n  - Kalshi's drop to 26% suggests a deal is expected.\n- Toward February or January:\n  - DeLauro was earlier on record for February.\n  - Murray reportedly favored January.\n  - A shorter CR keeps leverage for the new Congress. Democrats also want a shorter timeline (The Hill, Nov 30).\n  - But a Democratic chair-in-waiting now saying March 19 weakens this case.\n- Toward Dec 11 lapse or later:\n  - The Iran war restriction is unresolved. Cole opposes limits, and Thune earlier called limits \"not a realistic ask\" (pmofedwatch, Punchbowl, around Nov 18).\n  - A bloc of Democratic senators (Bennet, Duckworth, Sanders and others) vowed to oppose any CR without war limits.\n  - House attendance and the 60-vote Senate threshold are constraints.\n  - Markets still put roughly 24–26% on a lapse.\n- Toward Dec 12–31 or January:\n  - A very short CR to buy time is possible if talks are close but not finished.\n  - The Polymarket gap between Dec 12 (24%) and Dec 31 (32%) implies the market sees a modest chance that a lapse starts and then ends within the month.\n  - No source I found reports a plan for a CR ending in late December.\n- \"April 1 or later\" requires a full-year bill or a CR into April or later. One tracker mentions \"mid-April\" among floated dates (governmentshutdowntracker.com). A full-year omnibus is not under discussion in any source I found.\n\n**RESOLUTION DETAILS TO WATCH**\n- The question resolves on the earliest general expiration date across all twelve acts in laws enacted by 11:59 p.m. ET Dec 11. Passage by both chambers without a signature by then does not count. If Trump signs on Dec 12 or later, the answer is \"December 11\" even if a CR is later enacted.\n- \"Dec 12–31\" would apply to a very short bridge CR. A laddered CR resolves to its earliest date.\n- Date boundary: a CR \"through March 19\" or \"March 31\" resolves to \"March 2027.\" \"April 1, 2027 or later\" would need a CR ending on or after Apr 1.\n- Anomaly-specific end dates are ignored. Separate authorizations, such as surface transportation, are ignored.\n- Kalshi and Polymarket shutdown contracts use different tests (10 a.m. ET Dec 12 vs 11:59 p.m. Dec 12). They are not the same as this question. A lapse that is cured before 10 a.m. on Dec 12 is theoretically possible.\n- Reported dates such as \"March 31\" or \"March 19\" come from news about negotiations, not bill text. Final text may differ, for example a ladder or a different date.\n\n**NOT FOUND**\n- Any released CR bill text or announced vote schedule.\n- Any official statement of an agreed end date.\n- The outcome of the Dec 1 evening call among the top four appropriators.\n- A Polymarket or Kalshi market on the CR end date.\n- Murray's current (December) position. I could not open The Hill's Dec 1 article (https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/) or the governmentshutdowntracker page with the fetch tool. I relied on search snippets for both.\n- The reliability of some aggregator sites (Wisevoter, The World Signal, Substack) is uncertain. They are secondhand reports of The Hill, Politico and others.",
+  "seconds": 37.8,
+  "usd": 0.28853
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: the outcome is known by about 11:59 p.m. ET on December 11, which is nine to ten days away. Forecasts close in about three hours.\n\n(b) Status quo: no new law is enacted and a lapse begins on December 12. Congress usually acts at the last minute, though, and the status quo only wins if talks fail outright.\n\n(c) Base rates and evidence:\n- Markets put the chance of a shutdown on December 12 at roughly 24–26%. Kalshi and Polymarket resolve on different tests than this question, but the figure is a reasonable proxy for \"no law enacted by December 11.\" A lapse starting and being cured before 10 a.m. on the 12th is possible but unlikely.\n- Question mechanics add some risk of a lapse beyond the market figure. Signing must happen by the deadline, and a slow House could miss it. I put the lapse at about 24%.\n- If a CR is enacted, the end date is the White House's March 31, DeLauro's March 19, or something shorter.\n  - The White House wants March 31, and reports say bipartisan leaders are converging there.\n  - DeLauro, the likely incoming Democratic chair, now says mid-March.\n  - Rounds named \"February or March.\"\n  - Murray earlier wanted January.\n  - Democrats want leverage in the new Congress, but a chair-in-waiting backing March 19 weakens the case for February.\n- Conditional on a CR passing, I estimate roughly:\n  - March: 62%\n  - February: 20%\n  - January: 8%\n  - April or later: 5%\n  - Late December bridge: 5%\n- A short bridge in late December is plausible if the Iran-restriction talks are close but unfinished. Congress left town around the 11th to 18th, so a one-week extension is possible.\n\n(d) Surprise scenario: the Iran war language deadlocks. Cole refuses to accept it, the Senate Democratic bloc blocks cloture, and a one- or two-week bridge to December 18–20 is enacted to keep talking. Alternatively, a lapse starts, then a CR is signed after the deadline, which still resolves \"December 11.\" A CR through mid-April, or an Easter-timed date, is also possible, since mid-April was mentioned.\n\nUnconditional, using a 24% lapse and 76% CR:\n- Dec 11 lapse: 24%\n- Dec 12–31: 4%\n- January: 6%\n- February: 15%\n- March: 47%\n- April or later: 4%\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 24%\nDecember 12–31, 2026: 4%\nJanuary 2027: 6%\nFebruary 2027: 15%\nMarch 2027: 47%\nApril 1, 2027 or later: 4%",
+   "repaired": false,
+   "seconds": 7.3,
+   "usd": 0.02287,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.24,
+    "December 12–31, 2026": 0.04,
+    "February 2027": 0.15,
+    "January 2027": 0.06,
+    "March 2027": 0.47
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 10 days remain until the deadline at 11:59 p.m. ET on December 11. That is roughly 8–9 working days, with no CR text released yet.\n\n**(b) Status quo.** If nothing is enacted, the answer is \"December 11.\" The technicality matters here. If a bill passes late on Friday but is signed after midnight, the question still resolves \"December 11,\" even though the Kalshi and Polymarket shutdown contracts (judged at 10 a.m. or 11:59 p.m. on Dec 12) might count it as no shutdown. So this option should sit a bit above market shutdown odds.\n\n**(c) Outside view and markets.**\n- Kalshi priced a shutdown at about 26% and Polymarket at about 24% as of December 1. Both fell sharply after reports that a deal was coming together.\n- Lame-duck sessions after a midterm usually push the fight into the next year.\n- December has often produced short bridge CRs before an omnibus or a longer CR: 2015, 2017, 2018 and 2022.\n- On duration, the reporting has converged on March:\n  - The White House wants March 31.\n  - DeLauro, the likely incoming House Appropriations chair, moved from February to \"March 19.\"\n  - Rounds named February or March.\n  - Several reports say leaders of both parties are working toward March 31.\n- Conditional on a full-length CR passing, March is clearly the modal outcome. February is next, and January or April are less likely.\n\n**(d) Ways it could go differently.**\n- The Iran war-restriction language remains unresolved. Cole opposes it, and a bloc of Senate Democrats has said they will not vote for a CR without it. Either could stall talks past the deadline, giving a lapse.\n- Talks could instead end in a one- or two-week bridge to December 18 or 23 to finish the deal (\"December 12–31\").\n- A small chance exists that Democrats extract a shorter date (January or February) to maximize leverage for the new Congress.\n- A small chance exists that Republicans push the date into mid-April.\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 28%\nDecember 12–31, 2026: 8%\nJanuary 2027: 5%\nFebruary 2027: 10%\nMarch 2027: 45%\nApril 1, 2027 or later: 4%",
+   "repaired": false,
+   "seconds": 16.6,
+   "usd": 0.06765,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.28,
+    "December 12–31, 2026": 0.08,
+    "February 2027": 0.1,
+    "January 2027": 0.05,
+    "March 2027": 0.45
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About ten days remain until the 11:59 p.m. ET December 11 cutoff. The law must be signed by then, so a bill passed late Friday and signed after midnight resolves \"December 11.\"\n\n**(b) Status quo.** No CR text has been released, and nothing has been enacted. If nothing changes, funding lapses and the question resolves \"December 11, 2026.\"\n\n**(c) Outside view and evidence.**\n- **Lapse risk.** Shutdown markets fell to about 24–27% as of December 1. Thune and Reed signaled progress on the Iran language, and the Senate Democratic leadership fight is settled. The \"December 11\" option should sit slightly above the Kalshi figure because a bill passed late on December 11 can be signed just after midnight. That happened in December 2024, when the CR was signed on December 21 after a December 20 deadline.\n- **Unresolved obstacles.** Cole opposes Iran limits, a bloc of Senate Democrats has vowed to oppose a CR without them, and the House majority is slim.\n- **Short bridge CRs are common in December.** Examples include December 2015, 2018, 2020 and 2022. If the Iran language deal is close but not finished by December 11, a one-week bridge is plausible.\n- **Length if a full CR passes.** The signals converge on March:\n  - the White House wants March 31;\n  - DeLauro, the likely incoming House Appropriations chair, moved to March 19;\n  - Rounds named \"February or March\";\n  - several reports describe a bipartisan target of March 31.\n- **Other lengths.** February is a residual option tied to Democrats' leverage concerns. January (Murray's earlier position) looks stale. \"April or later\" is possible only as a \"mid-April\" variant, since no full-year omnibus is in play.\n\n**(d) Surprise scenarios.**\n- Cole and House Republicans refuse the Iran restriction, the Senate Democratic bloc holds, and the deadline passes. A short CR could then be signed on December 12 or 13, which still resolves \"December 11.\"\n- Alternatively, talks drag on and leaders pass a bridge CR to about December 18, which resolves \"December 12–31.\"\n- A Democratic insistence on a shorter CR could produce a February date.\n- A deal to give appropriators until after the Easter recess could push the date into mid-April.\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 25%\nDecember 12–31, 2026: 9%\nJanuary 2027: 4%\nFebruary 2027: 9%\nMarch 2027: 49%\nApril 1, 2027 or later: 4%",
+   "repaired": false,
+   "seconds": 16.4,
+   "usd": 0.03496,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.25,
+    "December 12–31, 2026": 0.09,
+    "February 2027": 0.09,
+    "January 2027": 0.04,
+    "March 2027": 0.49
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 10 days. The deadline is 11:59 p.m. ET on Friday, December 11, and the question resolves that night. No CR text or vote schedule existed as of December 1.\n\n**(b) Status quo:** If nothing is enacted, funding lapses and the answer is \"December 11.\" That said, Congress's default behaviour is a last-minute CR, and current talks centre on a stopgap into March (White House wants March 31; DeLauro now says March 19).\n\n**(c) Outside view:**\n- **Lapse risk:** Kalshi and Polymarket put a shutdown at about 24–26%, down from 44% a week earlier. This question is stricter than those markets: the law must be signed by 11:59 p.m. on December 11. Late signings after final-hours passage are common (March 2024, December 2024 and, as I recall, March 2025 were all signed the next day). Any senator opposed over the Iran war could also deny the unanimous consent needed for a quick vote. I therefore put \"December 11\" several points above the market shutdown odds.\n- **Duration if enacted on time:** Post-midterm lame-duck CRs usually run into February or March. Both the White House and the top House Democratic appropriator are now naming March dates, and Rounds says \"February or March.\" Murray's January position looks like an outlier, and April would need a mid-April date or a full-year bill that few are discussing.\n- **Short bridge:** One- or two-week December CRs are, from memory, more common than the report suggests (2014, 2015, 2017, 2018, 2020, 2022). Those were mostly to finish an omnibus, which is not the plan here.\n\n**(d) Surprise scenarios:**\n- Iran-restriction talks are close but unfinished, and Congress passes a one-week CR to December 18, giving \"December 12–31.\"\n- A deal passes late Friday night and Trump signs on Saturday, giving \"December 11\" despite no real shutdown.\n- Negotiators split the difference at late February, or pick a post-Easter mid-April date.\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 31%\nDecember 12–31, 2026: 7%\nJanuary 2027: 3%\nFebruary 2027: 9%\nMarch 2027: 46%\nApril 1, 2027 or later: 4%",
+   "repaired": false,
+   "seconds": 52.6,
+   "usd": 0.26485,
+   "value": {
+    "April 1, 2027 or later": 0.04,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.31,
+    "December 12–31, 2026": 0.07,
+    "February 2027": 0.09,
+    "January 2027": 0.03,
+    "March 2027": 0.46
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About ten days. The deadline is 11:59 p.m. ET on Friday, December 11, with eight weekdays remaining, and no CR text or vote schedule has been released.\n\n**(b) Status quo:** If nothing is enacted, funding expires December 11 and the question resolves to the first option. Avoiding that requires a bill to pass both chambers and be signed before midnight. A bill signed early on Saturday the 12th still resolves \"December 11\".\n\n**(c) Outside view:**\n- **Lapse risk:** Kalshi puts a shutdown at 26% (down from 44% on November 25) and Polymarket at 24%. This question is stricter than those contracts because a late signature counts as a lapse; that happened in March 2024 and December 2024. I add a few points for that, giving about 30%.\n- **Duration if a CR is enacted:** Post-midterm lame-duck CRs usually punt into February or March. Current positioning points to March: the White House wants March 31, DeLauro has moved from February to March 19, Rounds says \"February or March,\" and aggregators report leaders working toward March 31. February and January (Murray's earlier position) have lost support.\n- **April or later:** This needs a CR running past March 31 or a full-year bill. Only one tracker mentions mid-April, and no omnibus is under discussion.\n\n**(d) Surprise scenarios:**\n- Talks over the Iran war restriction (Cole opposed, Thune \"looking at it\") come close but don't finish, and Congress passes a one-week bridge to around December 18. That would resolve \"December 12–31\".\n- A deal is reached but one senator forces delay past midnight, or Trump signs Saturday morning, producing a technical lapse.\n- Democrats insist on a short leash and the compromise lands in late January or February.\n- The White House pushes the date just past March 31 into April.\n\nDecember 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 30%\nDecember 12–31, 2026: 6%\nJanuary 2027: 4%\nFebruary 2027: 9%\nMarch 2027: 48%\nApril 1, 2027 or later: 3%",
+   "repaired": false,
+   "seconds": 50.2,
+   "usd": 0.1918,
+   "value": {
+    "April 1, 2027 or later": 0.03,
+    "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.3,
+    "December 12–31, 2026": 0.06,
+    "February 2027": 0.09,
+    "January 2027": 0.04,
+    "March 2027": 0.48
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.07,
+ "summary": "March 2027: 47.0%; December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 27.6%; February 2027: 10.4%; December 12–31, 2026: 6.8%; January 2027: 4.4%; April 1, 2027 or later: 3.8%",
+ "tier": "T3-thorough",
+ "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+ "type": "multiple_choice"
+}
