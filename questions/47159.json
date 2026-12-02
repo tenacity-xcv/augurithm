@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.9603,
  "duration_s": 152.3,
+ "final": 0.15,
+ "final_raw": 0.15,
  "first_seen": "2026-12-02T06:43:03+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-02T06:45:35+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02594,
+   "value": 0.15
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.08205,
+   "value": 0.14
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03953,
+   "value": 0.14
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.26833,
+   "value": 0.16
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.23261,
+   "value": 0.18
+  }
+ ],
  "scheduled_resolve_time": "2026-12-12T15:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "15.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46901"
