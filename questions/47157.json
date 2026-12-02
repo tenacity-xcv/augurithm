@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.83648,
  "duration_s": 108.7,
+ "final": 0.09,
+ "final_raw": 0.09,
  "first_seen": "2026-12-01T23:41:08+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T23:42:56+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01846,
+   "value": 0.09
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.09213,
+   "value": 0.09
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05087,
+   "value": 0.12
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.2009,
+   "value": 0.06
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12766,
+   "value": 0.05
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "9.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46899"
