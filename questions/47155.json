@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.58129,
  "duration_s": 65.0,
+ "final": 0.14,
+ "final_raw": 0.14,
  "first_seen": "2026-12-01T21:07:40+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-01T21:08:45+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01764,
+   "value": 0.16
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05284,
+   "value": 0.19
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02858,
+   "value": 0.14
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12083,
+   "value": 0.11
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.05252,
+   "value": 0.11
+  }
+ ],
  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "14.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46897"
