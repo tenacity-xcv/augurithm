@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.9518,
  "duration_s": 172.5,
+ "final": 0.35,
+ "final_raw": 0.35,
  "first_seen": "2026-12-04T12:10:45+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T12:13:38+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02234,
+   "value": 0.38
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04993,
+   "value": 0.32
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04434,
+   "value": 0.35
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.35525,
+   "value": 0.37
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19967,
+   "value": 0.3
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "35.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46817"
