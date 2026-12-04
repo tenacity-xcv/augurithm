@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46437,
  "duration_s": 70.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-04T11:13:12+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T11:14:22+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02449,
+   "value": {
+    "1": null,
+    "25": -5.390190190109729,
+    "5": null,
+    "50": 0.40125130340719656,
+    "75": 6.427770360480639,
+    "95": null,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06049,
+   "value": {
+    "1": null,
+    "25": -6.2820940302837425,
+    "5": null,
+    "50": 0.398878007011623,
+    "75": 7.172809064908775,
+    "95": null,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02801,
+   "value": {
+    "1": null,
+    "25": -6.2820940302837425,
+    "5": null,
+    "50": 0.29788944724890876,
+    "75": 6.776258753005198,
+    "95": null,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.369, 50% interval -5.97 to 6.77, 90% interval outside range to outside range",
  "tier": "T2-standard",
+ "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46915"

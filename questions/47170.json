@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.47905,
  "duration_s": 95.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-04T11:13:12+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T11:14:49+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02136,
+   "value": {
+    "1": null,
+    "25": -1.2144578313253014,
+    "5": -3.766147859922179,
+    "50": 0.19919354838709705,
+    "75": 1.611244979919679,
+    "95": 4.054474708171206,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06569,
+   "value": {
+    "1": null,
+    "25": -1.012072434656227,
+    "5": -3.2160499753620835,
+    "50": 0.149395161290323,
+    "75": 1.3102615694577928,
+    "95": 3.290732653773281,
+    "99": 4.919444444444444
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03018,
+   "value": {
+    "1": null,
+    "25": -0.9126760563890385,
+    "5": -3.115606936416185,
+    "50": 0.19929399899071534,
+    "75": 1.3102615694577928,
+    "95": 3.3866084424255973,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.183, 50% interval -1.03 to 1.39, 90% interval -3.49 to 3.71",
  "tier": "T2-standard",
+ "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46916"
