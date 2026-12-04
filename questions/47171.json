@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32951,
  "duration_s": 55.0,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-04T12:48:59+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T12:49:53+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.0175,
+   "value": {
+    "1": 4.465157540514855,
+    "25": 4.963594458441119,
+    "5": 4.748392857142857,
+    "50": 5.090333333333334,
+    "75": 5.217259203229712,
+    "95": 5.434805825242718,
+    "99": 5.916866505539645
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04776,
+   "value": {
+    "1": 4.426731843693571,
+    "25": 4.943976298536537,
+    "5": 4.697441314553991,
+    "50": 5.070373737373737,
+    "75": 5.19732980333064,
+    "95": 5.440373577478999,
+    "99": 5.931287279769799
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02574,
+   "value": {
+    "1": 4.416346311508798,
+    "25": 4.928891129032258,
+    "5": 4.677910798122065,
+    "50": 5.07096947935368,
+    "75": 5.217259203229712,
+    "95": 5.461009389671362,
+    "99": 5.940368877867328
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 5.08, 50% interval 4.94 to 5.21, 90% interval 4.7 to 5.44",
  "tier": "T2-standard",
+ "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46917"

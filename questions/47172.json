@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.38218,
  "duration_s": 82.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-04T12:48:59+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T12:50:22+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02152,
+   "value": {
+    "1": -22.170731707317074,
+    "25": -5.557344064617079,
+    "5": -14.898089171974522,
+    "50": -0.49828525318147626,
+    "75": 5.060362173281136,
+    "95": 14.444770288111936,
+    "99": 22.17073170731705
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.08203,
+   "value": {
+    "1": null,
+    "25": -5.7008254471264115,
+    "5": -16.027522935779814,
+    "50": -0.6951708604175665,
+    "75": 4.6586151373479465,
+    "95": 15.073394495412838,
+    "99": 24.210116731517505
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0355,
+   "value": {
+    "1": null,
+    "25": -6.705409209621136,
+    "5": -17.93577981651376,
+    "50": -0.8933649289099528,
+    "75": 5.3663047854049735,
+    "95": 17.02979336139589,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median -0.678, 50% interval -5.96 to 5.01, 90% interval -16.5 to 15.7",
  "tier": "T2-standard",
+ "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46918"
