@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35625,
  "duration_s": 60.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-04T10:15:38+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-04T10:16:38+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02198,
+   "value": {
+    "1": 2.3162115170871025,
+    "25": 3.446303470679656,
+    "5": 3.163185591893018,
+    "50": 3.619581601894848,
+    "75": 3.846340529228114,
+    "95": 4.316446014308409,
+    "99": 4.674396272017378
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05168,
+   "value": {
+    "1": 2.3162115170871025,
+    "25": 3.4270944505188816,
+    "5": 3.171790898839731,
+    "50": 3.5893154086755925,
+    "75": 3.771283563694853,
+    "95": 4.140390298312891,
+    "99": 4.546997332852431
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0244,
+   "value": {
+    "1": 2.292033848749097,
+    "25": 3.391837955250642,
+    "5": 3.0989302078074035,
+    "50": 3.5696900045438116,
+    "75": 3.7814990555498453,
+    "95": 4.2009773417739105,
+    "99": 4.60693192369607
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.59, 50% interval 3.42 to 3.8, 90% interval 3.14 to 4.24",
  "tier": "T2-standard",
+ "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46914"
