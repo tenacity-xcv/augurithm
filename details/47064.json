@@ -1,0 +1,131 @@
+{
+ "comment": "**Forecast: Another team: 46.0%; San Antonio Spurs: 38.7%; Boston Celtics: 12.7%; Dallas Mavericks: 0.7%; Minnesota Timberwolves: 0.7%; Orlando Magic: 0.7%; Philadelphia 76ers: 0.7%**\n\nMethod: web research (sonnet-5-5, 5 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Another team 50%, San Antonio Spurs 38%, Boston Celtics 12%, Dallas Mavericks 0%\n- opus-5-5 (high): Another team 43%, San Antonio Spurs 39%, Boston Celtics 14%, Dallas Mavericks 1%\n- opus-5-5 (high): Another team 45%, San Antonio Spurs 39%, Boston Celtics 12%, Dallas Mavericks 1%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n(a) **Time left.** The Cup final is on Dec 11 at 8 pm ET, which is Dec 12 at 00:00 UTC. That is about 6.5 days away. Two quarterfinals are still to be played tonight: Celtics at Pistons and Grizzlies at Trail Blazers. Both tip off after forecasts close.\n\n(b) **Status quo.** Dallas, Philadelphia, Minnesota and Orlando cannot win. Dallas and Philadelphia lost in the quarterfinals, and Minnesota and Orlando never qualified. Six teams are still alive:\n- **San Antonio**, already in the semifinals.\n- **Atlanta**, already in the semifinals and part of \"Another team\".\n- **Boston, Detroit, Portland and Memphis**, still playing quarterfinals. Detroit, Portland and Memphis count as \"Another team\".\n\nSan Antonio is the clear favourite. They have the league's best record at 19-5 and were 32% on Polymarket before the quarterfinals.\n\n(c) **Outside view and market math.**\n- **Spurs:** Before the quarterfinals, Polymarket had them at 32% to win the Cup with about a 75% chance of winning their quarterfinal. That implies roughly 43% to win the Cup once that game was won. My own estimate is lower:\n  - semifinal on the road at Portland, or at Memphis: about 60–65%;\n  - neutral-site final against the East winner: about 62%;\n  - combined: about 38–40%.\n- **Celtics:** about 0.55 to beat Detroit, then about 0.55 at Atlanta, then about 0.40 in the final against the West winner. That gives about 12%, consistent with their pre-quarterfinal market price of about 15%.\n- **\"Another team\":** Atlanta, Detroit, Portland and Memphis together take the remainder, about 45%.\n\n(d) **Upset scenarios.**\n- Portland wins at home and beats the Spurs in the semifinal.\n- Atlanta, having already pulled one upset, beats a tired Boston or Detroit and then wins the single-elimination final.\n\nEither path pushes \"Another team\" well above 50%. Alternatively, Boston wins three straight one-off games.\n\nBoston Celtics: 12%\nDallas Mavericks: 1%\nMinnesota Timberwolves: 1%\nOrlando Magic: 1%\nPhiladelphia 76ers: 1%\nSan Antonio Spurs: 39%\nAnother team: 45%\n\n**Research report**\n\n**CURRENT STATE (as of Dec 5, 2026, ~15:00 UTC)**\n- The 2026 NBA Cup is in the knockout stage. The quarterfinals are single-elimination and are played at home arenas.\n- **Only three of the six named options are still alive: Boston, San Antonio and (if they win) nothing else.** Four teams are out.\n  - Dallas lost 129-122 to San Antonio on Dec 4. (ESPN, https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates; also beIN, https://www.beinsports.com/en-mena/basketball/nba/articles-video/spurs-beat-mavs-and-hawks-down-76ers-to-reach-nba-cup-semis-2026-12-05). Hoops Rumors reports a 126-118 score instead; most sources say 129-122.\n  - Philadelphia lost 107-98 to Atlanta on Dec 4. (https://www.nba.com/schedule)\n  - Minnesota and Orlando never reached the knockout round. The eight qualifiers were Detroit, Atlanta, Philadelphia, Boston, Dallas, Portland, Memphis and San Antonio. (https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule)\n  - Minnesota and Orlando are therefore part of \"Another team\" only in a technical sense, because they cannot win.\n- **Semifinalists so far:**\n  - San Antonio Spurs: the West's No. 4 seed, who won at Dallas. They will play the winner of Memphis at Portland.\n  - Atlanta Hawks: the East's No. 2 seed. They will play the winner of Boston at Detroit.\n  - Spurs record is 19-5, the NBA's best. (beIN)\n- **Games still to play today (Dec 5), all on Prime Video:**\n  - Celtics at Pistons, 7:30 pm ET (00:30 UTC Dec 6).\n  - Grizzlies at Trail Blazers, 10 pm ET (03:00 UTC Dec 6).\n  - Both are after the question's forecast-close time of 18:00 UTC Dec 5, so neither result is known yet.\n- The defending champion Knicks, and the 2023 and 2024 winners (Lakers, Bucks), all failed to reach the knockout round. A first-time champion is therefore guaranteed. (Yahoo, https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html)\n\n**SCHEDULED / UPCOMING**\n- Semifinals are on Tue Dec 8, and one game may move to Wed Dec 9. The higher seed hosts. Times are TBD. (nba.com/schedule shows both on Dec 8, \"date subject to change\".)\n- Possible semifinal pairings:\n  - East: Hawks at Pistons if Detroit wins, or Celtics at Atlanta if Boston wins. The Hawks are the No. 2 seed, so they would presumably host the No. 4 Celtics. Detroit is the No. 1 seed.\n  - West: Spurs at Portland or at Memphis.\n- Championship: Fri Dec 11 at Hinkle Fieldhouse, Indianapolis, a neutral site. The covers.com listing gives 8 pm ET (00:00 UTC Dec 12). Scheduled resolution is Dec 12, 12:00 UTC.\n- This year's semifinals are at home arenas, not in Las Vegas. Older sources that mention T-Mobile Arena are outdated.\n\n**HISTORY AND BASE RATES**\n- Winners: 2023 Lakers, 2024 Bucks, 2025 Knicks. San Antonio lost the 2025 final to New York. (Question background; voz.us and beIN also say the Spurs were 2025 runners-up.)\n- The format is single-elimination, so the variance is high. Pre-game Polymarket win probabilities for the Dec 4 games were about 74-76% for the Spurs and roughly 52% for Philadelphia (Hawks about 48%). Dimers' model gave the Celtics 56.2% against Detroit. (Action Network, Polymarket page, Dimers)\n- I did not find a systematic base rate for how often favourites win the Cup.\n\n**MARKETS AND OTHER FORECASTS**\n- **Latest I found**, pre-quarterfinal and so before the Dec 4 results:\n  - Polymarket (covers.com, updated Dec 2): Spurs 32%, Celtics 15%, Trail Blazers 13%, Pistons 10%, Hawks 7%, Grizzlies 5%. (https://www.covers.com/nba/cup-odds)\n  - Sportsbook odds, Dec 1-4:\n    - Fanatics: Spurs +200, Celtics +400, Pistons +450, Blazers +500, 76ers +700, Hawks +1100, Mavericks +1500, Grizzlies +2200. (https://rg.org/news/basketball/hawks-vs-76ers-spurs-vs-mavericks-nba-cup-quarterfinal-odds)\n    - Fox Sports: Spurs +230, Celtics +375, Pistons +450, Blazers +500. (https://www.foxsports.com/stories/nba/2026-nba-cup-odds)\n    - CBS: Hawks +1000 to win, +340 to make the final. (https://www.cbss […]",
+ "final": {
+  "Another team": 0.45999999999999996,
+  "Boston Celtics": 0.12666666666666668,
+  "Dallas Mavericks": 0.006666666666666667,
+  "Minnesota Timberwolves": 0.006666666666666667,
+  "Orlando Magic": 0.006666666666666667,
+  "Philadelphia 76ers": 0.006666666666666667,
+  "San Antonio Spurs": 0.3866666666666667
+ },
+ "final_raw": {
+  "Another team": 0.45999999999999996,
+  "Boston Celtics": 0.12666666666666668,
+  "Dallas Mavericks": 0.006666666666666667,
+  "Minnesota Timberwolves": 0.006666666666666667,
+  "Orlando Magic": 0.006666666666666667,
+  "Philadelphia 76ers": 0.006666666666666667,
+  "San Antonio Spurs": 0.3866666666666667
+ },
+ "method": "mean",
+ "options": [
+  "Boston Celtics",
+  "Dallas Mavericks",
+  "Minnesota Timberwolves",
+  "Orlando Magic",
+  "Philadelphia 76ers",
+  "San Antonio Spurs",
+  "Another team"
+ ],
+ "plan": {
+  "allowance_usd": 0.8632,
+  "expected_cost_usd": 0.3956,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 11.7651,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 6.31
+ },
+ "research": {
+  "error": null,
+  "fetched": [],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 48,
+  "ok": true,
+  "queries": [
+   "NBA Cup 2026 quarterfinals knockout bracket",
+   "NBA Cup semifinals Las Vegas December 2026",
+   "NBA Cup odds to win Spurs Hawks Pistons Celtics Trail Blazers Grizzlies",
+   "NBA Cup semifinal matchups Spurs Hawks Dec. 8 Dec. 9",
+   "NBA Cup odds after Spurs Hawks advance semifinals Polymarket December 5"
+  ],
+  "report": "**CURRENT STATE (as of Dec 5, 2026, ~15:00 UTC)**\n- The 2026 NBA Cup is in the knockout stage. The quarterfinals are single-elimination and are played at home arenas.\n- **Only three of the six named options are still alive: Boston, San Antonio and (if they win) nothing else.** Four teams are out.\n  - Dallas lost 129-122 to San Antonio on Dec 4. (ESPN, https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates; also beIN, https://www.beinsports.com/en-mena/basketball/nba/articles-video/spurs-beat-mavs-and-hawks-down-76ers-to-reach-nba-cup-semis-2026-12-05). Hoops Rumors reports a 126-118 score instead; most sources say 129-122.\n  - Philadelphia lost 107-98 to Atlanta on Dec 4. (https://www.nba.com/schedule)\n  - Minnesota and Orlando never reached the knockout round. The eight qualifiers were Detroit, Atlanta, Philadelphia, Boston, Dallas, Portland, Memphis and San Antonio. (https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule)\n  - Minnesota and Orlando are therefore part of \"Another team\" only in a technical sense, because they cannot win.\n- **Semifinalists so far:**\n  - San Antonio Spurs: the West's No. 4 seed, who won at Dallas. They will play the winner of Memphis at Portland.\n  - Atlanta Hawks: the East's No. 2 seed. They will play the winner of Boston at Detroit.\n  - Spurs record is 19-5, the NBA's best. (beIN)\n- **Games still to play today (Dec 5), all on Prime Video:**\n  - Celtics at Pistons, 7:30 pm ET (00:30 UTC Dec 6).\n  - Grizzlies at Trail Blazers, 10 pm ET (03:00 UTC Dec 6).\n  - Both are after the question's forecast-close time of 18:00 UTC Dec 5, so neither result is known yet.\n- The defending champion Knicks, and the 2023 and 2024 winners (Lakers, Bucks), all failed to reach the knockout round. A first-time champion is therefore guaranteed. (Yahoo, https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html)\n\n**SCHEDULED / UPCOMING**\n- Semifinals are on Tue Dec 8, and one game may move to Wed Dec 9. The higher seed hosts. Times are TBD. (nba.com/schedule shows both on Dec 8, \"date subject to change\".)\n- Possible semifinal pairings:\n  - East: Hawks at Pistons if Detroit wins, or Celtics at Atlanta if Boston wins. The Hawks are the No. 2 seed, so they would presumably host the No. 4 Celtics. Detroit is the No. 1 seed.\n  - West: Spurs at Portland or at Memphis.\n- Championship: Fri Dec 11 at Hinkle Fieldhouse, Indianapolis, a neutral site. The covers.com listing gives 8 pm ET (00:00 UTC Dec 12). Scheduled resolution is Dec 12, 12:00 UTC.\n- This year's semifinals are at home arenas, not in Las Vegas. Older sources that mention T-Mobile Arena are outdated.\n\n**HISTORY AND BASE RATES**\n- Winners: 2023 Lakers, 2024 Bucks, 2025 Knicks. San Antonio lost the 2025 final to New York. (Question background; voz.us and beIN also say the Spurs were 2025 runners-up.)\n- The format is single-elimination, so the variance is high. Pre-game Polymarket win probabilities for the Dec 4 games were about 74-76% for the Spurs and roughly 52% for Philadelphia (Hawks about 48%). Dimers' model gave the Celtics 56.2% against Detroit. (Action Network, Polymarket page, Dimers)\n- I did not find a systematic base rate for how often favourites win the Cup.\n\n**MARKETS AND OTHER FORECASTS**\n- **Latest I found**, pre-quarterfinal and so before the Dec 4 results:\n  - Polymarket (covers.com, updated Dec 2): Spurs 32%, Celtics 15%, Trail Blazers 13%, Pistons 10%, Hawks 7%, Grizzlies 5%. (https://www.covers.com/nba/cup-odds)\n  - Sportsbook odds, Dec 1-4:\n    - Fanatics: Spurs +200, Celtics +400, Pistons +450, Blazers +500, 76ers +700, Hawks +1100, Mavericks +1500, Grizzlies +2200. (https://rg.org/news/basketball/hawks-vs-76ers-spurs-vs-mavericks-nba-cup-quarterfinal-odds)\n    - Fox Sports: Spurs +230, Celtics +375, Pistons +450, Blazers +500. (https://www.foxsports.com/stories/nba/2026-nba-cup-odds)\n    - CBS: Hawks +1000 to win, +340 to make the final. (https://www.cbssports.com/betting/news/nba-cup-odds-picks-sixers-vs-hawks-spurs-vs-mavericks-quarterfinals-parlay-from-expert/)\n  - The Celtics were -125 favourites over Detroit and the Trail Blazers about -220 over Memphis (DraftKings/FanDuel via rg.org). The Celtics-Pistons line is close to a coin flip, with the Celtics a slight favourite.\n- **Not found:** post-quarterfinal Cup-winner odds, meaning updated prices after the Spurs and Hawks wins. The Spurs' Polymarket price will have risen from 32%.\n\n**EVIDENCE EACH WAY**\n- **Spurs:**\n  - They are the market favourite.\n  - They have the league's best record, 19-5. They won at Dallas on Dec 4 behind 40 points from Wembanyama and 31 from Harper.\n  - They lead the Cup point differential at +51 in group play. (Action Network)\n  - They advanced via the West wild card, so they need three wins in total. They have one, and have two left, both likely on the road in the semifinal and then on a neutral floor.\n  - Their West semifinal opponent will be Portland or Memphis, both clearly rated below them by the market.\n- **Celtics:**\n  - They were the No. 2 market choice (+375 to +400).\n  - They must beat Detroit on the road tonight, then (probably) Atlanta, then the West champion.\n- **Hawks:**\n  - They have already won one road-or-home knockout game and were +1000 to +1100 outright before the quarterfinals.\n  - They get either Boston or Detroit in the semifinal. Their upset win over Philadelphia shortens their price.\n- **Other teams:**\n  - Detroit (the East's No. 1 seed, 14-7), Portland (15-7) and Memphis (15-8) are all alive.\n  - Dallas, Philadelphia, Minnesota and Orlando cannot win.\n\n**RESOLUTION DETAILS TO WATCH**\n- The question's named options include teams that are already eliminated (Dallas, Philadelphia) or never qualified (Minnesota, Orlando). The live options are Boston and San Antonio. \"Another team\" covers Atlanta, Detroit, Portland and Memphis.\n- The question opened at 15:00 UTC on Dec 5, so the Celtics-Pistons and Grizzlies-Blazers results are not known when forecasts close at 18:00 UTC.\n- \"Wins the 2026 Emirates NBA Cup\" means winning the Dec 11 final. The semifinal and final results are the only ones that matter. The final is on the evening of Dec 11 ET, which is already Dec 12 in UTC.\n- Semifinal dates may shift between Dec 8 and Dec 9. This should not affect the outcome.\n\n**NOT FOUND**\n- Cup-winner odds from after the Dec 4 games, and any Kalshi, Manifold or Metaculus Cup-winner prices.\n- The Wikipedia and nba.com/nba-cup/2026 pages could not be fetched (fetch tool unavailable). Information comes from search snippets.\n- Injury reports for the semifinalists, apart from Atlanta's Luguentz Dort, who had a shoulder injury in the Dec 4 game (Hoops Rumors, https://hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html).\n- Exact semifinal tip-off times.",
+  "seconds": 29.5,
+  "usd": 0.2112
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: the two remaining quarterfinals finish tonight (Dec 5 ET). The semifinals are Dec 8–9 and the final is Dec 11 (Dec 12 UTC). The outcome is about 6 days away, and nothing is decided before forecasts close.\n\n(b) Status quo: San Antonio is the market favorite and the league's best team (19-5). It already beat Dallas on the road, and it faces Portland or Memphis next.\n\n(c) Outside view: single-elimination games are close to coin flips with some favorite tilt. A three-game path for a team like the Celtics, or a two-game path for the Spurs, multiplies those odds down.\n- **Spurs:** I estimate about 64% to win the semifinal, since Portland is the likelier opponent and Portland is the stronger of the two. About 60% to win the final against an East champion. That gives roughly 38%.\n- **Celtics:** About 53% to beat Detroit tonight, about 52% to beat Atlanta, and about 44% in the final. That gives roughly 12%.\n- **Another team:** Atlanta (about 20%), Portland (about 13%), Detroit (about 12%) and Memphis (about 5%) sum to roughly 50%.\n- **Dallas, Philadelphia, Minnesota, Orlando:** These four cannot win, since they are eliminated or never qualified.\n\n(d) Surprise scenario: Atlanta, Detroit or Portland wins its quarterfinal and upsets the Spurs or Celtics at home in the semifinals. A Spurs injury, such as one to Wembanyama, would also open the field. The Hawks and Blazers are legitimate threats, so \"Another team\" is close to a coin flip.\n\nBoston Celtics: 12%\nDallas Mavericks: 0%\nMinnesota Timberwolves: 0%\nOrlando Magic: 0%\nPhiladelphia 76ers: 0%\nSan Antonio Spurs: 38%\nAnother team: 50%",
+   "repaired": false,
+   "seconds": 12.3,
+   "usd": 0.024,
+   "value": {
+    "Another team": 0.5,
+    "Boston Celtics": 0.12,
+    "Dallas Mavericks": 0.0,
+    "Minnesota Timberwolves": 0.0,
+    "Orlando Magic": 0.0,
+    "Philadelphia 76ers": 0.0,
+    "San Antonio Spurs": 0.38
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The Cup is decided in the final on Dec 11 (ET), about 6–7 days away. Two quarterfinals are tonight (Celtics at Pistons, Grizzlies at Trail Blazers). Their results come after forecasts close.\n\n**(b) Status quo:** The Spurs are semifinalists with the league's best record (19-5). They were the clear pre-quarterfinal market favourite at about 32%, and that price came with roughly a 75% chance of winning their quarterfinal, which they then won at Dallas. Dallas, Philadelphia, Minnesota and Orlando cannot win. Minnesota and Orlando never qualified, and Dallas and Philadelphia lost on Dec 4.\n\n**(c) Outside view:** In single-elimination play, even a strong favourite rarely tops about 45% with two games left.\n- **Spurs:** Their pre-quarterfinal 32% becomes roughly 40–43% once the quarterfinal win is banked. Building it up instead: about 62% to win at Portland or Memphis in the semifinal, then about 62% to win the final, gives about 38–40%.\n- **Celtics:** They need three wins: about 55% at Detroit tonight, about 55% at Atlanta, then about 46% in the final against a likely Spurs opponent. That gives about 14%, in line with their pre-quarterfinal 15%.\n- **Another team:** The remainder goes to Atlanta, Detroit, Portland and Memphis.\n\n**(d) Upset scenario:** The Spurs lose a road semifinal in Portland, for example through a Wembanyama off night or minor injury. That would open the West to Portland or Memphis, and the East winner (Atlanta, Detroit or Boston) would become the favourite in Indianapolis. The eliminated teams get only the minimum 1% each, as a token for resolution oddities.\n\nBoston Celtics: 14%\nDallas Mavericks: 1%\nMinnesota Timberwolves: 1%\nOrlando Magic: 1%\nPhiladelphia 76ers: 1%\nSan Antonio Spurs: 39%\nAnother team: 43%",
+   "repaired": false,
+   "seconds": 11.9,
+   "usd": 0.04667,
+   "value": {
+    "Another team": 0.43,
+    "Boston Celtics": 0.14,
+    "Dallas Mavericks": 0.01,
+    "Minnesota Timberwolves": 0.01,
+    "Orlando Magic": 0.01,
+    "Philadelphia 76ers": 0.01,
+    "San Antonio Spurs": 0.39
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left.** The Cup final is on Dec 11 at 8 pm ET, which is Dec 12 at 00:00 UTC. That is about 6.5 days away. Two quarterfinals are still to be played tonight: Celtics at Pistons and Grizzlies at Trail Blazers. Both tip off after forecasts close.\n\n(b) **Status quo.** Dallas, Philadelphia, Minnesota and Orlando cannot win. Dallas and Philadelphia lost in the quarterfinals, and Minnesota and Orlando never qualified. Six teams are still alive:\n- **San Antonio**, already in the semifinals.\n- **Atlanta**, already in the semifinals and part of \"Another team\".\n- **Boston, Detroit, Portland and Memphis**, still playing quarterfinals. Detroit, Portland and Memphis count as \"Another team\".\n\nSan Antonio is the clear favourite. They have the league's best record at 19-5 and were 32% on Polymarket before the quarterfinals.\n\n(c) **Outside view and market math.**\n- **Spurs:** Before the quarterfinals, Polymarket had them at 32% to win the Cup with about a 75% chance of winning their quarterfinal. That implies roughly 43% to win the Cup once that game was won. My own estimate is lower:\n  - semifinal on the road at Portland, or at Memphis: about 60–65%;\n  - neutral-site final against the East winner: about 62%;\n  - combined: about 38–40%.\n- **Celtics:** about 0.55 to beat Detroit, then about 0.55 at Atlanta, then about 0.40 in the final against the West winner. That gives about 12%, consistent with their pre-quarterfinal market price of about 15%.\n- **\"Another team\":** Atlanta, Detroit, Portland and Memphis together take the remainder, about 45%.\n\n(d) **Upset scenarios.**\n- Portland wins at home and beats the Spurs in the semifinal.\n- Atlanta, having already pulled one upset, beats a tired Boston or Detroit and then wins the single-elimination final.\n\nEither path pushes \"Another team\" well above 50%. Alternatively, Boston wins three straight one-off games.\n\nBoston Celtics: 12%\nDallas Mavericks: 1%\nMinnesota Timberwolves: 1%\nOrlando Magic: 1%\nPhiladelphia 76ers: 1%\nSan Antonio Spurs: 39%\nAnother team: 45%",
+   "repaired": false,
+   "seconds": 13.4,
+   "usd": 0.02773,
+   "value": {
+    "Another team": 0.45,
+    "Boston Celtics": 0.12,
+    "Dallas Mavericks": 0.01,
+    "Minnesota Timberwolves": 0.01,
+    "Orlando Magic": 0.01,
+    "Philadelphia 76ers": 0.01,
+    "San Antonio Spurs": 0.39
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.07,
+ "summary": "Another team: 46.0%; San Antonio Spurs: 38.7%; Boston Celtics: 12.7%; Dallas Mavericks: 0.7%; Minnesota Timberwolves: 0.7%; Orlando Magic: 0.7%; Philadelphia 76ers: 0.7%",
+ "tier": "T2-standard",
+ "title": "Who will win the 2026 NBA Cup?",
+ "type": "multiple_choice"
+}
