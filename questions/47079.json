@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.89457,
  "duration_s": 157.0,
+ "final": 0.43,
+ "final_raw": 0.43,
  "first_seen": "2026-12-06T09:14:16+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-06T09:16:53+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02302,
+   "value": 0.4
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06924,
+   "value": 0.45
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03959,
+   "value": 0.44
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.28064,
+   "value": 0.43
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.20367,
+   "value": 0.43
+  }
+ ],
  "scheduled_resolve_time": "2026-12-29T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "43.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will the UN General Assembly appoint a successor to António Guterres before December 29, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46821"
