@@ -4,7 +4,8 @@ name: Bridge
 # schedule works, this workflow starts the forecasting workflow about every 20 minutes
 # and then starts itself again. It ends by itself as soon as the real schedule works,
 # and at the deadline in .github/bridge-until (with an alarm). To extend it, change
-# that file. The watchdog restarts the bridge when the schedule is late again.
+# that file; to stop it, put a past time there. The watchdog restarts the bridge when
+# its chain broke.
 
 on:
   workflow_dispatch:
@@ -13,6 +14,7 @@ on:
         description: "Unused; the deadline is in .github/bridge-until"
         required: false
 
+# One link runs, the next one waits here until it has finished.
 concurrency:
   group: bridge
   cancel-in-progress: false
@@ -25,13 +27,16 @@ permissions:
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
       OWNER: ${{ github.repository_owner }}
     steps:
-      - name: Start a forecasting run, wait, hand over to the next link
+      - name: Hand over to the next link, start a forecasting run, wait
         run: |
+          # A failed API call must not end the chain: every lookup below has a fallback.
+          set +e
+          started=$(date -u +%s)
           dispatch() {
             for attempt in 1 2 3 4 5; do
               gh workflow run "$1" --repo "$GITHUB_REPOSITORY" && return 0
@@ -42,14 +47,17 @@ jobs:
           since=$(date -u -d '-90 minutes' +%Y-%m-%dT%H:%M:%SZ)
           scheduled=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/forecast.yaml/runs" \
             -f event=schedule -f "created=>=$since" -f per_page=1 --jq '.total_count')
+          case "$scheduled" in '' | *[!0-9]*) scheduled=0 ;; esac
           echo "scheduled forecasting runs in the last 90 minutes: $scheduled"
           if [ "$scheduled" -ge 3 ]; then
             echo "GitHub's schedule works: the bridge ends"
             exit 0
           fi
           until=$(gh api "repos/$GITHUB_REPOSITORY/contents/.github/bridge-until" --jq '.content' | base64 -d | tr -d '[:space:]')
-          echo "deadline: $until"
-          if [ "$(date -u +%s)" -ge "$(date -u -d "$until" +%s)" ]; then
+          deadline=""
+          if [ -n "$until" ]; then deadline=$(date -u -d "$until" +%s 2>/dev/null); fi
+          if [ -n "$deadline" ]; then echo "deadline: $until"; else echo "deadline could not be read: carrying on"; fi
+          if [ -n "$deadline" ] && [ "$started" -ge "$deadline" ]; then
             echo "deadline reached: the bridge ends"
             title="Bot alarm: GitHub's schedule does not start the bot"
             gh label create bot-alarm --color B60205 --description "Raised by the bot" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
@@ -61,6 +69,19 @@ jobs:
             fi
             exit 0
           fi
-          dispatch forecast.yaml || echo "could not start a forecasting run"
-          sleep 1140
-          dispatch bridge.yaml
+          # Hand over first: the next link waits in the concurrency group until this job
+          # has ended, so the chain also survives a runner that is lost during the wait.
+          next=0
+          if dispatch bridge.yaml; then next=1; fi
+          forecast=0
+          if dispatch forecast.yaml; then forecast=1; else echo "could not start a forecasting run yet"; fi
+          # Wait until 19 minutes after the start; keep trying whatever failed above.
+          while [ "$(date -u +%s)" -lt $(( started + 1140 )) ]; do
+            sleep 30
+            if [ "$next" = 0 ] && gh workflow run bridge.yaml --repo "$GITHUB_REPOSITORY"; then next=1; fi
+            if [ "$forecast" = 0 ] && gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY"; then forecast=1; fi
+          done
+          if [ "$next" = 0 ] && ! dispatch bridge.yaml; then
+            echo "::error::could not start the next link; the watchdog restarts the bridge"
+            exit 1
+          fi

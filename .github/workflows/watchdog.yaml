@@ -42,14 +42,26 @@ jobs:
           if [ "$age" -gt 1800 ]; then
             echo "starting a forecasting run"
             gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
-            # Restart the temporary trigger if its chain broke and its deadline has not passed.
-            active=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge.yaml/runs?per_page=5" \
-              --jq '[.workflow_runs[] | select(.status != "completed")] | length' || echo 1)
-            until=$(gh api "repos/$GITHUB_REPOSITORY/contents/.github/bridge-until" --jq '.content' 2>/dev/null | base64 -d | tr -d '[:space:]' || true)
-            if [ "${active:-1}" = "0" ] && [ -n "$until" ] && [ "$now" -lt "$(date -u -d "$until" +%s)" ]; then
-              echo "restarting the bridge"
-              gh workflow run bridge.yaml --repo "$GITHUB_REPOSITORY" || true
-            fi
+          fi
+          # Restart the temporary trigger if its chain broke, GitHub's own schedule does not
+          # carry the bot and the deadline has not passed. This does not depend on the age
+          # of the last run: a scheduled run shortly before must not hide a broken chain.
+          # An extra start is harmless: it waits behind the running link.
+          active=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge.yaml/runs?per_page=5" \
+            --jq '[.workflow_runs[] | select(.status != "completed")] | length' || true)
+          case "$active" in '' | *[!0-9]*) active=0 ;; esac
+          since=$(date -u -d '-90 minutes' +%Y-%m-%dT%H:%M:%SZ)
+          scheduled=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/forecast.yaml/runs" \
+            -f event=schedule -f "created=>=$since" -f per_page=1 --jq '.total_count' || true)
+          case "$scheduled" in '' | *[!0-9]*) scheduled=0 ;; esac
+          until=$(gh api "repos/$GITHUB_REPOSITORY/contents/.github/bridge-until" --jq '.content' 2>/dev/null | base64 -d 2>/dev/null | tr -d '[:space:]' || true)
+          deadline=""
+          if [ -n "$until" ]; then deadline=$(date -u -d "$until" +%s 2>/dev/null || true); fi
+          if [ -z "$deadline" ]; then until="could not be read"; fi
+          echo "bridge runs in progress or waiting: $active; scheduled forecasting runs in the last 90 minutes: $scheduled; bridge deadline: $until"
+          if [ "$active" = "0" ] && [ "$scheduled" -lt 3 ] && [ -n "$deadline" ] && [ "$now" -lt "$deadline" ]; then
+            echo "restarting the bridge"
+            gh workflow run bridge.yaml --repo "$GITHUB_REPOSITORY" || true
           fi
           # The alarm is only useful while the bot is live.
           live=$(gh api "repos/$GITHUB_REPOSITORY/contents/config.toml" --jq '.content' | base64 -d | grep -cE '^live *= *true' || true)

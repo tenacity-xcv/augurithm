@@ -11,9 +11,9 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 | Workflow | When | What it does |
 |---|---|---|
-| `forecast.yaml` | every 20 minutes | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
-| `watchdog.yaml` | every 30 minutes | Starts a forecasting run if the schedule is more than 30 minutes late, re-enables the schedules if GitHub switched them off, raises an alarm if nothing ran for 90 minutes while the bot is live |
-| `bridge.yaml` | by hand or by the watchdog, then by itself | Temporary: starts `forecast.yaml` about every 20 minutes while GitHub drops most scheduled runs of this repository. Ends by itself once the schedule works, or at the deadline in `.github/bridge-until` (with an alarm). The watchdog restarts it when the schedule is late and the deadline has not passed |
+| `forecast.yaml` | by schedule every 10 minutes, and about every 20 minutes through `bridge.yaml` | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
+| `watchdog.yaml` | every 30 minutes | Starts a forecasting run if the last one is more than 30 minutes old, restarts the bridge if its chain broke, re-enables the schedules if GitHub switched them off, raises an alarm if nothing ran for 90 minutes while the bot is live |
+| `bridge.yaml` | by hand or by the watchdog, then by itself | Temporary: starts `forecast.yaml` about every 20 minutes while GitHub drops most scheduled runs of this repository. Each link first starts its successor, which waits until the link has finished, so a lost runner does not break the chain. Ends by itself once the schedule works, or at the deadline in `.github/bridge-until` (with an alarm); a past time in that file stops it |
 | `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping |
 
 Questions are open for about three hours, so a run every 20 minutes leaves room for
