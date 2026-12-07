@@ -1,0 +1,116 @@
+{
+ "comment": "**Forecast: Three or Four: 43.3%; Two or fewer: 26.7%; Five or Six: 24.3%; Seven or more: 5.7%**\n\nMethod: web research (sonnet-5-5, 5 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Three or Four 46%, Five or Six 31%, Two or fewer 16%, Seven or more 7%\n- opus-5-5 (high): Three or Four 42%, Two or fewer 31%, Five or Six 22%, Seven or more 5%\n- opus-5-5 (high): Three or Four 42%, Two or fewer 33%, Five or Six 20%, Seven or more 5%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n(a) **Time left:** The window opens Dec 16 and closes Dec 31 (UTC), so the outcome will be known in about 3.5 weeks. Resolution is scheduled for Jan 1, 2027.\n\n(b) **Status quo:** Falcon 9 has flown about 8 times a month since September (7 in November). Starlink flights have nearly stopped, and almost everything left is customer missions. At that pace a 16-day window gives about 4 launches. The holiday period and the lack of any firm dates in the window push the expected count slightly lower, to roughly 3–3.5.\n\n(c) **Outside view:**\n- A Poisson model with mean about 3.5 puts most of the probability on \"Three or Four,\" with substantial tails on either side.\n- Clustering of launch schedules widens the spread a little.\n- The manifest lists about 7 undated \"NET December\" candidates that could land in the window: Amazon Leo LF-04, Globalstar 2-R, Starlink 15-21, NROL-195, USSF-31, IRIDE and SDA Transport Layer E. Customer missions with no firm date in early December often slip into January, so perhaps 3–4 of these actually fly in the window.\n- Seven or more would need a pace well above anything seen since August.\n\n(d) **Surprises:**\n- **High side:** Several Cape customer missions bunch up before year end while Vandenberg keeps its fast national-security pace, giving 5–6, or rarely 7 or more.\n- **Low side:** A Falcon anomaly and stand-down, or widespread slips into January over the holidays, could leave only 0–2.\n\nTwo or fewer: 31%\nThree or Four: 42%\nFive or Six: 22%\nSeven or more: 5%\n\n**Research report**\n\n**CURRENT STATE**\n- The question window is Dec 16–31, 2026 UTC. It has not started. I could not read the Wikipedia 2026 table directly. The fetched page text was cut off at early 2025 rows and showed a June 29 header.\n- Falcon 9 flew far less in late 2026 than in 2025.\n  - A tracker (NovΔ mAInd, Nov 30) lists 125 Falcon 9 launches between 1 January and 30 November 2026. It reports a monthly average of 12.6 between January and August 2026, falling to 8.0 between September and November.\n  - Another tracker (flightatlas, Dec 7) shows 127 Falcon 9 launches in 2026 so far, against 157 by this date in 2025.\n  - The same tracker puts 2025 at 165 Falcon 9 launches and 2024 at 132. These are Falcon 9 only. Wikipedia's page says 134 Falcon flights in 2024, so there is a small counting difference (Falcon Heavy).\n- Falcon Heavy: Wikipedia's header (as of June 2026) says 12 flights in total. I found no Falcon Heavy launch scheduled for the second half of December. One aggregator (spacenexus, Nov 29) lists a Falcon Heavy from KSC in its generic list, with no date.\n- Reason for the drop: Starlink flights on Falcon 9 are being wound down.\n  - SpaceX flew no Starlink missions on Falcon 9 in November, the first such month since November 2022. KeepTrack says the pause was planned, as V3 satellites move to Starship. (https://keeptrack.space/x-report/spacex-brief-2026-12-02)\n  - SpaceX stopped launching Starlink from Florida in August 2026 and has since restricted these Falcon 9 missions to Vandenberg.\n  - Falcon 9 flew 165 missions in 2025, 123 of them Starlink. Through November 2026 it had flown 125, 85 of them Starlink.\n  - Non-Starlink Falcon 9 launches have run at about 40–43 per year (2024: 43, 2025: 42, 2026 through November: 40) (https://cosmicherald.com/article/spacex-november-no-falcon-9-starlink-launch-december-2026).\n- November 2026: Falcon 9 flew seven times, six from Vandenberg for national security customers and one Cygnus cargo flight from Florida (https://mlq.ai/news/spacex-skips-falcon-9-starlink-launches-in-november-a-first-since-2022/).\n- December so far (Falcon 9):\n  - CHORUS on Dec 4 from Cape Canaveral. A news item calls it the 126th Falcon 9 flight of 2026.\n  - NROL-132 on Dec 5 from Vandenberg.\n  - OneWeb 21 from Vandenberg was scheduled for Dec 7 at 15:50 UTC. I did not confirm that it flew.\n  - Late November: Cygnus NG-25 on Nov 29 and USSF-380 on Nov 30 (flightatlas).\n- Pace: 2 launches in the last 7 days, against a 2.6 weekly average (flightatlas).\n\n**SCHEDULED / UPCOMING**\nThe Falcon 9 launches below are all dated before Dec 16 and would not count.\n- NROL-53: Dec 10, 14:01 UTC, Vandenberg (https://spacelaunchlive.com/).\n- USSF-xxx \"TH-4\": Dec 13, 00:20 UTC (marked TBC), Vandenberg.\n\nFalcon 9 launches with no firm date, listed as December 2026 (NET) by various trackers. Any of them could land in Dec 16–31, or slip into January:\n- Amazon Leo LF-04: Cape Canaveral, SLC-40 (Wikipedia's Amazon Leo page lists December 2026). Date TBD.\n- Globalstar 2-R Mission 2: SLC-40, date TBD.\n- Starlink Group 15-21: Vandenberg, 27 satellites, date TBD (theoptimist.news, Dec 7).\n- NROL-195, listed with Globalstar 2-R Launch 2 (theoptimist.news).\n- USSF-31: Cape Canaveral. Date TBD per spacelaunchlive, though one aggregator gives a placeholder of Dec 30.\n- IRIDE Mission 1: listed NET December (nextspaceflight).\n- SDA Tranche 2 Transport Layer E: Vandenberg. Listed as projected December on one site (103 days old).\n- Slipping to January 2027 per spacelaunchschedule.com: SDA Tranche 2 Transport Layer F and Amazon Leo LF-05.\n\nOther notes:\n- The \"Starlink Group 31-3\" entries on some Falcon-listing sites are actually Starship Flight 16, NET Dec 16 from Starbase. It is not Falcon and does not count.\n- Aggregator counts: spacenexus (Nov 29) showed 9 SpaceX launches on the December manifest, only 2 with firm dates. theoptimist.news (Dec 7) said at least seven orbital missions remain on the December manifest from Dec 7. Heise (about Dec 3) says Fal […]",
+ "final": {
+  "Five or Six": 0.24333333333333332,
+  "Seven or more": 0.05666666666666667,
+  "Three or Four": 0.43333333333333335,
+  "Two or fewer": 0.26666666666666666
+ },
+ "final_raw": {
+  "Five or Six": 0.24333333333333332,
+  "Seven or more": 0.05666666666666667,
+  "Three or Four": 0.43333333333333335,
+  "Two or fewer": 0.26666666666666666
+ },
+ "method": "mean",
+ "options": [
+  "Two or fewer",
+  "Three or Four",
+  "Five or Six",
+  "Seven or more"
+ ],
+ "plan": {
+  "allowance_usd": 0.8657,
+  "expected_cost_usd": 0.3858,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 9.5231,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 5.0
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches",
+   "https://spacelaunchlive.com/"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 47,
+  "ok": true,
+  "queries": [
+   "SpaceX Falcon 9 launch schedule December 2026",
+   "SpaceX Falcon 9 launches 2026 so far record launch cadence December 2026",
+   "Falcon 9 Starlink launches slowdown fewer launches why November 2026",
+   "SpaceX launch schedule Dec 16 17 18 19 20 Falcon 9 Starlink Vandenberg Cape Canaveral",
+   "Falcon 9 December 2026 USSF-31 OR \"Amazon Leo\" OR \"Globalstar\" OR \"SDA Tranche 2\" launch date"
+  ],
+  "report": "**CURRENT STATE**\n- The question window is Dec 16–31, 2026 UTC. It has not started. I could not read the Wikipedia 2026 table directly. The fetched page text was cut off at early 2025 rows and showed a June 29 header.\n- Falcon 9 flew far less in late 2026 than in 2025.\n  - A tracker (NovΔ mAInd, Nov 30) lists 125 Falcon 9 launches between 1 January and 30 November 2026. It reports a monthly average of 12.6 between January and August 2026, falling to 8.0 between September and November.\n  - Another tracker (flightatlas, Dec 7) shows 127 Falcon 9 launches in 2026 so far, against 157 by this date in 2025.\n  - The same tracker puts 2025 at 165 Falcon 9 launches and 2024 at 132. These are Falcon 9 only. Wikipedia's page says 134 Falcon flights in 2024, so there is a small counting difference (Falcon Heavy).\n- Falcon Heavy: Wikipedia's header (as of June 2026) says 12 flights in total. I found no Falcon Heavy launch scheduled for the second half of December. One aggregator (spacenexus, Nov 29) lists a Falcon Heavy from KSC in its generic list, with no date.\n- Reason for the drop: Starlink flights on Falcon 9 are being wound down.\n  - SpaceX flew no Starlink missions on Falcon 9 in November, the first such month since November 2022. KeepTrack says the pause was planned, as V3 satellites move to Starship. (https://keeptrack.space/x-report/spacex-brief-2026-12-02)\n  - SpaceX stopped launching Starlink from Florida in August 2026 and has since restricted these Falcon 9 missions to Vandenberg.\n  - Falcon 9 flew 165 missions in 2025, 123 of them Starlink. Through November 2026 it had flown 125, 85 of them Starlink.\n  - Non-Starlink Falcon 9 launches have run at about 40–43 per year (2024: 43, 2025: 42, 2026 through November: 40) (https://cosmicherald.com/article/spacex-november-no-falcon-9-starlink-launch-december-2026).\n- November 2026: Falcon 9 flew seven times, six from Vandenberg for national security customers and one Cygnus cargo flight from Florida (https://mlq.ai/news/spacex-skips-falcon-9-starlink-launches-in-november-a-first-since-2022/).\n- December so far (Falcon 9):\n  - CHORUS on Dec 4 from Cape Canaveral. A news item calls it the 126th Falcon 9 flight of 2026.\n  - NROL-132 on Dec 5 from Vandenberg.\n  - OneWeb 21 from Vandenberg was scheduled for Dec 7 at 15:50 UTC. I did not confirm that it flew.\n  - Late November: Cygnus NG-25 on Nov 29 and USSF-380 on Nov 30 (flightatlas).\n- Pace: 2 launches in the last 7 days, against a 2.6 weekly average (flightatlas).\n\n**SCHEDULED / UPCOMING**\nThe Falcon 9 launches below are all dated before Dec 16 and would not count.\n- NROL-53: Dec 10, 14:01 UTC, Vandenberg (https://spacelaunchlive.com/).\n- USSF-xxx \"TH-4\": Dec 13, 00:20 UTC (marked TBC), Vandenberg.\n\nFalcon 9 launches with no firm date, listed as December 2026 (NET) by various trackers. Any of them could land in Dec 16–31, or slip into January:\n- Amazon Leo LF-04: Cape Canaveral, SLC-40 (Wikipedia's Amazon Leo page lists December 2026). Date TBD.\n- Globalstar 2-R Mission 2: SLC-40, date TBD.\n- Starlink Group 15-21: Vandenberg, 27 satellites, date TBD (theoptimist.news, Dec 7).\n- NROL-195, listed with Globalstar 2-R Launch 2 (theoptimist.news).\n- USSF-31: Cape Canaveral. Date TBD per spacelaunchlive, though one aggregator gives a placeholder of Dec 30.\n- IRIDE Mission 1: listed NET December (nextspaceflight).\n- SDA Tranche 2 Transport Layer E: Vandenberg. Listed as projected December on one site (103 days old).\n- Slipping to January 2027 per spacelaunchschedule.com: SDA Tranche 2 Transport Layer F and Amazon Leo LF-05.\n\nOther notes:\n- The \"Starlink Group 31-3\" entries on some Falcon-listing sites are actually Starship Flight 16, NET Dec 16 from Starbase. It is not Falcon and does not count.\n- Aggregator counts: spacenexus (Nov 29) showed 9 SpaceX launches on the December manifest, only 2 with firm dates. theoptimist.news (Dec 7) said at least seven orbital missions remain on the December manifest from Dec 7. Heise (about Dec 3) says Falcon 9 is scheduled to launch seven more times, but only once for Starlink.\n- Tracker sites disagree and many \"NET December\" entries are placeholders. As of Dec 7, only NROL-53 and TH-4 have firm dates, and both are before Dec 16.\n\n**HISTORY AND BASE RATES**\n- December 2025: 13 SpaceX launches (spacenexus), mostly Starlink. That pace no longer applies.\n- Recent Falcon 9 pace: about 8 per month in Sep–Nov 2026, and 7 in November. Scaling to a 16-day window gives roughly 3.5–4.5 launches.\n- The Dec 1–7 pace (3 launches in 7 days, if OneWeb 21 flew) is higher. Even so, it is a smaller sample.\n- Base pace of non-Starlink Falcon launches is about 40–43 per year, roughly 3.5 per month, or about 1.8 per 16 days. Add Starlink from Vandenberg only (e.g. Group 15-21) on top of that.\n- The window also includes the Christmas and New Year holidays. I did not find historical December holiday-period figures.\n- Reliability: no 2026 Falcon failures are reported by the trackers. The question's background text says 702 launches with 2 in-flight failures. Treat an anomaly or stand-down as a small tail risk.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction market or betting odds for this question.\n- Trackers (see SCHEDULED) show about 5–7 possible Falcon launches left in December. Some are before Dec 16 (NROL-53, TH-4, perhaps OneWeb 21), leaving roughly 3–5 undated candidates for Dec 16–31.\n- Context: SpaceX is reported to be phasing out Falcon 9 and Falcon Heavy in favor of Starship.\n\n**EVIDENCE EACH WAY**\n- Toward fewer launches (Two or fewer / Three or Four):\n  - Sep–Nov cadence of 8 per month, and only 7 in November.\n  - Starlink is no longer flown from Florida, and only occasionally from Vandenberg.\n  - Only 1 Starlink launch is on the December manifest (Group 15-21).\n  - Many of the remaining missions are customer payloads with uncertain dates. Government and commercial dates often slip.\n  - Holiday period.\n- Toward more launches (Five or Six / Seven or more):\n  - Several Cape missions (Amazon Leo LF-04, Globalstar 2-R, USSF-31) could cluster at the end of December. There is no record of December 16–31 dates for them yet.\n  - Vandenberg has run a fast pace of national-security launches (NROL-132 on Dec 5, NROL-53 on Dec 10, TH-4 on Dec 13).\n  - Seven or more in 16 days would need roughly a 13/month pace. That looks unlikely given the current trend.\n\n**RESOLUTION DETAILS TO WATCH**\n- The count is by UTC date, Dec 16–31 inclusive. Launches near midnight UTC (e.g. 00:20 UTC) can fall on a different date than local time. Wikipedia lists times in UTC.\n- Wikipedia's list is the source. Falcon 9 and Falcon Heavy both count. Starship does not. Check that the \"Starlink Group 31-3\" label is not confused with a Falcon launch.\n- Only orbital launches count. Wikipedia lists a few Falcon 9 launches that are suborbital or are failures. A launch failure would still be listed.\n- Scrubs or slips past Dec 31 UTC will not count. Edit-war discretion applies only in unusual cases.\n- Wikipedia entries are sometimes added or removed after the fact, and the resolution date is Jan 1, 2027.\n\n**NOT FOUND**\n- The current Wikipedia 2026 table. The fetch returned only the early part, so I cannot confirm its December rows or its totals.\n- Confirmation that OneWeb 21 launched on Dec 7.\n- Firm dates for any Falcon launch in Dec 16–31, and any prediction-market numbers.\n- A confirmed list of December 16–31 launches from SpaceX, NASASpaceflight or Spaceflight Now. I did not find a Starlink Group 15-21 date.\n- Any report of a Falcon Heavy launch in the window.",
+  "seconds": 35.4,
+  "usd": 0.25827
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) The window opens Dec 16 and closes Dec 31 UTC. The outcome is fully known on Jan 1, 2027, so about 3.5 weeks remain, and the first 9 days of the window are still ahead.\n\n(b) The status quo is the recent cadence, which fell sharply once Starlink flights moved off Florida and onto Starship. Falcon 9 flew about 8 times a month in Sep–Nov 2026, and 7 times in November. That implies about 4 launches in a 16-day window. Most of those are customer or government missions, plus an occasional Vandenberg Starlink flight.\n\n(c) The outside view and the manifest point the same way:\n- **Launches so far in December:** CHORUS (Dec 4), NROL-132 (Dec 5), OneWeb 21 (planned Dec 7), NROL-53 (Dec 10) and TH-4 (Dec 13) are all dated before the window. That is about 5 by Dec 13, a pace slightly above 8 a month.\n- **Candidates for Dec 16–31:** Amazon Leo LF-04, Globalstar 2-R, Starlink 15-21, NROL-195, USSF-31, IRIDE and SDA T2TL-E. All are listed as NET December with no firm date. Perhaps 3–5 of them land in the window and the rest slip to January.\n- **Rate and spread:** A mean of about 4 with a fairly regular cadence puts the most weight on 3–4. Five or six is plausible if the Cape missions bunch up at the end of the month.\n- **Tails:** Seven or more needs roughly a 13-a-month pace, which the current trend does not support. Two or fewer needs several slips, or a holiday lull or anomaly stand-down.\n\n(d) An unexpected outcome could come from several things:\n- **Low side:** A Falcon anomaly and stand-down, or a string of customer slips into January, could leave only one or two launches.\n- **High side:** Extra Vandenberg Starlink flights, or the Cape missions all clearing at once, could push the count to seven or more.\n- **Resolution quirks:** Wikipedia date edits and UTC midnight boundaries add some noise.\n\nTwo or fewer: 16%\nThree or Four: 46%\nFive or Six: 31%\nSeven or more: 7%",
+   "repaired": false,
+   "seconds": 8.7,
+   "usd": 0.02121,
+   "value": {
+    "Five or Six": 0.31,
+    "Seven or more": 0.07,
+    "Three or Four": 0.46,
+    "Two or fewer": 0.16
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left:** The window opens Dec 16 and closes Dec 31 (UTC), so the outcome will be known in about 3.5 weeks. Resolution is scheduled for Jan 1, 2027.\n\n(b) **Status quo:** Falcon 9 has flown about 8 times a month since September (7 in November). Starlink flights have nearly stopped, and almost everything left is customer missions. At that pace a 16-day window gives about 4 launches. The holiday period and the lack of any firm dates in the window push the expected count slightly lower, to roughly 3–3.5.\n\n(c) **Outside view:**\n- A Poisson model with mean about 3.5 puts most of the probability on \"Three or Four,\" with substantial tails on either side.\n- Clustering of launch schedules widens the spread a little.\n- The manifest lists about 7 undated \"NET December\" candidates that could land in the window: Amazon Leo LF-04, Globalstar 2-R, Starlink 15-21, NROL-195, USSF-31, IRIDE and SDA Transport Layer E. Customer missions with no firm date in early December often slip into January, so perhaps 3–4 of these actually fly in the window.\n- Seven or more would need a pace well above anything seen since August.\n\n(d) **Surprises:**\n- **High side:** Several Cape customer missions bunch up before year end while Vandenberg keeps its fast national-security pace, giving 5–6, or rarely 7 or more.\n- **Low side:** A Falcon anomaly and stand-down, or widespread slips into January over the holidays, could leave only 0–2.\n\nTwo or fewer: 31%\nThree or Four: 42%\nFive or Six: 22%\nSeven or more: 5%",
+   "repaired": false,
+   "seconds": 9.9,
+   "usd": 0.04333,
+   "value": {
+    "Five or Six": 0.22,
+    "Seven or more": 0.05,
+    "Three or Four": 0.42,
+    "Two or fewer": 0.31
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left:** The window opens Dec 16 and closes Dec 31 UTC, about 3.5 weeks from now. The outcome will be known by Jan 1, 2027.\n\n(b) **Status quo:** No Falcon launch has a firm date inside Dec 16–31. The only firm dates are NROL-53 (Dec 10) and TH-4 (Dec 13), both before the window. Seven or so candidates are listed as \"NET December\" with no date:\n- Amazon Leo LF-04\n- Globalstar 2-R Mission 2\n- Starlink 15-21\n- NROL-195\n- USSF-31\n- IRIDE Mission 1\n- SDA Tranche 2 Transport Layer E\n\nCustomer missions on placeholder dates often slip, especially into the holidays. A realistic status-quo count is about 3–4.\n\n(c) **Outside view:**\n- Since Florida Starlink ended, Falcon 9 has averaged about 8 launches per month (Sep–Nov), and 7 in November. That scales to about 3.7–4.2 launches in a 16-day window.\n- The Christmas/New Year holiday period and the end of Starlink cadence pull the expected count down slightly, to roughly 3.3–3.6.\n- A Poisson-like distribution with a mean near 3.5 gives roughly: ≤2 ≈ 32%, 3–4 ≈ 40%, 5–6 ≈ 22%, 7+ ≈ 6%.\n- Trimming the upper tail for slips and holidays shifts this slightly lower.\n\n(d) **Unexpected outcomes:**\n- **Higher count:** Several Cape missions (Amazon Leo, Globalstar, USSF-31) cluster in late December alongside Vandenberg national-security launches and a Starlink flight, giving 5–7.\n- **Lower count:** A Falcon anomaly and stand-down, weather, or a holiday lull could hold the window to 0–2.\n\nTwo or fewer: 33%\nThree or Four: 42%\nFive or Six: 20%\nSeven or more: 5%",
+   "repaired": false,
+   "seconds": 11.4,
+   "usd": 0.02177,
+   "value": {
+    "Five or Six": 0.2,
+    "Seven or more": 0.05,
+    "Three or Four": 0.42,
+    "Two or fewer": 0.33
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.17,
+ "summary": "Three or Four: 43.3%; Two or fewer: 26.7%; Five or Six: 24.3%; Seven or more: 5.7%",
+ "tier": "T2-standard",
+ "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
+ "type": "multiple_choice"
+}

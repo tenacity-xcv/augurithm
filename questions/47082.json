@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.34459,
  "duration_s": 60.7,
+ "final": {
+  "Five or Six": 0.24333333333333332,
+  "Seven or more": 0.05666666666666667,
+  "Three or Four": 0.43333333333333335,
+  "Two or fewer": 0.26666666666666666
+ },
+ "final_raw": {
+  "Five or Six": 0.24333333333333332,
+  "Seven or more": 0.05666666666666667,
+  "Three or Four": 0.43333333333333335,
+  "Two or fewer": 0.26666666666666666
+ },
  "first_seen": "2026-12-07T18:10:12+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-07T18:11:13+00:00",
@@ -32,10 +44,47 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02121,
+   "value": {
+    "Five or Six": 0.31,
+    "Seven or more": 0.07,
+    "Three or Four": 0.46,
+    "Two or fewer": 0.16
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04333,
+   "value": {
+    "Five or Six": 0.22,
+    "Seven or more": 0.05,
+    "Three or Four": 0.42,
+    "Two or fewer": 0.31
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02177,
+   "value": {
+    "Five or Six": 0.2,
+    "Seven or more": 0.05,
+    "Three or Four": 0.42,
+    "Two or fewer": 0.33
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Three or Four: 43.3%; Two or fewer: 26.7%; Five or Six: 24.3%; Seven or more: 5.7%",
  "tier": "T2-standard",
+ "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46824"
