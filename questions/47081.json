@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.25114,
  "duration_s": 48.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-07T00:15:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-07T00:16:17+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01594,
+   "value": {
+    "1": 3.695371219616418,
+    "25": 4.12866935483871,
+    "5": 3.941539482415395,
+    "50": 4.230547253627702,
+    "75": 4.341451612903226,
+    "95": 4.54137339055794,
+    "99": 4.808455134156882
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04127,
+   "value": {
+    "1": 3.658181818181818,
+    "25": 4.121091703056768,
+    "5": 3.907385019710907,
+    "50": 4.230040404030303,
+    "75": 4.3341048034934495,
+    "95": 4.555324165042207,
+    "99": 4.832987266998131
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02276,
+   "value": {
+    "1": 3.6294367693942613,
+    "25": 4.10356615180515,
+    "5": 3.8670333986339216,
+    "50": 4.235035341635766,
+    "75": 4.356621893886338,
+    "95": 4.586764418512435,
+    "99": 4.860582725261905
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 4.23, 50% interval 4.12 to 4.34, 90% interval 3.9 to 4.56",
  "tier": "T2-standard",
+ "title": "What will be the Italian 10Y Bond Yield on December 30, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46823"
