@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.27735,
  "duration_s": 56.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-08T15:03:36+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-08T15:04:32+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02112,
+   "value": {
+    "1": 1033.414953271028,
+    "25": 1040.5305147471122,
+    "5": 1038.7535079467825,
+    "50": 1041.3454841229723,
+    "75": 1042.0053859964094,
+    "95": 1043.691888011486,
+    "99": 1046.1108405826922
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05033,
+   "value": {
+    "1": 1033.7939000648928,
+    "25": 1041.3141557639394,
+    "5": 1040.2763345195729,
+    "50": 1041.7976403169223,
+    "75": 1042.277983042282,
+    "95": 1043.276522124875,
+    "99": 1045.8119760479042
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02929,
+   "value": {
+    "1": 1033.7939000648928,
+    "25": 1041.1144365208602,
+    "5": 1040.1926165157086,
+    "50": 1041.597808865616,
+    "75": 1042.0782637992027,
+    "95": 1043.01019948314,
+    "99": 1045.6179199558267
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 1,042, 50% interval 1,041 to 1,042, 90% interval 1,040 to 1,043",
  "tier": "T2-standard",
+ "title": "What will be Lake Mead’s elevation at the end of 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46826"
