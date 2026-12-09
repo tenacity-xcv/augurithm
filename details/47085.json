@@ -1,0 +1,129 @@
+{
+ "comment": "**Forecast: Google: 53.3%; Anthropic: 41.0%; OpenAI: 2.7%; xAI: 1.0%; Meta: 1.0%; Other: 1.0%**\n\nMethod: web research (sonnet-5-5, 6 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Google 50%, Anthropic 42%, OpenAI 4%, Other 2%\n- opus-5-5 (high): Google 54%, Anthropic 41%, OpenAI 2%, xAI 1%\n- opus-5-5 (high): Google 56%, Anthropic 40%, OpenAI 2%, xAI 1%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** About 23 days remain until the January 1, 2027 check. Arena updates every few days, so there will be several refreshes, and new releases could land before then.\n\n**(b) Status quo.** On the last confirmed snapshot (Nov 22), Anthropic's Claude Fable 5.2 leads at 1525, with Google's Gemini 4 Argon at 1521. That lead is within noise. Fable has only about 1,250 votes and a wide interval, so drift could flip the order.\n\n**(c) Outside view.** This is a two-way race between Anthropic and Google. Every other lab is at least 35 points back, with OpenAI about 54 behind. The #1 spot has changed hands between Google and Anthropic several times in two months.\n\n- **Google:**\n  - Polymarket gives a Krypton release by Dec 31 about 65%.\n  - New Gemini flagships have usually entered Arena at #1, including on creative writing.\n  - Polymarket also prices Google at about 86% on the overall text board.\n  - Rough path: a release (0.65), times listing on the board by Jan 1 (about 0.8), times topping creative writing (about 0.7), gives roughly 0.35 from Krypton alone.\n- **Anthropic:**\n  - Anthropic has paused general release of new frontier models, so an Opus 5.6 in December is unlikely.\n  - Without a new Google model, Anthropic holds the status quo edge, maybe 55–60%.\n- **Combined:** Google comes out around 55–60% and Anthropic around 40%.\n\n**(d) Surprise scenarios.**\n- A surprise release such as GPT-6.3 Astra, Grok 4.8 or a new Meta Muse model jumps 50+ points. That is unlikely given the size of the gaps.\n- Anthropic quietly ships Opus 5.6 with limited access, and it appears on Arena.\n- A resolution technicality, such as the default view (style control on or off) or the `?rankBy=labs` ordering, changes which lab is listed first.\n\nAnthropic: 41%\nGoogle: 54%\nOpenAI: 2%\nxAI: 1%\nMeta: 1%\nOther: 1%\n\n**Research report**\n\n**Caveat on source dates.** Many third-party pages quote the Nov 22, 2026 Arena snapshot. The live page I fetched appears stale or cached. See RESOLUTION DETAILS.\n\nCURRENT STATE\n- **Latest creative-writing board I could find:** the Arena page (https://arena.ai/leaderboard/chat/text/creative-writing) is dated Nov 22, 2026 and was indexed about 16 days ago. Top five:\n  - 1 Claude Fable 5.2 (Max), 1,525 (Anthropic).\n  - 2 Gemini 4 Argon (High), 1,521 (Google).\n  - 3 Claude Opus 5.5 (High), 1,518 (Anthropic).\n  - 4 Gemini 4 Carbon (High), 1,518 (Google).\n  - 5 Gemini 4 Neon (xHigh), 1,504 (Google).\n  - The page says Fable 5.2 is \"4 points above rank 2\".\n- **Confidence intervals:** an aggregator reports Fable 5.2 at 1525 with a 95% interval of 1507–1543, from only 1,254 votes. Argon is 1521 (1512–1530) from 6,772 votes (https://aigrow.gg/models/leaderboard/creative-writing). The two are statistically tied.\n- **Newer confirmation:** benchlm.ai says \"Arena scores as of December 6, 2026\" and shows Fable 5.2 at 1,525 and Argon at 1,521. I could not verify that its numbers actually refreshed after Nov 22 (https://benchlm.ai/blog/posts/best-llm-writing).\n- **Earlier history:**\n  - Around Nov 6–9, Gemini 4 Argon was #1 at 1525 and Opus 5.5 was #2 at 1518 (https://pirouter.ai/rankings/creative).\n  - On Oct 8, Argon was first (Preliminary) and Opus 5.5 second (https://www.nxcode.io/resources/news/claude-vs-chatgpt-2026-which-ai-to-use).\n  - Fable 5.2 was released Nov 9 and took #1 on the Nov 22 board.\n- **Other labs:**\n  - OpenAI's best, GPT-6.2 Astra, is at 1,471 ±20, about 54 points back (benchlm).\n  - Meta's Muse Wonder (Max) is about 1,487 (Arena page).\n  - xAI's Grok 4.20 Beta 1 is at about 1,464 and Grok 4.5 at 1,451 (Arena page).\n  - Other labs are also far back.\n  - So OpenAI, xAI, Meta and Other are not close. It is a two-way race between Anthropic and Google.\n- **Direct fetch of the resolution URL:** it returned a page headed \"Text Arena\", dated Nov 20, 2026. It showed overall-text content (Fable 5.2 1,529, Argon 1,520, Opus 5.5 1,516, Carbon 1,515), not the creative-writing board. Treat it as the overall board, or as a stale or mis-rendered page.\n- **Overall text board:** Google's Gemini 4 Carbon leads on other trackers at about 1527–1539 (as of Nov 22). On the Arena page I fetched, Anthropic's Fable 5.2 led overall (Nov 20 snapshot). The sources conflict on overall text, which is a different leaderboard from the one in this question.\n\nSCHEDULED / UPCOMING\n- **Anthropic:**\n  - Opus 5.6 and Sonnet 5.6 are rumored, with A/B testing reported Nov 24–25 (TestingCatalog). Anthropic has announced nothing. As of Dec 8 the opus alias still points to Opus 5.5 (https://leanzero.net/tutorials/claude-opus-5-6-check-claude-code-model).\n  - On Nov 30, Amodei wrote that Anthropic paused general release of new frontier models until its misuse classifiers improve, and delayed next-model pretraining from November to January.\n  - A Kucoin news item says a full public release may be limited-access in December or slip to January.\n  - Eroteme AI gave 61% to \"no Opus 5.6+ release by Dec 27\" versus 27% on Polymarket. I read this as Polymarket's price for the same outcome, but the source is ambiguous.\n- **Google:**\n  - Gemini 4 Krypton is unannounced. A Polymarket market on Krypton's release gave 19% by Dec 15 and 65% by Dec 31, as of Dec 4 (https://projedefteri.com/en/blog/gemini-4-krypton-release-date/).\n  - On Dec 4, testers reported Gemini 4 Neon on Arena being routed to a different, unverified model (https://dsgnbyhl.com/en/blog/gemini-4-krypton/).\n  - Google's API docs list Argon as deprecated (checked Dec 6).\n- **Other labs:** a speculative tracker lists GPT-6.1 Luna, Grok 4.8 and Muse Spark 1.4 around Dec 10 and Gemini 4.1 around Dec 16. It is an estimate, not an announcement (https://waifuai.github.io/llm-countdowns/). Kucoin says Grok 4.8 is in limited testing and GPT-6.3 Astra is in user trials.\n- **Arena updates:** the leaderboard updates ever […]",
+ "final": {
+  "Anthropic": 0.41,
+  "Google": 0.5333333333333334,
+  "Meta": 0.01,
+  "OpenAI": 0.02666666666666667,
+  "Other": 0.01,
+  "xAI": 0.01
+ },
+ "final_raw": {
+  "Anthropic": 0.41,
+  "Google": 0.5333333333333333,
+  "Meta": 0.01,
+  "OpenAI": 0.02666666666666667,
+  "Other": 0.01,
+  "xAI": 0.01
+ },
+ "method": "mean",
+ "options": [
+  "Anthropic",
+  "Google",
+  "OpenAI",
+  "xAI",
+  "Meta",
+  "Other"
+ ],
+ "plan": {
+  "allowance_usd": 0.7747,
+  "expected_cost_usd": 0.3788,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 8.5212,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 5.0
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://arena.ai/leaderboard/chat/text/creative-writing?rankBy=labs",
+   "https://arena.ai/leaderboard/text/creative-writing"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 55,
+  "ok": true,
+  "queries": [
+   "Arena creative writing leaderboard top model December 2026",
+   "new model release December 2026 Gemini Claude GPT Grok launch",
+   "Arena creative writing leaderboard Claude Fable 5.2 Gemini 4 Argon 1525 1521",
+   "Claude Opus 5.6 release date Anthropic delayed January",
+   "Polymarket best AI model end of December 2026 text arena",
+   "Gemini 4 Krypton release Arena leaderboard December 2026"
+  ],
+  "report": "**Caveat on source dates.** Many third-party pages quote the Nov 22, 2026 Arena snapshot. The live page I fetched appears stale or cached. See RESOLUTION DETAILS.\n\nCURRENT STATE\n- **Latest creative-writing board I could find:** the Arena page (https://arena.ai/leaderboard/chat/text/creative-writing) is dated Nov 22, 2026 and was indexed about 16 days ago. Top five:\n  - 1 Claude Fable 5.2 (Max), 1,525 (Anthropic).\n  - 2 Gemini 4 Argon (High), 1,521 (Google).\n  - 3 Claude Opus 5.5 (High), 1,518 (Anthropic).\n  - 4 Gemini 4 Carbon (High), 1,518 (Google).\n  - 5 Gemini 4 Neon (xHigh), 1,504 (Google).\n  - The page says Fable 5.2 is \"4 points above rank 2\".\n- **Confidence intervals:** an aggregator reports Fable 5.2 at 1525 with a 95% interval of 1507–1543, from only 1,254 votes. Argon is 1521 (1512–1530) from 6,772 votes (https://aigrow.gg/models/leaderboard/creative-writing). The two are statistically tied.\n- **Newer confirmation:** benchlm.ai says \"Arena scores as of December 6, 2026\" and shows Fable 5.2 at 1,525 and Argon at 1,521. I could not verify that its numbers actually refreshed after Nov 22 (https://benchlm.ai/blog/posts/best-llm-writing).\n- **Earlier history:**\n  - Around Nov 6–9, Gemini 4 Argon was #1 at 1525 and Opus 5.5 was #2 at 1518 (https://pirouter.ai/rankings/creative).\n  - On Oct 8, Argon was first (Preliminary) and Opus 5.5 second (https://www.nxcode.io/resources/news/claude-vs-chatgpt-2026-which-ai-to-use).\n  - Fable 5.2 was released Nov 9 and took #1 on the Nov 22 board.\n- **Other labs:**\n  - OpenAI's best, GPT-6.2 Astra, is at 1,471 ±20, about 54 points back (benchlm).\n  - Meta's Muse Wonder (Max) is about 1,487 (Arena page).\n  - xAI's Grok 4.20 Beta 1 is at about 1,464 and Grok 4.5 at 1,451 (Arena page).\n  - Other labs are also far back.\n  - So OpenAI, xAI, Meta and Other are not close. It is a two-way race between Anthropic and Google.\n- **Direct fetch of the resolution URL:** it returned a page headed \"Text Arena\", dated Nov 20, 2026. It showed overall-text content (Fable 5.2 1,529, Argon 1,520, Opus 5.5 1,516, Carbon 1,515), not the creative-writing board. Treat it as the overall board, or as a stale or mis-rendered page.\n- **Overall text board:** Google's Gemini 4 Carbon leads on other trackers at about 1527–1539 (as of Nov 22). On the Arena page I fetched, Anthropic's Fable 5.2 led overall (Nov 20 snapshot). The sources conflict on overall text, which is a different leaderboard from the one in this question.\n\nSCHEDULED / UPCOMING\n- **Anthropic:**\n  - Opus 5.6 and Sonnet 5.6 are rumored, with A/B testing reported Nov 24–25 (TestingCatalog). Anthropic has announced nothing. As of Dec 8 the opus alias still points to Opus 5.5 (https://leanzero.net/tutorials/claude-opus-5-6-check-claude-code-model).\n  - On Nov 30, Amodei wrote that Anthropic paused general release of new frontier models until its misuse classifiers improve, and delayed next-model pretraining from November to January.\n  - A Kucoin news item says a full public release may be limited-access in December or slip to January.\n  - Eroteme AI gave 61% to \"no Opus 5.6+ release by Dec 27\" versus 27% on Polymarket. I read this as Polymarket's price for the same outcome, but the source is ambiguous.\n- **Google:**\n  - Gemini 4 Krypton is unannounced. A Polymarket market on Krypton's release gave 19% by Dec 15 and 65% by Dec 31, as of Dec 4 (https://projedefteri.com/en/blog/gemini-4-krypton-release-date/).\n  - On Dec 4, testers reported Gemini 4 Neon on Arena being routed to a different, unverified model (https://dsgnbyhl.com/en/blog/gemini-4-krypton/).\n  - Google's API docs list Argon as deprecated (checked Dec 6).\n- **Other labs:** a speculative tracker lists GPT-6.1 Luna, Grok 4.8 and Muse Spark 1.4 around Dec 10 and Gemini 4.1 around Dec 16. It is an estimate, not an announcement (https://waifuai.github.io/llm-countdowns/). Kucoin says Grok 4.8 is in limited testing and GPT-6.3 Astra is in user trials.\n- **Arena updates:** the leaderboard updates every few days. New models usually appear after launch, sometimes with a \"Preliminary\" tag and wide intervals.\n\nHISTORY AND BASE RATES\n- **Lead changes:** the creative-writing #1 has shifted between Anthropic and Google several times in about two months.\n  - Oct 8: Argon (Google).\n  - Around Nov 9: Argon (Google).\n  - Nov 22: Fable 5.2 (Anthropic).\n  - A Nov 19 article and a Dec 1 article, both from felloai, said Opus 5.5 was first, probably outdated.\n- **Margins:** the gap between #1 and #2 has been 4–7 points, within noise. A new Google or Anthropic release often adds roughly 5–20 points over the prior top.\n- **Polymarket on the overall text board:** Google was priced at 74–87% for end of year, then fell to 40% on one polymarket.us page versus Anthropic 41%. That page is undated and conflicts with other sources.\n\nMARKETS AND OTHER FORECASTS\n- **Polymarket, \"best AI model end of 2026\" (overall text board, style control off, resolves Dec 31 12:00 ET):** Google 86–87% on Dec 8 (CoinStats; polymarket.com/predictions/model); Anthropic about 10–14%; OpenAI about 2%; Meta about 1%. A polymarket.us page showed Anthropic 41%, Google 40%, OpenAI 12%. That page is undated, so it may be stale or a different market.\n- **Polymarket \"best AI model on Dec 7\":** gemini-4-carbon-high at about 97–100% (overall text).\n- **Creative writing:** I found no direct prediction market for the creative-writing leaderboard.\n\nEVIDENCE EACH WAY\n- **Anthropic:**\n  - It holds #1 on the last confirmed snapshot (Fable 5.2, 1525).\n  - It has 3 of the top 7 models, and Claude is usually the human-preference favorite on creative writing.\n  - A possible Opus 5.6 release would add to this, but the pause on new frontier models makes a December release less likely.\n- **Google:**\n  - Argon is 4 points behind and within noise.\n  - Google has 4 of the top 5 (Argon, Carbon, Neon, Hydrogen).\n  - Possible Krypton or Gemini 4.1 releases carry roughly a 65% chance of a Krypton release by Dec 31.\n  - Argon's score was marked Preliminary earlier, and Fable 5.2's interval is wide. Rank flips from vote drift are plausible.\n- **OpenAI, xAI, Meta, Other:** each is 35 or more points behind (OpenAI about 54). Only a surprise release such as Grok 4.8, GPT-6.3 or Muse Spark 1.4 could change that, and none is confirmed.\n\nRESOLUTION DETAILS TO WATCH\n- **Which score counts:** the question says \"highest Model Score\" on the creative-writing page with `?rankBy=labs`. That view may list the best model per lab. The tiebreaker is the lab with the higher model rank.\n- **Page default:** the URL I fetched returned overall-text content. Check which view (style control on or off, default view) the resolver sees. Arena's defaults may differ from overall-text rank.\n- **Resolution timing:** the check is on or after Jan 1, 2027, with a Wayback fallback near noon UTC on Jan 1 and the Hugging Face \"creative_writing\" dataset as a secondary source.\n- **Ties and ordering:** scores are rounded integers, so ties are possible. The \"Rank\" column can list models with overlapping intervals as rank 1. A lab with a lower numeric score but a better rank could win on the tiebreaker.\n- **Lab labelling:** Google covers Gemini and Gemma. Meta's models are the Muse series. xAI is Grok. Alibaba, DeepSeek, Z.ai, Xiaomi and others count as Other.\n\nNOT FOUND\n- A direct read of the live creative-writing page after Nov 22. The fetch returned a Nov 20 overall-text view.\n- Any prediction market specific to the creative-writing leaderboard.\n- Confirmation that Krypton, Opus 5.6 or other new models are on Arena or have launch dates.\n- The Hugging Face dataset content.\n- Several third-party pages contain stale or inconsistent claims, such as felloai's \"Opus 5.5 first\". The most reliable data are the Arena page's own Nov 22 snapshot and aggregators that match it.",
+  "seconds": 33.8,
+  "usd": 0.27853
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) About 23 days remain until the outcome is known (Jan 1, 2027). Forecasts close in a few hours.\n\n(b) If nothing changes, the last confirmed snapshot (Nov 22) puts Anthropic's Claude Fable 5.2 first at 1525. Google's Gemini 4 Argon is at 1521, a gap that is within noise. Fable 5.2's interval is wide, since it rests on only about 1,254 votes. As more votes arrive, its score could drift in either direction.\n\n(c) Outside view:\n- Over the past two months, #1 has alternated between Google and Anthropic. These two labs hold essentially all of the top places.\n- OpenAI trails by about 54 points, Meta by about 38 and xAI by about 60. Closing that gap in three weeks would take a surprise release, and none is confirmed.\n- Anthropic has paused general release of new frontier models, so a new Opus is less likely before Jan 1. Fable 5.2 will probably stay its best model.\n- Google may release Gemini 4 Krypton (about 65% by Dec 31 on Polymarket). A new Google flagship would likely take #1 on creative writing, though Claude models tend to be strong on creative writing.\n- Argon's deprecation in the API doesn't necessarily remove it from the leaderboard.\n- Vote drift also matters. A model that debuts at #1 with few votes often regresses, so Fable 5.2 may slip below Argon as votes accumulate. Argon, with 6,772 votes, is the more stable estimate. The 4-point gap is within noise, so it is roughly a coin flip, tilted slightly toward Google because of its release pipeline.\n- Google also holds 4 of the top 5 positions and leads the overall board strongly. Creative writing, however, tends to favor Claude.\n\n(d) Surprise scenarios:\n- A new OpenAI model (GPT-6.3 Astra or similar) jumps 50 or more points, which is unlikely.\n- Fable 5.2 is deprecated or rescored, or Anthropic ships Opus 5.6 and takes a clear lead.\n- A Krypton release with a big creative-writing gain gives Google a clear lead.\n- The resolution page defaults to a different view that changes the ordering.\n\nMy estimate is Anthropic 42%, Google 50%, with the remainder spread thinly across the other options.\n\nAnthropic: 42%\nGoogle: 50%\nOpenAI: 4%\nxAI: 1%\nMeta: 1%\nOther: 2%",
+   "repaired": false,
+   "seconds": 6.7,
+   "usd": 0.01782,
+   "value": {
+    "Anthropic": 0.42,
+    "Google": 0.5,
+    "Meta": 0.01,
+    "OpenAI": 0.04,
+    "Other": 0.02,
+    "xAI": 0.01
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 23 days remain until the January 1, 2027 check. Arena updates every few days, so there will be several refreshes, and new releases could land before then.\n\n**(b) Status quo.** On the last confirmed snapshot (Nov 22), Anthropic's Claude Fable 5.2 leads at 1525, with Google's Gemini 4 Argon at 1521. That lead is within noise. Fable has only about 1,250 votes and a wide interval, so drift could flip the order.\n\n**(c) Outside view.** This is a two-way race between Anthropic and Google. Every other lab is at least 35 points back, with OpenAI about 54 behind. The #1 spot has changed hands between Google and Anthropic several times in two months.\n\n- **Google:**\n  - Polymarket gives a Krypton release by Dec 31 about 65%.\n  - New Gemini flagships have usually entered Arena at #1, including on creative writing.\n  - Polymarket also prices Google at about 86% on the overall text board.\n  - Rough path: a release (0.65), times listing on the board by Jan 1 (about 0.8), times topping creative writing (about 0.7), gives roughly 0.35 from Krypton alone.\n- **Anthropic:**\n  - Anthropic has paused general release of new frontier models, so an Opus 5.6 in December is unlikely.\n  - Without a new Google model, Anthropic holds the status quo edge, maybe 55–60%.\n- **Combined:** Google comes out around 55–60% and Anthropic around 40%.\n\n**(d) Surprise scenarios.**\n- A surprise release such as GPT-6.3 Astra, Grok 4.8 or a new Meta Muse model jumps 50+ points. That is unlikely given the size of the gaps.\n- Anthropic quietly ships Opus 5.6 with limited access, and it appears on Arena.\n- A resolution technicality, such as the default view (style control on or off) or the `?rankBy=labs` ordering, changes which lab is listed first.\n\nAnthropic: 41%\nGoogle: 54%\nOpenAI: 2%\nxAI: 1%\nMeta: 1%\nOther: 1%",
+   "repaired": false,
+   "seconds": 13.1,
+   "usd": 0.04886,
+   "value": {
+    "Anthropic": 0.41,
+    "Google": 0.54,
+    "Meta": 0.01,
+    "OpenAI": 0.02,
+    "Other": 0.01,
+    "xAI": 0.01
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left:** about 23 days until the January 1, 2027 check. That is enough for one or two major model releases and a lot of vote drift on Arena.\n\n(b) **Status quo:** Anthropic's Claude Fable 5.2 leads at 1525, against Google's Gemini 4 Argon at 1521. Fable has only about 1.25k votes and a wide interval (1507–1543). Newly released models often lose a few points as votes accumulate, so a 4-point lead is fragile. Argon held #1 before Fable arrived. If nothing new is released, Anthropic is a modest favorite, roughly 55–60%.\n\n(c) **Outside view:**\n- **Two-way race:** #1 has changed hands between Google and Anthropic several times in two months, with margins inside the noise. No other lab is within 35 points.\n- **Google upside:**\n  - Polymarket gives about 65% for Gemini 4 Krypton to release by Dec 31.\n  - New Gemini flagships typically debut 10–20 points above the previous top and have repeatedly taken creative-writing #1.\n  - Polymarket's overall-text market (about 86% Google) also shows strong Google momentum, though that is a different board.\n- **Anthropic upside is limited:** Amodei's Nov 30 pause on frontier releases makes an Opus 5.6 release in December less likely.\n- **Combining the paths:** if Krypton launches and reaches Arena by Jan 1, Google likely wins, about 85%. Without it, the race is roughly 40/60 Google–Anthropic. That gives Google about 60%, which I shade down for release slippage and Arena listing lag.\n\n(d) **Upset scenarios:**\n- Krypton slips into January while Fable's score holds, so Anthropic keeps #1.\n- Anthropic quietly releases Opus 5.6 or a limited-access model that appears on Arena.\n- Less likely, a surprise GPT-6.3, Grok 4.8 or Muse release jumps more than 40 points. That is historically rare for creative writing.\n- A technicality, such as a tie resolved by rank or a page-view quirk, flips the result between the top two.\n\nAnthropic: 40%\nGoogle: 56%\nOpenAI: 2%\nxAI: 1%\nMeta: 1%\nOther: 0%",
+   "repaired": false,
+   "seconds": 13.0,
+   "usd": 0.02562,
+   "value": {
+    "Anthropic": 0.4,
+    "Google": 0.56,
+    "Meta": 0.01,
+    "OpenAI": 0.02,
+    "Other": 0.0,
+    "xAI": 0.01
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.06000000000000005,
+ "summary": "Google: 53.3%; Anthropic: 41.0%; OpenAI: 2.7%; xAI: 1.0%; Meta: 1.0%; Other: 1.0%",
+ "tier": "T2-standard",
+ "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+ "type": "multiple_choice"
+}

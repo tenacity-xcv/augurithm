@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.37082,
  "duration_s": 64.0,
+ "final": {
+  "Anthropic": 0.41,
+  "Google": 0.5333333333333334,
+  "Meta": 0.01,
+  "OpenAI": 0.02666666666666667,
+  "Other": 0.01,
+  "xAI": 0.01
+ },
+ "final_raw": {
+  "Anthropic": 0.41,
+  "Google": 0.5333333333333333,
+  "Meta": 0.01,
+  "OpenAI": 0.02666666666666667,
+  "Other": 0.01,
+  "xAI": 0.01
+ },
  "first_seen": "2026-12-08T21:10:32+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-08T21:11:36+00:00",
@@ -32,10 +48,53 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01782,
+   "value": {
+    "Anthropic": 0.42,
+    "Google": 0.5,
+    "Meta": 0.01,
+    "OpenAI": 0.04,
+    "Other": 0.02,
+    "xAI": 0.01
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04886,
+   "value": {
+    "Anthropic": 0.41,
+    "Google": 0.54,
+    "Meta": 0.01,
+    "OpenAI": 0.02,
+    "Other": 0.01,
+    "xAI": 0.01
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02562,
+   "value": {
+    "Anthropic": 0.4,
+    "Google": 0.56,
+    "Meta": 0.01,
+    "OpenAI": 0.02,
+    "Other": 0.0,
+    "xAI": 0.01
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Google: 53.3%; Anthropic: 41.0%; OpenAI: 2.7%; xAI: 1.0%; Meta: 1.0%; Other: 1.0%",
  "tier": "T2-standard",
+ "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46827"
