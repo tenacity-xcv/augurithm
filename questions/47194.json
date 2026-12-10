@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.41643,
  "duration_s": 74.7,
+ "final": {
+  "Carolyn Rodrigues Birkett": 0.023333333333333334,
+  "Lana Nusseibeh": 0.3233333333333333,
+  "No Selection in 2026": 0.3533333333333333,
+  "Other": 0.09000000000000001,
+  "Rafael Grossi": 0.03,
+  "Rebeca Grynspan": 0.18000000000000002
+ },
+ "final_raw": {
+  "Carolyn Rodrigues Birkett": 0.023333333333333334,
+  "Lana Nusseibeh": 0.3233333333333333,
+  "No Selection in 2026": 0.35333333333333333,
+  "Other": 0.09000000000000001,
+  "Rafael Grossi": 0.03,
+  "Rebeca Grynspan": 0.18000000000000002
+ },
  "first_seen": "2026-12-10T18:16:09+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-10T18:17:23+00:00",
@@ -32,10 +48,53 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02836,
+   "value": {
+    "Carolyn Rodrigues Birkett": 0.03,
+    "Lana Nusseibeh": 0.3,
+    "No Selection in 2026": 0.37,
+    "Other": 0.05,
+    "Rafael Grossi": 0.03,
+    "Rebeca Grynspan": 0.22
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05627,
+   "value": {
+    "Carolyn Rodrigues Birkett": 0.02,
+    "Lana Nusseibeh": 0.39,
+    "No Selection in 2026": 0.28,
+    "Other": 0.12,
+    "Rafael Grossi": 0.03,
+    "Rebeca Grynspan": 0.16
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02927,
+   "value": {
+    "Carolyn Rodrigues Birkett": 0.02,
+    "Lana Nusseibeh": 0.28,
+    "No Selection in 2026": 0.41,
+    "Other": 0.1,
+    "Rafael Grossi": 0.03,
+    "Rebeca Grynspan": 0.16
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "No Selection in 2026: 35.3%; Lana Nusseibeh: 32.3%; Rebeca Grynspan: 18.0%; Other: 9.0%; Rafael Grossi: 3.0%; Carolyn Rodrigues Birkett: 2.3%",
  "tier": "T2-standard",
+ "title": "Who will be the next UN Secretary-General?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46940"
