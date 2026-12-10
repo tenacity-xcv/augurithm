@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.26024,
  "duration_s": 54.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-10T09:18:50+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-10T09:19:44+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02213,
+   "value": {
+    "1": 14.395058623544159,
+    "25": 15.727687954729184,
+    "5": 15.60649246232266,
+    "50": 15.799393203883495,
+    "75": 15.884828282828284,
+    "95": 16.064750498970064,
+    "99": 16.223970037453185
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05101,
+   "value": {
+    "1": 14.387904597241771,
+    "25": 15.717704122877931,
+    "5": 15.57293881652871,
+    "50": 15.809078042867494,
+    "75": 15.904787878787879,
+    "95": 16.086340849181212,
+    "99": 16.260505836575874
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02671,
+   "value": {
+    "1": 14.39364705486703,
+    "25": 15.717704122877931,
+    "5": 15.596562814067843,
+    "50": 15.799090173878618,
+    "75": 15.884828282828284,
+    "95": 16.055920397915695,
+    "99": 16.238250950570343
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 15.8, 50% interval 15.7 to 15.9, 90% interval 15.6 to 16.1",
  "tier": "T2-standard",
+ "title": "What will Lake Okeechobee's daily stage (feet, NGVD29) be on December 21, 2026, according to the USACE Jacksonville District?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46937"
