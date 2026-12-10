@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.39759,
  "duration_s": 64.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-10T00:02:38+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-10T00:03:42+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02321,
+   "value": {
+    "1": 0.12629697182547459,
+    "25": 0.36449644314061247,
+    "5": 0.2756347289236047,
+    "50": 0.41110689834653763,
+    "75": 0.4533759171629374,
+    "95": 0.5388828812704358,
+    "99": 0.8212772982082059
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05407,
+   "value": {
+    "1": 0.07715132881797794,
+    "25": 0.3394290733558681,
+    "5": 0.21351341316149333,
+    "50": 0.40020002401098526,
+    "75": 0.45604308209947664,
+    "95": 0.5621079695460629,
+    "99": 0.8345298257635764
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03176,
+   "value": {
+    "1": 0.08232387998515063,
+    "25": 0.32461633763238446,
+    "5": 0.20498172676739526,
+    "50": 0.3902200264110736,
+    "75": 0.44607305572232886,
+    "95": 0.5523523774898698,
+    "99": 0.8317566024499857
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-17T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.402, 50% interval 0.342 to 0.452, 90% interval 0.23 to 0.551",
  "tier": "T2-standard",
+ "title": "What will NIKE report as its GAAP diluted earnings per share for Q2 FY2027?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46935"
