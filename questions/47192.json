@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.3358,
  "duration_s": 61.0,
+ "final": 0.67,
+ "final_raw": 0.67,
  "first_seen": "2026-12-10T12:11:22+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-10T12:12:22+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01696,
+   "value": 0.72
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05025,
+   "value": 0.67
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02841,
+   "value": 0.61
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "67.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46938"
