@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.25792,
  "duration_s": 55.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-11T18:15:08+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-11T18:16:03+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01789,
+   "value": {
+    "1": null,
+    "25": 14.273573045008801,
+    "5": null,
+    "50": 19.552870090634443,
+    "75": 26.655310621242485,
+    "95": 40.624850364492445,
+    "99": 49.21772639691715
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05149,
+   "value": {
+    "1": null,
+    "25": 15.01510574018127,
+    "5": null,
+    "50": 19.55957385557278,
+    "75": 25.89265111489177,
+    "95": 38.65510597302504,
+    "99": 47.265993265993274
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02812,
+   "value": {
+    "1": null,
+    "25": 14.273573045008801,
+    "5": null,
+    "50": 19.569760679937374,
+    "75": 26.883872584690565,
+    "95": 38.65510597302504,
+    "99": 47.265993265993274
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 19.6, 50% interval 14.6 to 26.5, 90% interval outside range to 39.5",
  "tier": "T2-standard",
+ "title": "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46943"
