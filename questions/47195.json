@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32867,
  "duration_s": 51.4,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-11T03:13:30+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-11T03:14:22+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01545,
+   "value": {
+    "1": 73.92903225369406,
+    "25": 81.9774011299435,
+    "5": 79.32238806074923,
+    "50": 83.19886822958772,
+    "75": 84.61743341404359,
+    "95": 87.79920948694402,
+    "99": 92.07492795389047
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04231,
+   "value": {
+    "1": 74.0796610023023,
+    "25": 81.88327948321235,
+    "5": 79.72629482071713,
+    "50": 82.94936325052583,
+    "75": 84.09055118110236,
+    "95": 86.51128712745123,
+    "99": 91.5
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02404,
+   "value": {
+    "1": 74.0796610023023,
+    "25": 81.88327948321235,
+    "5": 79.81393034915497,
+    "50": 82.94936325052583,
+    "75": 84.06441841670342,
+    "95": 86.42294757760862,
+    "99": 91.5
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-23T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 83.0, 50% interval 81.9 to 84.2, 90% interval 79.6 to 87.1",
  "tier": "T2-standard",
+ "title": "What will be Russia's official US Dollar/Russian Ruble exchange rate on December 22, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46941"
