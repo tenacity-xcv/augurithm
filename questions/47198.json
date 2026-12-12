@@ -4,6 +4,16 @@
  "comment_posted": true,
  "cost_usd": 0.23117,
  "duration_s": 45.0,
+ "final": {
+  "No usable engineering or science data": 0.05333333333333334,
+  "Science data resumed": 0.11333333333333334,
+  "Usable engineering data restored": 0.8333333333333333
+ },
+ "final_raw": {
+  "No usable engineering or science data": 0.05333333333333334,
+  "Science data resumed": 0.11333333333333334,
+  "Usable engineering data restored": 0.8333333333333334
+ },
  "first_seen": "2026-12-11T21:07:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-11T21:08:30+00:00",
@@ -32,10 +42,44 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01275,
+   "value": {
+    "No usable engineering or science data": 0.04,
+    "Science data resumed": 0.08,
+    "Usable engineering data restored": 0.88
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03434,
+   "value": {
+    "No usable engineering or science data": 0.06,
+    "Science data resumed": 0.12,
+    "Usable engineering data restored": 0.82
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0169,
+   "value": {
+    "No usable engineering or science data": 0.06,
+    "Science data resumed": 0.14,
+    "Usable engineering data restored": 0.8
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-27T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Usable engineering data restored: 83.3%; Science data resumed: 11.3%; No usable engineering or science data: 5.3%",
  "tier": "T2-standard",
+ "title": "What will be Voyager 1's data-return status as of December 23, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/46944"
