@@ -1,0 +1,19 @@
+#!/bin/bash
+# Simulated date: "now" is the simulated clock. Understands the forms the workflow
+# scripts use: `date -u +FMT`, `date -u -d '-90 minutes' +FMT`, `date -u -d VALUE +FMT`.
+now=$(cat "$SIM_DIR/clock")
+value=""
+format=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -u) ;;
+    -d) shift; value="$1" ;;
+    +*) format="$1" ;;
+  esac
+  shift
+done
+if [ -z "$value" ]; then exec "$REAL_DATE" -u -d "@$now" "$format"; fi
+case "$value" in
+  -*minutes) minutes=${value#-}; minutes=${minutes%% *}; exec "$REAL_DATE" -u -d "@$(( now - minutes * 60 ))" "$format" ;;
+  *) exec "$REAL_DATE" -u -d "$value" "$format" ;;
+esac

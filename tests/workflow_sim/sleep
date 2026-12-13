@@ -1,0 +1,4 @@
+#!/bin/bash
+# Simulated sleep: advances the simulated clock instead of waiting.
+now=$(cat "$SIM_DIR/clock")
+echo $(( now + ${1%.*} )) > "$SIM_DIR/clock"
