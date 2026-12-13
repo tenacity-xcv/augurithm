@@ -1,5 +1,5 @@
 {
- "attempts": 1,
+ "attempts": 2,
  "close_time": "2028-11-06T12:00:00+00:00",
  "comment_posted": true,
  "cost_usd": 0.20292,
@@ -7,20 +7,20 @@
  "first_seen": "2026-11-29T23:04:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-11-29T23:08:37+00:00",
- "last_attempt": "2026-11-29T23:07:13+00:00",
+ "last_attempt": "2026-12-13T10:20:32+00:00",
  "method": "mean",
  "n_runs_failed": 0,
  "n_runs_ok": 3,
  "open_time": "2026-10-17T06:00:00+00:00",
  "parse_fallbacks": 0,
  "plan": {
-  "allowance_usd": 0.9733,
-  "expected_cost_usd": 0.65,
+  "allowance_usd": 0.6151,
+  "expected_cost_usd": 0.3671,
   "reason": "capped by command line",
-  "remaining_usd": 85.7616,
+  "remaining_usd": 91.2143,
   "stop": false,
   "tier": "T1-lean",
-  "weighted_demand": 43.55
+  "weighted_demand": 73.64
  },
  "post_id": 46223,
  "question_id": 46450,
