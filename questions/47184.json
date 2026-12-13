@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34005,
  "duration_s": 62.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-13T15:01:04+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-13T15:02:07+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02152,
+   "value": {
+    "1": -0.48364677053129274,
+    "25": -0.091169263282319,
+    "5": -0.4182338526564638,
+    "50": 0.317661473435362,
+    "75": 4.0594059405940595,
+    "95": 9.05506117037717,
+    "99": 9.411012234075434
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05648,
+   "value": {
+    "1": -0.4831932773109244,
+    "25": -0.07983193277310924,
+    "5": -0.4159663865546218,
+    "50": 0.3403361344537815,
+    "75": 2.6941910919574834,
+    "95": 8.726519336503769,
+    "99": 9.345303867300753
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03248,
+   "value": {
+    "1": -0.4831932773109244,
+    "25": -0.07983193277310924,
+    "5": -0.4159663865546218,
+    "50": 0.3403361344537815,
+    "75": 3.0123339658444026,
+    "95": 9.017374517374517,
+    "99": 9.403474903474903
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-28T09:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.333, 50% interval -0.0837 to 3.14, 90% interval -0.417 to 8.97",
  "tier": "T2-standard",
+ "title": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46930"
