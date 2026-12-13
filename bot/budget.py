@@ -125,6 +125,10 @@ class Brake:
     def expected_poisson(
         self, tournament: Tournament, records: list[dict[str, Any]], now: datetime, until: datetime
     ) -> float:
+        if tournament.questions_until is not None:
+            # the question stream of this tournament ends with that day
+            last_day = tournament.questions_until + timedelta(days=1)
+            until = min(until, datetime(last_day.year, last_day.month, last_day.day, tzinfo=UTC))
         days_left = max(0.0, (until - now).total_seconds() / 86400)
         first = self._first_observation(records)
         observed_days = 0.0

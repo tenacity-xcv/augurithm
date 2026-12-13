@@ -42,8 +42,8 @@ kept current; significant changes are dated in [CHANGELOG.md](CHANGELOG.md).
 
 The bot has a fixed monthly budget. Before each question it derives an allowance from
 the remaining budget, the expected number of further questions until the budget
-renews, and the relative value of the tournament, and picks the richest configuration
-that fits. Configurations differ in the research model and depth and in the number
+renews (a tournament whose questions end earlier is counted only until then), and the
+relative value of the tournament, and picks the richest configuration that fits. Configurations differ in the research model and depth and in the number
 and strength of the forecasting models. See `bot/budget.py` and `config.toml`.
 
 ## Models and tools

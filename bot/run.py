@@ -582,8 +582,13 @@ def cmd_check(args: argparse.Namespace) -> int:
                     f"{len(recent)} closed or resolved (first page), newest of those published {newest[:16] or 'n/a'}"
                 )
                 if not open_posts and not recent and not upcoming:
-                    failures += 1
-                    print(f"Metaculus: FAILED tournament {t.key} has no posts under this name")
+                    if t.model == "rounds":
+                        # A finished round moves to a tournament of its own, so the name is
+                        # empty until the next round publishes its questions.
+                        print(f"Metaculus: tournament {t.key} has no posts under this name right now (normal between rounds)")
+                    else:
+                        failures += 1
+                        print(f"Metaculus: FAILED tournament {t.key} has no posts under this name")
         except Exception as exc:  # noqa: BLE001
             failures += 1
             print(f"Metaculus: FAILED {type(exc).__name__}: {str(exc)[:300]}")

@@ -2,6 +2,25 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-13: budget brake knows when the season's questions end; operation
+
+- Budget brake: no further questions of the Fall tournament are expected after
+  2026-12-20 (`questions_until` in `config.toml`). The season's announcement says that
+  questions stop opening "a few weeks before January 1, 2027"; until now the brake
+  expected them until the budget renews on 2027-01-09 and held back money for questions
+  that will not come. Effect: richer configurations for the questions that do come,
+  mainly in the MiniBench round that starts on 2026-12-28. The day is an estimate and
+  is checked every week against the arrivals. Nothing else about how a forecast is made
+  has changed.
+- Operation: the score check now finds resolved questions. The list of posts marks a
+  tournament question as resolved without giving its resolution, and a MiniBench round
+  moves to a tournament of its own when it is over; the check therefore looks up the
+  bot's forecasts across all tournaments and reads each resolved question on its own.
+- Operation: a link of the temporary trigger checks that its successor and the
+  forecasting run really started and leaves only when a successor is waiting (on
+  2026-12-07 GitHub accepted both starts and then failed the runs at startup; nothing
+  ran for 160 minutes, no question was missed).
+
 ## 2026-12-06: operation only, no change to how the bot forecasts
 
 - Cost estimates of the configurations (priors of the budget brake) follow the real

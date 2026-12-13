@@ -44,7 +44,8 @@ mc_aggregation = "mean"
 # ---------------------------------------------------------------------------------
 # Tournaments. "weight" is the relative value of one question for the budget brake.
 # "prior_per_day" is the expected number of new questions per day (prior, updated
-# from what the bot actually sees). MiniBench arrives in rounds, see [minibench].
+# from what the bot actually sees). "questions_until" (optional) is the last day on
+# which new questions are expected. MiniBench arrives in rounds, see [minibench].
 # ---------------------------------------------------------------------------------
 [[tournament]]
 id = "minibench"
@@ -61,6 +62,11 @@ enabled = true
 weight = 0.5
 model = "poisson"
 prior_per_day = 3.0
+# Last day (UTC) on which the brake expects new questions. The season's announcement
+# says that questions stop opening "a few weeks before January 1, 2027"; the day itself
+# is not published, so this is an estimate that is checked every week against the
+# arrivals. Questions that still arrive later are forecast as usual.
+questions_until = "2026-12-20"
 
 [minibench]
 # A known first day of a round (Monday) and the round length in days.

@@ -52,6 +52,8 @@ class Tournament:
     model: str  # "poisson" or "rounds"
     prior_per_day: float = 0.0
     slug: str | None = None
+    # Last day (UTC) on which new questions are expected; None = no known end.
+    questions_until: date | None = None
 
     @property
     def key(self) -> str:
@@ -152,6 +154,7 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
             model=t.get("model", "poisson"),
             prior_per_day=float(t.get("prior_per_day", 0.0)),
             slug=t.get("slug"),
+            questions_until=date.fromisoformat(str(t["questions_until"])) if t.get("questions_until") else None,
         )
         for t in raw["tournament"]
     )

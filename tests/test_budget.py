@@ -60,8 +60,10 @@ def test_safety_factor_scales_spend(tmp_path):
 
 # ------------------------------------------------------------------- expected questions
 def test_poisson_prior_then_evidence(tmp_path):
+    from dataclasses import replace
+
     cfg, state, brake = make(tmp_path, cycle_day=14)
-    main = cfg.tournament("fall-futureeval-2026")
+    main = replace(cfg.tournament("fall-futureeval-2026"), questions_until=None)
     now = dt(2026, 12, 4)
     until = dt(2026, 12, 14)
     # nothing observed yet: the prior decides (3 per day for 10 days)
@@ -72,6 +74,44 @@ def test_poisson_prior_then_evidence(tmp_path):
     ]
     expected = brake.expected_poisson(main, records, now, until)
     assert 15 < expected < 25
+
+
+def test_no_questions_are_expected_after_the_end_of_a_question_stream(tmp_path):
+    from dataclasses import replace
+    from datetime import date
+
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    main = replace(cfg.tournament("fall-futureeval-2026"), questions_until=date(2026, 12, 20), prior_per_day=3.0)
+    until = dt(2027, 1, 9)
+    open_end = replace(main, questions_until=None)
+    # a week before the end: seven and a half days of arrivals instead of almost four weeks
+    now = dt(2026, 12, 13, 12)
+    assert brake.expected_poisson(open_end, [], now, until) == pytest.approx(3.0 * 26.5)
+    assert brake.expected_poisson(main, [], now, until) == pytest.approx(3.0 * 7.5)
+    # the last day counts in full, the day after counts nothing
+    assert brake.expected_poisson(main, [], dt(2026, 12, 20), until) == pytest.approx(3.0)
+    assert brake.expected_poisson(main, [], dt(2026, 12, 21), until) == 0.0
+    assert brake.expected_poisson(main, [], dt(2026, 12, 28), until) == 0.0
+    # an end after the budget cycle changes nothing
+    later = replace(main, questions_until=date(2027, 2, 1))
+    assert brake.expected_poisson(later, [], now, until) == pytest.approx(3.0 * 26.5)
+
+
+def test_money_planned_for_questions_that_will_not_come_goes_to_the_others(tmp_path):
+    from dataclasses import replace
+    from datetime import date
+
+    cfg = load_config()
+    now = dt(2026, 12, 13, 12)
+
+    def allowance(questions_until):
+        tournaments = tuple(
+            replace(t, questions_until=questions_until) if t.key == "fall-futureeval-2026" else t for t in cfg.tournaments
+        )
+        brake = Brake(replace(cfg, tournaments=tournaments, cycle_day=9), State(tmp_path))
+        return brake.plan("minibench", now).allowance_usd
+
+    assert allowance(date(2026, 12, 20)) > allowance(None) * 1.3
 
 
 def test_rounds_calendar_before_anything_was_seen(tmp_path):

@@ -7,11 +7,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "12,42 * * * *"
-  # GitHub drops most scheduled runs of this repository. The watchdog therefore also runs
-  # whenever a link of the bridge has ended, so a broken chain is restarted within minutes.
-  workflow_run:
-    workflows: ["Bridge"]
-    types: [completed]
 
 permissions:
   actions: write
