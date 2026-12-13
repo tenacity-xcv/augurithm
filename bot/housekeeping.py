@@ -84,12 +84,13 @@ def awaiting_scores(state: State, now: datetime) -> dict[int, dict[str, Any]]:
 
 
 def find_resolved(
-    metaculus: Any, cfg: Config, user_id: Any, waiting: dict[int, dict[str, Any]]
+    metaculus: Any, cfg: Config, user_id: Any, waiting: dict[int, dict[str, Any]], unmatched: list[str] | None = None
 ) -> tuple[dict[int, dict[str, Any]], dict[str, Any]]:
     """Look up which of the waiting questions have resolved.
 
     Returns (question id -> question JSON, lookup name -> (posts returned, waiting
-    questions among them) or the name of the error).
+    questions among them) or the name of the error). If a list is passed as
+    `unmatched`, it receives a few descriptions of returned posts that matched nothing.
 
     The first lookup asks for everything the bot account forecast, in any tournament:
     a MiniBench round moves to a tournament of its own (minibench-YYYY-MM-DD) once it
@@ -113,6 +114,7 @@ def find_resolved(
             continue
         hits = 0
         for post in posts:
+            matched = False
             for qjson in _questions_in_post(post):
                 try:
                     qid = int(qjson.get("id"))
@@ -121,11 +123,26 @@ def find_resolved(
                 if qid not in waiting or qjson.get("resolution") in (None, ""):
                     continue
                 hits += 1
+                matched = True
                 # prefer the answer that already carries a score
                 if qid not in found or not _scores_in(found[qid]):
                     found[qid] = qjson
+            if not matched and unmatched is not None and sum(1 for line in unmatched if line.startswith(label)) < 3:
+                unmatched.append(f"{label}: {_describe_post(post, waiting)}")
         report[label] = (len(posts), hits)
     return found, report
+
+
+def _describe_post(post: dict[str, Any], waiting: dict[int, dict[str, Any]]) -> str:
+    """Shape of a resolved post that matched nothing we wait for (ids, status, resolution; no content)."""
+    parts = []
+    for qjson in _questions_in_post(post):
+        qid = qjson.get("id")
+        known = "waited for" if str(qid).isdigit() and int(qid) in waiting else "not waited for"
+        parts.append(f"question {qid} ({known}), status {qjson.get('status')!r}, resolution {qjson.get('resolution')!r}")
+    if not parts:
+        parts.append("no question found, keys " + ",".join(sorted(str(k) for k in post.keys()))[:300])
+    return f"post {post.get('id')}: " + "; ".join(parts[:4])
 
 
 def _scores_in(qjson: dict[str, Any]) -> dict[str, Any]:
@@ -190,7 +207,8 @@ def score_lookup_report(state: State, metaculus: Any, cfg: Config, now: datetime
         return not rec.get("resolved") and close is not None and close < now and due is not None and due < now
 
     due = {qid: rec for qid, rec in waiting.items() if is_due(rec)}
-    found, report = find_resolved(metaculus, cfg, user_id, waiting)
+    unmatched: list[str] = []
+    found, report = find_resolved(metaculus, cfg, user_id, waiting, unmatched)
     with_score = sum(1 for q in found.values() if any(v is not None for v in _scores_in(q).values()))
     lines = [
         f"scores: {len(waiting)} forecast question(s) without a resolution or score on record, {len(due)} of them past "
@@ -201,6 +219,7 @@ def score_lookup_report(state: State, metaculus: Any, cfg: Config, now: datetime
             lines.append(f"scores: lookup {label}: {result[0]} resolved post(s), {result[1]} of the questions waited for")
         else:
             lines.append(f"scores: lookup {label}: FAILED {result}")
+    lines += [f"scores: returned without a match, {line}" for line in unmatched]
     shown: dict[str, int] = {}
     for rec in sorted((r for qid, r in due.items() if qid not in found), key=lambda r: str(r.get("scheduled_resolve_time"))):
         key = str(rec.get("tournament"))

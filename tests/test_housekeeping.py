@@ -129,8 +129,10 @@ def test_report_for_the_online_check_reads_only_closed_questions_that_are_due(tm
     forecast_record(state, 1062)  # due, not found: the report asks Metaculus about it
     forecast_record(state, 1063, closed_days_ago=1, due_days_ago=-5)  # closed, not due yet
     forecast_record(state, 1064, closed_days_ago=-0.05, due_days_ago=-9)  # still open: never looked at
+    stranger = resolved_post(99, 9999, status="resolved")
+    odd = {"id": 98, "conditional": {}}
     source = ScoreSource(
-        {None: [resolved_post(61, 1061)]},
+        {None: [resolved_post(61, 1061), stranger, odd]},
         posts_by_id={62: {"id": 62, "question": {"id": 1062, "status": "closed", "resolution": None},
                           "projects": {"default_project": {"id": 5, "slug": "minibench-2026-11-30"}}}},
     )
@@ -138,7 +140,9 @@ def test_report_for_the_online_check_reads_only_closed_questions_that_are_due(tm
     text = "\n".join(lines)
     assert "4 forecast question(s) without a resolution or score on record, 2 of them past" in lines[0]
     assert "finds 1 resolved, 1 with a score" in lines[0]
-    assert "lookup all tournaments: 1 resolved post(s), 1 of the questions waited for" in text
+    assert "lookup all tournaments: 3 resolved post(s), 1 of the questions waited for" in text
+    assert "returned without a match, all tournaments: post 99: question 9999 (not waited for), status 'resolved', resolution 'yes'" in text
+    assert "returned without a match, all tournaments: post 98: no question found, keys conditional,id" in text
     assert "question 1062 (minibench), due 2026-12-11: status 'closed', resolution None, project 'minibench-2026-11-30'" in text
     assert source.read_posts == [62]
     assert "1063" not in text and "1064" not in text
