@@ -15,6 +15,9 @@ from .state import State, iso, parse_iso, utcnow
 logger = logging.getLogger(__name__)
 
 SCORE_CHECK_EVERY = timedelta(hours=6)
+# How long a resolved question is looked up again while Metaculus shows no score for it.
+SCORE_WAIT = timedelta(days=14)
+NO_SCORE_RESOLUTIONS = ("annulled", "ambiguous")
 OPEN_STATUSES = ("new", "failed")
 
 
@@ -60,49 +63,163 @@ def unseal_closed(state: State, now: datetime) -> int:
     return opened
 
 
+def awaiting_scores(state: State, now: datetime) -> dict[int, dict[str, Any]]:
+    """Forecast questions whose resolution or score is not on record yet.
+
+    A question that has resolved stays in this set for a while if Metaculus had not
+    computed its score when the resolution was read.
+    """
+    out: dict[int, dict[str, Any]] = {}
+    for rec in state.all_questions():
+        if rec.get("status") != "forecasted":
+            continue
+        if rec.get("resolved"):
+            if _score_value(rec) is not None or str(rec.get("resolution")).strip().lower() in NO_SCORE_RESOLUTIONS:
+                continue
+            noted = parse_iso(rec.get("resolution_seen")) or parse_iso(rec.get("resolve_time"))
+            if noted is not None and now - noted > SCORE_WAIT:
+                continue
+        out[int(rec["question_id"])] = rec
+    return out
+
+
+def find_resolved(
+    metaculus: Any, cfg: Config, user_id: Any, waiting: dict[int, dict[str, Any]]
+) -> tuple[dict[int, dict[str, Any]], dict[str, Any]]:
+    """Look up which of the waiting questions have resolved.
+
+    Returns (question id -> question JSON, lookup name -> (posts returned, waiting
+    questions among them) or the name of the error).
+
+    The first lookup asks for everything the bot account forecast, in any tournament:
+    a MiniBench round moves to a tournament of its own (minibench-YYYY-MM-DD) once it
+    is over, so a lookup under the configured tournament finds a round's questions only
+    while the round runs. The lookups by tournament remain as a second source.
+    """
+    lookups: list[tuple[str, Any]] = [("all tournaments", None)]
+    for key in sorted({str(r.get("tournament")) for r in waiting.values() if r.get("tournament")}):
+        t = cfg.tournament(key)
+        lookups.append((key, t.id if t else (cfg.test_tournament if key == "test" else key)))
+    found: dict[int, dict[str, Any]] = {}
+    report: dict[str, Any] = {}
+    for label, tournament_id in lookups:
+        try:
+            posts = metaculus.list_posts(
+                tournament_id, ["resolved"], extra={"forecaster_id": user_id, "include_descriptions": "false"}
+            )
+        except Exception as exc:  # noqa: BLE001 - scores are not critical
+            logger.warning("score check (%s) failed: %s", label, type(exc).__name__)
+            report[label] = type(exc).__name__
+            continue
+        hits = 0
+        for post in posts:
+            for qjson in _questions_in_post(post):
+                try:
+                    qid = int(qjson.get("id"))
+                except (TypeError, ValueError):
+                    continue
+                if qid not in waiting or qjson.get("resolution") in (None, ""):
+                    continue
+                hits += 1
+                # prefer the answer that already carries a score
+                if qid not in found or not _scores_in(found[qid]):
+                    found[qid] = qjson
+        report[label] = (len(posts), hits)
+    return found, report
+
+
+def _scores_in(qjson: dict[str, Any]) -> dict[str, Any]:
+    return dict((qjson.get("my_forecasts") or {}).get("score_data") or {})
+
+
 def update_scores(state: State, metaculus: Any, cfg: Config, now: datetime, force: bool = False) -> int:
     """Fetch resolutions and our scores for questions we forecast. Rate limited."""
     meta = state.load_json("meta.json", {})
     last = parse_iso(meta.get("last_score_check"))
     if not force and last is not None and now - last < SCORE_CHECK_EVERY:
         return 0
-    pending = {
-        int(r["question_id"]): r
-        for r in state.all_questions()
-        if r.get("status") == "forecasted" and not r.get("resolved")
-    }
+    waiting = awaiting_scores(state, now)
     updated = 0
-    if pending:
+    if waiting:
         user_id = meta.get("bot_user_id")
         if not user_id:
             me = metaculus.me()
             user_id = me.get("id")
             meta["bot_user_id"] = user_id
             meta["bot_username"] = me.get("username")
-        tournaments = sorted({r.get("tournament") for r in pending.values() if r.get("tournament")})
-        for key in tournaments:
-            t = cfg.tournament(key)
-            tournament_id = t.id if t else (cfg.test_tournament if key == "test" else key)
-            try:
-                posts = metaculus.list_posts(tournament_id, ["resolved"], extra={"forecaster_id": user_id})
-            except Exception as exc:  # noqa: BLE001 - scores are not critical
-                logger.warning("score check for %s failed: %s", key, type(exc).__name__)
+        found, report = find_resolved(metaculus, cfg, user_id, waiting)
+        for qid, qjson in found.items():
+            rec = waiting[qid]
+            scores = _scores_in(qjson)
+            changed = not rec.get("resolved") or (scores and scores != (rec.get("scores") or {}))
+            if not changed:
                 continue
-            for post in posts:
-                for qjson in _questions_in_post(post):
-                    rec = pending.get(int(qjson.get("id", -1)))
-                    if rec is None or qjson.get("resolution") in (None, ""):
-                        continue
-                    rec["resolved"] = True
-                    rec["resolution"] = qjson.get("resolution")
-                    rec["resolve_time"] = qjson.get("actual_resolve_time")
-                    my = qjson.get("my_forecasts") or {}
-                    rec["scores"] = my.get("score_data") or {}
-                    state.save_question(rec)
-                    updated += 1
+            if not rec.get("resolved"):
+                rec["resolution_seen"] = iso(now)
+            rec["resolved"] = True
+            rec["resolution"] = qjson.get("resolution")
+            rec["resolve_time"] = qjson.get("actual_resolve_time")
+            rec["scores"] = scores
+            state.save_question(rec)
+            updated += 1
+        logger.info(
+            "score check: %d question(s) waited for a resolution or score, %d updated (%s)",
+            len(waiting), updated,
+            "; ".join(f"{k}: {v[0]} posts, {v[1]} found" if isinstance(v, tuple) else f"{k}: {v}" for k, v in report.items()),
+        )
     meta["last_score_check"] = iso(now)
     state.save_json("meta.json", meta)
     return updated
+
+
+def score_lookup_report(state: State, metaculus: Any, cfg: Config, now: datetime, samples: int = 3) -> list[str]:
+    """Read-only: what the score check would find right now, for the online check.
+
+    For a few closed questions that are past their scheduled resolution and were not
+    found, it also reads the question itself: has Metaculus resolved it, and which
+    project holds it now? Nothing is written, and nothing about an open question or
+    about a forecast is reported.
+    """
+    meta = state.load_json("meta.json", {})
+    user_id = meta.get("bot_user_id") or metaculus.me().get("id")
+    waiting = awaiting_scores(state, now)
+
+    def is_due(rec: dict[str, Any]) -> bool:
+        close = parse_iso(rec.get("close_time"))
+        due = parse_iso(rec.get("scheduled_resolve_time"))
+        return not rec.get("resolved") and close is not None and close < now and due is not None and due < now
+
+    due = {qid: rec for qid, rec in waiting.items() if is_due(rec)}
+    found, report = find_resolved(metaculus, cfg, user_id, waiting)
+    with_score = sum(1 for q in found.values() if any(v is not None for v in _scores_in(q).values()))
+    lines = [
+        f"scores: {len(waiting)} forecast question(s) without a resolution or score on record, {len(due)} of them past "
+        f"their scheduled resolution; the lookup finds {len(found)} resolved, {with_score} with a score"
+    ]
+    for label, result in report.items():
+        if isinstance(result, tuple):
+            lines.append(f"scores: lookup {label}: {result[0]} resolved post(s), {result[1]} of the questions waited for")
+        else:
+            lines.append(f"scores: lookup {label}: FAILED {result}")
+    shown: dict[str, int] = {}
+    for rec in sorted((r for qid, r in due.items() if qid not in found), key=lambda r: str(r.get("scheduled_resolve_time"))):
+        key = str(rec.get("tournament"))
+        if shown.get(key, 0) >= samples:
+            continue
+        shown[key] = shown.get(key, 0) + 1
+        try:
+            post = metaculus.get_post(rec["post_id"])
+        except Exception as exc:  # noqa: BLE001
+            lines.append(f"scores: question {rec['question_id']} ({key}): could not be read ({type(exc).__name__})")
+            continue
+        qjson = next((q for q in _questions_in_post(post) if str(q.get("id")) == str(rec["question_id"])), {})
+        project = ((post.get("projects") or {}).get("default_project") or {})
+        lines.append(
+            f"scores: question {rec['question_id']} ({key}), due {str(rec.get('scheduled_resolve_time'))[:10]}: "
+            f"status {qjson.get('status')!r}, resolution {qjson.get('resolution')!r}, "
+            f"project {project.get('slug') or project.get('id')!r}"
+        )
+    return lines
 
 
 def note_go_live(state: State, now: datetime) -> None:

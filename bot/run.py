@@ -588,6 +588,17 @@ def cmd_check(args: argparse.Namespace) -> int:
             failures += 1
             print(f"Metaculus: FAILED {type(exc).__name__}: {str(exc)[:300]}")
 
+        # Does the score check find the resolved questions? Read-only, closed questions only.
+        try:
+            if _env("METACULUS_TOKEN"):
+                for line in await asyncio.to_thread(
+                    housekeeping.score_lookup_report, ctx.state, ctx.metaculus, cfg, utcnow()
+                ):
+                    print(line)
+        except Exception as exc:  # noqa: BLE001
+            failures += 1
+            print(f"scores: FAILED {type(exc).__name__}: {str(exc)[:300]}")
+
         meta = {"qid": None, "tournament": "test", "tier": "check", "stage": "check"}
         for alias in ("haiku", "sonnet", "opus", "fable"):
             model = cfg.model_id(alias)

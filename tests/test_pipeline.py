@@ -73,6 +73,8 @@ def test_failed_runs_never_become_a_default_forecast(tmp_path):
 
 def test_partial_failure_still_forecasts_from_the_good_runs(tmp_path):
     ctx, questions, metaculus = make_ctx(tmp_path)
+    # a tier that uses the failing model, whatever the brake would pick on today's date
+    ctx.force_tier = next(t.name for t in ctx.cfg.tiers if any(f.model == "fable" for f in t.forecasters))
     ctx.llm.fail_models = {ctx.cfg.model_id("fable")}
     q = binary(questions)
     outcome = run(process_question(ctx, q, new_record(q)))

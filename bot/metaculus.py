@@ -71,12 +71,15 @@ class Metaculus:
     def me(self) -> dict[str, Any]:
         return self._get("users/me/")
 
-    def list_posts(self, tournament: str | int, statuses: list[str], extra: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    def list_posts(
+        self, tournament: str | int | None, statuses: list[str], extra: dict[str, Any] | None = None
+    ) -> list[dict[str, Any]]:
+        """Posts of one tournament, or of all tournaments if `tournament` is None (only
+        sensible together with a filter such as `forecaster_id` in `extra`)."""
         posts: list[dict[str, Any]] = []
         offset = 0
         while True:
             params: dict[str, Any] = {
-                "tournaments": [tournament],
                 "statuses": statuses,
                 "forecast_type": FORECAST_TYPES,
                 "limit": PAGE_SIZE,
@@ -84,6 +87,8 @@ class Metaculus:
                 "order_by": "-published_at",
                 "include_descriptions": "true",
             }
+            if tournament is not None:
+                params["tournaments"] = [tournament]
             if extra:
                 params.update(extra)
             data = self._get("posts/", params)
