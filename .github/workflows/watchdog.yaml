@@ -7,6 +7,11 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "12,42 * * * *"
+  # GitHub drops most scheduled runs of this repository. The watchdog therefore also runs
+  # whenever a link of the bridge has ended, so a broken chain is restarted within minutes.
+  workflow_run:
+    workflows: ["Bridge"]
+    types: [completed]
 
 permissions:
   actions: write
@@ -28,20 +33,25 @@ jobs:
           gh workflow enable watchdog.yaml --repo "$GITHUB_REPOSITORY" || true
       - name: Check the last forecasting run
         run: |
-          last=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow forecast.yaml --limit 1 --json createdAt --jq '.[0].createdAt // empty')
+          # The last forecasting run that GitHub did start. A run that failed at startup
+          # never ran and does not count.
+          last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/forecast.yaml/runs?per_page=20" \
+            --jq '[.workflow_runs[] | select(.conclusion != "startup_failure")][0].created_at // empty' || true)
+          case "$last" in 20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]T*) ;; *) last="" ;; esac
           now=$(date -u +%s)
-          if [ -z "$last" ]; then
-            echo "no forecasting run yet: starting the first one"
+          age=""
+          if [ -n "$last" ]; then age=$(( now - $(date -u -d "$last" +%s) )); fi
+          # GitHub delays or drops scheduled runs at times. If the last forecasting run is
+          # more than 30 minutes old, or none can be found, start a run from here.
+          if [ -z "$age" ]; then
+            echo "no forecasting run found: starting one"
             gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
-            exit 0
-          fi
-          age=$(( now - $(date -u -d "$last" +%s) ))
-          echo "last forecasting run started ${age}s ago"
-          # GitHub delays or drops scheduled runs at times. If the forecasting schedule is
-          # more than 30 minutes late, start a run from here.
-          if [ "$age" -gt 1800 ]; then
-            echo "starting a forecasting run"
-            gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
+          else
+            echo "last forecasting run started ${age}s ago"
+            if [ "$age" -gt 1800 ]; then
+              echo "starting a forecasting run"
+              gh workflow run forecast.yaml --repo "$GITHUB_REPOSITORY" || true
+            fi
           fi
           # Restart the temporary trigger if its chain broke, GitHub's own schedule does not
           # carry the bot and the deadline has not passed. This does not depend on the age
@@ -69,7 +79,9 @@ jobs:
           gh label create bot-alarm --color B60205 --description "Raised by the bot" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
           open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label bot-alarm --json number,title \
             --jq "[.[] | select(.title == \"$title\")][0].number // empty")
-          if [ "$age" -gt 5400 ] && [ "$live" = "1" ]; then
+          if [ -z "$age" ]; then
+            echo "age of the last forecasting run unknown: no change to the alarm"
+          elif [ "$age" -gt 5400 ] && [ "$live" = "1" ]; then
             if [ -z "$open" ]; then
               gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label bot-alarm \
                 --body "@$OWNER Nothing started the forecasting workflow for $(( age / 60 )) minutes. The watchdog re-enabled it and started a run. If this issue stays open, check the Actions tab."
