@@ -218,6 +218,16 @@ def test_real_costs_replace_the_configured_estimate(tmp_path):
     assert list(after.values()) == sorted(after.values())  # ladder stays monotone
 
 
+def test_questions_of_the_testing_area_do_not_move_the_cost_estimates(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=14)
+    before = brake.expected_tier_costs()
+    name = cfg.tiers[1].name
+    for i in range(7):
+        # forecast in several test runs: the record holds the sum of all of them
+        add_question(state, 2000 + i, "test", dt(2026, 12, 13), tier=name, cost=cfg.tiers[1].est_usd * 4)
+    assert brake.expected_tier_costs() == before
+
+
 def test_budget_override_counts_only_this_run(tmp_path):
     cfg = load_config()
     state = State(tmp_path)

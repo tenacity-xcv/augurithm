@@ -12,6 +12,9 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   mainly in the MiniBench round that starts on 2026-12-28. The day is an estimate and
   is checked every week against the arrivals. Nothing else about how a forecast is made
   has changed.
+- Budget brake: questions of the testing area no longer count for the cost estimates
+  of the configurations. Their records add up the costs of every test run, which made
+  the two cheaper regular configurations look more expensive than they are.
 - Operation: the score check now finds resolved questions. The list of posts marks a
   tournament question as resolved without giving its resolution, and a MiniBench round
   moves to a tournament of its own when it is over; the check therefore looks up the

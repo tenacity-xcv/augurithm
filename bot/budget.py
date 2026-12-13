@@ -211,6 +211,10 @@ class Brake:
             cost = rec.get("cost_usd")
             if not tier or cost is None or rec.get("status") != "forecasted":
                 continue
+            if rec.get("tournament") == "test":
+                # Questions of the testing area are forecast again in every test run and
+                # their record adds the costs up: not the cost of one question.
+                continue
             sums[tier] = sums.get(tier, 0.0) + float(cost)
             counts[tier] = counts.get(tier, 0) + 1
         out = {}
