@@ -45,6 +45,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 5,
+ "resolution": "Boston Celtics",
+ "resolution_seen": "2026-12-13T11:28:46+00:00",
+ "resolve_time": "2026-12-12T19:42:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -95,6 +99,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
+ "scores": {
+  "baseline_score": -6.093611705056258,
+  "coverage": 0.9857842566569646,
+  "peer_score": -13.660278701658461,
+  "relative_legacy_score": -0.31235251105867123,
+  "spot_baseline_score": -6.181486125291942,
+  "spot_peer_score": -13.729743240402684,
+  "weighted_coverage": 0.9857842566569646
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Another team: 46.0%; San Antonio Spurs: 38.7%; Boston Celtics: 12.7%; Dallas Mavericks: 0.7%; Minnesota Timberwolves: 0.7%; Orlando Magic: 0.7%; Philadelphia 76ers: 0.7%",
