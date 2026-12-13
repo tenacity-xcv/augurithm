@@ -554,3 +554,7 @@
 {"model":"claude-sonnet-5-5","qid":46450,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:21:55+00:00","usage":{"cr":0,"cw":5227,"fetch":0,"in":4,"out":684,"search":0,"think":0},"usd":0.019915}
 {"model":"claude-opus-5-5","qid":46450,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:21:59+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":5231,"out":978,"search":0,"think":295},"usd":0.040484}
 {"model":"claude-sonnet-5-5","qid":46450,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:22:01+00:00","usage":{"cr":5227,"cw":0,"fetch":0,"in":4,"out":602,"search":0,"think":0},"usd":0.006551}
+{"model":"claude-haiku-5-5","qid":43325,"stage":"research","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:53:34+00:00","usage":{"cr":146510,"cw":73913,"fetch":1,"in":12,"out":14195,"search":8,"think":9617},"usd":0.169015}
+{"model":"claude-sonnet-5-5","qid":43325,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:53:40+00:00","usage":{"cr":0,"cw":5127,"fetch":0,"in":4,"out":650,"search":0,"think":0},"usd":0.019325}
+{"model":"claude-opus-5-5","qid":43325,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:53:43+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":5131,"out":1004,"search":0,"think":241},"usd":0.040604}
+{"model":"claude-sonnet-5-5","qid":43325,"stage":"forecast","tier":"T1-lean","tournament":"test","ts":"2026-12-13T10:53:44+00:00","usage":{"cr":5127,"cw":0,"fetch":0,"in":4,"out":650,"search":0,"think":0},"usd":0.007021}
