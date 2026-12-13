@@ -43,6 +43,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 7,
+ "resolution": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+ "resolution_seen": "2026-12-13T17:35:22+00:00",
+ "resolve_time": "2026-12-12T00:01:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -118,6 +122,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
+ "scores": {
+  "baseline_score": 25.17057170591983,
+  "coverage": 0.8941149512043706,
+  "peer_score": 2.319391521573207,
+  "relative_legacy_score": -0.0406896572661487,
+  "spot_baseline_score": 28.151382181916468,
+  "spot_peer_score": 2.9963835914758463,
+  "weighted_coverage": 0.8941149512043706
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "March 2027: 47.0%; December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 27.6%; February 2027: 10.4%; December 12–31, 2026: 6.8%; January 2027: 4.4%; April 1, 2027 or later: 3.8%",

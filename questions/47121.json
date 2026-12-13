@@ -39,6 +39,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 4,
+ "resolution": "Kp 2.67 or lower",
+ "resolution_seen": "2026-12-13T17:35:22+00:00",
+ "resolve_time": "2026-12-11T00:00:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -104,6 +108,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+ "scores": {
+  "baseline_score": 47.87719354032228,
+  "coverage": 0.9110580424909234,
+  "peer_score": 37.499411000927346,
+  "relative_legacy_score": 0.5752732292515816,
+  "spot_baseline_score": 52.55120015122335,
+  "spot_peer_score": 41.81762604609978,
+  "weighted_coverage": 0.9110580424909234
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Kp 2.67 or lower: 51.8%; Kp 3.00, 3.33 or 3.67: 28.4%; Kp 4.00, 4.33 or 4.67: 14.2%; Kp 5.00 or higher: 5.6%",

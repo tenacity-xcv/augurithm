@@ -39,6 +39,10 @@
  "question_weight": 1.0,
  "research_model": "claude-opus-5-5",
  "research_searches": 11,
+ "resolution": "Neither chamber has passed FY2027 NDAA compromise text",
+ "resolution_seen": "2026-12-13T17:35:22+00:00",
+ "resolve_time": "2026-12-11T23:59:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -116,6 +120,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
+ "scores": {
+  "baseline_score": 49.00395344195633,
+  "coverage": 0.8821345158418018,
+  "peer_score": 20.446527363841234,
+  "relative_legacy_score": 0.1902385585199701,
+  "spot_baseline_score": 55.551565619437206,
+  "spot_peer_score": 23.726753288121664,
+  "weighted_coverage": 0.8821345158418018
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Neither chamber has passed FY2027 NDAA compromise text: 54.0%; The House has passed FY2027 NDAA compromise text, but the Senate has not: 29.8%; Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law): 13.3%; The Senate has passed FY2027 NDAA compromise text, but the House has not: 2.8%",
