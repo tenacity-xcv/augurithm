@@ -1,13 +1,13 @@
 # Bot status
 
-Updated: 2026-12-13T11:29:06+00:00
+Updated: 2026-12-13T12:07:24+00:00
 Last forecast submitted: 2026-12-13T10:53:50+00:00
 
 ## Budget (current billing cycle)
 
 - Cycle: 2026-12-09 to 2027-01-09 (26.5 days left)
 - Spent: $8.72 of $100.00 (remaining $91.28)
-- Expected further questions this cycle: minibench: 120.0, fall-futureeval-2026: 27.1
+- Expected further questions this cycle: minibench: 120.0, fall-futureeval-2026: 26.9
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-standard $0.37, T3-thorough $0.89, T4-max $2.02
 
 ## Questions
@@ -24,4 +24,4 @@ None.
 
 ## Last run
 
-- Mode: forecast, open questions seen: 1, forecast now: 0, failed: 0, spend: $0.00, duration: 22s
+- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 2s
