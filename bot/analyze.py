@@ -341,12 +341,14 @@ def build_report(records: list[dict[str, Any]], tournament: str | None = None, w
     add("## 4. Configurations (tiers)")
     add("")
     add("Actual tournament score by tier. Not paired: different tiers saw different questions.")
+    add("Questions of the testing area are left out: they are forecast again in every test run,")
+    add("so their recorded cost is the sum of several runs.")
     add("")
     add("| Tier | Questions forecast | Avg cost | Scored | Avg score |")
     add("|---|---|---|---|---|")
     by_tier: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in records:
-        if r.get("status") == "forecasted" and r.get("tier"):
+        if r.get("status") == "forecasted" and r.get("tier") and (r.get("tournament") != "test" or tournament == "test"):
             by_tier[r["tier"]].append(r)
     for tier in sorted(by_tier):
         rs = by_tier[tier]

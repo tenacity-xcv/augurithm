@@ -85,5 +85,14 @@ def test_report_runs_on_a_small_state(tmp_path):
     assert "| -30.0 | binary |" in report
 
 
+def test_tier_table_leaves_out_the_testing_area(tmp_path):
+    _write(tmp_path, 1, {"type": "binary", "resolved": False}, None)
+    _write(tmp_path, 2, {"type": "binary", "resolved": False, "tournament": "test", "cost_usd": 0.6}, None)
+    report = analyze.build_report(analyze.load_state(tmp_path))
+    assert "| T1-lean | 1 | $0.200 | 0 | - |" in report
+    only_test = analyze.build_report(analyze.load_state(tmp_path), tournament="test")
+    assert "| T1-lean | 1 | $0.600 | 0 | - |" in only_test
+
+
 def test_main_reports_missing_directory(tmp_path, capsys):
     assert analyze.main([str(tmp_path)]) == 2
