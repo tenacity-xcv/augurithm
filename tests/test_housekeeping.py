@@ -139,8 +139,9 @@ def test_report_for_the_online_check_reads_only_closed_questions_that_are_due(tm
     lines = housekeeping.score_lookup_report(state, source, cfg, NOW)
     text = "\n".join(lines)
     assert "4 forecast question(s) without a resolution or score on record, 2 of them past" in lines[0]
-    assert "finds 1 resolved, 1 with a score" in lines[0]
     assert "lookup all tournaments: 3 resolved post(s), 1 of the questions waited for" in text
+    assert "0 question(s) read one by one (at most 3 in this check); with a resolution: 1, with a score as well: 1" in text
+    assert "question 1061: resolution 'yes', score fields coverage=1.0, spot_peer_score=12.5" in text
     assert "returned without a match, all tournaments: post 99: question 9999 (not waited for), status 'resolved', resolution 'yes'" in text
     assert "returned without a match, all tournaments: post 98: no question found, keys conditional,id" in text
     assert "question 1062 (minibench), due 2026-12-11: status 'closed', resolution None, project 'minibench-2026-11-30'" in text
@@ -163,3 +164,43 @@ def test_list_posts_without_a_tournament_sends_no_tournament_filter():
     assert "tournaments" not in seen[0] and seen[0]["forecaster_id"] == 7 and seen[0]["include_descriptions"] == "false"
     client.list_posts("minibench", ["open"])
     assert seen[1]["tournaments"] == ["minibench"] and seen[1]["include_descriptions"] == "true"
+
+
+def listed_as_resolved(post_id, qid):
+    """What the list of posts says about a resolved tournament question: no resolution, no score."""
+    return {"id": post_id, "question": {"id": qid, "status": "resolved", "resolution": None, "my_forecasts": {"score_data": {}}}}
+
+
+def test_a_resolution_missing_in_the_list_is_read_from_the_post_itself(tmp_path):
+    state = State(tmp_path)
+    cfg = load_config()
+    forecast_record(state, 1071, tournament="fall-futureeval-2026")
+    forecast_record(state, 1072, tournament="fall-futureeval-2026")
+    source = ScoreSource(
+        {None: [listed_as_resolved(71, 1071), listed_as_resolved(72, 1072)]},
+        posts_by_id={71: resolved_post(71, 1071, resolution="Zero", score=21.0)},  # post 72 cannot be read this time
+    )
+    assert housekeeping.update_scores(state, source, cfg, NOW, force=True) == 1
+    assert source.read_posts == [71, 72]
+    first = state.load_question(1071)
+    assert first["resolved"] and first["resolution"] == "Zero" and first["scores"]["spot_peer_score"] == 21.0
+    assert not state.load_question(1072).get("resolved")
+    # the next check reads only what is still missing
+    source.read_posts.clear()
+    source.posts_by_id[72] = resolved_post(72, 1072, resolution="yes", score=-5.0)
+    assert housekeeping.update_scores(state, source, cfg, NOW + timedelta(hours=6), force=True) == 1
+    assert source.read_posts == [72]
+    assert state.load_question(1072)["scores"]["spot_peer_score"] == -5.0
+
+
+def test_the_number_of_single_reads_per_check_is_limited(tmp_path):
+    state = State(tmp_path)
+    cfg = load_config()
+    posts = {}
+    for i in range(5):
+        forecast_record(state, 1080 + i)
+        posts[80 + i] = resolved_post(80 + i, 1080 + i)
+    source = ScoreSource({None: [listed_as_resolved(80 + i, 1080 + i) for i in range(5)]}, posts_by_id=posts)
+    found, report = housekeeping.find_resolved(source, cfg, 7, housekeeping.awaiting_scores(state, NOW), max_reads=2)
+    assert len(source.read_posts) == 2 and sorted(found) == [1080, 1081]
+    assert report["read one by one"] == (2, 2)

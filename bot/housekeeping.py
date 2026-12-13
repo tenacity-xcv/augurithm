@@ -18,6 +18,8 @@ SCORE_CHECK_EVERY = timedelta(hours=6)
 # How long a resolved question is looked up again while Metaculus shows no score for it.
 SCORE_WAIT = timedelta(days=14)
 NO_SCORE_RESOLUTIONS = ("annulled", "ambiguous")
+# Upper limit of single posts read in one score check (a whole MiniBench round can resolve at once).
+MAX_POST_READS = 150
 OPEN_STATUSES = ("new", "failed")
 
 
@@ -84,24 +86,35 @@ def awaiting_scores(state: State, now: datetime) -> dict[int, dict[str, Any]]:
 
 
 def find_resolved(
-    metaculus: Any, cfg: Config, user_id: Any, waiting: dict[int, dict[str, Any]], unmatched: list[str] | None = None
+    metaculus: Any,
+    cfg: Config,
+    user_id: Any,
+    waiting: dict[int, dict[str, Any]],
+    unmatched: list[str] | None = None,
+    max_reads: int = MAX_POST_READS,
 ) -> tuple[dict[int, dict[str, Any]], dict[str, Any]]:
     """Look up which of the waiting questions have resolved.
 
-    Returns (question id -> question JSON, lookup name -> (posts returned, waiting
-    questions among them) or the name of the error). If a list is passed as
-    `unmatched`, it receives a few descriptions of returned posts that matched nothing.
+    Returns (question id -> question JSON with the resolution, lookup name -> (posts
+    returned, waiting questions among them) or the name of the error). If a list is
+    passed as `unmatched`, it receives a few descriptions of returned posts that
+    contain nothing we wait for.
 
-    The first lookup asks for everything the bot account forecast, in any tournament:
-    a MiniBench round moves to a tournament of its own (minibench-YYYY-MM-DD) once it
-    is over, so a lookup under the configured tournament finds a round's questions only
-    while the round runs. The lookups by tournament remain as a second source.
+    Two things about the Metaculus API shape this:
+    - A MiniBench round moves to a tournament of its own (minibench-YYYY-MM-DD) once it
+      is over, so a lookup under the configured tournament finds a round's questions
+      only while the round runs. The first lookup therefore asks for everything the bot
+      account forecast, in any tournament; the lookups by tournament remain as a second
+      source.
+    - The list of posts says that a tournament question has resolved (status
+      "resolved") but can leave its resolution empty. The post itself has the
+      resolution and our scores, so each such question is read once more on its own.
     """
     lookups: list[tuple[str, Any]] = [("all tournaments", None)]
     for key in sorted({str(r.get("tournament")) for r in waiting.values() if r.get("tournament")}):
         t = cfg.tournament(key)
         lookups.append((key, t.id if t else (cfg.test_tournament if key == "test" else key)))
-    found: dict[int, dict[str, Any]] = {}
+    candidates: dict[int, tuple[Any, dict[str, Any]]] = {}
     report: dict[str, Any] = {}
     for label, tournament_id in lookups:
         try:
@@ -120,17 +133,43 @@ def find_resolved(
                     qid = int(qjson.get("id"))
                 except (TypeError, ValueError):
                     continue
-                if qid not in waiting or qjson.get("resolution") in (None, ""):
+                if qid not in waiting or not (_has_resolution(qjson) or str(qjson.get("status")).lower() == "resolved"):
                     continue
                 hits += 1
                 matched = True
-                # prefer the answer that already carries a score
-                if qid not in found or not _scores_in(found[qid]):
-                    found[qid] = qjson
+                known = candidates.get(qid)
+                if known is None or (not _complete(known[1]) and _complete(qjson)):
+                    candidates[qid] = (post.get("id"), qjson)
             if not matched and unmatched is not None and sum(1 for line in unmatched if line.startswith(label)) < 3:
                 unmatched.append(f"{label}: {_describe_post(post, waiting)}")
         report[label] = (len(posts), hits)
+
+    found: dict[int, dict[str, Any]] = {}
+    reads = 0
+    for qid, (post_id, qjson) in sorted(candidates.items()):
+        if not _complete(qjson) and reads < max_reads:
+            reads += 1
+            try:
+                post = metaculus.get_post(post_id or waiting[qid].get("post_id"))
+                detail = next((q for q in _questions_in_post(post) if str(q.get("id")) == str(qid)), None)
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("score check: question %s could not be read: %s", qid, type(exc).__name__)
+                detail = None
+            if detail is not None and _has_resolution(detail):
+                qjson = detail
+        if _has_resolution(qjson):
+            found[qid] = qjson
+    report["read one by one"] = (reads, sum(1 for q in found.values() if _complete(q)))
     return found, report
+
+
+def _has_resolution(qjson: dict[str, Any]) -> bool:
+    return qjson.get("resolution") not in (None, "")
+
+
+def _complete(qjson: dict[str, Any]) -> bool:
+    """Resolution and a score of ours: nothing more to read for this question."""
+    return _has_resolution(qjson) and _score_value({"scores": _scores_in(qjson)}) is not None
 
 
 def _describe_post(post: dict[str, Any], waiting: dict[int, dict[str, Any]]) -> str:
@@ -179,10 +218,12 @@ def update_scores(state: State, metaculus: Any, cfg: Config, now: datetime, forc
             rec["scores"] = scores
             state.save_question(rec)
             updated += 1
+        reads = report.pop("read one by one", (0, 0))
         logger.info(
-            "score check: %d question(s) waited for a resolution or score, %d updated (%s)",
+            "score check: %d question(s) waited for a resolution or score, %d updated (%s; %d read one by one)",
             len(waiting), updated,
             "; ".join(f"{k}: {v[0]} posts, {v[1]} found" if isinstance(v, tuple) else f"{k}: {v}" for k, v in report.items()),
+            reads[0],
         )
     meta["last_score_check"] = iso(now)
     state.save_json("meta.json", meta)
@@ -208,17 +249,28 @@ def score_lookup_report(state: State, metaculus: Any, cfg: Config, now: datetime
 
     due = {qid: rec for qid, rec in waiting.items() if is_due(rec)}
     unmatched: list[str] = []
-    found, report = find_resolved(metaculus, cfg, user_id, waiting, unmatched)
-    with_score = sum(1 for q in found.values() if any(v is not None for v in _scores_in(q).values()))
+    found, report = find_resolved(metaculus, cfg, user_id, waiting, unmatched, max_reads=samples)
+    with_score = sum(1 for q in found.values() if _complete(q))
+    reads = report.pop("read one by one", (0, 0))
     lines = [
         f"scores: {len(waiting)} forecast question(s) without a resolution or score on record, {len(due)} of them past "
-        f"their scheduled resolution; the lookup finds {len(found)} resolved, {with_score} with a score"
+        f"their scheduled resolution"
     ]
     for label, result in report.items():
         if isinstance(result, tuple):
             lines.append(f"scores: lookup {label}: {result[0]} resolved post(s), {result[1]} of the questions waited for")
         else:
             lines.append(f"scores: lookup {label}: FAILED {result}")
+    lines.append(
+        f"scores: {reads[0]} question(s) read one by one (at most {samples} in this check); "
+        f"with a resolution: {len(found)}, with a score as well: {with_score}"
+    )
+    for qid, qjson in sorted(found.items())[:samples]:
+        scores = _scores_in(qjson)
+        lines.append(
+            f"scores: question {qid}: resolution {qjson.get('resolution')!r}, score fields "
+            + (", ".join(f"{k}={v}" for k, v in sorted(scores.items())) or "none")
+        )
     lines += [f"scores: returned without a match, {line}" for line in unmatched]
     shown: dict[str, int] = {}
     for rec in sorted((r for qid, r in due.items() if qid not in found), key=lambda r: str(r.get("scheduled_resolve_time"))):
