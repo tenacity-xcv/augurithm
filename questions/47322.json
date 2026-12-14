@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34024,
  "duration_s": 59.8,
+ "final": 0.62,
+ "final_raw": 0.62,
  "first_seen": "2026-12-14T03:53:59+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T03:54:59+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01854,
+   "value": 0.63
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05031,
+   "value": 0.61
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.01891,
+   "value": 0.62
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "62.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47071"
