@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.378,
  "duration_s": 61.1,
+ "final": {
+  "ADVISORY": 0.7566666666666666,
+  "NORMAL": 0.008333333333333333,
+  "WARNING": 0.015,
+  "WATCH": 0.22
+ },
+ "final_raw": {
+  "ADVISORY": 0.7566666666666667,
+  "NORMAL": 0.008333333333333333,
+  "WARNING": 0.015,
+  "WATCH": 0.22
+ },
  "first_seen": "2026-12-14T04:13:10+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T04:14:15+00:00",
@@ -32,10 +44,47 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02102,
+   "value": {
+    "ADVISORY": 0.82,
+    "NORMAL": 0.005,
+    "WARNING": 0.005,
+    "WATCH": 0.17
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04979,
+   "value": {
+    "ADVISORY": 0.7,
+    "NORMAL": 0.01,
+    "WARNING": 0.02,
+    "WATCH": 0.27
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02553,
+   "value": {
+    "ADVISORY": 0.75,
+    "NORMAL": 0.01,
+    "WARNING": 0.02,
+    "WATCH": 0.22
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T22:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "ADVISORY: 75.7%; WATCH: 22.0%; WARNING: 1.5%; NORMAL: 0.8%",
  "tier": "T2-standard",
+ "title": "What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on December 25, 2026?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47074"

@@ -1,0 +1,116 @@
+{
+ "comment": "**Forecast: ADVISORY: 75.7%; WATCH: 22.0%; WARNING: 1.5%; NORMAL: 0.8%**\n\nMethod: web research (sonnet-5-5, 6 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): ADVISORY 82%, WATCH 17%, NORMAL 0%, WARNING 0%\n- opus-5-5 (high): ADVISORY 70%, WATCH 27%, WARNING 2%, NORMAL 1%\n- opus-5-5 (high): ADVISORY 75%, WATCH 22%, WARNING 2%, NORMAL 1%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n(a) **Time left.** The outcome is set by the first Dec 25 HST daily update, at about 8–10 a.m. HST (18:00–20:00 UTC). That is about 11.5 days away.\n\n(b) **Status quo.** The level today is WATCH. Episode 58 precursory overflows have been running since Dec 8, and HVO's forecast window is Dec 13–15. If nothing changed, the answer would be WATCH. But \"nothing changes for 11 days\" would mean episode 58 is delayed far beyond the forecast. The more likely path is that episode 58 fountains within days and HVO lowers the level to ADVISORY within hours to a day afterwards, as it did after episodes 56 and 57.\n\n(c) **Outside view.**\n- If episode 58 occurs around Dec 14–18, Dec 25 falls about 7–11 days later.\n- In late 2026 the time from an episode's end to the next precursory overflows has been long. Episode 57 ended Nov 23 and episode 58 precursors began Dec 8, a 15-day gap. Recent episode-to-episode spacing has been 18–19 days or more.\n- So a re-raise to WATCH by Dec 25 is possible but uncommon, roughly 10–15% given an episode around mid-December.\n- The main WATCH risk is episode 58 stalling for another 10+ days. Episode 55's precursory phase held WATCH for about 39 days. Episode 58's forecast window has already slipped repeatedly, so I give this perhaps 10–15%.\n- A smaller risk is an episode 58 or 59 that falls on Dec 24–25 itself, either still underway at update time or with a lagged downgrade like the one on Nov 6.\n- NORMAL is essentially impossible while the eruption continues. WARNING has not been used in 2026 episodes.\n\n(d) **Surprise scenarios.**\n- An episode 55-style stall keeps WATCH in place through Dec 25.\n- A quick episode 59 precursor phase begins around Dec 23–25.\n- An unusual eruption outside the summit or an ash event prompts WARNING.\n\nCombining these, I put ADVISORY at about three-quarters and WATCH at about one-fifth, with small residuals on the other two levels.\n\nNORMAL: 1%\nADVISORY: 75%\nWATCH: 22%\nWARNING: 2%\n\n**Research report**\n\n**CURRENT STATE**\n- The most recent daily update I could read is Sunday, Dec 13, 2026, 9:27 a.m. HST (19:27 UTC). It shows Current Volcano Alert Level WATCH and Aviation Color Code ORANGE. Source: https://www.usgs.gov/volcanoes/kilauea/volcano-updates (fetched directly).\n- Episode 58 had NOT begun as of that update. Precursory overflows have run since Dec 8, 1:11 p.m. HST, and HVO raised ADVISORY to WATCH in a notice at 1:43 p.m. HST that day (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-08T23:19:11+00:00).\n- The Dec 13 update says forecast models put episode 58 \"likely sometime between Dec. 13 and 15.\" It counts more than 60 north-vent overflows and 11 southwest-vent overflows. Tiltmeters show steady inflation. The first overflow in more than 29 hours came on the morning of Dec 13.\n- HVO's forecast window has slipped repeatedly: Dec 9–13, then Dec 10–12, then Dec 11–13, then Dec 12–15, then Dec 13–15.\n- HVO says earlier large overflows on Dec 9 and Dec 11 removed degassed lava and caused deflation. It says the volume that must be expelled is unknown, which makes the onset hard to forecast (Dec 13 update).\n- I found no report that episode 58 started on Dec 13 or 14. A search for Dec 14 news turned up nothing newer than the Dec 13 update.\n- Alert level is therefore WATCH today (Dec 14), and the question concerns Dec 25 (11 days away).\n\n**SCHEDULED / UPCOMING**\n- Episode 58 fountaining is forecast for Dec 13–15 (HVO, Dec 13). It would last about 6 hours, based on episodes 55–57.\n- HVO's pattern is to lower WATCH to ADVISORY within hours after an episode ends. Examples:\n  - Episode 57: lowered at 6:04 a.m. HST on Nov 23 (https://www.staradvertiser.com/2026/11/23/breaking-news/kilaueas-episode-57-ends-abruptly/).\n  - Episode 56: lowered in a notice issued Nov 6, 2:50 p.m. HST, about 20 hours after the episode ended at 6:01 p.m. HST on Nov 5 (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-07T00:31:16+00:00).\n- HVO posts a daily update every day. Episode 59 would need precursory overflows to begin before the Dec 25 update (about 9 a.m. HST), so that HVO would raise the level to WATCH first.\n\n**HISTORY AND BASE RATES**\n- Pause lengths between 2026 episodes:\n  - Episode 55 began Oct 17, a pause of about 52 days after episode 54, which ended Aug 25 (hawaii-watch.com/volcano).\n  - Gap from 55 to 56 was about 19 days, and from 56 to 57 about 18 days (from the question background).\n  - Episode 57 ended Nov 23, and the 57-to-58 gap will be at least 3 weeks.\n  - Earlier in 2026, pauses were typically 9–21 days. Median over the whole eruption is about 10 days (techtimes, hawaii-watch).\n- Timing of the alert-level raise: HVO raises to WATCH when precursory overflows start, usually 1–5 days before fountaining. For episode 58 it was Dec 8, and fountaining had not started by Dec 13 (5+ days).\n- Key tail risk: the episode 55 precursory phase.\n  - HVO raised WATCH on Sept 7. Episode 55 fountained only on Oct 17, about 39 days later.\n  - HVO left the level at WATCH/ORANGE throughout (Sept 9, Sept 14 and Sept 28/30 notices).\n  - On Sept 28 HVO explicitly kept WATCH because of \"heightened unrest\" (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-09-28T16:49:27+00:00).\n  - So a prolonged precursory phase can hold WATCH for weeks. Episode 58's lead-up is already described as \"protracted.\"\n- If episode 58 occurs about Dec 14–16 and the level drops to ADVISORY, Dec 25 is about 9–11 days later. That is shorter than the typical 18+ day gaps of late 2026 and is at the short end of the earlier 2026 pauses (9–21 days).\n- Alert-level history: NORMAL has not been used since the eruption began. WARNING was not used in 2026 episodes (per the question background). I did not independently verify this for earlier years. A search snippet from the USGS volcano-updates page mentions a past WARNING/RED elevation for Kīlauea, undated, probably historical.\n\n**MARKETS AND OTHER FORECASTS**\n- No prediction-market or b […]",
+ "final": {
+  "ADVISORY": 0.7566666666666666,
+  "NORMAL": 0.008333333333333333,
+  "WARNING": 0.015,
+  "WATCH": 0.22
+ },
+ "final_raw": {
+  "ADVISORY": 0.7566666666666667,
+  "NORMAL": 0.008333333333333333,
+  "WARNING": 0.015,
+  "WATCH": 0.22
+ },
+ "method": "mean",
+ "options": [
+  "NORMAL",
+  "ADVISORY",
+  "WATCH",
+  "WARNING"
+ ],
+ "plan": {
+  "allowance_usd": 0.6402,
+  "expected_cost_usd": 0.3648,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 88.4574,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 68.58
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 55,
+  "ok": true,
+  "queries": [
+   "Kilauea episode 58 lava fountain December 2026",
+   "Kīlauea episode 58 begins lava fountaining today",
+   "Kīlauea alert level lowered ADVISORY after episode December 2026",
+   "Kīlauea episodes timeline 2026 pause length days between episodes 53-day pause",
+   "Kīlauea alert level episode 55 precursory overflows September 2026 WATCH ADVISORY",
+   "Kilauea December 14 2026 episode 58 update"
+  ],
+  "report": "**CURRENT STATE**\n- The most recent daily update I could read is Sunday, Dec 13, 2026, 9:27 a.m. HST (19:27 UTC). It shows Current Volcano Alert Level WATCH and Aviation Color Code ORANGE. Source: https://www.usgs.gov/volcanoes/kilauea/volcano-updates (fetched directly).\n- Episode 58 had NOT begun as of that update. Precursory overflows have run since Dec 8, 1:11 p.m. HST, and HVO raised ADVISORY to WATCH in a notice at 1:43 p.m. HST that day (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-08T23:19:11+00:00).\n- The Dec 13 update says forecast models put episode 58 \"likely sometime between Dec. 13 and 15.\" It counts more than 60 north-vent overflows and 11 southwest-vent overflows. Tiltmeters show steady inflation. The first overflow in more than 29 hours came on the morning of Dec 13.\n- HVO's forecast window has slipped repeatedly: Dec 9–13, then Dec 10–12, then Dec 11–13, then Dec 12–15, then Dec 13–15.\n- HVO says earlier large overflows on Dec 9 and Dec 11 removed degassed lava and caused deflation. It says the volume that must be expelled is unknown, which makes the onset hard to forecast (Dec 13 update).\n- I found no report that episode 58 started on Dec 13 or 14. A search for Dec 14 news turned up nothing newer than the Dec 13 update.\n- Alert level is therefore WATCH today (Dec 14), and the question concerns Dec 25 (11 days away).\n\n**SCHEDULED / UPCOMING**\n- Episode 58 fountaining is forecast for Dec 13–15 (HVO, Dec 13). It would last about 6 hours, based on episodes 55–57.\n- HVO's pattern is to lower WATCH to ADVISORY within hours after an episode ends. Examples:\n  - Episode 57: lowered at 6:04 a.m. HST on Nov 23 (https://www.staradvertiser.com/2026/11/23/breaking-news/kilaueas-episode-57-ends-abruptly/).\n  - Episode 56: lowered in a notice issued Nov 6, 2:50 p.m. HST, about 20 hours after the episode ended at 6:01 p.m. HST on Nov 5 (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-07T00:31:16+00:00).\n- HVO posts a daily update every day. Episode 59 would need precursory overflows to begin before the Dec 25 update (about 9 a.m. HST), so that HVO would raise the level to WATCH first.\n\n**HISTORY AND BASE RATES**\n- Pause lengths between 2026 episodes:\n  - Episode 55 began Oct 17, a pause of about 52 days after episode 54, which ended Aug 25 (hawaii-watch.com/volcano).\n  - Gap from 55 to 56 was about 19 days, and from 56 to 57 about 18 days (from the question background).\n  - Episode 57 ended Nov 23, and the 57-to-58 gap will be at least 3 weeks.\n  - Earlier in 2026, pauses were typically 9–21 days. Median over the whole eruption is about 10 days (techtimes, hawaii-watch).\n- Timing of the alert-level raise: HVO raises to WATCH when precursory overflows start, usually 1–5 days before fountaining. For episode 58 it was Dec 8, and fountaining had not started by Dec 13 (5+ days).\n- Key tail risk: the episode 55 precursory phase.\n  - HVO raised WATCH on Sept 7. Episode 55 fountained only on Oct 17, about 39 days later.\n  - HVO left the level at WATCH/ORANGE throughout (Sept 9, Sept 14 and Sept 28/30 notices).\n  - On Sept 28 HVO explicitly kept WATCH because of \"heightened unrest\" (https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-09-28T16:49:27+00:00).\n  - So a prolonged precursory phase can hold WATCH for weeks. Episode 58's lead-up is already described as \"protracted.\"\n- If episode 58 occurs about Dec 14–16 and the level drops to ADVISORY, Dec 25 is about 9–11 days later. That is shorter than the typical 18+ day gaps of late 2026 and is at the short end of the earlier 2026 pauses (9–21 days).\n- Alert-level history: NORMAL has not been used since the eruption began. WARNING was not used in 2026 episodes (per the question background). I did not independently verify this for earlier years. A search snippet from the USGS volcano-updates page mentions a past WARNING/RED elevation for Kīlauea, undated, probably historical.\n\n**MARKETS AND OTHER FORECASTS**\n- No prediction-market or betting numbers found (not searched in depth).\n- The only official forecast is HVO's: episode 58 most likely Dec 13–15.\n- No HVO forecast exists yet for episode 59.\n\n**EVIDENCE EACH WAY**\n- Toward ADVISORY on Dec 25:\n  - Episode 58 is expected within days, after which HVO has consistently downgraded to ADVISORY within about a day.\n  - A new precursory phase for episode 59 would normally need 2+ weeks of reinflation first. Recent gaps were 18–19 days or more, though the shortest pauses this year were 9–14 days.\n- Toward WATCH on Dec 25:\n  - Episode 58 could be delayed another 10 days or more, as episode 55 was, with WATCH retained.\n  - Episode 58 could occur soon and episode 59 could follow after a short pause (about 9–12 days is possible but at the short end of recent gaps).\n  - Forecasts for episode 58 have already slipped by about 4 days.\n- WARNING is very unlikely. It would need an unusual event such as an eruption outside the caldera or a major ash event.\n- NORMAL is essentially excluded while the eruption continues.\n\n**RESOLUTION DETAILS TO WATCH**\n- The header \"Current Volcano Alert Level\" in the first Dec 25 (HST) daily update governs. Updates usually appear about 8–10 a.m. HST (18:00–20:00 UTC).\n- A mid-day notice raising or lowering the level on Dec 25 would not count unless it appears in the first update that day.\n- If an episode ends late on Dec 24 HST, the downgrade could come in a notice before the Dec 25 update. If the downgrade lags (as on Nov 6, about 20 hours after the episode ended), the Dec 25 update header could still read WATCH.\n- Only the alert level counts, not the color code.\n- Dates are HST. The Dec 25 UTC date can differ from the HST date.\n\n**NOT FOUND**\n- Any report after the Dec 13 19:27 UTC update on whether episode 58 has started.\n- Any prediction-market or odds quote.\n- An HVO forecast for episode 59.\n- The full archive list of daily updates (I only read the page's latest entry).",
+  "seconds": 28.6,
+  "usd": 0.28165
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The outcome is known on Dec 25, about 11 days from now. Episode 58 is expected within the next few days, and that is what determines the starting position for Dec 25.\n\n**(b) Status quo:** The level is WATCH today, but HVO's pattern is to drop it to ADVISORY within hours to about a day after each episode ends. If episode 58 occurs on schedule (about Dec 13–16), the level should be ADVISORY by around Dec 16–17 and stay there.\n\n**(c) Base rates:**\n- Late-2026 gaps between episodes were 18–19 days. Precursory overflows for episode 58 began about 15 days after episode 57.\n- WATCH on Dec 25 would need episode 59's precursory phase to begin within roughly 9–10 days of episode 58. That would be at the very short end of the 2026 range, so I put it at about 10–12%.\n- The other path to WATCH is that episode 58 slips past Dec 25, as episode 55's lead-up did when it held WATCH for about 39 days. The forecast window has already slipped by about 4 days. I put a delay that long at roughly 5–7%.\n- A downgrade lag after a late Dec 24 episode adds a small amount.\n- Combining these gives roughly 17% for WATCH.\n- WARNING and NORMAL are very unlikely. Fountaining is confined to the caldera, and NORMAL has not been used since the eruption began.\n\n**(d) Surprise scenario:** Episode 58 is delayed again or its lead-up becomes prolonged, so WATCH stays in force through Dec 25. Alternatively, episode 58 comes Dec 14–15 and a short-gap episode 59 starts precursory overflows around Dec 23–24. A less likely surprise is an unusual event, such as activity outside the caldera, that triggers WARNING.\n\nNORMAL: 0.5%\nADVISORY: 82%\nWATCH: 17%\nWARNING: 0.5%",
+   "repaired": false,
+   "seconds": 8.2,
+   "usd": 0.02102,
+   "value": {
+    "ADVISORY": 0.82,
+    "NORMAL": 0.005,
+    "WARNING": 0.005,
+    "WATCH": 0.17
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 11 days. The governing header is the first Kīlauea daily update dated Dec 25 HST, due around 18:00–20:00 UTC that day.\n\n**(b) Status quo.** The level is WATCH today, with episode 58's precursory overflows running since Dec 8. If nothing changed, the answer would be WATCH. But HVO expects fountaining within days (Dec 13–15). After each episode it has dropped back to ADVISORY within hours to about a day. So the status quo is unlikely to last to Dec 25 unless something unusual happens.\n\n**(c) Outside view.**\n- **Episode 58 happens soon (most likely).** If it fountains around Dec 14–17, HVO drops to ADVISORY, and Dec 25 falls about 8–11 days after that episode.\n- **Episode 59 precursors in time (possible, not likely).** WATCH would require episode 59's precursory overflows to start before the Dec 25 update.\n  - Recent gaps between episodes were 18–19 days or more. Episode 58's precursors began about 15 days after episode 57.\n  - Earlier in 2026 some pauses were 9–14 days, so roughly 10 days is possible but at the short end. The large drain-back overflows on Dec 9 and Dec 11 could also change the next cycle.\n- **Episode 58 stalls for weeks.** Episode 55's precursory phase held WATCH for about 39 days, so this cannot be ruled out. The episode 58 forecast window has already slipped several times.\n- **Episode 58 lands around Dec 24–25.** If it ended late on Dec 24 HST and the downgrade lagged, the header could still read WATCH.\n\nMy combined estimate for WATCH is roughly 25–30%.\n- **WARNING:** not used in 2026. It would need something unusual, such as an eruption outside the caldera or a major ash event.\n- **NORMAL:** essentially excluded while the eruption continues.\n\n**(d) Surprise scenario.** Episode 58 erupts on Dec 14 and the system recharges fast. Episode 59 overflows start around Dec 23–24, HVO raises to WATCH, and the Dec 25 header reads WATCH. Alternatively, episode 58 keeps stalling with intermittent overflows through Christmas.\n\nNORMAL: 1%\nADVISORY: 70%\nWATCH: 27%\nWARNING: 2%",
+   "repaired": false,
+   "seconds": 16.9,
+   "usd": 0.04979,
+   "value": {
+    "ADVISORY": 0.7,
+    "NORMAL": 0.01,
+    "WARNING": 0.02,
+    "WATCH": 0.27
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left.** The outcome is set by the first Dec 25 HST daily update, at about 8–10 a.m. HST (18:00–20:00 UTC). That is about 11.5 days away.\n\n(b) **Status quo.** The level today is WATCH. Episode 58 precursory overflows have been running since Dec 8, and HVO's forecast window is Dec 13–15. If nothing changed, the answer would be WATCH. But \"nothing changes for 11 days\" would mean episode 58 is delayed far beyond the forecast. The more likely path is that episode 58 fountains within days and HVO lowers the level to ADVISORY within hours to a day afterwards, as it did after episodes 56 and 57.\n\n(c) **Outside view.**\n- If episode 58 occurs around Dec 14–18, Dec 25 falls about 7–11 days later.\n- In late 2026 the time from an episode's end to the next precursory overflows has been long. Episode 57 ended Nov 23 and episode 58 precursors began Dec 8, a 15-day gap. Recent episode-to-episode spacing has been 18–19 days or more.\n- So a re-raise to WATCH by Dec 25 is possible but uncommon, roughly 10–15% given an episode around mid-December.\n- The main WATCH risk is episode 58 stalling for another 10+ days. Episode 55's precursory phase held WATCH for about 39 days. Episode 58's forecast window has already slipped repeatedly, so I give this perhaps 10–15%.\n- A smaller risk is an episode 58 or 59 that falls on Dec 24–25 itself, either still underway at update time or with a lagged downgrade like the one on Nov 6.\n- NORMAL is essentially impossible while the eruption continues. WARNING has not been used in 2026 episodes.\n\n(d) **Surprise scenarios.**\n- An episode 55-style stall keeps WATCH in place through Dec 25.\n- A quick episode 59 precursor phase begins around Dec 23–25.\n- An unusual eruption outside the summit or an ash event prompts WARNING.\n\nCombining these, I put ADVISORY at about three-quarters and WATCH at about one-fifth, with small residuals on the other two levels.\n\nNORMAL: 1%\nADVISORY: 75%\nWATCH: 22%\nWARNING: 2%",
+   "repaired": false,
+   "seconds": 11.5,
+   "usd": 0.02553,
+   "value": {
+    "ADVISORY": 0.75,
+    "NORMAL": 0.01,
+    "WARNING": 0.02,
+    "WATCH": 0.22
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.12,
+ "summary": "ADVISORY: 75.7%; WATCH: 22.0%; WARNING: 1.5%; NORMAL: 0.8%",
+ "tier": "T2-standard",
+ "title": "What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on December 25, 2026?",
+ "type": "multiple_choice"
+}

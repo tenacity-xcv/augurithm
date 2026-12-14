@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.36318,
  "duration_s": 59.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T04:13:10+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T04:14:08+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02058,
+   "value": {
+    "1": 857.3888980461271,
+    "25": 1371.1456176673569,
+    "5": 1170.5286922586988,
+    "50": 1485.3112708646613,
+    "75": 1619.4996551082381,
+    "95": 1875.8514353031649,
+    "99": 2242.61110195387
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05226,
+   "value": {
+    "1": 846.2033925893868,
+    "25": 1343.837085819511,
+    "5": 1163.502446329737,
+    "50": 1468.250724844449,
+    "75": 1605.8624203960558,
+    "95": 1833.2985002347302,
+    "99": 2231.8921173363015
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02576,
+   "value": {
+    "1": 838.4719552783172,
+    "25": 1342.3995963537825,
+    "5": 1157.3478873557767,
+    "50": 1467.288286887791,
+    "75": 1605.8624203960558,
+    "95": 1845.904865411083,
+    "99": 2246.286287887658
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T09:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 1,475, 50% interval 1,352 to 1,610, 90% interval 1,164 to 1,855",
  "tier": "T2-standard",
+ "title": "What will Deribit's ETH-USD delivery price be on 25 December 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47072"

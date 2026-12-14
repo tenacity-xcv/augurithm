@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32757,
  "duration_s": 55.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T04:13:10+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T04:14:06+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01883,
+   "value": {
+    "1": 23.50470617001523,
+    "25": 26.50183183751519,
+    "5": 24.10783126207662,
+    "50": 29.02060817003086,
+    "75": 33.064733771366946,
+    "95": 40.362829523333716,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05244,
+   "value": {
+    "1": 23.514277396814606,
+    "25": 27.497252243727214,
+    "5": 24.910800307441605,
+    "50": 30.016028576762793,
+    "75": 32.5463358132872,
+    "95": 37.42345919439559,
+    "99": 42.324192673638564
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0217,
+   "value": {
+    "1": 23.514277396814606,
+    "25": 27.497252243727214,
+    "5": 24.910800307441605,
+    "50": 30.016028576762793,
+    "75": 33.064733771366946,
+    "95": 38.45078178255775,
+    "99": 43.44843709507552
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 29.7, 50% interval 27.2 to 32.8, 90% interval 24.6 to 38.9",
  "tier": "T2-standard",
+ "title": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47073"
