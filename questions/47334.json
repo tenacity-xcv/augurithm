@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46277,
  "duration_s": 64.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T11:18:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T11:19:33+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02763,
+   "value": {
+    "1": 0.34449180602316554,
+    "25": 2.7406417833776295,
+    "5": 1.3649142925554285,
+    "50": 3.312524135440284,
+    "75": 3.627886727653905,
+    "95": 4.649216295808244,
+    "99": 5.751340097760465
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06061,
+   "value": {
+    "1": 0.35099850602825433,
+    "25": 2.618692970920636,
+    "5": 1.419741290613882,
+    "50": 3.0460462720356465,
+    "75": 3.469761569896418,
+    "95": 4.1844210104107455,
+    "99": 5.392485700340718
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02827,
+   "value": {
+    "1": 0.36296593283555273,
+    "25": 2.83653620086317,
+    "5": 1.718551492330557,
+    "50": 3.2129467268880627,
+    "75": 3.6058423376807944,
+    "95": 4.454380390379912,
+    "99": 5.600990796200983
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.18, 50% interval 2.76 to 3.58, 90% interval 1.45 to 4.41",
  "tier": "T2-standard",
+ "title": "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47083"
