@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.31573,
  "duration_s": 63.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T05:11:20+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T05:12:23+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02174,
+   "value": {
+    "1": 0.023318801102168697,
+    "25": 0.029736576503802768,
+    "5": 0.02737288135472819,
+    "50": 0.030806936635306693,
+    "75": 0.032125504439063764,
+    "95": 0.035131020813309786,
+    "99": 0.04100982800982796
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05889,
+   "value": {
+    "1": 0.023205263150415517,
+    "25": 0.029313648293963254,
+    "5": 0.02707736789583617,
+    "50": 0.030703636363636364,
+    "75": 0.03217218409357413,
+    "95": 0.03484831683115478,
+    "99": 0.040949878356712315
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02297,
+   "value": {
+    "1": 0.02284081631596359,
+    "25": 0.02958885298860629,
+    "5": 0.027005533594949147,
+    "50": 0.0306076824856205,
+    "75": 0.03172011308577563,
+    "95": 0.03438221344048336,
+    "99": 0.04086211027411161
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T09:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.0307, 50% interval 0.0295 to 0.032, 90% interval 0.0272 to 0.0348",
  "tier": "T2-standard",
+ "title": "What will the ETH/BTC ratio be at Deribit's 25 December 2026 quarterly settlement?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47076"
