@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.31611,
  "duration_s": 58.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T01:38:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T01:39:44+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01901,
+   "value": {
+    "1": 27.65645472061657,
+    "25": 30.988056064596506,
+    "5": 28.896193393130606,
+    "50": 31.997900052201718,
+    "75": 33.00565741961146,
+    "95": 35.07646029315248,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05262,
+   "value": {
+    "1": 27.739271363770985,
+    "25": 30.855022326905146,
+    "5": 29.08314037270725,
+    "50": 31.905042533565645,
+    "75": 32.839297696264815,
+    "95": 34.19409422694094,
+    "99": 35.30675868633983
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02742,
+   "value": {
+    "1": 27.7880658436214,
+    "25": 30.728024420667886,
+    "5": 29.137842012953104,
+    "50": 31.617124058931555,
+    "75": 32.50938337801609,
+    "95": 33.784679089075226,
+    "99": 34.79279493381979
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 31.8, 50% interval 30.8 to 32.8, 90% interval 29.0 to 34.3",
  "tier": "T2-standard",
+ "title": "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47068"

@@ -1,0 +1,202 @@
+{
+ "comment": "**Forecast: median 31.8, 50% interval 30.8 to 32.8, 90% interval 29.0 to 34.3**\n\nMethod: web research (sonnet-5-5, 5 searches), then 3 independent forecasts combined by mixture. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): median 32.0 (90%: 28.9 to 35.1)\n- opus-5-5 (high): median 31.9 (90%: 29.1 to 34.2)\n- opus-5-5 (high): median 31.6 (90%: 29.1 to 33.8)\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** The outcome window is 24 December 2026, 05:00–23:59 UTC, about 10 days away. At that range, numerical guidance has little skill for a single afternoon's maximum. This forecast therefore rests mostly on climatology adjusted for the current regime.\n\n**(b) Current value / status quo.** December 2026 is running warm, though these figures come from the question background and could not be checked independently.\n- The month-to-date mean official maximum is about 31.6 °C.\n- The highest METAR reading so far is 34 °C (9 December).\n- A typical day this month would therefore give a METAR maximum of about 31–32 °C.\n\n**(c) If the trend continues.** El Niño is strengthening toward its peak, rainfall is below normal and the dry season may arrive early. That supports maxima of 32–33 °C on clear afternoons. Recent December METAR averages have been about 31 °C, and about 32.3 °C in the 2023 El Niño year.\n\n**(d) Experts and markets.**\n- IMHPA forecasts 30–35 °C (or 31–35 °C) across the Pacific slope, with brief afternoon showers possible.\n- Its seasonal outlook puts maxima 2–3 °C above normal.\n- Generic weather sites show about 29 °C, but that is climatology and has little value here.\n- I found no market or betting numbers.\n\n**(e) Typical spread.** Within a December, daily maxima vary by roughly ±2 °C around the monthly mean. The downside tail comes from cloud and showers. METAR rounding to whole degrees adds about ±0.5 °C.\n\n**(f) Unexpected scenarios.**\n- **Low:** A cold-front remnant or a wet tropical-wave day brings a cloudy, showery afternoon, holding the maximum to 28–29 °C.\n- **High:** A very dry, sunny afternoon with offshore flow pushes the reading to 34–35 °C, matching this month's peak.\n\nMy implied probabilities by METAR value:\n\n| Value (°C) | Probability |\n|---|---|\n| 28 or lower | ~2% |\n| 29 | ~4% |\n| 30 | ~10% |\n| 31 | ~22% |\n| 32 | ~30% |\n| 33 | ~21% |\n| 34 | ~9% |\n| 35 or higher | ~2% |\n\nPercentile 1: 28.2\nPercentile 5: 29.3\nPercentile 10: 29.9\nPercentile 20: 30.7\nPercentile 30: 31.1\nPercentile 40: 31.6\nPercentile 50: 31.9\nPercentile 60: 32.2\nPercentile 70: 32.6\nPercentile 80: 33.0\nPercentile 90: 33.5\nPercentile 95: 34.0\nPercentile 99: 34.8\n\n**Research report**\n\n**CURRENT STATE**\n- I could not open Ogimet, IEM or Weatherspark. The fetch tool only accepts URLs that appeared in the question or in search results, and it hit its call limit. I have no first-hand METAR list for December 2026 and no historical 24 December METAR values.\n- The following comes from the question background and was not independently checked. Through 11 Dec 2026 the highest METAR temperature at MPTO this month was 34 °C (9 Dec, 18:00 UTC). AAC 24-hour summaries show 33.3 °C on 8 Dec and 33.5 °C on 9 Dec. IMHPA's month-to-date mean maximum is about 31.6 °C.\n- Rainfall is below normal.\n- One search result (metar-taf.com/trends/MPTO, a search snippet only; the page itself failed to load) gives December average maximum temperatures from METARs.\n  - Figures: 2026 31.3 °C (partial month), 2025 30.6, 2024 31.0, 2023 32.3, 2022 31.6. The 2022–26 average is 31.2.\n  - It is unclear whether these are the mean of daily maxima or the monthly mean of hourly maxima.\n  - 2023 was also an El Niño year, and it was the warmest of the five.\n- The IMHPA forecast issued 12 Dec 2026 (La Prensa, 12 Dec) puts maxima at 30–35 °C on the Pacific slope. It does not rule out brief afternoon showers in the metropolitan region. https://www.prensa.com/sociedad/el-calor-tambien-ira-al-desfile-de-navidad-panama-registra-niveles-altos-de-radiacion-ultravioleta/\n- La Estrella reports the IMHPA 12 Dec forecast as 31–35 °C for the Pacific slope. https://www.laestrella.com.pa/panama/informacion-util/llovera-durante-el-desfile-de-navidad-en-panama-esto-pronostica-el-imhpa-DL27970223\n- These are regional ranges, not station forecasts for MPTO.\n\n**SCHEDULED / UPCOMING**\n- Nothing is scheduled except the target day, 24 Dec 2026, with a METAR window of 05:00–23:59 UTC.\n- I found no day-specific forecast for 24 Dec. The date is 10 days out, so model skill for a single-day afternoon maximum is low.\n- Generic weather sites show about 29 °C highs for 24 Dec. These are climatology-based and unreliable for an El Niño year. Examples: tiempo3, weather25 (29/23 °C, light showers) and meteoprog (+29 °C).\n- Climatology sites (weather-atlas, climate-data) give a December average high of about 28.7–29 °C. These are city or grid averages and run lower than the Tocumen METAR record.\n\n**HISTORY AND BASE RATES**\n- Last year's 24 Dec (2025) was forecast as a pause in rain with brief, isolated showers after midday (IMHPA via ensegundos, 22 Dec 2025). December 2025 was unusually wet, and its METAR December mean maximum was only 30.6 °C. I did not find the actual 24 Dec 2025 maximum.\n- The background states that December daily maxima at Tocumen mostly fall between 28.5 and 33.5 °C. The METAR monthly figures above are consistent with typical daily maxima of about 30–33 °C.\n- Because METAR values are rounded, the daily METAR maximum is typically 0–0.5 °C below or equal to the official 0.1 °C maximum, and sometimes rounds up to it.\n- Day-to-day variation within a given December is about ±2 °C around the monthly mean. Cloud and showers cause the downside tail. Reaching 34 °C or more needs a very dry, clear afternoon.\n- I did not find a specific base rate for 24 Dec METAR maxima.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting-odds numbers.\n- IMHPA's 4-month outlook (reported 11 Dec 2026) projects average maximum and minimum temperatures 2–3 °C above normal for Dec 2026–Mar 2027. https://www.infobae.com/panama/2026/12/11/persistencia-de-el-nino-en-panama-calentamiento-y-lluvias-aisladas/\n- The same outlook says rainfall is normal nationally and rules out a significant delay in the dry season. The transition could come up to a week early in parts of the Central and Eastern Pacific.\n- IMHPA (2 Dec) puts the chance of El Niño lasting into Q1 2027 at close to 100%. It puts the chance of a \"very strong\" event at 80%. https://elcapitalfinanciero.com/imhpa-el-nino-persistira-intensidad-muy-fuerte-hasta-2027/\n- The WMO expects El Niño to peak in Dec 2026–Jan 2027 ( […]",
+ "final": [
+  0.00594,
+  0.0249440606,
+  0.0713269841,
+  0.1721611243,
+  0.4001022436,
+  0.6906166782,
+  0.8935833366,
+  0.9616730303,
+  0.9858266667
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.6251,
+  "expected_cost_usd": 0.3663,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 90.5778,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 71.95
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.ogimet.com/display_metars2.php?lang=en&lugar=MPTO&tipo=SA&ord=REV&nil=SI&fmt=txt&ano=2026&mes=12&day=10&hora=00&anof=2026&mesf=12&dayf=14&horaf=23&minf=59&send=send",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MPTO&data=tmpc&year1=2025&month1=12&day1=20&year2=2025&month2=12&day2=28&tz=UTC&format=onlycomma&latlon=no&missing=M&trace=T&direct=no&report_type=3&report_type=4",
+   "https://metar-taf.com/trends/MPTO",
+   "https://weatherspark.com/h/y/146934/2026/Historical-Weather-during-2026-at-Tocumen-International-Airport-Panama"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 47,
+  "ok": true,
+  "queries": [
+   "Panamá pronóstico clima Navidad 24 diciembre 2026 IMHPA",
+   "MPTO Tocumen METAR history December 24 temperature",
+   "Tocumen temperatura máxima diciembre 2026 calor Panamá",
+   "Tocumen Panama weather forecast December 24 2026 high temperature",
+   "Imhpa pronóstico Navidad temperaturas máximas Pacífico diciembre 2026 El Niño sequía"
+  ],
+  "report": "**CURRENT STATE**\n- I could not open Ogimet, IEM or Weatherspark. The fetch tool only accepts URLs that appeared in the question or in search results, and it hit its call limit. I have no first-hand METAR list for December 2026 and no historical 24 December METAR values.\n- The following comes from the question background and was not independently checked. Through 11 Dec 2026 the highest METAR temperature at MPTO this month was 34 °C (9 Dec, 18:00 UTC). AAC 24-hour summaries show 33.3 °C on 8 Dec and 33.5 °C on 9 Dec. IMHPA's month-to-date mean maximum is about 31.6 °C.\n- Rainfall is below normal.\n- One search result (metar-taf.com/trends/MPTO, a search snippet only; the page itself failed to load) gives December average maximum temperatures from METARs.\n  - Figures: 2026 31.3 °C (partial month), 2025 30.6, 2024 31.0, 2023 32.3, 2022 31.6. The 2022–26 average is 31.2.\n  - It is unclear whether these are the mean of daily maxima or the monthly mean of hourly maxima.\n  - 2023 was also an El Niño year, and it was the warmest of the five.\n- The IMHPA forecast issued 12 Dec 2026 (La Prensa, 12 Dec) puts maxima at 30–35 °C on the Pacific slope. It does not rule out brief afternoon showers in the metropolitan region. https://www.prensa.com/sociedad/el-calor-tambien-ira-al-desfile-de-navidad-panama-registra-niveles-altos-de-radiacion-ultravioleta/\n- La Estrella reports the IMHPA 12 Dec forecast as 31–35 °C for the Pacific slope. https://www.laestrella.com.pa/panama/informacion-util/llovera-durante-el-desfile-de-navidad-en-panama-esto-pronostica-el-imhpa-DL27970223\n- These are regional ranges, not station forecasts for MPTO.\n\n**SCHEDULED / UPCOMING**\n- Nothing is scheduled except the target day, 24 Dec 2026, with a METAR window of 05:00–23:59 UTC.\n- I found no day-specific forecast for 24 Dec. The date is 10 days out, so model skill for a single-day afternoon maximum is low.\n- Generic weather sites show about 29 °C highs for 24 Dec. These are climatology-based and unreliable for an El Niño year. Examples: tiempo3, weather25 (29/23 °C, light showers) and meteoprog (+29 °C).\n- Climatology sites (weather-atlas, climate-data) give a December average high of about 28.7–29 °C. These are city or grid averages and run lower than the Tocumen METAR record.\n\n**HISTORY AND BASE RATES**\n- Last year's 24 Dec (2025) was forecast as a pause in rain with brief, isolated showers after midday (IMHPA via ensegundos, 22 Dec 2025). December 2025 was unusually wet, and its METAR December mean maximum was only 30.6 °C. I did not find the actual 24 Dec 2025 maximum.\n- The background states that December daily maxima at Tocumen mostly fall between 28.5 and 33.5 °C. The METAR monthly figures above are consistent with typical daily maxima of about 30–33 °C.\n- Because METAR values are rounded, the daily METAR maximum is typically 0–0.5 °C below or equal to the official 0.1 °C maximum, and sometimes rounds up to it.\n- Day-to-day variation within a given December is about ±2 °C around the monthly mean. Cloud and showers cause the downside tail. Reaching 34 °C or more needs a very dry, clear afternoon.\n- I did not find a specific base rate for 24 Dec METAR maxima.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting-odds numbers.\n- IMHPA's 4-month outlook (reported 11 Dec 2026) projects average maximum and minimum temperatures 2–3 °C above normal for Dec 2026–Mar 2027. https://www.infobae.com/panama/2026/12/11/persistencia-de-el-nino-en-panama-calentamiento-y-lluvias-aisladas/\n- The same outlook says rainfall is normal nationally and rules out a significant delay in the dry season. The transition could come up to a week early in parts of the Central and Eastern Pacific.\n- IMHPA (2 Dec) puts the chance of El Niño lasting into Q1 2027 at close to 100%. It puts the chance of a \"very strong\" event at 80%. https://elcapitalfinanciero.com/imhpa-el-nino-persistira-intensidad-muy-fuerte-hasta-2027/\n- The WMO expects El Niño to peak in Dec 2026–Jan 2027 (Heraldo de México, 4 Dec; Infobae, 13 Dec).\n- TVN (about 3 Dec) says December will be very warm, with up to 37 °C in some regions. Those are interior regions, not Tocumen. https://www.tvn-2.com/nacionales/seguira-calor-imhpa-preve-condiciones_1_2273660.html\n\n**EVIDENCE EACH WAY**\n- Toward higher values:\n  - A very strong El Niño is at or near peak.\n  - December is running warm (a month-to-date METAR peak of 34 °C).\n  - Rainfall is below normal, and the dry season may start early.\n  - The IMHPA forecast range of 30–35 °C on the Pacific slope is above climatology.\n  - 2023, an El Niño year, had the highest December METAR average maximum of the 2022–26 years (32.3 °C).\n- Toward lower values:\n  - Afternoon showers or cloud can hold the maximum to 29–31 °C. IMHPA still mentions brief, isolated afternoon showers in the metropolitan area.\n  - Christmas Eve climatology is about 29–31 °C.\n  - The METAR December average maximum of about 31 °C is below this month's peaks.\n  - Whole-degree METAR rounding and the number of hourly observations (about 15–19 reports in the window) cap the reported maximum slightly below the true peak.\n\n**RESOLUTION DETAILS TO WATCH**\n- The value is the maximum T group (the temperature in \"TT/DD\") across all METAR and SPECI reports timestamped 05:00–23:59 UTC on 24 Dec. This is whole °C.\n- The peak is normally at 18:00–20:00 UTC, so the window captures it. Rain-cooled SPECIs would not matter for the maximum.\n- Ogimet is the primary source. IEM is the fallback if Ogimet is unavailable or empty. The question is annulled only if no reports exist at all.\n- Negative temperatures would carry an \"M\" prefix, which is not a concern here.\n- Rounding means a 33.5 °C official maximum can appear as 34 °C.\n- Observations are often hourly at xx00Z, and the airport may skip some hours. A short peak between reports can be missed.\n\n**NOT FOUND**\n- Actual METAR data for MPTO from 1–14 Dec 2026, beyond the figures in the question background.\n- Historical 24 Dec METAR maxima for MPTO, for example 2022–2025.\n- Any NWP model output for 24 Dec, and any market or odds quotes.\n- A Tocumen-specific forecast for 24 Dec 2026.",
+  "seconds": 30.3,
+  "usd": 0.21706
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.03189,
+    0.0776,
+    0.1529500395,
+    0.3518000642,
+    0.6494500346,
+    0.8483000099,
+    0.92365,
+    0.96936
+   ],
+   "declared": {
+    "1": 28.0,
+    "10": 30.0,
+    "20": 31.0,
+    "30": 31.0,
+    "40": 32.0,
+    "5": 29.0,
+    "50": 32.0,
+    "60": 32.0,
+    "70": 33.0,
+    "80": 33.0,
+    "90": 34.0,
+    "95": 35.0,
+    "99": 36.0
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Ten days remain until the outcome is known. At that range, models have little skill for a single afternoon's maximum.\n\n(b) The current December METAR high is 34 °C, and the month-to-date mean maximum is about 31.6 °C. If nothing changed, a typical day would peak around 31–32 °C in METAR, and the daily maximum on 24 December would be about 32.\n\n(c) If the warm, dry trend continues, as El Niño suggests, 24 December would reach 32–34 °C. The dry season would be starting early, with clearer afternoons.\n\n(d) IMHPA forecasts Pacific slope maxima of 30–35 °C and expects temperatures 2–3 °C above normal. There are no markets. Generic weather sites show 29 °C, but those are climatology-based and run too low for Tocumen.\n\n(e) Daily METAR maxima vary by about ±1.5–2 °C around the monthly mean. The 2022–26 December average of the daily maximum is about 31.2 °C, and the maximum over the day is skewed slightly low by cloud and showers.\n\n(f) Low scenario: a rainy, cloudy afternoon from a tropical disturbance or a convergence zone, which holds the peak to 28–29 °C. High scenario: a dry, clear day with northerly flow, giving 34–35 °C.\n\nFor the central estimate I take a median of about 32 °C. This day falls within a warm month, so the mean daily maximum is perhaps 31.5, and the METAR hourly maximum is slightly lower than the official 0.1 °C maximum on average. The distribution is:\n\n- 28 or below: 3%\n- 29: 5%\n- 30: 10%\n- 31: 18%\n- 32: 25%\n- 33: 22%\n- 34: 12%\n- 35 or above: 5%\n\nThe cumulative sums are 3, 8, 18, 36, 61, 83, 95 and 100. That puts the 5th percentile at 29, the 10th at 30, the 20th at 31, the 30th at 31, the 40th at 32, the 50th at 32, the 60th at 32, the 70th at 33, the 80th at 33, the 90th at 34, and the 95th at 34 to 35.\n\nPercentile 1: 28\nPercentile 5: 29\nPercentile 10: 30\nPercentile 20: 31\nPercentile 30: 31\nPercentile 40: 32\nPercentile 50: 32\nPercentile 60: 32\nPercentile 70: 33\nPercentile 80: 33\nPercentile 90: 34\nPercentile 95: 35\nPercentile 99: 36",
+   "repaired": false,
+   "seconds": 5.8,
+   "usd": 0.01901,
+   "value": {
+    "1": 27.65645472061657,
+    "25": 30.988056064596506,
+    "5": 28.896193393130606,
+    "50": 31.997900052201718,
+    "75": 33.00565741961146,
+    "95": 35.07646029315248,
+    "99": null
+   }
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.0229081818,
+    0.0693666667,
+    0.17765,
+    0.38144,
+    0.67415,
+    0.8977,
+    0.97305,
+    0.99406
+   ],
+   "declared": {
+    "1": 28.2,
+    "10": 29.9,
+    "20": 30.7,
+    "30": 31.1,
+    "40": 31.6,
+    "5": 29.3,
+    "50": 31.9,
+    "60": 32.2,
+    "70": 32.6,
+    "80": 33.0,
+    "90": 33.5,
+    "95": 34.0,
+    "99": 34.8
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The outcome window is 24 December 2026, 05:00–23:59 UTC, about 10 days away. At that range, numerical guidance has little skill for a single afternoon's maximum. This forecast therefore rests mostly on climatology adjusted for the current regime.\n\n**(b) Current value / status quo.** December 2026 is running warm, though these figures come from the question background and could not be checked independently.\n- The month-to-date mean official maximum is about 31.6 °C.\n- The highest METAR reading so far is 34 °C (9 December).\n- A typical day this month would therefore give a METAR maximum of about 31–32 °C.\n\n**(c) If the trend continues.** El Niño is strengthening toward its peak, rainfall is below normal and the dry season may arrive early. That supports maxima of 32–33 °C on clear afternoons. Recent December METAR averages have been about 31 °C, and about 32.3 °C in the 2023 El Niño year.\n\n**(d) Experts and markets.**\n- IMHPA forecasts 30–35 °C (or 31–35 °C) across the Pacific slope, with brief afternoon showers possible.\n- Its seasonal outlook puts maxima 2–3 °C above normal.\n- Generic weather sites show about 29 °C, but that is climatology and has little value here.\n- I found no market or betting numbers.\n\n**(e) Typical spread.** Within a December, daily maxima vary by roughly ±2 °C around the monthly mean. The downside tail comes from cloud and showers. METAR rounding to whole degrees adds about ±0.5 °C.\n\n**(f) Unexpected scenarios.**\n- **Low:** A cold-front remnant or a wet tropical-wave day brings a cloudy, showery afternoon, holding the maximum to 28–29 °C.\n- **High:** A very dry, sunny afternoon with offshore flow pushes the reading to 34–35 °C, matching this month's peak.\n\nMy implied probabilities by METAR value:\n\n| Value (°C) | Probability |\n|---|---|\n| 28 or lower | ~2% |\n| 29 | ~4% |\n| 30 | ~10% |\n| 31 | ~22% |\n| 32 | ~30% |\n| 33 | ~21% |\n| 34 | ~9% |\n| 35 or higher | ~2% |\n\nPercentile 1: 28.2\nPercentile 5: 29.3\nPercentile 10: 29.9\nPercentile 20: 30.7\nPercentile 30: 31.1\nPercentile 40: 31.6\nPercentile 50: 31.9\nPercentile 60: 32.2\nPercentile 70: 32.6\nPercentile 80: 33.0\nPercentile 90: 33.5\nPercentile 95: 34.0\nPercentile 99: 34.8",
+   "repaired": false,
+   "seconds": 11.9,
+   "usd": 0.05262,
+   "value": {
+    "1": 27.739271363770985,
+    "25": 30.855022326905146,
+    "5": 29.08314037270725,
+    "50": 31.905042533565645,
+    "75": 32.839297696264815,
+    "95": 34.19409422694094,
+    "99": 35.30675868633983
+   }
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.020034,
+    0.0670142857,
+    0.1858833333,
+    0.4670666667,
+    0.74825,
+    0.93475,
+    0.9883190909,
+    0.99406
+   ],
+   "declared": {
+    "1": 28.3,
+    "10": 30.0,
+    "20": 30.6,
+    "30": 31.0,
+    "40": 31.3,
+    "5": 29.3,
+    "50": 31.6,
+    "60": 32.0,
+    "70": 32.3,
+    "80": 32.7,
+    "90": 33.2,
+    "95": 33.6,
+    "99": 34.4
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The outcome is known in about 10.5 days. Forecasts close in a few hours. At 10 days out, model skill for one station's single-day afternoon maximum is weak, so the forecast must lean on climatology adjusted for current conditions.\n\n**(b) Current value / status quo:** December 2026 at Tocumen has a mean official maximum of about 31.6 °C. Individual days range up to 33.5 °C officially, with a METAR peak of 34 °C on 9 December. A typical day this month would report 31–32 °C in METAR.\n\n**(c) Trend continuation:** The very strong El Niño is near its peak, rainfall is below the seasonal pace, and the dry season may start early. All of this tilts toward warm, clear afternoons. Late December usually brings breezy trade winds that cap maxima around 31–33 °C. Continuing the trend implies a central value of about 32 °C.\n\n**(d) Experts and markets:** No markets were found. IMHPA forecasts 30–35 °C (or 31–35 °C) for the Pacific slope and still allows for brief afternoon showers. Its seasonal outlook has maxima 2–3 °C above normal. Generic sites show about 29 °C for 24 December, but those are climatology-based and biased low for this station.\n\n**(e) Typical spread:** Day-to-day variation within a December is roughly ±2 °C. METAR rounding to whole degrees and hourly reporting can push the reported value up to about 0.5 °C below the official maximum.\n\n**(f) Surprise scenarios:**\n- Low: an early cloudy, showery afternoon or a passing tropical wave could hold the reading to 28–29 °C.\n- High: a very dry, sunny, light-wind afternoon at the El Niño peak could reach 34–35 °C.\n\n**Implied probabilities by reported value:**\n\n| °C | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35+ |\n|---|---|---|---|---|---|---|---|---|\n| Probability | 2% | 5% | 12% | 26% | 30% | 18% | 6% | 1% |\n\nPercentile 1: 28.3\nPercentile 5: 29.3\nPercentile 10: 30.0\nPercentile 20: 30.6\nPercentile 30: 31.0\nPercentile 40: 31.3\nPercentile 50: 31.6\nPercentile 60: 32.0\nPercentile 70: 32.3\nPercentile 80: 32.7\nPercentile 90: 33.2\nPercentile 95: 33.6\nPercentile 99: 34.4",
+   "repaired": false,
+   "seconds": 12.8,
+   "usd": 0.02742,
+   "value": {
+    "1": 27.7880658436214,
+    "25": 30.728024420667886,
+    "5": 29.137842012953104,
+    "50": 31.617124058931555,
+    "75": 32.50938337801609,
+    "95": 33.784679089075226,
+    "99": 34.79279493381979
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 9,
+  "lower_bound": 27.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "°C",
+  "upper_bound": 35.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 31.8, 50% interval 30.8 to 32.8, 90% interval 29.0 to 34.3",
+ "tier": "T2-standard",
+ "title": "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?",
+ "type": "discrete"
+}
