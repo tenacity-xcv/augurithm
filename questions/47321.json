@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34387,
  "duration_s": 67.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T02:56:02+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T02:57:09+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02189,
+   "value": {
+    "1": 63.369180495423514,
+    "25": 93.90298239487376,
+    "5": 81.37023577215422,
+    "50": 100.99799975898104,
+    "75": 108.08903261698363,
+    "95": 121.73957741896042,
+    "99": 138.55831454576727
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04975,
+   "value": {
+    "1": 63.72440255758956,
+    "25": 93.90298239487376,
+    "5": 82.35300084554103,
+    "50": 101.09736073877282,
+    "75": 109.08504012291233,
+    "95": 121.73957741896042,
+    "99": 138.55831454576727
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02407,
+   "value": {
+    "1": 64.40765879228856,
+    "25": 93.90298239487376,
+    "5": 84.31853099231465,
+    "50": 100.0,
+    "75": 106.57133722199883,
+    "95": 117.73761149983055,
+    "99": 136.63081950457652
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 100.7, 50% interval 93.9 to 107.8, 90% interval 82.5 to 120.6",
  "tier": "T2-standard",
+ "title": "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47070"
