@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34606,
  "duration_s": 54.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T08:43:56+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T08:44:51+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01927,
+   "value": {
+    "1": 67.78612276019825,
+    "25": 81.44973190348526,
+    "5": 72.78442586889574,
+    "50": 86.00504371217215,
+    "75": 91.06702412969169,
+    "95": 101.46491605682307,
+    "99": 109.21351700387429
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05012,
+   "value": {
+    "1": 65.7864829961257,
+    "25": 80.76348993208053,
+    "5": 72.17207334273625,
+    "50": 85.41337797537786,
+    "75": 90.46633884553658,
+    "95": 100.02948773138182,
+    "99": 108.15305297209866
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02332,
+   "value": {
+    "1": 65.7864829961257,
+    "25": 80.3599463560303,
+    "5": 72.17207334273625,
+    "50": 85.31065390369145,
+    "75": 90.46633884553658,
+    "95": 99.99773389446422,
+    "99": 107.82758620689654
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 85.6, 50% interval 80.8 to 90.7, 90% interval 72.4 to 100.7",
  "tier": "T2-standard",
+ "title": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47082"
