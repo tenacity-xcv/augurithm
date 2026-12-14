@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.4546,
  "duration_s": 83.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T14:12:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T14:13:47+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02485,
+   "value": {
+    "1": 12.17932436792541,
+    "25": 31.675468482345465,
+    "5": 21.62578280128303,
+    "50": 37.99844768705371,
+    "75": 44.319111040824424,
+    "95": 55.53156146179402,
+    "99": 65.27665556021309
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05663,
+   "value": {
+    "1": 13.012578607663656,
+    "25": 32.69280285404064,
+    "5": 24.484175284400862,
+    "50": 37.5,
+    "75": 42.55846774193548,
+    "95": 51.57298772145644,
+    "99": 62.820675632074604
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03609,
+   "value": {
+    "1": 12.17932436792541,
+    "25": 29.20637505816659,
+    "5": 21.62578280128303,
+    "50": 34.311683457228945,
+    "75": 40.07904525822705,
+    "95": 50.68257324071277,
+    "99": 62.820675632074604
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 36.7, 50% interval 31.0 to 42.3, 90% interval 22.3 to 53.3",
  "tier": "T2-standard",
+ "title": "What will Avengers: Doomsday gross domestically on Christmas Eve (December 24, 2026)?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47090"

@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.32144,
  "duration_s": 49.0,
+ "final": {
+  "Chang Chia-chun (張嘉郡)": 0.01,
+  "Liu Chien-kuo (劉建國)": 0.9466666666666667,
+  "No one is sworn in as Yunlin County magistrate on December 25, 2026": 0.03333333333333333,
+  "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)": 0.01
+ },
+ "final_raw": {
+  "Chang Chia-chun (張嘉郡)": 0.01,
+  "Liu Chien-kuo (劉建國)": 0.9466666666666667,
+  "No one is sworn in as Yunlin County magistrate on December 25, 2026": 0.03333333333333333,
+  "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)": 0.01
+ },
  "first_seen": "2026-12-14T13:53:00+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T13:53:48+00:00",
@@ -32,10 +44,47 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01847,
+   "value": {
+    "Chang Chia-chun (張嘉郡)": 0.01,
+    "Liu Chien-kuo (劉建國)": 0.94,
+    "No one is sworn in as Yunlin County magistrate on December 25, 2026": 0.04,
+    "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)": 0.01
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04542,
+   "value": {
+    "Chang Chia-chun (張嘉郡)": 0.01,
+    "Liu Chien-kuo (劉建國)": 0.95,
+    "No one is sworn in as Yunlin County magistrate on December 25, 2026": 0.03,
+    "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)": 0.01
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.01807,
+   "value": {
+    "Chang Chia-chun (張嘉郡)": 0.01,
+    "Liu Chien-kuo (劉建國)": 0.95,
+    "No one is sworn in as Yunlin County magistrate on December 25, 2026": 0.03,
+    "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)": 0.01
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Liu Chien-kuo (劉建國): 94.7%; No one is sworn in as Yunlin County magistrate on December 25, 2026: 3.3%; Chang Chia-chun (張嘉郡): 1.0%; Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate): 1.0%",
  "tier": "T2-standard",
+ "title": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47089"
