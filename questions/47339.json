@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.41206,
  "duration_s": 68.3,
+ "final": 0.52,
+ "final_raw": 0.52,
  "first_seen": "2026-12-14T12:35:44+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T12:36:53+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02194,
+   "value": 0.62
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06357,
+   "value": 0.51
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03179,
+   "value": 0.52
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "52.0% Yes",
  "tier": "T2-standard",
+ "title": "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47088"
