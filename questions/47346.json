@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.41919,
  "duration_s": 64.7,
+ "final": 0.34,
+ "final_raw": 0.34,
  "first_seen": "2026-12-14T20:19:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T20:20:57+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01736,
+   "value": 0.36
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04442,
+   "value": 0.33
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0164,
+   "value": 0.34
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "34.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47095"
