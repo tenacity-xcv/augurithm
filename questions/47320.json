@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.39053,
  "duration_s": 54.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T02:17:33+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T02:18:26+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01811,
+   "value": {
+    "1": 461.6221373761727,
+    "25": 608.0417754466934,
+    "5": 512.9022704837117,
+    "50": 673.1564179565975,
+    "75": 736.7792521227682,
+    "95": 849.5709409643616,
+    "99": 928.0144403960692
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04389,
+   "value": {
+    "1": null,
+    "25": 614.04623115148,
+    "5": 512.2929936305733,
+    "50": 675.1058254380783,
+    "75": 738.2914572816595,
+    "95": 846.860759446563,
+    "99": 928.0144403960692
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02187,
+   "value": {
+    "1": 463.7886791137914,
+    "25": 625.9923587382016,
+    "5": 529.71974522293,
+    "50": 690.0443369610101,
+    "75": 754.1403579315496,
+    "95": 858.934506375098,
+    "99": 931.3419117647057
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 679.5, 50% interval 616.5 to 743.2, 90% interval 516.5 to 852.9",
  "tier": "T2-standard",
+ "title": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47069"
