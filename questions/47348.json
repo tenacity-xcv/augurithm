@@ -1,0 +1,42 @@
+{
+ "attempts": 1,
+ "close_time": "2026-12-15T00:50:45+00:00",
+ "comment_posted": true,
+ "cost_usd": 0.47231,
+ "duration_s": 64.5,
+ "first_seen": "2026-12-14T21:56:18+00:00",
+ "forecast_posted": true,
+ "forecast_ts": "2026-12-14T21:57:22+00:00",
+ "last_attempt": "2026-12-14T21:56:19+00:00",
+ "method": "mean",
+ "n_runs_failed": 0,
+ "n_runs_ok": 3,
+ "open_time": "2026-12-14T21:50:45+00:00",
+ "parse_fallbacks": 1,
+ "plan": {
+  "allowance_usd": 0.7066,
+  "expected_cost_usd": 0.3719,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 79.1765,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 55.52
+ },
+ "post_id": 47097,
+ "question_id": 47348,
+ "question_weight": 1.0,
+ "research_model": "claude-sonnet-5-5",
+ "research_searches": 7,
+ "run_models": [
+  "claude-sonnet-5-5",
+  "claude-opus-5-5",
+  "claude-opus-5-5"
+ ],
+ "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
+ "sealed": true,
+ "status": "forecasted",
+ "tier": "T2-standard",
+ "tournament": "minibench",
+ "type": "multiple_choice",
+ "url": "https://www.metaculus.com/questions/47097"
+}
