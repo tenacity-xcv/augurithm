@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.44848,
  "duration_s": 83.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T07:07:09+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T07:08:33+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02797,
+   "value": {
+    "1": 1.9318529883075874,
+    "25": 2.946185687632302,
+    "5": 2.566994768862449,
+    "50": 3.1164132748267006,
+    "75": 3.352263561809096,
+    "95": 3.6704780341260617,
+    "99": 4.174970203145136
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0716,
+   "value": {
+    "1": 1.9897889159536732,
+    "25": 2.9476121735553806,
+    "5": 2.732775860344585,
+    "50": 3.078449458856985,
+    "75": 3.2244027384614316,
+    "95": 3.488470080237142,
+    "99": 4.084120260764114
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03774,
+   "value": {
+    "1": 1.9619431294202383,
+    "25": 2.947136162436497,
+    "5": 2.666070537443095,
+    "50": 3.0998370167522777,
+    "75": 3.2522129653853935,
+    "95": 3.532080999764241,
+    "99": 4.1007642595560245
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T23:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.1, 50% interval 2.95 to 3.27, 90% interval 2.65 to 3.58",
  "tier": "T2-standard",
+ "title": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47080"

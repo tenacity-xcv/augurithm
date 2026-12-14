@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.34891,
  "duration_s": 69.7,
+ "final": {
+  "Any other outcome not covered above": 0.03666666666666667,
+  "The DPP holds the speakership": 0.25666666666666665,
+  "The KMT holds both the speakership and the deputy speakership": 0.38,
+  "The KMT holds the speakership but not the deputy speakership": 0.32666666666666666
+ },
+ "final_raw": {
+  "Any other outcome not covered above": 0.03666666666666667,
+  "The DPP holds the speakership": 0.25666666666666665,
+  "The KMT holds both the speakership and the deputy speakership": 0.38000000000000006,
+  "The KMT holds the speakership but not the deputy speakership": 0.32666666666666666
+ },
  "first_seen": "2026-12-14T07:07:09+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T07:08:20+00:00",
@@ -32,10 +44,47 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02828,
+   "value": {
+    "Any other outcome not covered above": 0.05,
+    "The DPP holds the speakership": 0.29,
+    "The KMT holds both the speakership and the deputy speakership": 0.33,
+    "The KMT holds the speakership but not the deputy speakership": 0.33
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06869,
+   "value": {
+    "Any other outcome not covered above": 0.03,
+    "The DPP holds the speakership": 0.22,
+    "The KMT holds both the speakership and the deputy speakership": 0.47,
+    "The KMT holds the speakership but not the deputy speakership": 0.28
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03423,
+   "value": {
+    "Any other outcome not covered above": 0.03,
+    "The DPP holds the speakership": 0.26,
+    "The KMT holds both the speakership and the deputy speakership": 0.34,
+    "The KMT holds the speakership but not the deputy speakership": 0.37
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "The KMT holds both the speakership and the deputy speakership: 38.0%; The KMT holds the speakership but not the deputy speakership: 32.7%; The DPP holds the speakership: 25.7%; Any other outcome not covered above: 3.7%",
  "tier": "T2-standard",
+ "title": "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47081"
