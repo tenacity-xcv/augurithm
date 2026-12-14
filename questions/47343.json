@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.30972,
  "duration_s": 60.4,
+ "final": 0.52,
+ "final_raw": 0.52,
  "first_seen": "2026-12-14T19:02:35+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T19:03:35+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02537,
+   "value": 0.52
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05576,
+   "value": 0.45
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0353,
+   "value": 0.64
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "52.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47092"
