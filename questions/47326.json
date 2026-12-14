@@ -4,6 +4,26 @@
  "comment_posted": true,
  "cost_usd": 0.45452,
  "duration_s": 70.8,
+ "final": {
+  "Any Anthropic (Claude) model": 0.03,
+  "Any Meta (Muse) model": 0.013333333333333334,
+  "Any OpenAI (GPT) model": 0.013333333333333334,
+  "Any other Google model": 0.03,
+  "Any other model not listed above": 0.01,
+  "Gemini 4 Argon (Google, any reasoning level)": 0.09666666666666668,
+  "Gemini 4 Carbon (Google, any reasoning level)": 0.7866666666666666,
+  "Gemini 4 Neon (Google, any reasoning level)": 0.02
+ },
+ "final_raw": {
+  "Any Anthropic (Claude) model": 0.03,
+  "Any Meta (Muse) model": 0.013333333333333334,
+  "Any OpenAI (GPT) model": 0.013333333333333334,
+  "Any other Google model": 0.03,
+  "Any other model not listed above": 0.01,
+  "Gemini 4 Argon (Google, any reasoning level)": 0.09666666666666668,
+  "Gemini 4 Carbon (Google, any reasoning level)": 0.7866666666666666,
+  "Gemini 4 Neon (Google, any reasoning level)": 0.02
+ },
  "first_seen": "2026-12-14T04:32:36+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T04:33:46+00:00",
@@ -32,10 +52,59 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.0249,
+   "value": {
+    "Any Anthropic (Claude) model": 0.04,
+    "Any Meta (Muse) model": 0.02,
+    "Any OpenAI (GPT) model": 0.02,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.12,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.74,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06732,
+   "value": {
+    "Any Anthropic (Claude) model": 0.03,
+    "Any Meta (Muse) model": 0.01,
+    "Any OpenAI (GPT) model": 0.01,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.1,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.79,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02861,
+   "value": {
+    "Any Anthropic (Claude) model": 0.02,
+    "Any Meta (Muse) model": 0.01,
+    "Any OpenAI (GPT) model": 0.01,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.07,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.83,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Gemini 4 Carbon (Google, any reasoning level): 78.7%; Gemini 4 Argon (Google, any reasoning level): 9.7%; Any other Google model: 3.0%; Any Anthropic (Claude) model: 3.0%; Gemini 4 Neon (Google, any reasoning level): 2.0%; Any Meta (Muse) model: 1.3%; Any OpenAI (GPT) model: 1.3%; Any other model not listed above: 1.0%",
  "tier": "T2-standard",
+ "title": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47075"

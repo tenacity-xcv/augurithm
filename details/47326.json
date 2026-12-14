@@ -1,0 +1,143 @@
+{
+ "comment": "**Forecast: Gemini 4 Carbon (Google, any reasoning level): 78.7%; Gemini 4 Argon (Google, any reasoning level): 9.7%; Any other Google model: 3.0%; Any Anthropic (Claude) model: 3.0%; Gemini 4 Neon (Google, any reasoning level): 2.0%; Any Meta (Muse) model: 1.3%; Any OpenAI (GPT) model: 1.3%; Any other model not listed above: 1.0%**\n\nMethod: web research (sonnet-5-5, 7 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Gemini 4 Carbon (Google, any reasoning level) 74%, Gemini 4 Argon (Google, any reasoning level) 12%, Any Anthropic (Claude) model 4%, Any other Google model 3%\n- opus-5-5 (high): Gemini 4 Carbon (Google, any reasoning level) 79%, Gemini 4 Argon (Google, any reasoning level) 10%, Any other Google model 3%, Any Anthropic (Claude) model 3%\n- opus-5-5 (high): Gemini 4 Carbon (Google, any reasoning level) 83%, Gemini 4 Argon (Google, any reasoning level) 7%, Any other Google model 3%, Gemini 4 Neon (Google, any reasoning level) 2%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** About 12 days remain until the December 26 cutoff. The question resolves on whatever Text Arena publication dated on or before that day is most recent. No Text Arena publication has appeared since November 22, which is more than three weeks ago, and the holidays are approaching. I put the chance of a new text publication before the cutoff at roughly 60–65%.\n\n**(b) Status quo.** If no new publication lands, the November 22 board decides the question. On that board Gemini 4 Carbon (High) is #1 at 1,526.54, ahead of Argon at 1,519.81 and Neon at 1,512.23.\n\n**(c) Outside view.**\n- **Carbon has held steady.** It debuted around October 28–30 at about 1,528 and was at 1,527 on November 22, so it has been stable for several publications.\n- **Argon is the main threat.** It is only about 7 points behind, but it has roughly 29K votes against Carbon's 4.3K. If more votes pull Carbon down, Argon is the most likely beneficiary. I put that at about 15–20% given a new publication.\n- **Non-Google models are well behind.** The best of them sit 15–20 points back. Recent OpenAI entries have ranked far lower on text, and new entrants usually debut below the leaders.\n- **Markets lean Google.** Company-level markets give Google about 86–89% for year-end, on a different board and a later date.\n\n**(d) Unexpected outcome.** A few scenarios could upset the status quo:\n- Before December 26, Arena publishes a text board that adds a surprise new Gemini variant (Cobalt, Krypton or Gluon) or a Claude Opus 5.6 debuting above 1,527.\n- GPT-6.3 Astra shows the same jump on text that it showed on WebDev.\n- Carbon's thin vote base causes it to drop below Argon.\n\n**Weighting.** I combined the two cases:\n- No new publication (about 35%): Carbon wins.\n- New publication (about 65%): Carbon keeps #1 about 68% of the time and Argon takes it about 15%. The remainder is spread across new entrants, with a little on Neon.\n\nGemini 4 Carbon (Google, any reasoning level): 79%\nGemini 4 Argon (Google, any reasoning level): 10%\nGemini 4 Neon (Google, any reasoning level): 2%\nAny other Google model: 3%\nAny Anthropic (Claude) model: 3%\nAny Meta (Muse) model: 1%\nAny OpenAI (GPT) model: 1%\nAny other model not listed above: 1%\n\n**Research report**\n\n**CURRENT STATE**\n- No Text Arena publication newer than Nov 22, 2026 turned up. Several trackers read the board on Dec 2–12 and all still show the Nov 22 board:\n  - BenchLeader, as of Dec 6: Gemini 4 Carbon 1527, Argon 1520, Neon 1512, Muse Wonder 1512 and Claude Opus 5.5 1507, all dated 22 Nov 2026 (https://www.benchleader.com/benchmarks/lmarena_text).\n  - aiformortals, Dec 2: Gemini 4 Carbon (High) is #1 on Arena's text leaderboard (https://www.aiformortals.co/blog/llm-leaderboard).\n  - openlm.ai, Dec 12: Gemini-4-Carbon 1528 in first place (https://openlm.ai/chatbot-arena/).\n- The question background matches this: Carbon 1,526.54 (rank 1), Argon 1,519.81, Neon 1,512.23. I confirmed the Nov 22 date and a 427-model, 9,241,799-vote board through a 4SAPI summary (https://blog.4sapi.com/blog/gemini-4-carbon-argon-neon-arena-comparison).\n- Style control vs. no style control:\n  - Some sites show higher numbers: Carbon 1539, Argon 1528, Neon 1523, Opus 5.5 1514 (noometry.com, metatext.io, benchlm.ai).\n  - Kalshi's summary says the HF dataset gives Carbon a rating of 1,538.87 for Overall on Nov 22.\n  - I infer 1,539 is the non-style-controlled view, since the question's style-controlled figure is 1,526.54. In both views the order is Carbon, Argon, Neon.\n  - The gap to the best non-Google model (Opus 5.5) is about 20 points on the 1539 board and about 20 on the 1527 board (Carbon 1527 vs. Muse Wonder 1512 / Opus 5.5 1507).\n- The HF dataset page loaded, but its viewer defaulted to the agent_capability subset (publication date 2026-12-08). I could not see text_style_control rows or the `full` split's publication dates. https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset\n- I could not open arena.ai/leaderboard/text directly because the fetch tool refused the URL.\n- Arena changelog and GPT-6.3 Astra status:\n  - GPT-6.3 Astra was released Dec 11, 2026. Arena added it to WebDev (#1, 1829) and Agent Arena (#2, 1385).\n  - As of Dec 12–13 it has no Text Arena score. vandatateam says no independent benchmark has published a result for GPT-6.3 Astra yet, and the benchleader comparison page lists its Arena Text score as \"–\".\n  - OpenAI's best known text entries are weak: GPT-6 Astra (Max) was #38 of 427 at 1,475 (https://arena.ai/leaderboard/chat/text/models/gpt-6-astra-max-ybdw). The background says GPT-6.2 Astra is ~1,467 and GPT-5.6 Sol ~1,485.\n- Muse Ember 1.1 was released Dec 8. The Text Arena column in vandatateam's table reads \"Not measured\" (it has a WebDev score of 1,646, #22), so it is not yet on text.\n\n**SCHEDULED / UPCOMING**\n- No scheduled Text Arena publication date was found. Dec 26 is the resolution date. The Polymarket and Kalshi year-end markets check at Dec 31, so they are not the same snapshot.\n- Possible new entrants before Dec 26:\n  - GPT-6.3 Astra will probably be added to Text Arena. A Polymarket-style market on its debut score (non-style-control board) had 1390+ at 91% on Dec 12. That threshold is far below the leaders, so it says nothing about a #1 finish.\n  - Anthropic: an aitechcash article reports \"Opus Next\" / \"Sonnet Next\" checkpoints (Opus 5.6 / Sonnet 5.6) spotted in reports published on December 5. It adds that Anthropic has not officially announced Opus 5.6, Sonnet 5.6 or a release date.\n  - Google: Gemini 4 Cobalt, Krypton and Gluon were reported in developer-tool test code, with no announced dates (https://www.aitechcash.com/ai-tools/news/ai-labs-prepare-december-model-offensive-gemini-claude-gpt-and-103302.html).\n  - Meta: Muse Spark 1.4 reportedly appears in public code.\n  - Gemini 4 Argon API requests route to Carbon from December 15, 2026 (geotoolbox). This is only an API deprecation, not a leaderboard change.\n- Dec 8, 2026: Arena published agent and WebDev boards (HF `latest` split for agent shows that date). Dec 10–11 changelog entries added GPT-6.3 Astra (WebDev) and other models. No Text Arena publication has been seen since Nov 22.\n\n**HISTORY AND BASE RATES**\n- Text #1 history, per benchl […]",
+ "final": {
+  "Any Anthropic (Claude) model": 0.03,
+  "Any Meta (Muse) model": 0.013333333333333334,
+  "Any OpenAI (GPT) model": 0.013333333333333334,
+  "Any other Google model": 0.03,
+  "Any other model not listed above": 0.01,
+  "Gemini 4 Argon (Google, any reasoning level)": 0.09666666666666668,
+  "Gemini 4 Carbon (Google, any reasoning level)": 0.7866666666666666,
+  "Gemini 4 Neon (Google, any reasoning level)": 0.02
+ },
+ "final_raw": {
+  "Any Anthropic (Claude) model": 0.03,
+  "Any Meta (Muse) model": 0.013333333333333334,
+  "Any OpenAI (GPT) model": 0.013333333333333334,
+  "Any other Google model": 0.03,
+  "Any other model not listed above": 0.01,
+  "Gemini 4 Argon (Google, any reasoning level)": 0.09666666666666668,
+  "Gemini 4 Carbon (Google, any reasoning level)": 0.7866666666666666,
+  "Gemini 4 Neon (Google, any reasoning level)": 0.02
+ },
+ "method": "mean",
+ "options": [
+  "Gemini 4 Carbon (Google, any reasoning level)",
+  "Gemini 4 Argon (Google, any reasoning level)",
+  "Gemini 4 Neon (Google, any reasoning level)",
+  "Any other Google model",
+  "Any Anthropic (Claude) model",
+  "Any Meta (Muse) model",
+  "Any OpenAI (GPT) model",
+  "Any other model not listed above"
+ ],
+ "plan": {
+  "allowance_usd": 0.6426,
+  "expected_cost_usd": 0.3643,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 88.1183,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 68.06
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://lmarena.ai/leaderboard/text",
+   "https://arena.ai/leaderboard/text",
+   "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 63,
+  "ok": true,
+  "queries": [
+   "LMArena text leaderboard #1 December 2026",
+   "Gemini 4 Carbon Arena leaderboard",
+   "GPT-6.3 Astra Text Arena score",
+   "Arena text leaderboard new model tops December 2026 Claude Muse Gemini",
+   "Polymarket best AI model end of December 2026 odds Google Anthropic",
+   "Arena text leaderboard GPT-6.3 Astra debut text arena December 2026",
+   "upcoming model release Claude Gemini Muse Wonder December 2026 Arena anonymous model"
+  ],
+  "report": "**CURRENT STATE**\n- No Text Arena publication newer than Nov 22, 2026 turned up. Several trackers read the board on Dec 2–12 and all still show the Nov 22 board:\n  - BenchLeader, as of Dec 6: Gemini 4 Carbon 1527, Argon 1520, Neon 1512, Muse Wonder 1512 and Claude Opus 5.5 1507, all dated 22 Nov 2026 (https://www.benchleader.com/benchmarks/lmarena_text).\n  - aiformortals, Dec 2: Gemini 4 Carbon (High) is #1 on Arena's text leaderboard (https://www.aiformortals.co/blog/llm-leaderboard).\n  - openlm.ai, Dec 12: Gemini-4-Carbon 1528 in first place (https://openlm.ai/chatbot-arena/).\n- The question background matches this: Carbon 1,526.54 (rank 1), Argon 1,519.81, Neon 1,512.23. I confirmed the Nov 22 date and a 427-model, 9,241,799-vote board through a 4SAPI summary (https://blog.4sapi.com/blog/gemini-4-carbon-argon-neon-arena-comparison).\n- Style control vs. no style control:\n  - Some sites show higher numbers: Carbon 1539, Argon 1528, Neon 1523, Opus 5.5 1514 (noometry.com, metatext.io, benchlm.ai).\n  - Kalshi's summary says the HF dataset gives Carbon a rating of 1,538.87 for Overall on Nov 22.\n  - I infer 1,539 is the non-style-controlled view, since the question's style-controlled figure is 1,526.54. In both views the order is Carbon, Argon, Neon.\n  - The gap to the best non-Google model (Opus 5.5) is about 20 points on the 1539 board and about 20 on the 1527 board (Carbon 1527 vs. Muse Wonder 1512 / Opus 5.5 1507).\n- The HF dataset page loaded, but its viewer defaulted to the agent_capability subset (publication date 2026-12-08). I could not see text_style_control rows or the `full` split's publication dates. https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset\n- I could not open arena.ai/leaderboard/text directly because the fetch tool refused the URL.\n- Arena changelog and GPT-6.3 Astra status:\n  - GPT-6.3 Astra was released Dec 11, 2026. Arena added it to WebDev (#1, 1829) and Agent Arena (#2, 1385).\n  - As of Dec 12–13 it has no Text Arena score. vandatateam says no independent benchmark has published a result for GPT-6.3 Astra yet, and the benchleader comparison page lists its Arena Text score as \"–\".\n  - OpenAI's best known text entries are weak: GPT-6 Astra (Max) was #38 of 427 at 1,475 (https://arena.ai/leaderboard/chat/text/models/gpt-6-astra-max-ybdw). The background says GPT-6.2 Astra is ~1,467 and GPT-5.6 Sol ~1,485.\n- Muse Ember 1.1 was released Dec 8. The Text Arena column in vandatateam's table reads \"Not measured\" (it has a WebDev score of 1,646, #22), so it is not yet on text.\n\n**SCHEDULED / UPCOMING**\n- No scheduled Text Arena publication date was found. Dec 26 is the resolution date. The Polymarket and Kalshi year-end markets check at Dec 31, so they are not the same snapshot.\n- Possible new entrants before Dec 26:\n  - GPT-6.3 Astra will probably be added to Text Arena. A Polymarket-style market on its debut score (non-style-control board) had 1390+ at 91% on Dec 12. That threshold is far below the leaders, so it says nothing about a #1 finish.\n  - Anthropic: an aitechcash article reports \"Opus Next\" / \"Sonnet Next\" checkpoints (Opus 5.6 / Sonnet 5.6) spotted in reports published on December 5. It adds that Anthropic has not officially announced Opus 5.6, Sonnet 5.6 or a release date.\n  - Google: Gemini 4 Cobalt, Krypton and Gluon were reported in developer-tool test code, with no announced dates (https://www.aitechcash.com/ai-tools/news/ai-labs-prepare-december-model-offensive-gemini-claude-gpt-and-103302.html).\n  - Meta: Muse Spark 1.4 reportedly appears in public code.\n  - Gemini 4 Argon API requests route to Carbon from December 15, 2026 (geotoolbox). This is only an API deprecation, not a leaderboard change.\n- Dec 8, 2026: Arena published agent and WebDev boards (HF `latest` split for agent shows that date). Dec 10–11 changelog entries added GPT-6.3 Astra (WebDev) and other models. No Text Arena publication has been seen since Nov 22.\n\n**HISTORY AND BASE RATES**\n- Text #1 history, per benchlm: the #1 moved from gemini-3-pro (1481.2) in 2026-01 to Gemini 4 Carbon (High) (1538.9) in 2026-11, across 5 crown changes (non-style-control view). Polymarket monthly markets: Anthropic was #1 at every month's end Feb–Sep, and Google at the end of the last 3 months (Oct, Nov and, by implication, Dec so far).\n- Oct 2026 snapshots:\n  - Oct 13 (llm.ing): Argon 1533 on 4.9K votes.\n  - Oct 15: Muse Wonder (1509) and Opus 5.5 (1508) tied at the top.\n  - Oct 28–30: Carbon debuted at 1,528 and Argon at 1,520.\n- Carbon's score moved little between Oct 30 (1,528) and Nov 22 (1,527). Its vote count was only ~4,255 per the question background and benchlm.\n- Publication cadence: the background says Nov 11, Nov 20 and Nov 22 snapshots, then none through Dec 11. I could not check the `full` split. If no new publication appears before Dec 26, the Nov 22 board decides the question: Gemini 4 Carbon.\n- Past model entries (GPT-6 Astra 1,475; GPT-6.2 Astra ~1,413–1,467 depending on view) were far below the leaders. GPT-6.3 Astra shows a big gain on WebDev (+57), but there is no text evidence. Even a ~+50 jump from ~1,470 would only reach ~1,520.\n\n**MARKETS AND OTHER FORECASTS**\n- Polymarket, \"Which company has best AI model end of 2026?\" (settles Dec 31, uses the Arena text leaderboard with style control off):\n  - Dec 12 (page update): Google 86%, Anthropic 10% (https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026).\n  - Coinstats, Dec 11: Google 89%, Anthropic 7%, OpenAI 4%, Meta 1%.\n  - DeFiRate, Dec 11: Google 86–87%, Anthropic ~8.5–9%, OpenAI ~6%, Meta ~0.5% (https://defirate.com/odds/best-ai-model-2026/).\n- Kalshi has an equivalent market (kxllm1) that \"begins\" Dec 31, with traders reported as heavily favoring Google. Per its summary, Carbon leads at 1,539, 11 points clear of second place. That 11-point figure is the Carbon–Argon gap on the 1539 view; the background gives 7 points on the style-controlled view.\n- These are company-level markets, not a specific-model market, and I found no Polymarket price for individual Gemini 4 models.\n\n**EVIDENCE EACH WAY**\n- For Gemini 4 Carbon:\n  - It is the incumbent #1 on every mirror of the Nov 22 board.\n  - A new publication is not guaranteed; if none lands, the question resolves to Carbon.\n  - Google holds the top 3 spots.\n  - Markets put Google at ~86–89% for year-end.\n  - The challengers have gaps of about 15–20 points to the best non-Google models (Muse Wonder 1512, Opus 5.5 1507).\n- For Argon or Neon:\n  - Argon is only 7 points behind Carbon on style-controlled scores (1,519.81 vs. 1,526.54), within the confidence intervals.\n  - Carbon has far fewer votes (~4.3K vs. Argon ~29K per the background; vote counts are not in the sources I read), so its score could drift.\n  - Argon was #1 on Oct 13 (1533, per llm.ing) before Carbon was added.\n  - Neon is 3rd at 1,512 and would need a rise of ~14 points.\n  - Argon is being deprecated in the API, which does not change its Arena standing.\n- For a non-Google model:\n  - Anthropic has led Arena text before (Feb–Sep).\n  - Possible Opus 5.6 / \"Next\" checkpoints in testing.\n  - Claude Fable 5.2 dominates Agent and WebDev boards but sits at #8 on text.\n  - OpenAI's GPT-6.3 Astra is a strong release elsewhere, but its predecessors rank far lower on text.\n  - Meta's Muse Wonder (1512) is #4 and about 15 points back.\n- Nothing suggests the question is already decided. Google leads on the current board but the margins are inside the confidence intervals.\n\n**RESOLUTION DETAILS TO WATCH**\n- The question resolves on the `text_style_control` subset, `category` = \"overall\", with the latest publication date ≤ 2026-12-26. The rank-1 row's `model_name` prefix decides it. Style-control-off numbers (e.g. 1539) come from a different view; the Polymarket and Kalshi markets use the no-style-control board.\n- Carbon, Argon and Neon each appear as one row per reasoning level (e.g. \"Carbon (High)\", \"Neon (xHigh)\"), and suffixes are ignored when matching. Both \"Gemini 4 Carbon\" and \"Gemini 4 Argon\" options include any reasoning level.\n- Tie rule: if more than one row has rank = 1, the highest rating is used.\n- \"Any other Google model\" covers Hydrogen, Gemini 3 Pro/Flash and unreleased Gemini 4 variants. Meta models (Muse Wonder, Ember, Spark) go under \"Meta (Muse)\". OpenAI's GPT-6.x goes under \"OpenAI (GPT)\".\n- Hugging Face publication dates may differ from the dates shown on the site, and dates with different vote totals are separate publications (Nov 20 vs. Nov 22).\n- The `latest` split may hold a publication dated after Dec 26. In that case use the `full` split for the latest date ≤ Dec 26.\n- Sources use different naming: noometry lists Neon as \"(High)\" while Arena uses \"(xHigh)\". This does not affect resolution.\n\n**NOT FOUND**\n- The actual HF `text_style_control` rows or `full`-split publication dates. The viewer defaulted to agent_capability, and I could not open or query the text subset.\n- The live arena.ai/leaderboard/text page. The fetch tool refused the URL, so the current publication date is known only through third-party mirrors.\n- Any Text Arena publication dated after Nov 22, 2026, and any announced date for the next one.\n- A Text Arena score for GPT-6.3 Astra or Muse Ember 1.1.\n- Any Polymarket or Kalshi price for individual Gemini 4 models, as opposed to the company level.\n- Confirmed release dates for Claude Opus 5.6, Gemini 4 Cobalt/Krypton/Gluon, or Muse Spark 1.4. These come only from rumor-level reports.",
+  "seconds": 39.6,
+  "usd": 0.33369
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: 12 days until the Dec 26 cutoff. The question closes for forecasting in about 3 hours, and it resolves from the publication in force on Dec 26.\n\n(b) Status quo: the Nov 22 board stays in force, or a new publication keeps the same order. In either case Gemini 4 Carbon (High) is #1 (1,526.54 vs. Argon 1,519.81).\n\n(c) Outside view:\n- The Text Arena has been published roughly every 1–2 weeks, but nothing has appeared in the first 11 days of December. A new publication before Dec 26 is likely, perhaps 70%, though it is not certain.\n- Carbon's score is based on only about 4.3K votes. It was stable from 1,528 on Oct 30 to 1,527 on Nov 22, which suggests it is not drifting much.\n- The lead over Argon is 7 points on the style-controlled board and 11 on the non-style-controlled one. Over a few weeks of additional votes, Carbon might fall behind Argon with probability around 15%.\n- Argon has far more votes (about 29K), so its score is more settled.\n- Neon is 14 points back, so it has a small chance of overtaking.\n- Markets put Google at about 86–89% for year-end, which includes the risk of a new entrant from another lab and, within Google, a new Gemini model.\n- A non-Google model would need to gain 15–20 points. The candidates are a possible Opus 5.6, Muse Ember or Muse Wonder drift, and GPT-6.3 Astra, whose text predecessors rank far below the leaders. Combined, I put these at about 7–8% before Dec 26.\n\n(d) Surprise scenario: Arena publishes a new Text board that adds an unreleased Anthropic or Google model (Opus 5.6, Gemini 4 Cobalt or Krypton) scoring above 1,530. Another path is Carbon's score dropping a few points as votes accumulate, which would put Argon at #1. A third is that the rank-1 row differs from the highest score because of rank-spread logic. This last case is a technicality and unlikely.\n\nProbabilities: Carbon ≈ 74%, Argon ≈ 12%, Neon ≈ 2%, other Google ≈ 3%, Anthropic ≈ 4%, Meta ≈ 2%, OpenAI ≈ 1.5%, other ≈ 1.5%.\n\nGemini 4 Carbon (Google, any reasoning level): 74%\nGemini 4 Argon (Google, any reasoning level): 12%\nGemini 4 Neon (Google, any reasoning level): 2%\nAny other Google model: 3%\nAny Anthropic (Claude) model: 4%\nAny Meta (Muse) model: 2%\nAny OpenAI (GPT) model: 2%\nAny other model not listed above: 1%",
+   "repaired": false,
+   "seconds": 6.9,
+   "usd": 0.0249,
+   "value": {
+    "Any Anthropic (Claude) model": 0.04,
+    "Any Meta (Muse) model": 0.02,
+    "Any OpenAI (GPT) model": 0.02,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.12,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.74,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 12 days remain until the December 26 cutoff. The question resolves on whatever Text Arena publication dated on or before that day is most recent. No Text Arena publication has appeared since November 22, which is more than three weeks ago, and the holidays are approaching. I put the chance of a new text publication before the cutoff at roughly 60–65%.\n\n**(b) Status quo.** If no new publication lands, the November 22 board decides the question. On that board Gemini 4 Carbon (High) is #1 at 1,526.54, ahead of Argon at 1,519.81 and Neon at 1,512.23.\n\n**(c) Outside view.**\n- **Carbon has held steady.** It debuted around October 28–30 at about 1,528 and was at 1,527 on November 22, so it has been stable for several publications.\n- **Argon is the main threat.** It is only about 7 points behind, but it has roughly 29K votes against Carbon's 4.3K. If more votes pull Carbon down, Argon is the most likely beneficiary. I put that at about 15–20% given a new publication.\n- **Non-Google models are well behind.** The best of them sit 15–20 points back. Recent OpenAI entries have ranked far lower on text, and new entrants usually debut below the leaders.\n- **Markets lean Google.** Company-level markets give Google about 86–89% for year-end, on a different board and a later date.\n\n**(d) Unexpected outcome.** A few scenarios could upset the status quo:\n- Before December 26, Arena publishes a text board that adds a surprise new Gemini variant (Cobalt, Krypton or Gluon) or a Claude Opus 5.6 debuting above 1,527.\n- GPT-6.3 Astra shows the same jump on text that it showed on WebDev.\n- Carbon's thin vote base causes it to drop below Argon.\n\n**Weighting.** I combined the two cases:\n- No new publication (about 35%): Carbon wins.\n- New publication (about 65%): Carbon keeps #1 about 68% of the time and Argon takes it about 15%. The remainder is spread across new entrants, with a little on Neon.\n\nGemini 4 Carbon (Google, any reasoning level): 79%\nGemini 4 Argon (Google, any reasoning level): 10%\nGemini 4 Neon (Google, any reasoning level): 2%\nAny other Google model: 3%\nAny Anthropic (Claude) model: 3%\nAny Meta (Muse) model: 1%\nAny OpenAI (GPT) model: 1%\nAny other model not listed above: 1%",
+   "repaired": false,
+   "seconds": 14.2,
+   "usd": 0.06732,
+   "value": {
+    "Any Anthropic (Claude) model": 0.03,
+    "Any Meta (Muse) model": 0.01,
+    "Any OpenAI (GPT) model": 0.01,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.1,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.79,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 12 days until December 26. The outcome is fixed by the most recent Text Arena publication dated on or before that day. None has appeared since November 22, and the window runs into the holidays.\n\n**(b) Status quo:** If no new Text Arena publication lands, the November 22 board decides it. Gemini 4 Carbon (High) is #1 there at 1,526.54, ahead of Argon at 1,519.81 and Neon at 1,512.23.\n\n**(c) Outside view:**\n- **Will a new board appear?** Publications came every one to two weeks through November, but there has been a gap of 3+ weeks since. I put a new Text Arena publication before December 26 at about 60%.\n- **If one appears, does Carbon hold?** Probably.\n  - Its score barely moved between October 30 (1,528) and November 22 (1,527), even on only ~4,255 votes.\n  - Google holds the top 3 spots.\n  - The best non-Google models trail by 15–20 points: Muse Wonder at 1,512 and Opus 5.5 at 1,507.\n- **Markets:** company-level markets put Google at 86–89% for year-end (they use a different board and settle December 31, not the same snapshot).\n- **Biggest internal risk:** Argon is only 7 points back, inside the confidence intervals, and Carbon's vote count is still small.\n- **New entrants:**\n  - GPT-6.3 Astra will likely be added to text, but OpenAI's recent text scores are 40–60 points behind the leaders.\n  - Muse Ember 1.1 is not on text yet.\n  - Claude Opus 5.6 and new Gemini 4 variants are rumor only, so a debut at #1 within 12 days is unlikely.\n\n**(d) Unexpected scenario:** A December text publication adds new votes that pull Carbon down and leave Argon ahead. Alternatively, a surprise Gemini 4 variant or Claude Opus 5.6 debuts on a fresh board with a high early score on few votes.\n\nCombining these, about 40% comes from no new board (Carbon wins outright). If a new board appears, I give Carbon roughly a 72% chance of holding #1, which adds about 43%.\n\nGemini 4 Carbon (Google, any reasoning level): 83%\nGemini 4 Argon (Google, any reasoning level): 7%\nGemini 4 Neon (Google, any reasoning level): 2%\nAny other Google model: 3%\nAny Anthropic (Claude) model: 2%\nAny Meta (Muse) model: 1%\nAny OpenAI (GPT) model: 1%\nAny other model not listed above: 1%",
+   "repaired": false,
+   "seconds": 12.6,
+   "usd": 0.02861,
+   "value": {
+    "Any Anthropic (Claude) model": 0.02,
+    "Any Meta (Muse) model": 0.01,
+    "Any OpenAI (GPT) model": 0.01,
+    "Any other Google model": 0.03,
+    "Any other model not listed above": 0.01,
+    "Gemini 4 Argon (Google, any reasoning level)": 0.07,
+    "Gemini 4 Carbon (Google, any reasoning level)": 0.83,
+    "Gemini 4 Neon (Google, any reasoning level)": 0.02
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.08999999999999997,
+ "summary": "Gemini 4 Carbon (Google, any reasoning level): 78.7%; Gemini 4 Argon (Google, any reasoning level): 9.7%; Any other Google model: 3.0%; Any Anthropic (Claude) model: 3.0%; Gemini 4 Neon (Google, any reasoning level): 2.0%; Any Meta (Muse) model: 1.3%; Any OpenAI (GPT) model: 1.3%; Any other model not listed above: 1.0%",
+ "tier": "T2-standard",
+ "title": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
+ "type": "multiple_choice"
+}
