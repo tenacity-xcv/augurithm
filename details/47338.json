@@ -1,0 +1,139 @@
+{
+ "comment": "**Forecast: €84.00 to less than €86.00: 19.0%; €82.00 to less than €84.00: 16.3%; €86.00 to less than €88.00: 16.0%; Less than €80.00: 12.0%; €80.00 to less than €82.00: 11.7%; €88.00 to less than €90.00: 11.7%; €90.00 to less than €92.00: 7.0%; €92.00 or more: 6.3%**\n\nMethod: web research (sonnet-5-5, 5 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): €84.00 to less than €86.00 22%, €82.00 to less than €84.00 18%, €86.00 to less than €88.00 17%, €88.00 to less than €90.00 12%\n- opus-5-5 (high): €84.00 to less than €86.00 18%, €82.00 to less than €84.00 16%, €86.00 to less than €88.00 16%, Less than €80.00 13%\n- opus-5-5 (high): €84.00 to less than €86.00 17%, Less than €80.00 15%, €82.00 to less than €84.00 15%, €86.00 to less than €88.00 15%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left:** About 9 trading days remain between the last known settlement (11 Dec) and the 24 Dec settlement window (13:50–14:00 CET). The Dec26 contract expires today, after which Dec27 becomes the benchmark contract.\n\n**(b) Status quo:** CKZ27 settled at €84.98 on 11 Dec and has held roughly between €83 and €86 since 20 Nov. If nothing changes, it resolves in the €84–86 bin.\n\n**(c) Outside view:**\n- EUA daily volatility is about 1.5–2.2%. Over about 9 trading days that gives a one-sigma move of about €4.5–5.5.\n- Recent price action has been range-bound, which argues for the lower end of that volatility. The past two months also show the market can move €10 in a week.\n- Downside factors are the post-November downtrend, gas at a two-month low and the Council keeping the Commission's cap trajectory. These roughly offset the upside factors: the tighter MSR in the Council text, the steep curve, ING's 2027 tightening view and possible year-end buying.\n- I therefore centre the distribution near €85, with sigma around €4.5–5 and slightly fat tails.\n\n**(d) Surprise scenarios:**\n- A cold snap or Middle East escalation lifts gas, and year-end short-covering in thin holiday liquidity pushes Dec27 back above €90.\n- Alternatively, political headlines about weakening the ETS, or a gas slump, take it below €80.\n\nLess than €80.00: 13%\n€80.00 to less than €82.00: 12%\n€82.00 to less than €84.00: 16%\n€84.00 to less than €86.00: 18%\n€86.00 to less than €88.00: 16%\n€88.00 to less than €90.00: 12%\n€90.00 to less than €92.00: 7%\n€92.00 or more: 6%\n\n**Research report**\n\n**CURRENT STATE**\n- I could not read the resolution page. The Barchart CKZ27 price-history fetch (https://www.barchart.com/futures/quotes/CKZ27/price-history) returned empty content. The latest settlement figures below therefore come from the question background and from other sources.\n- The ICE Endex public board (https://www.ice.com/products/197/EUA-Futures/data?marketId=6234062) shows Dec27 last at 84.900 at 4:59 PM GMT on 11 Dec 2026 (-0.094%), with volume 25,380. Dec26 was 82.000 and Dec28 was 87.990 at the same time. The snippet was marked as old, but its content is dated 11 Dec 2026.\n- The question background gives the CKZ27 settlement as €84.98 on 11 Dec and €85.28 on 10 Dec. I could not verify these on Barchart.\n- The Dec27 premium over Dec26 was about €2.9 on 11 Dec (84.9 vs 82.0). On the ICE board, Dec26 last was 82.000, which is the last price rather than the settlement. The background gives a Dec26 settlement of €82.22 for 10 Dec.\n- The Dec26 contract expires on 14 Dec 2026 (ICE expiry table: https://www.ice.com/products/197/EUA-Futures/expiry). The Dec27 last trading day is 20 Dec 2027. After 14 Dec, Dec27 becomes the front-December benchmark.\n- Spot or front-contract prices from other sources, which may refer to Dec26 or a spot series:\n  - Trading Economics (via serbia-energy.eu, 1 day old): closed Friday 11 Dec at €82.65, -0.3%. It had traded between €81.79 and €85.19 since 3 Dec, against a €90.50 close on 2 Nov. https://serbia-energy.eu/eu-ministers-stall-ets-reform-into-2027-as-carbon-holds-near-e82-65-t/\n  - Investing.com's Dec26 contract page showed a previous close of 81.79 and a day's range of 81.25–83.98 (undated snippet). https://www.investing.com/commodities/carbon-emissions\n  - The primary auction on 8 Dec cleared at €83.37. https://greencalculus.com/data/carbon-credit-prices/\n- Recent path of Dec26:\n  - closed above €90 on 2 Nov (https://www.embapower.ro/2026/11/03/carbon-market-closes-comfortably-above-e90-for-the-first-time-since-early-january/)\n  - closed €88.15 on 13 Nov, after a Council–Parliament provisional deal to increase free allowances for 2026–2030 (https://www.embapower.ro/2026/11/16/carbon-prices-close-lower-on-friday-ending-four-day-winning-streak/)\n  - the week of 16–20 Nov was the largest weekly decline in 9 months, per an embapower headline dated 23 Nov\n  - roughly €82–85 since 20 Nov\n- A Carbon Pulse piece dated about 9 Dec describes the market as rolling Dec26 positions into later contracts before expiry on 14 Dec. It also reports an options expiry on 9 Dec and a late 1.5% drop on a day of heavy rolling (https://carbon-pulse.com/576925/).\n- I found no 14 Dec 2026 intraday or settlement data for Dec27.\n\n**SCHEDULED / UPCOMING**\n- 14 Dec: Dec26 futures expiry and the last primary auction of the year (2,845,500 EUAs, 09:00–11:00 CET, per an EEX calendar cited by theindustryspread.com). The auctions break over the holidays. Last year the auctions resumed on 7 Jan. I did not find the date for this year.\n- 4 Jan 2027: the Commission publishes the Q4 CBAM certificate price (serbia-energy.eu). This is after the resolution date.\n- The European Parliament plenary vote on its ETS position has been pushed to Jan/Feb 2027, according to the question background. One embapower piece dated 8 Dec said the vote was expected in the December plenary. The two conflict, so I could not confirm the date.\n- 24 Dec: early settlement window 13:50–14:00 CET, early close at 20:00 CET (circular E26/021, as cited in the question). 25 Dec is a holiday.\n- Between now and 24 Dec, the likely drivers are TTF gas and weather, ETS reform headlines, and year-end positioning. I found no scheduled ETS data release in that window.\n\n**HISTORY AND BASE RATES**\n- The CKZ27 52-week range is €65.28–€96.35 (question background). Dec26 ranged from €63.07 on 19 Mar 2026 to a high of about €93.80 on 15 Jan 2026 (Barchart/Investing snippets).\n- Dec27 has moved by large amounts over short periods:\n  - about €94.22 on 13 Nov\n  - €83.0 […]",
+ "final": {
+  "Less than €80.00": 0.12,
+  "€80.00 to less than €82.00": 0.11666666666666665,
+  "€82.00 to less than €84.00": 0.16333333333333333,
+  "€84.00 to less than €86.00": 0.19000000000000006,
+  "€86.00 to less than €88.00": 0.16,
+  "€88.00 to less than €90.00": 0.11666666666666665,
+  "€90.00 to less than €92.00": 0.07,
+  "€92.00 or more": 0.06333333333333334
+ },
+ "final_raw": {
+  "Less than €80.00": 0.12,
+  "€80.00 to less than €82.00": 0.11666666666666665,
+  "€82.00 to less than €84.00": 0.16333333333333333,
+  "€84.00 to less than €86.00": 0.19000000000000003,
+  "€86.00 to less than €88.00": 0.16,
+  "€88.00 to less than €90.00": 0.11666666666666665,
+  "€90.00 to less than €92.00": 0.07,
+  "€92.00 or more": 0.06333333333333334
+ },
+ "method": "mean",
+ "options": [
+  "Less than €80.00",
+  "€80.00 to less than €82.00",
+  "€82.00 to less than €84.00",
+  "€84.00 to less than €86.00",
+  "€86.00 to less than €88.00",
+  "€88.00 to less than €90.00",
+  "€90.00 to less than €92.00",
+  "€92.00 or more"
+ ],
+ "plan": {
+  "allowance_usd": 0.6695,
+  "expected_cost_usd": 0.3703,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 83.0,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 61.49
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.barchart.com/futures/quotes/CKZ27/price-history"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 47,
+  "ok": true,
+  "queries": [
+   "EU carbon price EUA December 2027 today",
+   "EU carbon EUA price December 2026 Dec-27 settles",
+   "carbon EUA Dec-27 Monday 14 December 2026",
+   "European carbon allowances close embapower December 2026",
+   "carbon prices EUA Dec-27 Carbon Pulse Euro Markets December 2026"
+  ],
+  "report": "**CURRENT STATE**\n- I could not read the resolution page. The Barchart CKZ27 price-history fetch (https://www.barchart.com/futures/quotes/CKZ27/price-history) returned empty content. The latest settlement figures below therefore come from the question background and from other sources.\n- The ICE Endex public board (https://www.ice.com/products/197/EUA-Futures/data?marketId=6234062) shows Dec27 last at 84.900 at 4:59 PM GMT on 11 Dec 2026 (-0.094%), with volume 25,380. Dec26 was 82.000 and Dec28 was 87.990 at the same time. The snippet was marked as old, but its content is dated 11 Dec 2026.\n- The question background gives the CKZ27 settlement as €84.98 on 11 Dec and €85.28 on 10 Dec. I could not verify these on Barchart.\n- The Dec27 premium over Dec26 was about €2.9 on 11 Dec (84.9 vs 82.0). On the ICE board, Dec26 last was 82.000, which is the last price rather than the settlement. The background gives a Dec26 settlement of €82.22 for 10 Dec.\n- The Dec26 contract expires on 14 Dec 2026 (ICE expiry table: https://www.ice.com/products/197/EUA-Futures/expiry). The Dec27 last trading day is 20 Dec 2027. After 14 Dec, Dec27 becomes the front-December benchmark.\n- Spot or front-contract prices from other sources, which may refer to Dec26 or a spot series:\n  - Trading Economics (via serbia-energy.eu, 1 day old): closed Friday 11 Dec at €82.65, -0.3%. It had traded between €81.79 and €85.19 since 3 Dec, against a €90.50 close on 2 Nov. https://serbia-energy.eu/eu-ministers-stall-ets-reform-into-2027-as-carbon-holds-near-e82-65-t/\n  - Investing.com's Dec26 contract page showed a previous close of 81.79 and a day's range of 81.25–83.98 (undated snippet). https://www.investing.com/commodities/carbon-emissions\n  - The primary auction on 8 Dec cleared at €83.37. https://greencalculus.com/data/carbon-credit-prices/\n- Recent path of Dec26:\n  - closed above €90 on 2 Nov (https://www.embapower.ro/2026/11/03/carbon-market-closes-comfortably-above-e90-for-the-first-time-since-early-january/)\n  - closed €88.15 on 13 Nov, after a Council–Parliament provisional deal to increase free allowances for 2026–2030 (https://www.embapower.ro/2026/11/16/carbon-prices-close-lower-on-friday-ending-four-day-winning-streak/)\n  - the week of 16–20 Nov was the largest weekly decline in 9 months, per an embapower headline dated 23 Nov\n  - roughly €82–85 since 20 Nov\n- A Carbon Pulse piece dated about 9 Dec describes the market as rolling Dec26 positions into later contracts before expiry on 14 Dec. It also reports an options expiry on 9 Dec and a late 1.5% drop on a day of heavy rolling (https://carbon-pulse.com/576925/).\n- I found no 14 Dec 2026 intraday or settlement data for Dec27.\n\n**SCHEDULED / UPCOMING**\n- 14 Dec: Dec26 futures expiry and the last primary auction of the year (2,845,500 EUAs, 09:00–11:00 CET, per an EEX calendar cited by theindustryspread.com). The auctions break over the holidays. Last year the auctions resumed on 7 Jan. I did not find the date for this year.\n- 4 Jan 2027: the Commission publishes the Q4 CBAM certificate price (serbia-energy.eu). This is after the resolution date.\n- The European Parliament plenary vote on its ETS position has been pushed to Jan/Feb 2027, according to the question background. One embapower piece dated 8 Dec said the vote was expected in the December plenary. The two conflict, so I could not confirm the date.\n- 24 Dec: early settlement window 13:50–14:00 CET, early close at 20:00 CET (circular E26/021, as cited in the question). 25 Dec is a holiday.\n- Between now and 24 Dec, the likely drivers are TTF gas and weather, ETS reform headlines, and year-end positioning. I found no scheduled ETS data release in that window.\n\n**HISTORY AND BASE RATES**\n- The CKZ27 52-week range is €65.28–€96.35 (question background). Dec26 ranged from €63.07 on 19 Mar 2026 to a high of about €93.80 on 15 Jan 2026 (Barchart/Investing snippets).\n- Dec27 has moved by large amounts over short periods:\n  - about €94.22 on 13 Nov\n  - €83.09 on 20 Nov, a fall of about €11 (about 12%) in a week (question background)\n  - up 5% to €89.60 in a single reported move in late Nov (cemnet, 14 days old)\n- Dec26 moved from €90 to €82 in about 3 weeks. Daily moves of 1–2.5% are common, and the €2.23 drop on 13 Nov was about 2.5%.\n- Rough scale (my inference, not a forecast): at 1.5–2% daily volatility, the 8–9 trading days to 24 Dec give a one-sigma move of about 4.5–6%. That is about €4–5, or roughly two of the €2 bins.\n- Seasonality: one article (gmk.center, from Dec 2025) states that year-end price rises are typical. I did not verify this against data.\n- Thin liquidity around Christmas: I found no data on Dec27 settlement behaviour on 24 Dec in past years.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no Polymarket, Kalshi, Manifold or Metaculus market for this contract.\n- ICE forward curve on 11 Dec: Dec27 at 84.90, Dec28 at 87.99, Dec29 at 91.40.\n- Analysts:\n  - ING (published today, 14 Dec): 2027 average of €88 against just over €80 in 2026, based on lower auction volumes and MSR transfers. https://menafn.com/1112110525/Fossil-Fuels-3-Calls-As-Oil-Gas-Prices-Move-Lower\n  - ABN AMRO (cited in the question): Q4 2026 average €86, 2026 average €80.\n  - OPIS's Mark Lewis expects a €75–90 range over six months with downside risk dominant (cited in the question; I did not verify it).\n  - Brannvoll ApS (cemnet, about 2 weeks old): range for Dec27 of €85–105, average €95. cemnet's own expected range was €86–92 for the month after its article. This was written when Dec27 was about €89.60, so it is stale.\n- A theindustryspread.com piece from 19 Nov gave a base case of €86 for the Dec26 contract by 14 Dec, with a bull case of €90 and a bear case of €80. This is a low-quality, speculative source.\n\n**EVIDENCE EACH WAY**\n- Downside:\n  - the trend since 13 Nov is down, and Dec27 has not recovered above about €86\n  - the Council's general approach on 11 Dec was read as keeping the Commission cap trajectory (question background)\n  - the November provisional deal increased free allocation\n  - ETS reform uncertainty and political pressure on carbon prices\n  - gas prices at a two-month low (serbia-energy headline, 12–13 Dec)\n  - OPIS sees downside risk as dominant\n- Upside:\n  - ING expects tightening in 2027\n  - the MSR intake rate rises to 24% and the invalidation threshold to 700 million (question background), which supports price\n  - a Dec27 premium over Dec26 and a steep curve\n  - possible year-end buying\n  - an energy shock, for example cold weather or Iran/Middle East tension, could lift gas and carbon (embapower Nov articles)\n  - Dec27 becoming the benchmark after the Dec26 roll\n- Price range: Dec27 has held between about €83 and €86 since 20 Nov. The current price of about €85 sits in the €84–86 bin, with the €82–84 and €86–88 bins adjacent.\n\n**RESOLUTION DETAILS TO WATCH**\n- The resolving figure is the Barchart CKZ27 settlement for the 24 Dec session. It is flagged with a trailing \"s\" and is the official ICE Endex settlement, which is set in the 13:50–14:00 CET window on 24 Dec. The last traded price at the 20:00 CET close may differ slightly from the settlement. Barchart can also show an intraday \"last\" without the \"s\" until the settlement posts.\n- The bins are half-open at the lower bound: €86.00 falls in the €86–88 bin, and €92.00 or more is the top bin.\n- The question uses the Dec27 contract, not the Dec26 or spot quotes that many news sites report. Dec27 trades about €2–3 above Dec26 or spot. Trading Economics-style headlines such as €82.65 are not Dec27 prices. One article, smalluck.info, claims \"near 90\" for December 2026 and is unreliable.\n- If the settlement is not displayed on Barchart, ICE Endex data is used, and then credible sources.\n- 24 Dec is a shortened session. The Barchart page may be updated late, so check for the \"s\" flag.\n\n**NOT FOUND**\n- Barchart's CKZ27 history page could not be read (empty fetch). I could not verify the 84.98 and 85.28 settlements independently, apart from the ICE board's 84.90 last on 11 Dec.\n- Dec27 and Dec26 price data for 14 Dec 2026 (today).\n- Any prediction market on EUA prices.\n- Dec27 settlement history for the 2026 Q4 sessions beyond what the question background states.\n- Historical 24 Dec settlement behaviour and volatility statistics.",
+  "seconds": 30.3,
+  "usd": 0.2125
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) The outcome is known on 24 December 2026, 10 days away. That is 8 trading days after today (15, 16, 17, 18, 21, 22, 23 and 24 December), plus today's session, which is still open.\n\n(b) If nothing changed, CKZ27 would settle near €85, in the €84–86 bin. The last known settlement was €84.98 on 11 December. I have no data for 14 December.\n\n(c) Outside view: EUA daily volatility is roughly 1.7%. Over about 9 trading days that gives a standard deviation of about 5%, or about €4.2. The 24 December session may be thin, which adds a little noise. Centred on €85 with a standard deviation of about €4, the bin probabilities come out roughly as follows:\n- €84–86: about 19%\n- €82–84 and €86–88: about 17% each\n- €80–82 and €88–90: about 11% each\n- below €80: about 10%\n- €90 or more: about 15%\n\nPrice changes are fat-tailed but mostly near the centre, so I narrow the spread slightly. Realised volatility since 20 November has been lower, with the price oscillating between €83 and €86. I use a standard deviation of about €3.7.\n\nDrift is ambiguous. The trend is down and OPIS sees downside risk, but ING and the year-end seasonal both lean up, and the curve is steep. Rolling forward off Dec26 expiry could also support Dec27. I assume roughly zero drift, with a very slight upward skew, since the Dec27 settlement should tend to hold near the roll level.\n\n(d) An unexpected outcome would come from a surprise in the ETS reform. For example, a Parliament or Council signal of weaker caps, or a gas price collapse, could take the price below €80. A cold snap, a gas spike, or a tightening MSR signal could push it above €90.\n\nLower tail: P(<80) is about 9%. The top bins together hold about 10%.\n\nLess than €80.00: 8%\n€80.00 to less than €82.00: 11%\n€82.00 to less than €84.00: 18%\n€84.00 to less than €86.00: 22%\n€86.00 to less than €88.00: 17%\n€88.00 to less than €90.00: 12%\n€90.00 to less than €92.00: 7%\n€92.00 or more: 5%",
+   "repaired": false,
+   "seconds": 6.0,
+   "usd": 0.01968,
+   "value": {
+    "Less than €80.00": 0.08,
+    "€80.00 to less than €82.00": 0.11,
+    "€82.00 to less than €84.00": 0.18,
+    "€84.00 to less than €86.00": 0.22,
+    "€86.00 to less than €88.00": 0.17,
+    "€88.00 to less than €90.00": 0.12,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.05
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 9 trading days remain between the last known settlement (11 Dec) and the 24 Dec settlement window (13:50–14:00 CET). The Dec26 contract expires today, after which Dec27 becomes the benchmark contract.\n\n**(b) Status quo:** CKZ27 settled at €84.98 on 11 Dec and has held roughly between €83 and €86 since 20 Nov. If nothing changes, it resolves in the €84–86 bin.\n\n**(c) Outside view:**\n- EUA daily volatility is about 1.5–2.2%. Over about 9 trading days that gives a one-sigma move of about €4.5–5.5.\n- Recent price action has been range-bound, which argues for the lower end of that volatility. The past two months also show the market can move €10 in a week.\n- Downside factors are the post-November downtrend, gas at a two-month low and the Council keeping the Commission's cap trajectory. These roughly offset the upside factors: the tighter MSR in the Council text, the steep curve, ING's 2027 tightening view and possible year-end buying.\n- I therefore centre the distribution near €85, with sigma around €4.5–5 and slightly fat tails.\n\n**(d) Surprise scenarios:**\n- A cold snap or Middle East escalation lifts gas, and year-end short-covering in thin holiday liquidity pushes Dec27 back above €90.\n- Alternatively, political headlines about weakening the ETS, or a gas slump, take it below €80.\n\nLess than €80.00: 13%\n€80.00 to less than €82.00: 12%\n€82.00 to less than €84.00: 16%\n€84.00 to less than €86.00: 18%\n€86.00 to less than €88.00: 16%\n€88.00 to less than €90.00: 12%\n€90.00 to less than €92.00: 7%\n€92.00 or more: 6%",
+   "repaired": false,
+   "seconds": 11.2,
+   "usd": 0.05543,
+   "value": {
+    "Less than €80.00": 0.13,
+    "€80.00 to less than €82.00": 0.12,
+    "€82.00 to less than €84.00": 0.16,
+    "€84.00 to less than €86.00": 0.18,
+    "€86.00 to less than €88.00": 0.16,
+    "€88.00 to less than €90.00": 0.12,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.06
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 10 days remain, which is roughly 9 trading sessions from the last known settlement on 11 December to the 24 December settlement. That settlement is set early, in the 13:50–14:00 CET window. I have no data for 14 December.\n\n**(b) Status quo.** CKZ27 settled at €84.98 on 11 December and has held roughly €83–86 since 20 November. If nothing changed, it would resolve in the €84–86 bin.\n\n**(c) Outside view.**\n- **Volatility:** EUAs have had realized volatility of about 35–45% annualized, or 1.5–2.5% a day. Over 9 sessions that gives a one-sigma move of about 6%, roughly ±€5. That is about 2.5 bins either side, so the distribution is wide relative to the €2 bins.\n- **Downside drivers:** the trend since mid-November is down, gas is at a two-month low, the Council kept the Commission's cap trajectory, and OPIS sees downside risk as dominant.\n- **Upside drivers:** the Council raised the MSR intake rate and invalidation threshold, year-end buying is typical, and Dec27 becomes the benchmark after the roll.\n- **Net:** these roughly offset, so I centre near €85 with slightly fat tails.\n\n**(d) Surprise scenario.**\n- A cold snap or Middle East escalation could lift gas, or a hawkish reform headline could push Dec27 back above €90.\n- Alternatively, a post-expiry liquidation after the Dec26 roll, plus thin holiday trading, could break support at about €83 and take it toward €78–80, as happened in the €11 drop in a week in November.\n\nLess than €80.00: 15%\n€80.00 to less than €82.00: 12%\n€82.00 to less than €84.00: 15%\n€84.00 to less than €86.00: 17%\n€86.00 to less than €88.00: 15%\n€88.00 to less than €90.00: 11%\n€90.00 to less than €92.00: 7%\n€92.00 or more: 8%",
+   "repaired": false,
+   "seconds": 11.0,
+   "usd": 0.02538,
+   "value": {
+    "Less than €80.00": 0.15,
+    "€80.00 to less than €82.00": 0.12,
+    "€82.00 to less than €84.00": 0.15,
+    "€84.00 to less than €86.00": 0.17,
+    "€86.00 to less than €88.00": 0.15,
+    "€88.00 to less than €90.00": 0.11,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.08
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.06999999999999999,
+ "summary": "€84.00 to less than €86.00: 19.0%; €82.00 to less than €84.00: 16.3%; €86.00 to less than €88.00: 16.0%; Less than €80.00: 12.0%; €80.00 to less than €82.00: 11.7%; €88.00 to less than €90.00: 11.7%; €90.00 to less than €92.00: 7.0%; €92.00 or more: 6.3%",
+ "tier": "T2-standard",
+ "title": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+ "type": "multiple_choice"
+}

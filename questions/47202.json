@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.37129,
  "duration_s": 69.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T12:16:26+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T12:17:36+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01818,
+   "value": {
+    "1": -0.4712154966343226,
+    "25": 0.21961258414193552,
+    "5": -0.3560774831716129,
+    "50": 1.2671386923489583,
+    "75": 2.5635014778521223,
+    "95": 6.309791638964539,
+    "99": 8.479528005387776
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04857,
+   "value": {
+    "1": -0.47759902250234393,
+    "25": 0.06002443744140151,
+    "5": -0.3879951125117197,
+    "50": 0.7022992450652813,
+    "75": 1.7910396718393327,
+    "95": 4.360922920838787,
+    "99": 7.283625721589546
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03231,
+   "value": {
+    "1": -0.47808503008284026,
+    "25": 0.047874247928992975,
+    "5": -0.3904251504142014,
+    "50": 0.6713307903879124,
+    "75": 1.7910396718393327,
+    "95": 4.360922920838787,
+    "99": 7.283625721589546
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.848, 50% interval 0.0999 to 2.1, 90% interval -0.38 to 5.25",
  "tier": "T2-standard",
+ "title": "How many days will Colorado City experience rain during the last 10 days of 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/46948"

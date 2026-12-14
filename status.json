@@ -41,11 +41,11 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 2.2,
-  "seen": 7,
+  "seconds": 2.4,
+  "seen": 3,
   "to_forecast": 0,
-  "ts": "2026-12-14T14:31:36+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-14T15:10:31+00:00",
+  "unsealed": 4,
   "usd": 0
  },
  "live": true,
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-14T14:31:38+00:00"
+ "updated": "2026-12-14T15:10:34+00:00"
 }

@@ -4,6 +4,26 @@
  "comment_posted": true,
  "cost_usd": 0.31299,
  "duration_s": 57.0,
+ "final": {
+  "Less than €80.00": 0.12,
+  "€80.00 to less than €82.00": 0.11666666666666665,
+  "€82.00 to less than €84.00": 0.16333333333333333,
+  "€84.00 to less than €86.00": 0.19000000000000006,
+  "€86.00 to less than €88.00": 0.16,
+  "€88.00 to less than €90.00": 0.11666666666666665,
+  "€90.00 to less than €92.00": 0.07,
+  "€92.00 or more": 0.06333333333333334
+ },
+ "final_raw": {
+  "Less than €80.00": 0.12,
+  "€80.00 to less than €82.00": 0.11666666666666665,
+  "€82.00 to less than €84.00": 0.16333333333333333,
+  "€84.00 to less than €86.00": 0.19000000000000003,
+  "€86.00 to less than €88.00": 0.16,
+  "€88.00 to less than €90.00": 0.11666666666666665,
+  "€90.00 to less than €92.00": 0.07,
+  "€92.00 or more": 0.06333333333333334
+ },
  "first_seen": "2026-12-14T12:16:26+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T12:17:26+00:00",
@@ -32,10 +52,59 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01968,
+   "value": {
+    "Less than €80.00": 0.08,
+    "€80.00 to less than €82.00": 0.11,
+    "€82.00 to less than €84.00": 0.18,
+    "€84.00 to less than €86.00": 0.22,
+    "€86.00 to less than €88.00": 0.17,
+    "€88.00 to less than €90.00": 0.12,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.05
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05543,
+   "value": {
+    "Less than €80.00": 0.13,
+    "€80.00 to less than €82.00": 0.12,
+    "€82.00 to less than €84.00": 0.16,
+    "€84.00 to less than €86.00": 0.18,
+    "€86.00 to less than €88.00": 0.16,
+    "€88.00 to less than €90.00": 0.12,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.06
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02538,
+   "value": {
+    "Less than €80.00": 0.15,
+    "€80.00 to less than €82.00": 0.12,
+    "€82.00 to less than €84.00": 0.15,
+    "€84.00 to less than €86.00": 0.17,
+    "€86.00 to less than €88.00": 0.15,
+    "€88.00 to less than €90.00": 0.11,
+    "€90.00 to less than €92.00": 0.07,
+    "€92.00 or more": 0.08
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "€84.00 to less than €86.00: 19.0%; €82.00 to less than €84.00: 16.3%; €86.00 to less than €88.00: 16.0%; Less than €80.00: 12.0%; €80.00 to less than €82.00: 11.7%; €88.00 to less than €90.00: 11.7%; €90.00 to less than €92.00: 7.0%; €92.00 or more: 6.3%",
  "tier": "T2-standard",
+ "title": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47087"
