@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.48792,
  "duration_s": 77.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T20:19:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T20:21:06+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02541,
+   "value": {
+    "1": 29.574480510621072,
+    "25": 40.981664833149985,
+    "5": 34.833908148403445,
+    "50": 45.025283843313446,
+    "75": 49.073340667400075,
+    "95": 57.13425469151036,
+    "99": 71.1016160751146
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06299,
+   "value": {
+    "1": 29.31081081081081,
+    "25": 39.73282652500458,
+    "5": 34.14116675078984,
+    "50": 45.006598504908666,
+    "75": 48.261064220183485,
+    "95": 54.14534988307249,
+    "99": 70.13570992816244
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04066,
+   "value": {
+    "1": 29.31081081081081,
+    "25": 39.58679867986799,
+    "5": 34.34071519340429,
+    "50": 44.91015530460179,
+    "75": 49.418466898954705,
+    "95": 55.14761904960317,
+    "99": 70.2651027679737
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 45.0, 50% interval 40.1 to 48.9, 90% interval 34.4 to 55.7",
  "tier": "T2-standard",
+ "title": "What will be the total Eurojackpot stake (Spieleinsatz) for the Friday 25 December 2026 draw?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47094"
