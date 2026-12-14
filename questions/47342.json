@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.24443,
  "duration_s": 50.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T16:47:03+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T16:47:54+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01703,
+   "value": {
+    "1": 0.4000106405618217,
+    "25": 1.0201816347124117,
+    "5": 0.4425728878484784,
+    "50": 3.4609221466978304,
+    "75": 8.020487071047079,
+    "95": 18.738754954382706,
+    "99": 33.2776790658041
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04918,
+   "value": {
+    "1": 0.3398535424948367,
+    "25": 0.9304771587370549,
+    "5": 0.44024254211580366,
+    "50": 3.8621208322629372,
+    "75": 9.768389869287034,
+    "95": 23.748458329643366,
+    "99": 36.035340513391596
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02744,
+   "value": {
+    "1": 0.3357492506412475,
+    "25": 0.8442590845485021,
+    "5": 0.4400911632488501,
+    "50": 3.39508807342577,
+    "75": 8.38593999637453,
+    "95": 20.782639661565884,
+    "99": 34.86431062378687
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.56, 50% interval 0.918 to 8.72, 90% interval 0.441 to 21.0",
  "tier": "T2-standard",
+ "title": "What will be the total precipitation recorded at Brest-Guipavas on 25 December 2026 (mm)?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47091"
