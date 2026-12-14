@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.42014,
  "duration_s": 69.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T06:47:54+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T06:49:03+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02693,
+   "value": {
+    "1": 663.721972932293,
+    "25": 817.0905425835713,
+    "5": 742.1964167219642,
+    "50": 858.0848484848485,
+    "75": 896.1512859264673,
+    "95": 967.1984127380952,
+    "99": 1104.8437500000007
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06045,
+   "value": {
+    "1": 651.7747077577046,
+    "25": 784.7814391392064,
+    "5": 719.4589756657232,
+    "50": 820.1616161575757,
+    "75": 856.2172523961661,
+    "95": 923.9473988720622,
+    "99": 1092.2732410610272
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03713,
+   "value": {
+    "1": 654.2894603593444,
+    "25": 789.2779552715655,
+    "5": 727.1318599437316,
+    "50": 822.1575757575757,
+    "75": 857.6750756797678,
+    "95": 923.0912698809524,
+    "99": 1092.2732410610272
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T22:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 832.4, 50% interval 794.7 to 872.0, 90% interval 727.5 to 945.8",
  "tier": "T2-standard",
+ "title": "What will the Treasury General Account balance be for the week ended December 23, 2026, as reported in the H.4.1 released December 24, 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47079"
