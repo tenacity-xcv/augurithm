@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.44296,
  "duration_s": 68.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-14T06:28:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T06:29:36+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02837,
+   "value": {
+    "1": 6.080754222268632,
+    "25": 7.484604534015911,
+    "5": 6.915125634578077,
+    "50": 7.8484994753588655,
+    "75": 8.202517623363544,
+    "95": 8.769711597658816,
+    "99": 9.226599326599327
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06134,
+   "value": {
+    "1": 6.113602018539551,
+    "25": 7.504513853915337,
+    "5": 6.924934612031386,
+    "50": 7.858910191727729,
+    "75": 8.212221662464037,
+    "95": 8.844754420226106,
+    "99": 9.350735294117646
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03381,
+   "value": {
+    "1": 6.144444444444444,
+    "25": 7.653833753161041,
+    "5": 7.067221256449498,
+    "50": 7.998612162505956,
+    "75": 8.336563366032527,
+    "95": 8.889971636737272,
+    "99": 9.33730419047913
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-24T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 7.9, 50% interval 7.54 to 8.25, 90% interval 6.96 to 8.84",
  "tier": "T2-standard",
+ "title": "What will the Paraguay River level at Asunción be on 24 December 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47078"
