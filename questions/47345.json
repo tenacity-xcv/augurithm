@@ -2,6 +2,8 @@
  "attempts": 1,
  "close_time": "2026-12-14T23:09:44+00:00",
  "first_seen": "2026-12-14T20:19:49+00:00",
+ "forecast_posted": true,
+ "forecast_ts": "2026-12-14T20:21:06+00:00",
  "last_attempt": "2026-12-14T20:19:53+00:00",
  "open_time": "2026-12-14T20:09:44+00:00",
  "plan": {
