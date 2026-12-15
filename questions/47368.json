@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.45401,
  "duration_s": 76.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T13:42:42+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T13:43:57+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.0279,
+   "value": {
+    "1": 3.001258600436315,
+    "25": 42.83422459893048,
+    "5": 8.076678883725648,
+    "50": 92.25891059257246,
+    "75": 123.58470311818931,
+    "95": 165.24785618981574,
+    "99": 247.6673714613644
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06128,
+   "value": {
+    "1": 7.705272034120172,
+    "25": 69.08140703484861,
+    "5": 21.887163841954273,
+    "50": 101.21498152502521,
+    "75": 129.55652465466213,
+    "95": 174.96870902830298,
+    "99": 252.50975960911643
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03024,
+   "value": {
+    "1": 11.661807580174928,
+    "25": 75.035223079409,
+    "5": 31.677619033205197,
+    "50": 103.20826335236815,
+    "75": 131.5471318381828,
+    "95": 174.96870902830298,
+    "99": 252.50975960911643
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T09:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 99.3, 50% interval 64.7 to 128.2, 90% interval 15.4 to 171.1",
  "tier": "T2-standard",
+ "title": "How many combat clashes will the Ukrainian General Staff report on December 25, 2026 — the middle day of the proposed Christmas ceasefire?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47117"
