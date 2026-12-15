@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34058,
  "duration_s": 64.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T05:58:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T05:59:50+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01789,
+   "value": {
+    "1": -0.43280754565886853,
+    "25": 1.5180890257064628,
+    "5": -0.1640377282943427,
+    "50": 3.2687327578732344,
+    "75": 5.572240738173146,
+    "95": 10.428909689787432,
+    "99": 16.92896080205452
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05325,
+   "value": {
+    "1": -0.4567554210088507,
+    "25": 0.6240708078777787,
+    "5": -0.28377710504425346,
+    "50": 2.4212028501325653,
+    "75": 4.633404611500593,
+    "95": 9.16516511127683,
+    "99": 16.92896080205452
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02818,
+   "value": {
+    "1": -0.4495653009330941,
+    "25": 0.7408452420865351,
+    "5": -0.24782650466547068,
+    "50": 2.100974887473603,
+    "75": 4.226962583413739,
+    "95": 8.617621386564329,
+    "99": 16.667134392836306
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 2.69, 50% interval 0.869 to 4.87, 90% interval -0.241 to 9.65",
  "tier": "T2-standard",
+ "title": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47108"
