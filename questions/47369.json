@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.42448,
  "duration_s": 71.8,
+ "final": 0.47,
+ "final_raw": 0.47,
  "first_seen": "2026-12-15T14:40:38+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T14:41:49+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02527,
+   "value": 0.42
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05592,
+   "value": 0.47
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02788,
+   "value": 0.48
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "47.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800 Iranian missiles and drones launched since 7 July 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47118"
