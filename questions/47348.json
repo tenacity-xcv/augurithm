@@ -4,6 +4,16 @@
  "comment_posted": true,
  "cost_usd": 0.47231,
  "duration_s": 64.5,
+ "final": {
+  "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported": 0.2233333333333333,
+  "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported": 0.62,
+  "No new human case of any avian influenza A virus is reported": 0.15666666666666668
+ },
+ "final_raw": {
+  "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported": 0.2233333333333333,
+  "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported": 0.62,
+  "No new human case of any avian influenza A virus is reported": 0.15666666666666668
+ },
  "first_seen": "2026-12-14T21:56:18+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-14T21:57:22+00:00",
@@ -32,10 +42,44 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02736,
+   "value": {
+    "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported": 0.21,
+    "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported": 0.59,
+    "No new human case of any avian influenza A virus is reported": 0.2
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05881,
+   "value": {
+    "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported": 0.24,
+    "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported": 0.63,
+    "No new human case of any avian influenza A virus is reported": 0.13
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02884,
+   "value": {
+    "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported": 0.22,
+    "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported": 0.64,
+    "No new human case of any avian influenza A virus is reported": 0.14
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported: 62.0%; A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported: 22.3%; No new human case of any avian influenza A virus is reported: 15.7%",
  "tier": "T2-standard",
+ "title": "Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47097"
