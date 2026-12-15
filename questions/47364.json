@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35114,
  "duration_s": 60.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T10:48:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T10:49:50+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01941,
+   "value": {
+    "1": -0.3120284512833874,
+    "25": 12.996279598240143,
+    "5": 0.43985774358306307,
+    "50": 17.18897298371964,
+    "75": 22.067623758004782,
+    "95": 29.497765689034757,
+    "99": 39.23640022657085
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05357,
+   "value": {
+    "1": 6.522600775438203e-05,
+    "25": 13.491156045472197,
+    "5": 2.2031950704517276,
+    "50": 18.186050758795812,
+    "75": 23.063246815823806,
+    "95": 30.480255396150824,
+    "99": 39.6090474133779
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02689,
+   "value": {
+    "1": -0.16541074463062955,
+    "25": 12.996279598240143,
+    "5": 1.3339174642232996,
+    "50": 18.029763207031976,
+    "75": 23.063246815823806,
+    "95": 30.650823387850085,
+    "99": 40.4258969462783
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T08:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 17.8, 50% interval 13.1 to 22.7, 90% interval 1.41 to 30.3",
  "tier": "T2-standard",
+ "title": "How many points will LeBron James score in the 76ers at Lakers game on December 25, 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47113"

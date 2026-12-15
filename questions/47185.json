@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34531,
  "duration_s": 80.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T10:48:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T10:50:08+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02396,
+   "value": {
+    "1": 7.560938100730488,
+    "25": 12.876741262257983,
+    "5": 9.892479762328376,
+    "50": 14.597731283096893,
+    "75": 16.466239476922432,
+    "95": 20.100407716180854,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05959,
+   "value": {
+    "1": 6.729559748427673,
+    "25": 11.978905072933676,
+    "5": 8.704785334949399,
+    "50": 14.397985901309164,
+    "75": 16.96508972267537,
+    "95": 21.07428433523721,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03104,
+   "value": {
+    "1": 6.386482627320324,
+    "25": 11.58191863394315,
+    "5": 8.218624676263234,
+    "50": 14.099433891286909,
+    "75": 16.718434913071395,
+    "95": 21.086015707516392,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-31T17:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 14.4, 50% interval 12.2 to 16.7, 90% interval 8.84 to 20.8",
  "tier": "T2-standard",
+ "title": "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/46931"
