@@ -6,7 +6,7 @@
   "cycle_start": "2026-12-09",
   "days_left": 24.7,
   "expected_questions": {
-   "fall-futureeval-2026": 20.1,
+   "fall-futureeval-2026": 20.0,
    "minibench": 79.0
   },
   "remaining_usd": 73.78,
@@ -38,15 +38,15 @@
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 1,
+  "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 66.8,
-  "seen": 6,
-  "to_forecast": 1,
-  "ts": "2026-12-15T06:17:57+00:00",
+  "seconds": 2.4,
+  "seen": 5,
+  "to_forecast": 0,
+  "ts": "2026-12-15T06:56:43+00:00",
   "unsealed": 1,
-  "usd": 0.2838
+  "usd": 0
  },
  "live": true,
  "tournaments": {
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-15T06:19:04+00:00"
+ "updated": "2026-12-15T06:56:45+00:00"
 }
