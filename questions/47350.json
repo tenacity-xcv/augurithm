@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46856,
  "duration_s": 79.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T00:50:02+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T00:51:21+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.0281,
+   "value": {
+    "1": 0.46627292508548335,
+    "25": 1.1516795431642595,
+    "5": 0.6947950819857528,
+    "50": 1.554412506354009,
+    "75": 2.064587525251509,
+    "95": 3.2158061374621005,
+    "99": 5.020334205757992
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06994,
+   "value": {
+    "1": 0.4229323295550907,
+    "25": 1.126323751891074,
+    "5": 0.693582902450776,
+    "50": 1.4846757963367532,
+    "75": 1.9376908877328414,
+    "95": 2.968238021157414,
+    "99": 4.937554585152846
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03798,
+   "value": {
+    "1": 0.4229323295550907,
+    "25": 1.0764498234493192,
+    "5": 0.6723466584537892,
+    "50": 1.4044604354754504,
+    "75": 1.8016722633568125,
+    "95": 2.719660906423214,
+    "99": 4.863696782202486
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T12:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 1.48, 50% interval 1.12 to 1.92, 90% interval 0.687 to 3.01",
  "tier": "T2-standard",
+ "title": "What will Dune: Part Three's India net collection be on Thursday, 24 December 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47099"
