@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.22723,
  "duration_s": 52.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T02:07:19+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T02:08:11+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02187,
+   "value": {
+    "1": 13670.323325635103,
+    "25": 13886.881373054013,
+    "5": 13771.528210175613,
+    "50": 13928.402628627793,
+    "75": 13979.019096490329,
+    "95": 14099.98428908091,
+    "99": 14550.936675987794
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05321,
+   "value": {
+    "1": 13630.79646017699,
+    "25": 13872.916708732962,
+    "5": 13750.151671991682,
+    "50": 13927.487626688118,
+    "75": 13982.36418714054,
+    "95": 14090.180675569522,
+    "99": 14548.989205297195
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02228,
+   "value": {
+    "1": 13664.217925972245,
+    "25": 13893.39641383784,
+    "5": 13794.378039752066,
+    "50": 13932.509764278135,
+    "75": 13974.635575388456,
+    "95": 14068.963002832288,
+    "99": 14543.333332630908
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 13,930, 50% interval 13,885 to 13,978, 90% interval 13,767 to 14,086",
  "tier": "T2-standard",
+ "title": "How many cumulative confirmed Bundibugyo Ebola cases will the DRC's INSP bulletin for 23 December 2026 report?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47102"
