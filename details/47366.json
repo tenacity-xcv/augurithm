@@ -1,0 +1,194 @@
+{
+ "comment": "**Forecast: median 7.13, 50% interval 6.79 to 7.47, 90% interval 6.53 to 9.43**\n\nMethod: web research (sonnet-5-5, 6 searches), then 3 independent forecasts combined by mixture. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): median 7.09 (90%: 6.55 to 9.36)\n- opus-5-5 (high): median 7.14 (90%: 6.52 to 9.33)\n- opus-5-5 (high): median 7.17 (90%: 6.51 to 9.61)\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n(a) **Time left.** About 11 days remain. Resolution uses the Telangana DPHFW bulletin figure as of 26 December 2026, 23:59 IST.\n\n(b) **Current value.** The cumulative confirmed count is 7, not the 6 given in the question background. A seventh case was reported on 12 December. The 13 and 14 December bulletins showed no new positives. If nothing changes, the answer is 7.\n\n(c) **Current trend.** There have been 0 new cases on 4 of the last 5 days, and positivity is low across 438 people tested. The one recent case was a hospital worker who was already in quarantine as a contact of the nurse who died. Containment looks effective and the main suspected source, toddy, is suspended. Continuing the trend gives 7.\n\n(d) **Experts and markets.** The national outbreak response team says the situation is under control. I found no prediction markets on this question.\n\n(e) **Typical movement.** Indian Nipah outbreaks usually stop growing soon after the first cluster and its hospital contacts are found. Kerala 2023 reached 6 cases and West Bengal 2026 reached 2. Late secondary cases among quarantined contacts do happen, but they become rarer more than 14 days after exposure. Most exposures here were around early December, so by late December most contacts will be past the typical incubation window. My estimates:\n- At least one more case: about 20–25%.\n- Two or more more cases: about 7%.\n\n(f) **Surprise scenarios.**\n- **Low:** the state reclassifies a case and revises the total down to 6 (about 2%).\n- **High:** a new spillover in another village, or a hospital cluster around the surviving patient, adds several cases and takes the count to 9–11.\n\nPercentile 1: 6.3\nPercentile 5: 6.6\nPercentile 10: 6.7\nPercentile 20: 6.8\nPercentile 30: 6.9\nPercentile 40: 7\nPercentile 50: 7.1\nPercentile 60: 7.2\nPercentile 70: 7.35\nPercentile 80: 7.6\nPercentile 90: 8.3\nPercentile 95: 9\nPercentile 99: 10.5\n\n**Research report**\n\n**CURRENT STATE**\n- **The cumulative confirmed count is 7, not 6.** The question background says 6 as of 11 Dec, which is outdated.\n- **Timeline of the count:**\n  - 6 on 9–11 Dec. The Telangana DPHFW's first consolidated bulletin on 9 Dec gave 6 confirmed cases, with 5 deaths and 1 under treatment. Sources: https://beaconbio.org/en/report/?reportid=9fef77c7-9f96-45ad-a123-73ed7ef6b655&filtersOpen=false and https://thefederal.com/category/states/south/telangana/no-new-nipah-cases-in-telangana-outbreak-confined-to-jagial-karimnagar-265893\n  - 7 on 12 Dec. The daily bulletin of the Director of Public Health and Family Welfare (DPHFW) reported one new positive case, taking the total to 7. Source: https://telanganatoday.com/nipah-tally-rises-to-seven (published 12 Dec 2026, 21:04 IST). ANI also reported it: https://www.aninews.in/news/national/general-news/telangana-reports-one-new-nipah-virus-case-total-tally-reaches-720261212211219/\n- **The 7th case:**\n  - She is a woman from Dharmaram mandal, Karimnagar.\n  - She had been in institutional quarantine in Karimnagar since 8 Dec.\n  - Deccan Chronicle describes her as a sanitation worker at a private hospital who was a contact of nurse Sirisha, who died of the infection (https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-seventh-nipah-case-in-karimnagar-2013334). Other outlets call her a hospital attendant.\n  - Her contacts were traced and quarantined from 8 Dec.\n  - This is a healthcare-associated case that was caught inside quarantine.\n- **Latest bulletin I found is 14 Dec 2026 (Monday).**\n  - Source: https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana and https://www.siasat.com/nipah-situation-improves-56-samples-test-negative-in-telangana-3601284/ (which cites the Health Minister's office X post).\n  - 56 samples were tested and all were negative.\n  - Cumulative testing is 438 people: 431 negative and 7 positive.\n  - Deaths remain at 5.\n  - 579 contacts are under surveillance: 299 in home quarantine and 280 in hospital isolation.\n  - Hans India calls this the third consecutive day with no fresh case (13, 14 and, per its wording, the days after the 12 Dec case): https://www.thehansindia.com/news/cities/hyderabad/no-fresh-nipah-cases-for-third-consecutive-day-1151622\n- **No 15 Dec bulletin was found yet.** The 15 Dec items are reports of the 14 Dec bulletin.\n- **Other state of play:**\n  - Results of the bat and toddy samples sent to ICMR-NIV Pune are awaited (https://neosciencehub.com/nsh-updates-of-the-hour-15-december-2026/).\n  - Reports say the surviving confirmed patient, an ICU patient in a Hyderabad private hospital, was critical as of 11 Dec. That comes from the question background and was not independently checked.\n\n**SCHEDULED / UPCOMING**\n- The DPHFW issues a daily bulletin, also posted by @TelanganaHealth on X (Office of Minister for Health). The 26 Dec bulletin would be the final one that counts.\n- The outbreak-end rule is 42 days after the last case is isolated or dies. The 7th case was isolated or quarantined around 8–12 Dec, so the earliest end is about late Jan 2027. That is after the resolution date.\n- The ICMR-NIV bat and toddy sample results are pending, with no date found.\n- Contacts quarantined from about 8 Dec would pass 21 days around 29 Dec. Nipah incubation is typically 4–14 days, up to 45 days.\n- Hospital contacts of the nurse and other cases were reported to be under a 21-day quarantine with repeat testing (Deccan Herald, 11 Dec: https://www.deccanherald.com/india/telangana/no-new-cases-of-nipah-telangana-govt-4250533).\n\n**HISTORY AND BASE RATES**\n- **Telangana's own trajectory:**\n  - 2 confirmed on 7 Dec.\n  - 6 on 8–9 Dec.\n  - 6 on 10 and 11 Dec, with 0 new.\n  - 7 on 12 Dec.\n  - 7 on 13 and 14 Dec, with 0 new.\n  - Testing is high volume: 56–98 samples a day, 438 cumulative, with a roughly 1.6% positivity rate.\n- **Past Indian outbreaks are usually small and end quickly after the index cluster:**\n  - Kerala 2018 ha […]",
+ "final": [
+  0.00594,
+  0.0304219055,
+  0.7755949239,
+  0.9033071429,
+  0.953730582,
+  0.9778465608,
+  0.9894436508,
+  0.99406
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.7688,
+  "expected_cost_usd": 0.376,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 70.9782,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 45.66
+ },
+ "research": {
+  "error": null,
+  "fetched": [],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 54,
+  "ok": true,
+  "queries": [
+   "Telangana Nipah cases Jagtial Karimnagar December 2026",
+   "Nipah Telangana new case confirmed bulletin",
+   "Telangana Nipah bulletin tally December 14",
+   "Nipah Telangana eighth case OR \"tally rises to eight\" OR \"no new cases\"",
+   "Nipah Telangana December 15 2026 bulletin",
+   "seventh Nipah case Karimnagar quarantine contact patient details"
+  ],
+  "report": "**CURRENT STATE**\n- **The cumulative confirmed count is 7, not 6.** The question background says 6 as of 11 Dec, which is outdated.\n- **Timeline of the count:**\n  - 6 on 9–11 Dec. The Telangana DPHFW's first consolidated bulletin on 9 Dec gave 6 confirmed cases, with 5 deaths and 1 under treatment. Sources: https://beaconbio.org/en/report/?reportid=9fef77c7-9f96-45ad-a123-73ed7ef6b655&filtersOpen=false and https://thefederal.com/category/states/south/telangana/no-new-nipah-cases-in-telangana-outbreak-confined-to-jagial-karimnagar-265893\n  - 7 on 12 Dec. The daily bulletin of the Director of Public Health and Family Welfare (DPHFW) reported one new positive case, taking the total to 7. Source: https://telanganatoday.com/nipah-tally-rises-to-seven (published 12 Dec 2026, 21:04 IST). ANI also reported it: https://www.aninews.in/news/national/general-news/telangana-reports-one-new-nipah-virus-case-total-tally-reaches-720261212211219/\n- **The 7th case:**\n  - She is a woman from Dharmaram mandal, Karimnagar.\n  - She had been in institutional quarantine in Karimnagar since 8 Dec.\n  - Deccan Chronicle describes her as a sanitation worker at a private hospital who was a contact of nurse Sirisha, who died of the infection (https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-seventh-nipah-case-in-karimnagar-2013334). Other outlets call her a hospital attendant.\n  - Her contacts were traced and quarantined from 8 Dec.\n  - This is a healthcare-associated case that was caught inside quarantine.\n- **Latest bulletin I found is 14 Dec 2026 (Monday).**\n  - Source: https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana and https://www.siasat.com/nipah-situation-improves-56-samples-test-negative-in-telangana-3601284/ (which cites the Health Minister's office X post).\n  - 56 samples were tested and all were negative.\n  - Cumulative testing is 438 people: 431 negative and 7 positive.\n  - Deaths remain at 5.\n  - 579 contacts are under surveillance: 299 in home quarantine and 280 in hospital isolation.\n  - Hans India calls this the third consecutive day with no fresh case (13, 14 and, per its wording, the days after the 12 Dec case): https://www.thehansindia.com/news/cities/hyderabad/no-fresh-nipah-cases-for-third-consecutive-day-1151622\n- **No 15 Dec bulletin was found yet.** The 15 Dec items are reports of the 14 Dec bulletin.\n- **Other state of play:**\n  - Results of the bat and toddy samples sent to ICMR-NIV Pune are awaited (https://neosciencehub.com/nsh-updates-of-the-hour-15-december-2026/).\n  - Reports say the surviving confirmed patient, an ICU patient in a Hyderabad private hospital, was critical as of 11 Dec. That comes from the question background and was not independently checked.\n\n**SCHEDULED / UPCOMING**\n- The DPHFW issues a daily bulletin, also posted by @TelanganaHealth on X (Office of Minister for Health). The 26 Dec bulletin would be the final one that counts.\n- The outbreak-end rule is 42 days after the last case is isolated or dies. The 7th case was isolated or quarantined around 8–12 Dec, so the earliest end is about late Jan 2027. That is after the resolution date.\n- The ICMR-NIV bat and toddy sample results are pending, with no date found.\n- Contacts quarantined from about 8 Dec would pass 21 days around 29 Dec. Nipah incubation is typically 4–14 days, up to 45 days.\n- Hospital contacts of the nurse and other cases were reported to be under a 21-day quarantine with repeat testing (Deccan Herald, 11 Dec: https://www.deccanherald.com/india/telangana/no-new-cases-of-nipah-telangana-govt-4250533).\n\n**HISTORY AND BASE RATES**\n- **Telangana's own trajectory:**\n  - 2 confirmed on 7 Dec.\n  - 6 on 8–9 Dec.\n  - 6 on 10 and 11 Dec, with 0 new.\n  - 7 on 12 Dec.\n  - 7 on 13 and 14 Dec, with 0 new.\n  - Testing is high volume: 56–98 samples a day, 438 cumulative, with a roughly 1.6% positivity rate.\n- **Past Indian outbreaks are usually small and end quickly after the index cluster:**\n  - Kerala 2018 had 18 confirmed cases.\n  - Kerala 2019 had 1.\n  - Kerala 2021 had 1.\n  - Kerala 2023 had 6 confirmed. The WHO DON says the first case's source was unknown and the others were family and hospital contacts (https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON490).\n  - West Bengal Jan 2026 had 2 confirmed cases, with 196 contacts all negative (https://www.newsonair.gov.in/ncdc-confirms-only-two-nipah-virus-cases-reported-in-west-bengal-since-december).\n  - BEACON says that if 6 cases were confirmed, it would be India's largest outbreak since 2018.\n- I did not find a systematic dataset on how often late secondary cases appear. In Nipah outbreaks, late cases typically come from exposures before containment, such as hospital or family contacts. Cases after day 14 from the last exposure are rare, but the incubation period can reach 45 days.\n- Two Jagtial deaths initially treated as suspected were later reported negative. BEACON, as of 9 Dec, noted two suspected deaths with compatible symptoms that were untested or unconfirmed. A Haryana-related cluster (workers' deaths) is reported separately. These do not count unless the cases are in Telangana and lab-confirmed.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no Polymarket, Kalshi, Manifold or Metaculus market for this question.\n- Official assessment: an NJORT review said the situation was under control and the containment measures satisfactory (reported 9–11 Dec). The state says the outbreak is confined to Jagtial and Karimnagar.\n- NationPress commentary says further days without a new positive would be the clearest sign that containment is holding.\n\n**EVIDENCE EACH WAY**\n- **Toward the count staying at 7:**\n  - There have been no new positives on 13 and 14 Dec, and none on 10–11 Dec.\n  - Testing volume is high and nearly all samples are negative.\n  - The 7th case was already in quarantine, so contact tracing is working.\n  - Contacts under surveillance fell from 699 to 579.\n  - The Karimnagar nurse and hospital cluster seems to have been identified.\n  - The suspected primary source is toddy or palm sap, which has been suspended in both districts.\n- **Toward the count rising:**\n  - The count went up once after two quiet days (12 Dec), so a lull has not been decisive.\n  - Healthcare-associated transmission occurred (the nurse and the hospital worker).\n  - The source is unconfirmed and bat samples are still pending.\n  - About 579 contacts remain in quarantine, and the exposure window for later contacts runs past 26 Dec.\n  - A critically ill surviving patient, and untested or suspected deaths, mean more suspected cases may surface.\n  - The state has not yet reached the 42-day all-clear.\n- **Toward a lower count:** The count is cumulative, so a downward revision would require the state to reclassify a case. I saw no indication of that. There was one earlier confusion (media reported different counts on 8 Dec, which the 9 Dec consolidated bulletin settled).\n\n**RESOLUTION DETAILS TO WATCH**\n- The resolution value is the DPHFW bulletin's cumulative positive count as of 26 Dec 2026 23:59 IST. The latest figure on or before that date is used.\n- The bulletin presents \"cumulative samples tested\" (438) and \"persons tested\". The positives line (7) is the relevant figure. The question's fine print counts persons, not samples.\n- Different outlets reported different numbers in early days (4, 5 or 6 deaths and confirmed counts varied on 8–9 Dec). Rely on the DPHFW bulletin or the Health Minister's office X post.\n- The question text's \"6 as of 11 Dec\" is correct for that date, but the figure has since become 7 (12 Dec). The question's range lower bound of 6 therefore already cannot happen unless a revision occurs.\n- Cases in other states (for example the Haryana-linked deaths) do not count. Only Telangana cases count.\n- Suspected or probable cases and the two negative Jagtial deaths do not count. Lab confirmation could come from ICMR-NIV Pune or the state's lab. Cases are labeled \"confirmed\" as the state bulletins state.\n- An earlier case could be added retrospectively, for example a posthumously tested death.\n\n**NOT FOUND**\n- A 15 Dec bulletin or later data. My newest data is the 14 Dec bulletin, published the evening of 14 Dec.\n- The direct DPHFW bulletin or X post. I relied on news reports of it (Siasat embeds the 14 Dec X post).\n- The ICMR-NIV bat and toddy results.\n- Any prediction-market or analyst probability for the final count.\n- The exact status or current condition of the sole surviving patient after 11 Dec.\n- Whether more suspected cases are pending test results as of 15 Dec.",
+  "seconds": 36.2,
+  "usd": 0.23944
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.0106619069,
+    0.8436571527,
+    0.9191857143,
+    0.9551942857,
+    0.9763828571,
+    0.9893380952,
+    0.99406
+   ],
+   "declared": {
+    "1": 7.0,
+    "10": 7.0,
+    "20": 7.0,
+    "30": 7.0,
+    "40": 7.0,
+    "5": 7.0,
+    "50": 7.0,
+    "60": 7.0,
+    "70": 7.0,
+    "80": 7.0,
+    "90": 8.0,
+    "95": 9.0,
+    "99": 11.0
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: 11 days until the 26 Dec resolution, with daily bulletins in between.\n\n(b) Current value: 7 as of the 14 Dec bulletin. If nothing changes, the answer is 7. The question's lower bound of 6 is already unreachable unless the state revises its figure downward, which is unlikely.\n\n(c) Trend: there have been no new positives on 10, 11, 13 and 14 Dec. The only addition after 9 Dec was the 12 Dec case, a healthcare contact who was already in quarantine. Testing is heavy, with 438 people tested and about 1.6% positive. Contacts are declining, and the exposure window for most of them closes around 22 Dec. If this continues, the count stays at 7.\n\n(d) Experts and markets: I found no market. The official NJORT view is that the situation is under control.\n\n(e) Typical movement: Nipah outbreaks usually end within about 2 to 3 weeks of the index cluster. Kerala 2023 stopped at 6, and West Bengal 2026 stopped at 2. Late secondary cases do occur, but mostly within one incubation period of the last exposure. Quarantine began around 8 Dec and the last case was found 12 Dec, so a few more cases are possible, such as the critical patient's contacts or a hospital cluster. I put the chance of at least one more case at about 20%, and of at least two more at about 7%.\n\n(f) Surprises: a low outcome would be a reclassification or a revision down to 6, at roughly 1%. A high outcome would be a new hospital or household cluster, or retrospective confirmation of the untested suspected deaths, giving 10 or more cases.\n\nDistribution: 7 at about 80%, 8 at about 11%, 9 at about 4.5%, 10 at about 2.5%, and 11 or more at about 2%.\n\nPercentile 1: 7\nPercentile 5: 7\nPercentile 10: 7\nPercentile 20: 7\nPercentile 30: 7\nPercentile 40: 7\nPercentile 50: 7\nPercentile 60: 7\nPercentile 70: 7\nPercentile 80: 7\nPercentile 90: 8\nPercentile 95: 9\nPercentile 99: 11",
+   "repaired": false,
+   "seconds": 5.5,
+   "usd": 0.01953,
+   "value": {
+    "1": 6.359822119745733,
+    "25": 6.787322279817026,
+    "5": 6.547224871088214,
+    "50": 7.087444040728041,
+    "75": 7.387565801639057,
+    "95": 9.35574863156054,
+    "99": 11.640177497860597
+   }
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.0386552381,
+    0.7547371429,
+    0.9086,
+    0.958487619,
+    0.9862628571,
+    0.9901614286,
+    0.99406
+   ],
+   "declared": {
+    "1": 6.3,
+    "10": 6.7,
+    "20": 6.8,
+    "30": 6.9,
+    "40": 7.0,
+    "5": 6.6,
+    "50": 7.1,
+    "60": 7.2,
+    "70": 7.35,
+    "80": 7.6,
+    "90": 8.3,
+    "95": 9.0,
+    "99": 10.5
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left.** About 11 days remain. Resolution uses the Telangana DPHFW bulletin figure as of 26 December 2026, 23:59 IST.\n\n(b) **Current value.** The cumulative confirmed count is 7, not the 6 given in the question background. A seventh case was reported on 12 December. The 13 and 14 December bulletins showed no new positives. If nothing changes, the answer is 7.\n\n(c) **Current trend.** There have been 0 new cases on 4 of the last 5 days, and positivity is low across 438 people tested. The one recent case was a hospital worker who was already in quarantine as a contact of the nurse who died. Containment looks effective and the main suspected source, toddy, is suspended. Continuing the trend gives 7.\n\n(d) **Experts and markets.** The national outbreak response team says the situation is under control. I found no prediction markets on this question.\n\n(e) **Typical movement.** Indian Nipah outbreaks usually stop growing soon after the first cluster and its hospital contacts are found. Kerala 2023 reached 6 cases and West Bengal 2026 reached 2. Late secondary cases among quarantined contacts do happen, but they become rarer more than 14 days after exposure. Most exposures here were around early December, so by late December most contacts will be past the typical incubation window. My estimates:\n- At least one more case: about 20–25%.\n- Two or more more cases: about 7%.\n\n(f) **Surprise scenarios.**\n- **Low:** the state reclassifies a case and revises the total down to 6 (about 2%).\n- **High:** a new spillover in another village, or a hospital cluster around the surviving patient, adds several cases and takes the count to 9–11.\n\nPercentile 1: 6.3\nPercentile 5: 6.6\nPercentile 10: 6.7\nPercentile 20: 6.8\nPercentile 30: 6.9\nPercentile 40: 7\nPercentile 50: 7.1\nPercentile 60: 7.2\nPercentile 70: 7.35\nPercentile 80: 7.6\nPercentile 90: 8.3\nPercentile 95: 9\nPercentile 99: 10.5",
+   "repaired": false,
+   "seconds": 12.7,
+   "usd": 0.0547,
+   "value": {
+    "1": 5.624101190631408,
+    "25": 6.79514048670037,
+    "5": 6.515842827229615,
+    "50": 7.144262561038814,
+    "75": 7.493384635377257,
+    "95": 9.329865221669527,
+    "99": 11.458592884598882
+   }
+  },
+  {
+   "cdf": [
+    0.00594,
+    0.0419485714,
+    0.7283904762,
+    0.8821357143,
+    0.9475098413,
+    0.9708939683,
+    0.9888314286,
+    0.99406
+   ],
+   "declared": {
+    "1": 6.2,
+    "10": 6.75,
+    "20": 6.85,
+    "30": 6.95,
+    "40": 7.0,
+    "5": 6.6,
+    "50": 7.05,
+    "60": 7.15,
+    "70": 7.35,
+    "80": 7.8,
+    "90": 8.6,
+    "95": 9.4,
+    "99": 11.2
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) **Time left.** The window runs about 11 days, to the 26 Dec bulletin (23:59 IST). The latest data I have is the 14 Dec bulletin.\n\n(b) **Current value.** The cumulative lab-confirmed count is 7. The 7th case, a hospital worker who was a contact of the nurse who died, was reported on 12 Dec. If nothing changes, the answer is 7. A figure of 6 would need a reclassification, which seems very unlikely.\n\n(c) **Current trend.** There have been no new cases on 13 and 14 Dec. Testing is high-volume and almost all negative. The contacts under surveillance have dropped to 579. If this continues, the count stays at 7. The 7th case was found inside quarantine, so tracing is working.\n\n(d) **Experts and markets.** There are no markets on this. The NJORT review and the state say the outbreak is \"under control\" and confined to Jagtial and Karimnagar.\n\n(e) **Typical movement.** Indian Nipah clusters usually stop growing within about two weeks of the index cluster being contained. Kerala 2023 ended at 6 cases and West Bengal 2026 at 2. Telangana's count rose once after a two-day lull, though. Healthcare contacts are still inside the incubation window, and the source is unconfirmed. I put the chance of at least one more confirmed case by 26 Dec at roughly 25–30%, and of three or more at about 5%.\n\n(f) **Surprise scenarios.**\n- Low: a case is reclassified after retesting, dropping the count to 6.\n- High: a second healthcare-associated cluster, a new spillover from another sap or bat exposure, or retrospective confirmation of the suspected untested deaths pushes the count to 10–12.\n\nThe approximate probabilities behind the percentiles are:\n\n| Count | Probability |\n|---|---|\n| 6 | 2% |\n| 7 | 70% |\n| 8 | 15% |\n| 9 | 7% |\n| 10 or more | 6% |\n\nPercentile 1: 6.2\nPercentile 5: 6.6\nPercentile 10: 6.75\nPercentile 20: 6.85\nPercentile 30: 6.95\nPercentile 40: 7.0\nPercentile 50: 7.05\nPercentile 60: 7.15\nPercentile 70: 7.35\nPercentile 80: 7.8\nPercentile 90: 8.6\nPercentile 95: 9.4\nPercentile 99: 11.2",
+   "repaired": false,
+   "seconds": 11.3,
+   "usd": 0.02509,
+   "value": {
+    "1": 5.612750932407166,
+    "25": 6.803086724666987,
+    "5": 6.511729220701271,
+    "50": 7.167283604624133,
+    "75": 7.640554101493176,
+    "95": 9.606489273685519,
+    "99": 11.723497263516382
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 8,
+  "lower_bound": 5.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "cases",
+  "upper_bound": 12.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 7.13, 50% interval 6.79 to 7.47, 90% interval 6.53 to 9.43",
+ "tier": "T2-standard",
+ "title": "How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December 26, 2026?",
+ "type": "discrete"
+}

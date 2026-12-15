@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.33876,
  "duration_s": 64.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T11:27:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T11:28:30+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01953,
+   "value": {
+    "1": 6.359822119745733,
+    "25": 6.787322279817026,
+    "5": 6.547224871088214,
+    "50": 7.087444040728041,
+    "75": 7.387565801639057,
+    "95": 9.35574863156054,
+    "99": 11.640177497860597
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0547,
+   "value": {
+    "1": 5.624101190631408,
+    "25": 6.79514048670037,
+    "5": 6.515842827229615,
+    "50": 7.144262561038814,
+    "75": 7.493384635377257,
+    "95": 9.329865221669527,
+    "99": 11.458592884598882
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02509,
+   "value": {
+    "1": 5.612750932407166,
+    "25": 6.803086724666987,
+    "5": 6.511729220701271,
+    "50": 7.167283604624133,
+    "75": 7.640554101493176,
+    "95": 9.606489273685519,
+    "99": 11.723497263516382
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 7.13, 50% interval 6.79 to 7.47, 90% interval 6.53 to 9.43",
  "tier": "T2-standard",
+ "title": "How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December 26, 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47115"
