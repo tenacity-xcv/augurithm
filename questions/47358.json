@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.45818,
  "duration_s": 67.5,
+ "final": 0.2,
+ "final_raw": 0.2,
  "first_seen": "2026-12-15T04:41:36+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T04:42:45+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02144,
+   "value": 0.2
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05275,
+   "value": 0.21
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02172,
+   "value": 0.2
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "20.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Binghamton, NY, report at least 1 inch of snow on the ground on December 25, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47107"

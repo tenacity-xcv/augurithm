@@ -1,6 +1,6 @@
 # Bot status
 
-Updated: 2026-12-15T07:15:54+00:00
+Updated: 2026-12-15T07:35:20+00:00
 Last forecast submitted: 2026-12-15T06:19:04+00:00
 
 ## Budget (current billing cycle)
@@ -24,4 +24,4 @@ None.
 
 ## Last run
 
-- Mode: forecast, open questions seen: 4, forecast now: 0, failed: 0, spend: $0.00, duration: 2s
+- Mode: forecast, open questions seen: 2, forecast now: 0, failed: 0, spend: $0.00, duration: 2s

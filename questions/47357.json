@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32639,
  "duration_s": 59.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T04:41:36+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T04:42:35+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01926,
+   "value": {
+    "1": 31823.899371069183,
+    "25": 42327.00729896142,
+    "5": 36114.55399061033,
+    "50": 45521.45347792522,
+    "75": 49674.84909486861,
+    "95": 57932.30316409124,
+    "99": 65531.91488190945
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05694,
+   "value": {
+    "1": 31145.81373726182,
+    "25": 40986.39798491406,
+    "5": 35604.03990277201,
+    "50": 45020.16129032258,
+    "75": 49569.19979855219,
+    "95": 57446.16883364418,
+    "99": 65751.86847118047
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0247,
+   "value": {
+    "1": 31823.899371069183,
+    "25": 41136.507936181595,
+    "5": 36021.60959195161,
+    "50": 45017.65002523212,
+    "75": 49118.449534230786,
+    "95": 56128.50501719722,
+    "99": 64917.94154131551
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T08:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 45,229, 50% interval 41,435 to 49,443, 90% interval 35,882 to 57,267",
  "tier": "T2-standard",
+ "title": "What will the Deribit BTC_USD index settlement price be at the 25DEC26 expiry (08:00 UTC on 25 December 2026)?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47106"
