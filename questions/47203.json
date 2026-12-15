@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34563,
  "duration_s": 59.1,
+ "final": 0.73,
+ "final_raw": 0.73,
  "first_seen": "2026-12-15T03:05:07+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T03:06:06+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01733,
+   "value": 0.7
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03879,
+   "value": 0.73
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02245,
+   "value": 0.74
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "73.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/46949"
