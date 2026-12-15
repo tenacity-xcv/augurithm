@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46034,
  "duration_s": 70.1,
+ "final": 0.47,
+ "final_raw": 0.47,
  "first_seen": "2026-12-15T19:11:58+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T19:13:07+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02539,
+   "value": 0.47
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05385,
+   "value": 0.52
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02785,
+   "value": 0.45
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "47.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Yemen's internationally recognised government military claim 60 or more air strikes against Houthi targets in a single statement on 24 or 25 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47119"
