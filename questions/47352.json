@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.42275,
  "duration_s": 61.8,
+ "final": 0.46,
+ "final_raw": 0.46,
  "first_seen": "2026-12-15T01:48:00+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T01:49:02+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02009,
+   "value": 0.57
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05531,
+   "value": 0.46
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02431,
+   "value": 0.46
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "46.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the Houthis claim responsibility for an attack on Riyadh city or Riyadh Province on December 24 or 25, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47101"
