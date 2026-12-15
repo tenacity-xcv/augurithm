@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.4716,
  "duration_s": 84.4,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T10:09:56+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T10:11:22+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02327,
+   "value": {
+    "1": -0.4330930012528095,
+    "25": 1.0054459464423036,
+    "5": -0.1654650062640473,
+    "50": 2.26228888248023,
+    "75": 3.5380511847263896,
+    "95": 7.143510206348193,
+    "99": null
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.07345,
+   "value": {
+    "1": -0.44140189003738506,
+    "25": 0.8149986372064567,
+    "5": -0.20700945018692535,
+    "50": 1.8534386498684974,
+    "75": 3.203523885310676,
+    "95": 6.135271561746157,
+    "99": 8.230511427106343
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03151,
+   "value": {
+    "1": -0.44972628756282684,
+    "25": 0.6870797774892771,
+    "5": -0.24863143781413427,
+    "50": 1.6177751779355307,
+    "75": 2.838564273609289,
+    "95": 5.638535233016751,
+    "99": 8.203230507546674
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 1.89, 50% interval 0.819 to 3.24, 90% interval -0.211 to 6.37",
  "tier": "T2-standard",
+ "title": "How many UKMTO 'Attack' alerts will be recorded with incident dates of 24 or 25 December 2026 in the UKMTO Voluntary Reporting Area?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47112"

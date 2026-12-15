@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34554,
  "duration_s": 62.4,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T10:09:56+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T10:10:58+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01824,
+   "value": {
+    "1": 32.32696505311326,
+    "25": 40.43056768558952,
+    "5": 36.12696110980781,
+    "50": 42.80592193808883,
+    "75": 45.340899932785895,
+    "95": 50.32115353415408,
+    "99": 56.28658536585368
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05514,
+   "value": {
+    "1": 31.448275862068964,
+    "25": 39.83061430060423,
+    "5": 35.123978335036504,
+    "50": 42.608069939475456,
+    "75": 45.797047970258745,
+    "95": 51.54999185918959,
+    "99": 57.16304349952738
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02442,
+   "value": {
+    "1": 31.7580831408776,
+    "25": 39.981195433672,
+    "5": 35.51865965834428,
+    "50": 42.511254642259,
+    "75": 45.241370046485734,
+    "95": 50.40955631300722,
+    "99": 56.703248031016535
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 42.6, 50% interval 40.1 to 45.4, 90% interval 35.5 to 50.9",
  "tier": "T2-standard",
+ "title": "What will the spot silver (XAG/USD) closing price be on 24 December 2026?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47111"
