@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.43998,
  "duration_s": 68.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T07:54:37+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T07:55:45+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02156,
+   "value": {
+    "1": 4.976993754835609,
+    "25": 5.314585524451821,
+    "5": 5.145872389303424,
+    "50": 5.450879008284168,
+    "75": 5.597838103642344,
+    "95": 5.83715509455907,
+    "99": 6.427427512578006
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06568,
+   "value": {
+    "1": 5.014348351672693,
+    "25": 5.344628305074321,
+    "5": 5.215844477784953,
+    "50": 5.441333514315263,
+    "75": 5.547154826003064,
+    "95": 5.7274921125984095,
+    "99": 6.400689652940358
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03207,
+   "value": {
+    "1": 5.000867811548781,
+    "25": 5.314703648626825,
+    "5": 5.186001288431497,
+    "50": 5.420763865150435,
+    "75": 5.542599554198735,
+    "95": 5.751413426910914,
+    "99": 6.4114238192962745
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-25T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 5.44, 50% interval 5.33 to 5.56, 90% interval 5.18 to 5.78",
  "tier": "T2-standard",
+ "title": "What will the Paraná River level at the Santa Fe port be on 25 December 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47109"
