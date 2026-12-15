@@ -4,9 +4,9 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 24.3,
+  "days_left": 24.2,
   "expected_questions": {
-   "fall-futureeval-2026": 18.6,
+   "fall-futureeval-2026": 18.5,
    "minibench": 69.0
   },
   "remaining_usd": 68.8,
@@ -40,12 +40,12 @@
   "failed": 0,
   "forecasted": 0,
   "mode": "forecast",
-  "scores_updated": 0,
-  "seconds": 2.3,
+  "scores_updated": 3,
+  "seconds": 20.0,
   "seen": 0,
   "to_forecast": 0,
-  "ts": "2026-12-15T17:54:37+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-15T18:33:15+00:00",
+  "unsealed": 0,
   "usd": 0
  },
  "live": true,
@@ -56,10 +56,10 @@
    "forecasted": 61,
    "missed": 0,
    "open": 0,
-   "resolved": 5,
-   "score_avg": 18.18,
-   "score_sum": 90.9,
-   "scored": 5,
+   "resolved": 8,
+   "score_avg": 18.57,
+   "score_sum": 148.6,
+   "scored": 8,
    "unsupported": 0
   },
   "minibench": {
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-15T17:54:40+00:00"
+ "updated": "2026-12-15T18:33:35+00:00"
 }
