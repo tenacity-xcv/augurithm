@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35426,
  "duration_s": 64.2,
+ "final": 0.18,
+ "final_raw": 0.18,
  "first_seen": "2026-12-16T07:25:37+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-16T07:26:41+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01965,
+   "value": 0.13
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05666,
+   "value": 0.18
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02395,
+   "value": 0.25
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "18.0% Yes",
  "tier": "T2-standard",
+ "title": "Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility) at any point between 24 and 26 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47125"
