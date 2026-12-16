@@ -4,9 +4,9 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 24.0,
+  "days_left": 23.9,
   "expected_questions": {
-   "fall-futureeval-2026": 17.7,
+   "fall-futureeval-2026": 17.3,
    "minibench": 64.0
   },
   "remaining_usd": 66.63,
@@ -41,11 +41,11 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 2.5,
-  "seen": 2,
+  "seconds": 1.8,
+  "seen": 0,
   "to_forecast": 0,
-  "ts": "2026-12-16T00:20:55+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-16T02:35:57+00:00",
+  "unsealed": 2,
   "usd": 0
  },
  "live": true,
@@ -87,5 +87,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-16T00:20:57+00:00"
+ "updated": "2026-12-16T02:35:59+00:00"
 }

@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.54752,
  "duration_s": 126.1,
+ "final": 0.29,
+ "final_raw": 0.29,
  "first_seen": "2026-12-15T23:42:21+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T23:44:27+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.05228,
+   "value": 0.29
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.10769,
+   "value": 0.29
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06972,
+   "value": 0.3
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "29.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Liverpool be in the top three of the Premier League table at the end of 26 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47123"
