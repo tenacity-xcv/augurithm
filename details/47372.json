@@ -1,0 +1,189 @@
+{
+ "comment": "**Forecast: median 3.47, 50% interval 2.91 to 4.06, 90% interval 2.21 to 4.72**\n\nMethod: web research (sonnet-5-5, 5 searches), then 3 independent forecasts combined by mixture. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): median 3.39 (90%: 2.09 to 4.46)\n- opus-5-5 (high): median 3.48 (90%: 2.47 to 4.9)\n- opus-5-5 (high): median 3.53 (90%: 2.18 to 4.84)\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** The target day is 2026-12-25, about 10 days away. It resolves from the 12-26 export.\n\n**(b) Current value.** The question's 12-10 snapshot showed 4 orgs, but DeepSeek V4.1 Flash 1214 launched on 12-14. The rolling 24-hour board to 12-14 has three DeepSeek models in the top 5 (1017, 1214 and the original Flash), plus Meta's Muse Ember (free) and Z.ai's GLM. That is 3 orgs. If nothing changed, the answer would be about 3.\n\n**(c) If current trends continue.** Two forces pull in different directions:\n- Muse Ember's free promotion ends 12-16 UTC, and OpenRouter has no paid slug yet, so it likely falls out of the top 5.\n- The original DeepSeek Flash (about 1.85T, declining) is tied with GLM for 4th and 5th. Claude Opus (1.55T) and GPT-6 Luna (1.47T) are close behind, and Kimi K3.1 Pro is rising fast.\n\nSo the key question is whether DeepSeek keeps three slots, which gives 3 orgs, or two, which gives 4. Christmas Day may cut coding-heavy traffic (Opus, Luna) more than DeepSeek's traffic, which favours DeepSeek keeping three slots. On the other hand, traffic migrating to 1214 could drain the original Flash.\n\n**(d) Experts and markets.** There are no forecasts or markets on this metric.\n\n**(e) Typical movement.** The count moved from 4 to 3 within a few days, purely because of one model launch. Positions 4 to 7 sit within about 0.4T of each other, so 10 days is ample time for reshuffling.\n\n**(f) Surprise scenarios.**\n- Low: DeepSeek keeps four slots (for example a `:free` or extra snapshot), or two Anthropic models sit beside three DeepSeek models, giving 2.\n- High: 1017's pinned traffic collapses onto 1214, the original Flash fades, and only one DeepSeek model remains, giving 5.\n\n**Estimated probabilities:**\n\n| Orgs | Probability |\n|---|---|\n| 2 | about 3% |\n| 3 | about 48% |\n| 4 | about 43% |\n| 5 | about 6% |\n\nThe percentiles below are interpolated within each integer outcome, since they must strictly increase.\n\nPercentile 1: 1.83\nPercentile 5: 2.54\nPercentile 10: 2.65\nPercentile 20: 2.85\nPercentile 30: 3.06\nPercentile 40: 3.27\nPercentile 50: 3.48\nPercentile 60: 3.71\nPercentile 70: 3.94\nPercentile 80: 4.17\nPercentile 90: 4.41\nPercentile 95: 4.67\nPercentile 99: 4.95\n\n**Research report**\n\n**CURRENT STATE**\n- I could not read the `rankings-daily` JSON exports. The fetch tool only opens URLs that appear in search results or user messages, so the 2026-12-15 export URL was refused. The figures below come from the OpenRouter rankings page, which I did fetch. It says \"Usage data through Dec 14, 2026\". Source: https://openrouter.ai/rankings\n- **The \"today\" tab (last 24 complete hours) differs from the question's 12-10 snapshot.** The ranking is:\n  1. DeepSeek V4.1 Flash 1017 (deepseek): 10.4T\n  2. **DeepSeek V4.1 Flash 1214 (deepseek): 6.58T, new**\n  3. Muse Ember 1.1 free (meta): 4.35T\n  4. DeepSeek V4.1 Flash, original (deepseek): 1.85T\n  5. GLM 5.3 Flash (z-ai): 1.85T\n  6. Claude Opus 5.5 (anthropic): 1.55T\n  7. GPT-6 Luna (openai): 1.47T\n  8. Hy4 flash (tencent): 1.01T\n  9. Kimi K3.1 Pro (moonshotai): 770B\n  10. Claude Sonnet 5.5 (anthropic): 573B\n- On that board the top 5 has **3 distinct orgs**: deepseek ×3, meta, z-ai. This is a rolling 24-hour board, not the UTC-day dataset, so the dataset's 12-14 top 5 may differ slightly. The 4th and 5th models are tied at 1.85T.\n- **DeepSeek V4.1 Flash 1214 launched on OpenRouter on 2026-12-14.**\n  - It is DeepSeek's update to Flash, with a reported 61.1% on Terminal-Bench 4.1 against 39.2% for 1017 (https://x.com/ModelsOnOR/status/2132457332508594270).\n  - Its model ID is `deepseek/deepseek-v4.1-flash-1214`, so the slug will be \"deepseek\" (https://www.remio.ai/articles/deepseek-v4-1-flash-lands-on-openrouter).\n  - The DeepSeek page shows 6.92T tokens for it (https://openrouter.ai/deepseek).\n  - It was not in the question's 12-10 data, so the question's \"4 orgs\" framing predates it.\n- **Weekly board (7 days to 12-14):**\n  - 1017: 86.1T (+11%)\n  - Muse Ember 1.1 free: 18.2T (new)\n  - GLM 5.3 Flash: 14.3T\n  - DeepSeek V4.1 Flash (original): 12.4T (-4%)\n  - Claude Opus 5.5: 11.2T\n  - GPT-6 Luna: 8.63T\n  - Kimi K3.1 Pro: 8.31T (+67%)\n  - Hy4 flash: 7.1T\n  - MiniMax M3.1 Flash: 4.14T\n  - Amazon Ergo: 3.66T\n- **Muse Ember 1.1 free (meta):**\n  - It launched 2026-12-08 and was previously a stealth model called \"Tinsel Alpha\" (https://freemodels.net/en/providers/openrouter/meta_muse-ember-1.1free_free/).\n  - Its OpenRouter page lists it as Released Dec 8, 2026, with two free providers, Google Vertex and Meta (https://openrouter.ai/meta/muse-ember-1.1:free).\n  - OpenRouter's Meta page showed 20.8T cumulative tokens (https://openrouter.ai/meta).\n- **Muse Ember's free window is ending.**\n  - Meta's free offer ends 11:59pm PT on 2026-12-15, which is 2026-12-16 07:59 UTC (https://www.neoteo.com/en/muse-ember-11-pricing-free-offer-and-announced-api-rates, https://dev.meta.ai/docs/pricing-rate-limits).\n  - After that it costs $0.07 per million input tokens and $0.35 per million output tokens.\n  - Several sources say OpenRouter has only the `:free` slug and no paid `meta/muse-ember-1.1` slug yet (https://computingforgeeks.com/muse-ember-1-1-openrouter-hands-on/).\n  - I found no source saying the `:free` route will continue after 12-15. Treat that as unknown.\n\n**SCHEDULED / UPCOMING**\n- Meta's free promotion on Muse Ember 1.1 ends 2026-12-15 at 23:59 PT. Meta traffic on 12-25 likely drops sharply unless the free route is extended or a paid route appears and attracts traffic.\n- DeepSeek 1214 is only about one day old. Traffic will probably migrate from 1017 and the original Flash toward 1214 over the next 10 days. How much 1017 and the older Flash keep is unknown.\n- 2026-12-25 is Christmas Day. It is a holiday that may lower overall traffic and change the mix. I found no data on this.\n- OpenAI released GPT-6.3 Astra on 12-11, but it had only about 0.4T tokens that week. It is not close to the top 5.\n- Export timing: the 2026-12-26 export is the one used for resolution.\n\n**HISTORY AND BASE RATES**\n- The question background gives 2 earlier days:\n  - 12-09 top 5: deepseek, z-ai, anthropic, deepseek, moonshotai (4 orgs).\n  - 12-10 top 5: 4 orgs.\n- A third-party tracker shows the 12-09 top 5 as 10 […]",
+ "final": [
+  0.0,
+  0.0088102367,
+  0.0665063533,
+  0.5156552944,
+  0.9360615388,
+  1.0
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.7993,
+  "expected_cost_usd": 0.3793,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 68.0054,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 42.04
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://openrouter.ai/api/v1/datasets/exports/rankings-daily/2026-12-15.json",
+   "https://openrouter.ai/rankings",
+   "https://openrouter.ai/meta/muse-ember-1.1:free"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 46,
+  "ok": true,
+  "queries": [
+   "OpenRouter rankings top models December 2026",
+   "DeepSeek V4.1 Flash 1214 OpenRouter",
+   "Muse Ember 1.1 free OpenRouter Meta tokens",
+   "Muse Ember 1.1 free extended after December 15",
+   "OpenRouter Muse Ember 1.1 paid version pricing $0.07 OpenRouter after free period"
+  ],
+  "report": "**CURRENT STATE**\n- I could not read the `rankings-daily` JSON exports. The fetch tool only opens URLs that appear in search results or user messages, so the 2026-12-15 export URL was refused. The figures below come from the OpenRouter rankings page, which I did fetch. It says \"Usage data through Dec 14, 2026\". Source: https://openrouter.ai/rankings\n- **The \"today\" tab (last 24 complete hours) differs from the question's 12-10 snapshot.** The ranking is:\n  1. DeepSeek V4.1 Flash 1017 (deepseek): 10.4T\n  2. **DeepSeek V4.1 Flash 1214 (deepseek): 6.58T, new**\n  3. Muse Ember 1.1 free (meta): 4.35T\n  4. DeepSeek V4.1 Flash, original (deepseek): 1.85T\n  5. GLM 5.3 Flash (z-ai): 1.85T\n  6. Claude Opus 5.5 (anthropic): 1.55T\n  7. GPT-6 Luna (openai): 1.47T\n  8. Hy4 flash (tencent): 1.01T\n  9. Kimi K3.1 Pro (moonshotai): 770B\n  10. Claude Sonnet 5.5 (anthropic): 573B\n- On that board the top 5 has **3 distinct orgs**: deepseek ×3, meta, z-ai. This is a rolling 24-hour board, not the UTC-day dataset, so the dataset's 12-14 top 5 may differ slightly. The 4th and 5th models are tied at 1.85T.\n- **DeepSeek V4.1 Flash 1214 launched on OpenRouter on 2026-12-14.**\n  - It is DeepSeek's update to Flash, with a reported 61.1% on Terminal-Bench 4.1 against 39.2% for 1017 (https://x.com/ModelsOnOR/status/2132457332508594270).\n  - Its model ID is `deepseek/deepseek-v4.1-flash-1214`, so the slug will be \"deepseek\" (https://www.remio.ai/articles/deepseek-v4-1-flash-lands-on-openrouter).\n  - The DeepSeek page shows 6.92T tokens for it (https://openrouter.ai/deepseek).\n  - It was not in the question's 12-10 data, so the question's \"4 orgs\" framing predates it.\n- **Weekly board (7 days to 12-14):**\n  - 1017: 86.1T (+11%)\n  - Muse Ember 1.1 free: 18.2T (new)\n  - GLM 5.3 Flash: 14.3T\n  - DeepSeek V4.1 Flash (original): 12.4T (-4%)\n  - Claude Opus 5.5: 11.2T\n  - GPT-6 Luna: 8.63T\n  - Kimi K3.1 Pro: 8.31T (+67%)\n  - Hy4 flash: 7.1T\n  - MiniMax M3.1 Flash: 4.14T\n  - Amazon Ergo: 3.66T\n- **Muse Ember 1.1 free (meta):**\n  - It launched 2026-12-08 and was previously a stealth model called \"Tinsel Alpha\" (https://freemodels.net/en/providers/openrouter/meta_muse-ember-1.1free_free/).\n  - Its OpenRouter page lists it as Released Dec 8, 2026, with two free providers, Google Vertex and Meta (https://openrouter.ai/meta/muse-ember-1.1:free).\n  - OpenRouter's Meta page showed 20.8T cumulative tokens (https://openrouter.ai/meta).\n- **Muse Ember's free window is ending.**\n  - Meta's free offer ends 11:59pm PT on 2026-12-15, which is 2026-12-16 07:59 UTC (https://www.neoteo.com/en/muse-ember-11-pricing-free-offer-and-announced-api-rates, https://dev.meta.ai/docs/pricing-rate-limits).\n  - After that it costs $0.07 per million input tokens and $0.35 per million output tokens.\n  - Several sources say OpenRouter has only the `:free` slug and no paid `meta/muse-ember-1.1` slug yet (https://computingforgeeks.com/muse-ember-1-1-openrouter-hands-on/).\n  - I found no source saying the `:free` route will continue after 12-15. Treat that as unknown.\n\n**SCHEDULED / UPCOMING**\n- Meta's free promotion on Muse Ember 1.1 ends 2026-12-15 at 23:59 PT. Meta traffic on 12-25 likely drops sharply unless the free route is extended or a paid route appears and attracts traffic.\n- DeepSeek 1214 is only about one day old. Traffic will probably migrate from 1017 and the original Flash toward 1214 over the next 10 days. How much 1017 and the older Flash keep is unknown.\n- 2026-12-25 is Christmas Day. It is a holiday that may lower overall traffic and change the mix. I found no data on this.\n- OpenAI released GPT-6.3 Astra on 12-11, but it had only about 0.4T tokens that week. It is not close to the top 5.\n- Export timing: the 2026-12-26 export is the one used for resolution.\n\n**HISTORY AND BASE RATES**\n- The question background gives 2 earlier days:\n  - 12-09 top 5: deepseek, z-ai, anthropic, deepseek, moonshotai (4 orgs).\n  - 12-10 top 5: 4 orgs.\n- A third-party tracker shows the 12-09 top 5 as 1017 (11.5T), GLM 5.3 Flash (3T), DeepSeek Flash original (1.9T), Claude Opus 5.5 (1.8T) and Kimi K3.1 Pro (1.7T) (https://tokenmaxxing.com/openrouter-rankings).\n- The recent DeepSeek top-5 count has been 2 per day (12-09, 12-10), now 3 (rolling 24h to 12-14).\n- The 30-day board has DeepSeek 1017 at 354T and the original Flash at 58.4T. The 30-day top 5 is deepseek, tencent, deepseek, z-ai, anthropic (4 orgs) (https://openrouter.ai/rankings).\n- Outside the DeepSeek models and Muse Ember, positions 4 to 9 sit within a narrow band of about 1 to 2T per day. Positions 4 to 6 are about 1.5 to 1.85T per day, so small shifts reorder them.\n- I found no historical data on how often the distinct-org count in the daily top 5 changes over 10 days. I did not retrieve past daily exports.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction market or analyst forecast on this metric.\n\n**EVIDENCE EACH WAY**\n- **Toward 3 or fewer:**\n  - DeepSeek can hold 3 slots (1214, 1017, original Flash). As of 12-14 it already does.\n  - Weekly-board DeepSeek share is about 31%, and 1017 is far ahead of everything else.\n  - If the 3 DeepSeek models fill 3 of the top 5, the other 2 slots are probably z-ai (GLM 5.3 Flash) and anthropic (Opus 5.5), or meta. That gives 3 orgs if those two are z-ai and anthropic or meta, and 4 if the second slot goes to openai, moonshotai, or tencent.\n  - If Muse Ember persists, it is likely in the top 5 as a fourth org, which keeps the count at 3 to 4.\n- **Toward 4 or more:**\n  - Meta's free promo ends 12-15, so Muse Ember may fall out. DeepSeek 1017 may decline as 1214 gains, but 1214 is also deepseek, so this does not reduce the DeepSeek count.\n  - The original DeepSeek Flash is declining (weekly -4%, 30-day -23%) and sits at about 1.85T, tied with GLM. It could drop out, leaving DeepSeek with 2 slots and 3 other orgs, which gives 4.\n  - Kimi K3.1 Pro is growing fast (+67% weekly, +80% daily), so a new org could climb in.\n  - The count reaches 5 only if DeepSeek has a single top-5 model. That looks unlikely given the three DeepSeek variants, since 1017 and 1214 are both large.\n- **Plausible outcomes for 12-25 (my inference, not a forecast):** 3 or 4 are the main outcomes. 2 would need four or more DeepSeek or similar slots, which is unlikely. 5 is unlikely.\n\n**RESOLUTION DETAILS TO WATCH**\n- The count is distinct author slugs in `model_permaslug` before the first \"/\". Different DeepSeek snapshots (1017, 1214, original Flash, `:free`, and any `-batch` or other variants) all count as \"deepseek\".\n- Do batch variants appear in the daily dataset as separate permaslugs? Batch traffic is small, but check the schema.\n- Muse Ember paid and `:free` would both be \"meta\".\n- Stealth models are attributed to their stealth slug. Tinsel Alpha was a stealth slug, later revealed as Meta.\n- The rankings page \"today\" tab is a rolling 24 hours, while the dataset is per UTC day. They can differ.\n- The 12-26 export governs, even if the figures are later restated.\n- The question's background figures (12-10) predate 1214. Do not anchor on \"4 orgs\".\n- Differently named permaslugs for the same product (for example the original Flash being `deepseek-v4.1-flash-20260910`) still resolve to \"deepseek\".\n\n**NOT FOUND**\n- The actual `rankings-daily` JSON for 12-11 to 12-14. The fetch was blocked, and the rankings page does not show the per-day dataset rows.\n- Any announcement on whether `meta/muse-ember-1.1:free` stays on OpenRouter after 12-15, or when a paid slug appears.\n- Any prediction market or forecast on the metric.\n- Past holiday seasonality (Dec 25) in OpenRouter's mix.\n- Daily shares for 12-11 to 12-14 in the dataset format.",
+  "seconds": 43.6,
+  "usd": 0.28656
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.0,
+    0.0086000044,
+    0.0782500458,
+    0.5505000445,
+    0.968300001,
+    1.0
+   ],
+   "declared": {
+    "1": 2.0,
+    "10": 3.0,
+    "20": 3.0,
+    "30": 3.0,
+    "40": 3.0,
+    "5": 2.0,
+    "50": 3.0,
+    "60": 4.0,
+    "70": 4.0,
+    "80": 4.0,
+    "90": 4.0,
+    "95": 4.0,
+    "99": 5.0
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The outcome is the 2026-12-25 UTC-day data, published on 12-26. That is about 10 days away.\n\n**(b) Current value and the no-change outcome.**\n- The rolling 24-hour board to 12-14 has a top 5 of deepseek ×3, meta, z-ai. That is 3 orgs.\n- The 12-09 and 12-10 daily top 5s had 4 orgs, with DeepSeek holding two slots.\n- If nothing changed from the latest board, the answer is 3.\n\n**(c) If the trend continues.**\n- DeepSeek V4.1 Flash 1214 launched on 12-14 and is already #2. It will probably keep that rank or grow.\n- DeepSeek 1017 stays far ahead of everything else, so DeepSeek has at least two secure slots.\n- The third DeepSeek slot is the original Flash, at about 1.85T tokens and declining. It is tied with GLM 5.3 Flash and sits only slightly above Opus 5.5 at 1.55T and GPT-6 Luna at 1.47T. It is roughly a coin flip whether it stays in the top 5.\n- Meta's free window for Muse Ember ends 12-15, and no paid OpenRouter slug has been reported. Meta may drop out, but then the next-ranked models fill the slots with other orgs.\n- With 3 DeepSeek models, the other two slots are almost always two different orgs, so the count is 3.\n- With 2 DeepSeek models, three other slots usually hold three different orgs, so the count is 4.\n- A count of 5 would need DeepSeek down to one top-5 model, which looks unlikely.\n- A count of 2 would need four DeepSeek slots, or three DeepSeek plus two models from one other org. Both are unlikely.\n\n**(d) Experts and markets.** I found none for this metric.\n\n**(e) Typical movement.** I have no historical data on how the count changes over 10 days. The count moved between 3 and 4 over the last few days. The board is churning, with a new DeepSeek release, a launch by Meta, and positions 4 to 9 all within about 1 to 2T tokens a day. A 10-day horizon therefore leaves real room to move between 3 and 4.\n\n**(f) Surprises.**\n- Low: DeepSeek 1214 splits into several variants, or traffic concentrates on DeepSeek over the Christmas holiday, filling 4 of the top 5 slots. That gives 2.\n- High: Traffic migrates to 1214 and the older DeepSeek models fall out of the top 5, leaving one or two DeepSeek slots. Meta also stays in via the free route, and Kimi, Tencent and OpenAI climb in. That gives 5.\n\nMy rough probabilities are: 1 at 0.5%, 2 at 6%, 3 at 47%, 4 at 42%, 5 at 4%.\n\nPercentile 1: 2\nPercentile 5: 2\nPercentile 10: 3\nPercentile 20: 3\nPercentile 30: 3\nPercentile 40: 3\nPercentile 50: 3\nPercentile 60: 4\nPercentile 70: 4\nPercentile 80: 4\nPercentile 90: 4\nPercentile 95: 4\nPercentile 99: 5",
+   "repaired": false,
+   "seconds": 16.2,
+   "usd": 0.03522,
+   "value": {
+    "1": 1.5201004273918493,
+    "25": 2.8636843931663094,
+    "5": 2.0944001578152687,
+    "50": 3.393065019292715,
+    "75": 3.9775011399504536,
+    "95": 4.456199131389809,
+    "99": 5.1845425767994495
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.009443609,
+    0.0512690141,
+    0.5096086957,
+    0.9161346154,
+    1.0
+   ],
+   "declared": {
+    "1": 1.83,
+    "10": 2.65,
+    "20": 2.85,
+    "30": 3.06,
+    "40": 3.27,
+    "5": 2.54,
+    "50": 3.48,
+    "60": 3.71,
+    "70": 3.94,
+    "80": 4.17,
+    "90": 4.41,
+    "95": 4.67,
+    "99": 4.95
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The target day is 2026-12-25, about 10 days away. It resolves from the 12-26 export.\n\n**(b) Current value.** The question's 12-10 snapshot showed 4 orgs, but DeepSeek V4.1 Flash 1214 launched on 12-14. The rolling 24-hour board to 12-14 has three DeepSeek models in the top 5 (1017, 1214 and the original Flash), plus Meta's Muse Ember (free) and Z.ai's GLM. That is 3 orgs. If nothing changed, the answer would be about 3.\n\n**(c) If current trends continue.** Two forces pull in different directions:\n- Muse Ember's free promotion ends 12-16 UTC, and OpenRouter has no paid slug yet, so it likely falls out of the top 5.\n- The original DeepSeek Flash (about 1.85T, declining) is tied with GLM for 4th and 5th. Claude Opus (1.55T) and GPT-6 Luna (1.47T) are close behind, and Kimi K3.1 Pro is rising fast.\n\nSo the key question is whether DeepSeek keeps three slots, which gives 3 orgs, or two, which gives 4. Christmas Day may cut coding-heavy traffic (Opus, Luna) more than DeepSeek's traffic, which favours DeepSeek keeping three slots. On the other hand, traffic migrating to 1214 could drain the original Flash.\n\n**(d) Experts and markets.** There are no forecasts or markets on this metric.\n\n**(e) Typical movement.** The count moved from 4 to 3 within a few days, purely because of one model launch. Positions 4 to 7 sit within about 0.4T of each other, so 10 days is ample time for reshuffling.\n\n**(f) Surprise scenarios.**\n- Low: DeepSeek keeps four slots (for example a `:free` or extra snapshot), or two Anthropic models sit beside three DeepSeek models, giving 2.\n- High: 1017's pinned traffic collapses onto 1214, the original Flash fades, and only one DeepSeek model remains, giving 5.\n\n**Estimated probabilities:**\n\n| Orgs | Probability |\n|---|---|\n| 2 | about 3% |\n| 3 | about 48% |\n| 4 | about 43% |\n| 5 | about 6% |\n\nThe percentiles below are interpolated within each integer outcome, since they must strictly increase.\n\nPercentile 1: 1.83\nPercentile 5: 2.54\nPercentile 10: 2.65\nPercentile 20: 2.85\nPercentile 30: 3.06\nPercentile 40: 3.27\nPercentile 50: 3.48\nPercentile 60: 3.71\nPercentile 70: 3.94\nPercentile 80: 4.17\nPercentile 90: 4.41\nPercentile 95: 4.67\nPercentile 99: 4.95",
+   "repaired": false,
+   "seconds": 23.9,
+   "usd": 0.08433,
+   "value": {
+    "1": 1.5133027043891083,
+    "25": 2.9335888727902804,
+    "5": 2.469659251429462,
+    "50": 3.479035863387483,
+    "75": 4.091330817177412,
+    "95": 4.903806466297419,
+    "99": 5.380761293259484
+   }
+  },
+  {
+   "cdf": [
+    0.0,
+    0.0083870968,
+    0.07,
+    0.4868571429,
+    0.92375,
+    1.0
+   ],
+   "declared": {
+    "1": 2.05,
+    "10": 2.7,
+    "20": 2.85,
+    "30": 3.0,
+    "40": 3.2,
+    "5": 2.4,
+    "50": 3.55,
+    "60": 3.75,
+    "70": 3.9,
+    "80": 4.1,
+    "90": 4.4,
+    "95": 4.6,
+    "99": 4.9
+   },
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** The outcome covers the UTC day 2026-12-25. It is published in the 2026-12-26 export, about 10 days from now.\n\n**(b) Current value and status quo.** The question's 12-10 baseline was 4 orgs. That predates DeepSeek V4.1 Flash 1214, which launched 12-14. On the rolling 24-hour board through 12-14 the top 5 is deepseek ×3, meta and z-ai, so **3 orgs**.\n\n**(c) If current trends continue.**\n- **Meta drops out.** Muse Ember's free promotion ends 12-16 07:59 UTC, and no paid OpenRouter slug is confirmed. If Meta falls out, the next in line is Claude Opus 5.5, giving deepseek ×3, z-ai and anthropic, which is still 3.\n- **DeepSeek's third slot is fragile.** The original DeepSeek Flash is declining and is tied with GLM at about 1.85T. As traffic migrates to 1214, it may lose its slot. DeepSeek would then hold 2 slots and the count would become 4, with openai, moonshotai or tencent filling in.\n- **The two DeepSeek leaders stay.** 1017 (10.4T) and 1214 (6.6T) look safe in the top 5.\n\nSo 3 and 4 are roughly equally likely.\n\n**(d) Experts and markets.** I found no market or analyst forecast on this metric.\n\n**(e) Typical movement.** Positions 4 to 9 sit within about 1 to 2T per day, so slots reorder often. Over 10 days the count plausibly moves by ±1. A move of ±2 is rare.\n\n**(f) Surprise scenarios.**\n- **Low (2):** DeepSeek takes 4 slots, for example through a new free variant, and Christmas suppresses enterprise traffic.\n- **High (5):** 1017 traffic collapses into 1214, the original Flash drops out, and a new stealth or free model from another lab, or Kimi's fast growth, fills a slot. DeepSeek would then hold only one slot.\n\n**Probabilities:** 1 org about 0.5%, 2 orgs about 5%, 3 orgs about 42%, 4 orgs about 43.5%, 5 orgs about 9%. The percentiles below spread this discrete distribution across fractional values so they increase strictly.\n\nPercentile 1: 2.05\nPercentile 5: 2.4\nPercentile 10: 2.7\nPercentile 20: 2.85\nPercentile 30: 3.0\nPercentile 40: 3.2\nPercentile 50: 3.55\nPercentile 60: 3.75\nPercentile 70: 3.9\nPercentile 80: 4.1\nPercentile 90: 4.4\nPercentile 95: 4.6\nPercentile 99: 4.9",
+   "repaired": false,
+   "seconds": 19.5,
+   "usd": 0.04402,
+   "value": {
+    "1": 1.5261780100633207,
+    "25": 2.9318026044792527,
+    "5": 2.1753926700211066,
+    "50": 3.5300825634624458,
+    "75": 4.102305239885782,
+    "95": 4.844262295081967,
+    "99": 5.368852459016393
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 6,
+  "lower_bound": 0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": false,
+  "unit": "orgs",
+  "upper_bound": 5.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 3.47, 50% interval 2.91 to 4.06, 90% interval 2.21 to 4.72",
+ "tier": "T2-standard",
+ "title": "How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?",
+ "type": "discrete"
+}

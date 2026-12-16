@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.45013,
  "duration_s": 91.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-15T21:27:16+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-15T21:28:47+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.03522,
+   "value": {
+    "1": 1.5201004273918493,
+    "25": 2.8636843931663094,
+    "5": 2.0944001578152687,
+    "50": 3.393065019292715,
+    "75": 3.9775011399504536,
+    "95": 4.456199131389809,
+    "99": 5.1845425767994495
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.08433,
+   "value": {
+    "1": 1.5133027043891083,
+    "25": 2.9335888727902804,
+    "5": 2.469659251429462,
+    "50": 3.479035863387483,
+    "75": 4.091330817177412,
+    "95": 4.903806466297419,
+    "99": 5.380761293259484
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04402,
+   "value": {
+    "1": 1.5261780100633207,
+    "25": 2.9318026044792527,
+    "5": 2.1753926700211066,
+    "50": 3.5300825634624458,
+    "75": 4.102305239885782,
+    "95": 4.844262295081967,
+    "99": 5.368852459016393
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.47, 50% interval 2.91 to 4.06, 90% interval 2.21 to 4.72",
  "tier": "T2-standard",
+ "title": "How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47121"
