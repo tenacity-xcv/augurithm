@@ -1,0 +1,124 @@
+{
+ "comment": "**Forecast: Grok 4.7 (any variant): 69.7%; A Grok 4.8 model (any variant): 23.3%; Any other outcome, including a different Grok model not listed above: 3.7%; Grok 5 (any variant): 2.3%; A Grok 4.9 model (any variant): 1.0%**\n\nMethod: web research (sonnet-5-5, 7 searches), then 3 independent forecasts combined by mean. Configuration: T2-standard.\n\n**Individual forecasts**\n- sonnet-5-5 (high): Grok 4.7 (any variant) 71%, A Grok 4.8 model (any variant) 24%, Any other outcome, including a different Grok model not listed above 3%, A Grok 4.9 model (any variant) 1%\n- opus-5-5 (high): Grok 4.7 (any variant) 68%, A Grok 4.8 model (any variant) 23%, Any other outcome, including a different Grok model not listed above 5%, Grok 5 (any variant) 3%\n- opus-5-5 (high): Grok 4.7 (any variant) 70%, A Grok 4.8 model (any variant) 23%, Grok 5 (any variant) 3%, Any other outcome, including a different Grok model not listed above 3%\n\n**Reasoning** (the run closest to the combined forecast, opus-5-5)\n\n**(a) Time left.** About 10 days remain; the page is read at 23:59 UTC on December 26, 2026. The holiday period falls inside that window.\n\n**(b) Status quo.** The Models page, last updated December 7, still labels `grok-4.7` \"Our flagship model for code and everything else\". The release notes show no model launch since September 21. If nothing changes, the answer is Grok 4.7.\n\n**(c) Outside view.** The usual 35–40 day cadence is broken: it has been 86 days since Grok 4.7. Grok 4.8 has been called \"imminent\" for about six weeks and has missed several dates (mid-November, about December 1, December 9). Polymarket puts a 4.8+ release at roughly 36–47% by December 22 and 49–61% by December 31, which implies about 45% by December 26. That market is thin, and it counts app or Grok Bot availability.\n\nThis question needs more than a release. The model must reach the docs page and carry the \"flagship\" label. Past launches updated the docs on release day, so that conversion is likely but not certain. Musk's repeated slips and the holiday period argue for discounting the market somewhat.\n\nMusk's December 14 remark matters too. He said an unreleased 1.7T model beats the 2.5T model, which press reports tie to Grok 4.8. That hints the release plan may be changing, which could cause a delay or a rename. I estimate about 28–30% that a new flagship appears on the page by December 26, and most of that would be named Grok 4.8.\n\n**(d) Surprise scenario.** The 1.7T model could ship before Christmas under a new name, such as Grok 5 or an unlisted name. Alternatively, Grok 4.8 could launch on the API with \"flagship\" moved to it but under an odd variant name that falls outside the listed options.\n\nGrok 4.7 (any variant): 70%\nA Grok 4.8 model (any variant): 23%\nA Grok 4.9 model (any variant): 1%\nGrok 5 (any variant): 3%\nAny other outcome, including a different Grok model not listed above: 3%\n\n**Research report**\n\n**CURRENT STATE**\n- I fetched the Models page via docs.grok.com on 2026-12-16 (docs.x.ai now redirects there). It shows \"Last updated December 7, 2026\" (https://docs.grok.com/developers/models).\n- The page still labels `grok-4.7` \"Our flagship model for code and everything else\". It lists no Grok 4.8 or other newer text model.\n- The \"Which model should I choose?\" table maps Code → Grok 4.7 and Chat → Grok 4.7. The page also says Grok 4.7 is \"the most capable model we've built\".\n- The nav sidebar shows \"Grok 4.7 – Latest\".\n- Release notes (https://docs.grok.com/developers/release-notes) fetched on 2026-12-16:\n  - The newest entry is December 14, a \"Ramp limits\" rate-limit note, with no model launch.\n  - The last text-model launch is Grok 4.7 on Sept 21. Before that came Grok 4.6 on Aug 12 and Grok 4.5 on Jul 8.\n  - Grok 4.7 Fast exists only in Grok Build, not on the public API.\n- Grok 4.8 is unreleased as of Dec 15-16. A weekly roundup dated Dec 15 says the release notes list no Grok 4.8 (https://www.parikshitkhanna.com/post/this-week-in-ai-chatgpt-claude-grok-india). TestingCatalog's Dec 10 brief joked \"Grok 4.8: never?\" (https://x.com/testingcatalog/status/2130951301773070629).\n- New on Dec 14: Musk replied on X that an unreleased 1.7T model \"is our best model so far, beating our 2.5T by a significant margin.\" He added that a \"1.8T (looped)\" model \"will obviously be much better\". He gave no release dates (https://teslanorth.com/2026/12/15/musk-grok-1-7t-beats-2-5t-model/).\n  - Press reports tie the 2.5T model to Grok 4.8, since Musk described Grok 4.8 as 2.5T in September.\n  - This raises the possibility that Grok 4.8 is skipped or renamed. That is my inference. No source states a naming or release plan.\n  - The unconfirmed Dec 15 X post \"It's properly Grok 5, not Grok 4.8\" is a fan comment, not a source (https://x.com/birdabo/status/2132520258498117852).\n\n**SCHEDULED / UPCOMING**\n- No official Grok launch date found. Nothing is scheduled between now and Dec 26.\n- Musk's timing statements:\n  - Nov 10: soft rollout to Grok Bot users \"later this week\".\n  - Nov 17: \"another week or two of polish before general release\".\n  - Nov 18-19: \"Grok 4.8\" is several beta variants, and no variant has been chosen for wide release.\n- The unofficial teaser pointing to Dec 9 passed with no launch.\n- A leaker (mark_k, Dec 5) said 4.8 would ship \"next week\" (\"Elon wants it done, hell or high water\"). That did not happen (https://agihunt.info/en/p/1a246b38e85cecc25ea6a3661a1).\n- Musk's Nov 10 estimate put Grok 5 at about 2-3 months out, i.e. roughly Feb 2027, per the question background. Grok 5 is not released.\n\n**HISTORY AND BASE RATES**\n- Gaps between flagship API releases: 4.5 on Jul 8 → 4.6 on Aug 12 (35 days) → 4.7 on Sep 21 (40 days).\n- As of Dec 16 it has been 86 days since 4.7, more than double the usual gap.\n- The flagship designation has been unchanged since Sep 21.\n- Musk's Grok timing claims slip repeatedly. Examples: the 4.7 timeline slipped from \"3-4 weeks\" on Aug 5 to Sep 21. Grok 4.8 has been \"imminent\" since about Oct 23, with repeated misses (late Oct, Nov 10-17, ~Dec 1, Dec 9).\n- Musk's Sep 14 post said Grok 4.8 would finish pre-training that week. In practice pre-training finished in early November.\n\n**MARKETS AND OTHER FORECASTS**\n- Polymarket, \"Next Grok Model (4.8+) released by...?\" (https://polymarket.com/event/next-grok-model-4pt8-released-by), as of about Dec 14:\n  - The Dec 22 / Dec 31 / Jan 31 prices were about 36% / 49% / 82%.\n  - The snippet showing Dec 31 at 49% is the Polymarket page itself.\n  - An AGI Hunt summary dated Dec 15 shows Dec 22 at 47%, Dec 31 at 61%, Jan 15 at 78%, Jan 31 at 88% (https://agihunt.info/en/p/1a26218317fda953f15e27fab0a). Aggregator numbers differ and are not synchronised.\n  - A Polymarket per-day market shows \"No release by Dec 31\" at about 52-56% (page dated ~Dec 14).\n  - This market is thin, roughly $50-56K total volume.\n- Polymarket's resolution counts any \"general public\" availability […]",
+ "final": {
+  "A Grok 4.8 model (any variant)": 0.2333333333333333,
+  "A Grok 4.9 model (any variant)": 0.01,
+  "Any other outcome, including a different Grok model not listed above": 0.03666666666666667,
+  "Grok 4.7 (any variant)": 0.6966666666666668,
+  "Grok 5 (any variant)": 0.02333333333333333
+ },
+ "final_raw": {
+  "A Grok 4.8 model (any variant)": 0.2333333333333333,
+  "A Grok 4.9 model (any variant)": 0.01,
+  "Any other outcome, including a different Grok model not listed above": 0.03666666666666667,
+  "Grok 4.7 (any variant)": 0.6966666666666667,
+  "Grok 5 (any variant)": 0.02333333333333333
+ },
+ "method": "mean",
+ "options": [
+  "Grok 4.7 (any variant)",
+  "A Grok 4.8 model (any variant)",
+  "A Grok 4.9 model (any variant)",
+  "Grok 5 (any variant)",
+  "Any other outcome, including a different Grok model not listed above"
+ ],
+ "plan": {
+  "allowance_usd": 0.837,
+  "expected_cost_usd": 0.3819,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 64.6853,
+  "stop": false,
+  "tier": "T2-standard",
+  "weighted_demand": 38.14
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://docs.x.ai/developers/models",
+   "https://docs.grok.com/developers/release-notes"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 65,
+  "ok": true,
+  "queries": [
+   "Grok 4.8 release December 2026",
+   "Musk Grok 4.8 launch date today",
+   "Grok 4.8 Polymarket released by December 31",
+   "Grok 4.8 Musk \"this week\" OR \"next week\" December 15 2026",
+   "Grok 4.8 news today SpaceXSI",
+   "TestingCatalog Grok 4.8 December 2026",
+   "Musk 1.7T model beats 2.5T Grok 4.8 looped 1.8T release plan"
+  ],
+  "report": "**CURRENT STATE**\n- I fetched the Models page via docs.grok.com on 2026-12-16 (docs.x.ai now redirects there). It shows \"Last updated December 7, 2026\" (https://docs.grok.com/developers/models).\n- The page still labels `grok-4.7` \"Our flagship model for code and everything else\". It lists no Grok 4.8 or other newer text model.\n- The \"Which model should I choose?\" table maps Code → Grok 4.7 and Chat → Grok 4.7. The page also says Grok 4.7 is \"the most capable model we've built\".\n- The nav sidebar shows \"Grok 4.7 – Latest\".\n- Release notes (https://docs.grok.com/developers/release-notes) fetched on 2026-12-16:\n  - The newest entry is December 14, a \"Ramp limits\" rate-limit note, with no model launch.\n  - The last text-model launch is Grok 4.7 on Sept 21. Before that came Grok 4.6 on Aug 12 and Grok 4.5 on Jul 8.\n  - Grok 4.7 Fast exists only in Grok Build, not on the public API.\n- Grok 4.8 is unreleased as of Dec 15-16. A weekly roundup dated Dec 15 says the release notes list no Grok 4.8 (https://www.parikshitkhanna.com/post/this-week-in-ai-chatgpt-claude-grok-india). TestingCatalog's Dec 10 brief joked \"Grok 4.8: never?\" (https://x.com/testingcatalog/status/2130951301773070629).\n- New on Dec 14: Musk replied on X that an unreleased 1.7T model \"is our best model so far, beating our 2.5T by a significant margin.\" He added that a \"1.8T (looped)\" model \"will obviously be much better\". He gave no release dates (https://teslanorth.com/2026/12/15/musk-grok-1-7t-beats-2-5t-model/).\n  - Press reports tie the 2.5T model to Grok 4.8, since Musk described Grok 4.8 as 2.5T in September.\n  - This raises the possibility that Grok 4.8 is skipped or renamed. That is my inference. No source states a naming or release plan.\n  - The unconfirmed Dec 15 X post \"It's properly Grok 5, not Grok 4.8\" is a fan comment, not a source (https://x.com/birdabo/status/2132520258498117852).\n\n**SCHEDULED / UPCOMING**\n- No official Grok launch date found. Nothing is scheduled between now and Dec 26.\n- Musk's timing statements:\n  - Nov 10: soft rollout to Grok Bot users \"later this week\".\n  - Nov 17: \"another week or two of polish before general release\".\n  - Nov 18-19: \"Grok 4.8\" is several beta variants, and no variant has been chosen for wide release.\n- The unofficial teaser pointing to Dec 9 passed with no launch.\n- A leaker (mark_k, Dec 5) said 4.8 would ship \"next week\" (\"Elon wants it done, hell or high water\"). That did not happen (https://agihunt.info/en/p/1a246b38e85cecc25ea6a3661a1).\n- Musk's Nov 10 estimate put Grok 5 at about 2-3 months out, i.e. roughly Feb 2027, per the question background. Grok 5 is not released.\n\n**HISTORY AND BASE RATES**\n- Gaps between flagship API releases: 4.5 on Jul 8 → 4.6 on Aug 12 (35 days) → 4.7 on Sep 21 (40 days).\n- As of Dec 16 it has been 86 days since 4.7, more than double the usual gap.\n- The flagship designation has been unchanged since Sep 21.\n- Musk's Grok timing claims slip repeatedly. Examples: the 4.7 timeline slipped from \"3-4 weeks\" on Aug 5 to Sep 21. Grok 4.8 has been \"imminent\" since about Oct 23, with repeated misses (late Oct, Nov 10-17, ~Dec 1, Dec 9).\n- Musk's Sep 14 post said Grok 4.8 would finish pre-training that week. In practice pre-training finished in early November.\n\n**MARKETS AND OTHER FORECASTS**\n- Polymarket, \"Next Grok Model (4.8+) released by...?\" (https://polymarket.com/event/next-grok-model-4pt8-released-by), as of about Dec 14:\n  - The Dec 22 / Dec 31 / Jan 31 prices were about 36% / 49% / 82%.\n  - The snippet showing Dec 31 at 49% is the Polymarket page itself.\n  - An AGI Hunt summary dated Dec 15 shows Dec 22 at 47%, Dec 31 at 61%, Jan 15 at 78%, Jan 31 at 88% (https://agihunt.info/en/p/1a26218317fda953f15e27fab0a). Aggregator numbers differ and are not synchronised.\n  - A Polymarket per-day market shows \"No release by Dec 31\" at about 52-56% (page dated ~Dec 14).\n  - This market is thin, roughly $50-56K total volume.\n- Polymarket's resolution counts any \"general public\" availability of a Grok 4.8+ model, including via the app. The docs page requires more than that, since the page must be edited to call it the flagship.\n- Implied by these markets: about 50-60% that a 4.8+ model ships by Dec 31, so somewhat less by Dec 26.\n- Prices were higher earlier: Dec 31 was 85% in a ~Dec 2 snapshot.\n\n**EVIDENCE EACH WAY**\n- Toward Grok 4.7 remaining flagship:\n  - The docs page is unchanged since Dec 7.\n  - There have been repeated missed dates.\n  - Musk's Dec 14 comments emphasise newer 1.7T and 1.8T models still in training or unreleased. That could delay or reshape the next release.\n  - It is a holiday period.\n  - A release by Dec 26 would also need a docs update to the flagship label. Past launches (4.6, 4.7) were documented on release day via release notes and the Models page.\n- Toward a change:\n  - Musk has been signalling \"imminent\" for about 6 weeks.\n  - Soft rollout to Grok Bot users has already happened.\n  - Leakers and Polymarket give a meaningful chance of a December launch.\n  - The company ships on weekends and near holidays at times (unverified here).\n- If a release occurs, the most likely new flagship is Grok 4.8, probably with a \"fast\" variant and possibly a different naming scheme. Grok 4.9 or Grok 5 by Dec 26 looks very unlikely. The 1.7T model may ship under a name not in the options, which would fall under \"any other outcome\". That is speculation.\n- Another route to \"Any other outcome\": the page keeps the word \"flagship\" on a new non-listed Grok model, e.g. \"Grok 4.8 Heavy\" counts as 4.8, but an unlisted name such as a \"Grok 4.75\" would be other.\n\n**RESOLUTION DETAILS TO WATCH**\n- It is the page text at 23:59 UTC on Dec 26. A launch after that does not count.\n- The governing model is the one labelled \"flagship\". If no \"flagship\" label exists, the \"Code\" row in the \"Which model should I choose?\" table governs. If that is absent too, the first text model in the pricing table governs.\n- If \"flagship\" is on several models, the highest-numbered governs. Fast, beta and preview variants count.\n- A model could be released in the app or Grok Bot without being called \"flagship\" on the docs page. The Polymarket market may resolve differently from this question.\n- Models that are image, video or voice are excluded.\n- Because the docs are mirrored, docs.x.ai now redirects to docs.grok.com.\n\n**NOT FOUND**\n- No official or Musk-dated launch date for any new model after Dec 14.\n- No Kalshi or Manifold market on the flagship label found.\n- No Polymarket quote dated Dec 16. The most recent seen was about Dec 14-15.\n- I did not confirm whether the 1.7T model will be named 4.8, 4.9 or 5.\n- Third-party sites (aggregators, X posts) are secondary. Only the docs fetches above are primary.",
+  "seconds": 28.7,
+  "usd": 0.31941
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) The outcome is known at 23:59 UTC on Dec 26, which is 10 days from now.\n\n(b) If nothing changes, the page keeps calling Grok 4.7 the flagship, so the status quo is Grok 4.7.\n\n(c) Base rates and outside view:\n- Grok flagship releases came about every 5-6 weeks. The current gap is 86 days, so the model is overdue, but Musk's timelines keep slipping.\n- Polymarket puts a 4.8+ release by Dec 31 at roughly 50-60%, and by Dec 22 at about 36-47%. A release by Dec 26 is probably around 40-50% on that market.\n- The question needs more than a release. The docs page must also label the new model \"flagship\". Past launches updated the page on release day, so this is probably 85-90% conditional on a public API release.\n- A release in the app only, or a Grok Bot-only rollout, would not change the docs.\n- The market is thin and has been repeatedly wrong, since Dec 31 fell from 85% to about 50%.\n- Musk's Dec 14 comments about the 1.7T model beating the 2.5T model suggest possible renaming or reshuffling, so the 4.8 label is uncertain. The 1.7T model could ship as 4.8 or under another name.\n- Overall, the chance of a flagship change by Dec 26 is about 30%.\n\n(d) Unexpected scenarios:\n- The 1.7T model launches as \"Grok 5\" or another unlisted name. That is low probability before Dec 26, since Grok 5 is guided for about February 2027.\n- A 4.8 launch arrives with the \"flagship\" label on both 4.7 and 4.8. The highest-numbered model would govern, which gives 4.8.\n- The page drops the word \"flagship\", and the Code row then governs. This is very unlikely to change the answer.\n\nAllocation:\n- Grok 4.7 stays: about 71%.\n- 4.8 (any variant): about 24%.\n- Other outcomes (a different name): about 3%.\n- Grok 5: about 1.5%.\n- 4.9: about 0.5%.\n\nGrok 4.7 (any variant): 71%\nA Grok 4.8 model (any variant): 24%\nA Grok 4.9 model (any variant): 1%\nGrok 5 (any variant): 1%\nAny other outcome, including a different Grok model not listed above: 3%",
+   "repaired": false,
+   "seconds": 6.6,
+   "usd": 0.01971,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.24,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.03,
+    "Grok 4.7 (any variant)": 0.71,
+    "Grok 5 (any variant)": 0.01
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 10 days, until 23:59 UTC on December 26, 2026. That window includes the Christmas holiday period.\n\n**(b) Status quo.** The page (last updated December 7, fetched December 16) still labels `grok-4.7` \"Our flagship model for code and everything else\". The December 14 release notes entry was only a rate-limit note. If nothing changes, the answer is Grok 4.7.\n\n**(c) Outside view.**\n- Flagship gaps of 35–40 days would have put a successor in early November. It is now 86 days, so the normal cadence is broken.\n- Musk's Grok timing statements have slipped repeatedly. Grok 4.8 missed late October, November 10–17, about December 1, December 9, and a leaker's \"next week\" call on December 5.\n- Polymarket put a 4.8+ release at roughly 36–47% by December 22 and 49–61% by December 31 (prices from December 14–15). Interpolated, that is about 45–55% by December 26.\n- Three discounts apply to those prices:\n  - The market is thin (about $50K) and has been overoptimistic: December 31 traded at 85% on December 2.\n  - It counts any public release, including app-only. This question needs an API docs update that applies the \"flagship\" label.\n  - Musk's December 14 comments praised a newer 1.7T model over the 2.5T one tied to Grok 4.8. That suggests the 4.8 plan may be reshaped or renamed, which could delay it further.\n- Past launches did update the docs on release day. So if a real API launch happens, the docs will very likely reflect it.\n\nMy estimate for a new flagship on the page by December 26 is about 30%. If it happens, Grok 4.8 is the most likely name. A rename to Grok 5 or an off-list name such as \"Grok 4.75\" is possible given the 1.7T news. Grok 4.9 by then is very unlikely.\n\n**(d) Surprise scenario.** xAI skips 4.8 and ships the 1.7T model as \"Grok 5\" (or another name) before Christmas. Or Grok 4.8 launches in the app but not the API, so the docs keep 4.7 as flagship even though Polymarket resolves \"yes\".\n\nGrok 4.7 (any variant): 68%\nA Grok 4.8 model (any variant): 23%\nA Grok 4.9 model (any variant): 1%\nGrok 5 (any variant): 3%\nAny other outcome, including a different Grok model not listed above: 5%",
+   "repaired": false,
+   "seconds": 11.6,
+   "usd": 0.05205,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.23,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.05,
+    "Grok 4.7 (any variant)": 0.68,
+    "Grok 5 (any variant)": 0.03
+   }
+  },
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "high",
+   "error": null,
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left.** About 10 days remain; the page is read at 23:59 UTC on December 26, 2026. The holiday period falls inside that window.\n\n**(b) Status quo.** The Models page, last updated December 7, still labels `grok-4.7` \"Our flagship model for code and everything else\". The release notes show no model launch since September 21. If nothing changes, the answer is Grok 4.7.\n\n**(c) Outside view.** The usual 35–40 day cadence is broken: it has been 86 days since Grok 4.7. Grok 4.8 has been called \"imminent\" for about six weeks and has missed several dates (mid-November, about December 1, December 9). Polymarket puts a 4.8+ release at roughly 36–47% by December 22 and 49–61% by December 31, which implies about 45% by December 26. That market is thin, and it counts app or Grok Bot availability.\n\nThis question needs more than a release. The model must reach the docs page and carry the \"flagship\" label. Past launches updated the docs on release day, so that conversion is likely but not certain. Musk's repeated slips and the holiday period argue for discounting the market somewhat.\n\nMusk's December 14 remark matters too. He said an unreleased 1.7T model beats the 2.5T model, which press reports tie to Grok 4.8. That hints the release plan may be changing, which could cause a delay or a rename. I estimate about 28–30% that a new flagship appears on the page by December 26, and most of that would be named Grok 4.8.\n\n**(d) Surprise scenario.** The 1.7T model could ship before Christmas under a new name, such as Grok 5 or an unlisted name. Alternatively, Grok 4.8 could launch on the API with \"flagship\" moved to it but under an odd variant name that falls outside the listed options.\n\nGrok 4.7 (any variant): 70%\nA Grok 4.8 model (any variant): 23%\nA Grok 4.9 model (any variant): 1%\nGrok 5 (any variant): 3%\nAny other outcome, including a different Grok model not listed above: 3%",
+   "repaired": false,
+   "seconds": 11.1,
+   "usd": 0.02163,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.23,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.03,
+    "Grok 4.7 (any variant)": 0.7,
+    "Grok 5 (any variant)": 0.03
+   }
+  }
+ ],
+ "scale": null,
+ "spread": 0.029999999999999916,
+ "summary": "Grok 4.7 (any variant): 69.7%; A Grok 4.8 model (any variant): 23.3%; Any other outcome, including a different Grok model not listed above: 3.7%; Grok 5 (any variant): 2.3%; A Grok 4.9 model (any variant): 1.0%",
+ "tier": "T2-standard",
+ "title": "On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship model?",
+ "type": "multiple_choice"
+}

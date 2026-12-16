@@ -4,6 +4,20 @@
  "comment_posted": true,
  "cost_usd": 0.4128,
  "duration_s": 55.1,
+ "final": {
+  "A Grok 4.8 model (any variant)": 0.2333333333333333,
+  "A Grok 4.9 model (any variant)": 0.01,
+  "Any other outcome, including a different Grok model not listed above": 0.03666666666666667,
+  "Grok 4.7 (any variant)": 0.6966666666666668,
+  "Grok 5 (any variant)": 0.02333333333333333
+ },
+ "final_raw": {
+  "A Grok 4.8 model (any variant)": 0.2333333333333333,
+  "A Grok 4.9 model (any variant)": 0.01,
+  "Any other outcome, including a different Grok model not listed above": 0.03666666666666667,
+  "Grok 4.7 (any variant)": 0.6966666666666667,
+  "Grok 5 (any variant)": 0.02333333333333333
+ },
  "first_seen": "2026-12-16T16:26:57+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-16T16:27:52+00:00",
@@ -32,10 +46,50 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01971,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.24,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.03,
+    "Grok 4.7 (any variant)": 0.71,
+    "Grok 5 (any variant)": 0.01
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05205,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.23,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.05,
+    "Grok 4.7 (any variant)": 0.68,
+    "Grok 5 (any variant)": 0.03
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02163,
+   "value": {
+    "A Grok 4.8 model (any variant)": 0.23,
+    "A Grok 4.9 model (any variant)": 0.01,
+    "Any other outcome, including a different Grok model not listed above": 0.03,
+    "Grok 4.7 (any variant)": 0.7,
+    "Grok 5 (any variant)": 0.03
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Grok 4.7 (any variant): 69.7%; A Grok 4.8 model (any variant): 23.3%; Any other outcome, including a different Grok model not listed above: 3.7%; Grok 5 (any variant): 2.3%; A Grok 4.9 model (any variant): 1.0%",
  "tier": "T2-standard",
+ "title": "On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship model?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47126"
