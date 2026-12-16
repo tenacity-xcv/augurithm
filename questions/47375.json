@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.40834,
  "duration_s": 77.5,
+ "final": 0.47,
+ "final_raw": 0.47,
  "first_seen": "2026-12-16T03:14:37+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-16T03:15:54+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01685,
+   "value": 0.68
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05226,
+   "value": 0.47
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0299,
+   "value": 0.43
+  }
+ ],
  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "47.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Anthropic publish at least one Claude changelog entry dated December 24 or 25, 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47124"
