@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.4066,
  "duration_s": 83.7,
+ "final": 0.52,
+ "final_raw": 0.52,
  "first_seen": "2026-12-16T15:09:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-16T15:10:51+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02553,
+   "value": 0.37
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05418,
+   "value": 0.52
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03018,
+   "value": 0.56
+  }
+ ],
  "scheduled_resolve_time": "2027-01-05T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "52.0% Yes",
  "tier": "T2-standard",
+ "title": "Will Steam set a new record for concurrent users during its 2026 Winter Sale?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47039"
