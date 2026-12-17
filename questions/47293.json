@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35067,
  "duration_s": 54.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-17T18:14:33+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-17T18:15:28+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01489,
+   "value": {
+    "1": 79.72616823554272,
+    "25": 85.68160643123583,
+    "5": 82.82771472462134,
+    "50": 87.0,
+    "75": 88.31839356876417,
+    "95": 90.8328899301241,
+    "99": 93.87866742716808
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.04535,
+   "value": {
+    "1": 79.8191086928299,
+    "25": 85.88552065440936,
+    "5": 83.37644500683892,
+    "50": 87.0,
+    "75": 88.21414494934494,
+    "95": 90.36136651119482,
+    "99": 93.75911293567064
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02253,
+   "value": {
+    "1": 79.8191086928299,
+    "25": 85.43487144069371,
+    "5": 82.8429510203724,
+    "50": 86.70066953821393,
+    "75": 87.96746802716022,
+    "95": 90.27268681501535,
+    "99": 93.75911293567064
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 86.9, 50% interval 85.7 to 88.2, 90% interval 83.0 to 90.6",
  "tier": "T2-standard",
+ "title": "What will Turkey's Consumer Confidence Index be for December 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47042"
