@@ -4,6 +4,20 @@
  "comment_posted": true,
  "cost_usd": 0.33126,
  "duration_s": 58.1,
+ "final": {
+  "25 years to under 30 years": 0.24333333333333332,
+  "30 years or more, short of life": 0.4733333333333334,
+  "Life imprisonment": 0.22666666666666666,
+  "No sentence": 0.023333333333333334,
+  "Under 25 years": 0.03333333333333333
+ },
+ "final_raw": {
+  "25 years to under 30 years": 0.24333333333333332,
+  "30 years or more, short of life": 0.47333333333333333,
+  "Life imprisonment": 0.22666666666666666,
+  "No sentence": 0.023333333333333334,
+  "Under 25 years": 0.03333333333333333
+ },
  "first_seen": "2026-12-17T12:06:56+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-17T12:07:54+00:00",
@@ -32,10 +46,50 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02357,
+   "value": {
+    "25 years to under 30 years": 0.25,
+    "30 years or more, short of life": 0.48,
+    "Life imprisonment": 0.22,
+    "No sentence": 0.02,
+    "Under 25 years": 0.03
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05004,
+   "value": {
+    "25 years to under 30 years": 0.25,
+    "30 years or more, short of life": 0.46,
+    "Life imprisonment": 0.24,
+    "No sentence": 0.02,
+    "Under 25 years": 0.03
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02203,
+   "value": {
+    "25 years to under 30 years": 0.23,
+    "30 years or more, short of life": 0.48,
+    "Life imprisonment": 0.22,
+    "No sentence": 0.03,
+    "Under 25 years": 0.04
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "30 years or more, short of life: 47.3%; 25 years to under 30 years: 24.3%; Life imprisonment: 22.7%; Under 25 years: 3.3%; No sentence: 2.3%",
  "tier": "T2-standard",
+ "title": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47041"
