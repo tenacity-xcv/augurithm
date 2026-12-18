@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.37531,
  "duration_s": 63.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-18T12:40:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-18T12:41:31+00:00",
@@ -32,10 +34,56 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02206,
+   "value": {
+    "1": 14.2031508102971,
+    "25": 20.344660439293794,
+    "5": 17.933660007121876,
+    "50": 22.215757575757575,
+    "75": 25.023028469864478,
+    "95": 32.006496524211215,
+    "99": 43.555555555555536
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.05351,
+   "value": {
+    "1": 14.468085118090565,
+    "25": 20.694545454545455,
+    "5": 18.529513757566992,
+    "50": 22.52079741375043,
+    "75": 25.168145161290322,
+    "95": 31.813586097946274,
+    "99": 43.707377557346554
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03084,
+   "value": {
+    "1": 14.157831291370297,
+    "25": 19.995959595959597,
+    "5": 17.82322882944879,
+    "50": 21.81863165863442,
+    "75": 24.72431342894195,
+    "95": 32.04133915133125,
+    "99": 43.8639798146045
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 22.2, 50% interval 20.3 to 25.0, 90% interval 18.0 to 32.0",
  "tier": "T2-standard",
+ "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 21 - Jan 1)",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47175"
