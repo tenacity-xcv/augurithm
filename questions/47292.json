@@ -41,6 +41,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 5,
+ "resolution": "30 years or more, short of life",
+ "resolution_seen": "2026-12-19T20:41:58+00:00",
+ "resolve_time": "2026-12-19T19:38:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -85,6 +89,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
+ "scores": {
+  "baseline_score": 51.174777975844215,
+  "coverage": 0.9560568935120547,
+  "peer_score": 16.485144676038242,
+  "relative_legacy_score": 0.16588884591065634,
+  "spot_baseline_score": 53.52691698906616,
+  "spot_peer_score": 17.79116926549289,
+  "weighted_coverage": 0.9560568935120547
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "30 years or more, short of life: 47.3%; 25 years to under 30 years: 24.3%; Life imprisonment: 22.7%; Under 25 years: 3.3%; No sentence: 2.3%",
