@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.26214,
  "duration_s": 49.4,
+ "final": 0.75,
+ "final_raw": 0.75,
  "first_seen": "2026-12-19T03:14:40+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-19T03:15:29+00:00",
@@ -32,10 +34,32 @@
   "claude-opus-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01303,
+   "value": 0.78
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0399,
+   "value": 0.75
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.02086,
+   "value": 0.72
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "75.0% Yes",
  "tier": "T2-standard",
+ "title": "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47044"
