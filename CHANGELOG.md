@@ -2,6 +2,51 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-20: forecasts come from the strongest model alone
+
+- Forecasting: the standard configuration is now research as before, followed by one
+  forecast of the strongest model, `claude-fable-5-2` (`T2-single`). With a large
+  budget surplus the bot uses deeper research by a stronger research model and three
+  forecasts of the strongest model (`T3-deep`). Until now the configurations from the
+  third on combined one run of the small model and two of the middle model, and the two
+  richer ones added two or three runs of the strongest (`T2-standard`, `T3-thorough`,
+  `T4-max`). Reason: the paired comparison on the 62 resolved questions that all three
+  models had forecast (57 of the MiniBench round of 2026-11-30, 5 of the Fall
+  tournament). The runs of the strongest model alone would have scored 3.0 ± 1.8 points
+  per question more than the submitted combination (better on 42 questions, worse on
+  17), and one of its runs 7.0 ± 3.8 points more than the line-up without it. Each
+  weaker model that is left out raises the score (without the small model +1.1,
+  without both +3.0). Nearly all of these questions come from a single MiniBench round,
+  so the size of the effect is uncertain; the next rounds are compared with it.
+  Research, prompts, parsing, bounds and the rules of aggregation are unchanged; a
+  single run is the forecast. The two cheapest configurations (`T0-minimal`, `T1-lean`),
+  used only when the budget is nearly spent, are unchanged.
+- Forecasting: no configuration with two runs any more. On the same questions a second
+  run of the same model added 0.4 points; at its price it would use up the reserve that
+  late questions of a season need.
+- Budget brake: no question gets less than `T2-single` while the remaining budget can
+  pay that configuration for every question still expected, with a margin (`floor_tier`
+  in `config.toml`). Otherwise a question of low weight in its tournament, or one of
+  the last questions before the budget renews, would have fallen back to the smaller
+  models although the money for the standard configuration was there.
+- Budget brake: the changed configurations carry new names, so their costs are learned
+  afresh (priors 0.50 and 1.65 USD per question).
+- Budget brake: new questions of the Fall tournament are expected until 2026-12-27
+  (before: 2026-12-20); questions still opened on 2026-12-19 and 2026-12-20.
+- Budget brake: a MiniBench round that is due and has not shown its first question yet
+  is still expected, with less weight the longer it stays away (six days). Until now
+  the brake dropped the round from its plan at the moment it was due; a question of
+  the other tournament that arrived before the round's first question would have been
+  given the most expensive configuration. This had not happened yet.
+- Private comment: reads "one forecast" when a configuration makes a single forecast.
+- Analysis (`bot/analyze.py`, no effect on forecasts): paired comparisons count
+  numeric, discrete and date questions with half the weight, as the tournament does
+  (the recorded baseline scores of all 33 resolved questions of these types equal
+  Metaculus' halved log score); until now they were counted in full. New tables: what
+  a part of the runs would have scored, and where the outcomes fell in the numeric
+  forecast distributions.
+- Operation: deadline of the temporary trigger 2027-01-05.
+
 ## 2026-12-13: budget brake knows when the season's questions end; operation
 
 - Budget brake: no further questions of the Fall tournament are expected after

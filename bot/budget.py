@@ -10,7 +10,9 @@ How it decides, per question:
   3. allowance = remaining * weight / (demand + weight), minus a reserve that keeps
                  the cheapest tier affordable for every question still expected
   4. tier      = the richest tier whose expected cost fits the allowance
-                 (expected cost = real average from the ledger, config value as prior)
+                 (expected cost = real average from the ledger, config value as prior),
+                 and not less than the floor tier while the remaining budget can pay
+                 that tier for every question still expected
 
 The expected number of questions is a prior from the tournament pages that is updated
 with what the bot actually observes, so the plan corrects itself over time.
@@ -30,6 +32,10 @@ PRIOR_WEIGHT_DAYS = 10.0  # how many days of evidence the prior rate is worth
 OBSERVATION_WINDOW_DAYS = 14.0
 TIER_COST_PRIOR_WEIGHT = 3.0  # how many observed questions the config estimate is worth
 MIN_WEIGHTED_DEMAND = 5.0  # never assume fewer weighted questions than this are still coming
+# Margin of the floor in Brake.plan: "affordable for every question still expected" allows
+# for this many more questions than expected (whichever is larger).
+FLOOR_MARGIN_QUESTIONS = 2.0
+FLOOR_MARGIN_SHARE = 0.15
 ROUND_GAP_DAYS = 5.0  # a gap this long between arrivals marks a new round
 
 
@@ -300,6 +306,22 @@ class Brake:
             if costs[tier.name] <= allowance:
                 chosen = tier
         reason = "richest tier within allowance"
+
+        # The allowance is small for a question of low weight, and for the last questions
+        # of a cycle (the demand above never drops below MIN_WEIGHTED_DEMAND). Such a
+        # question still gets the configured floor tier, or the richest tier below it,
+        # if the budget can pay that tier for every question still expected, this one
+        # and a margin included: the steps of the ladder up to the floor tier add far
+        # more to a forecast than the steps above it.
+        if cfg.floor_tier is not None:
+            floor_index = [t.name for t in tiers].index(cfg.floor_tier)
+            ahead = count + max(FLOOR_MARGIN_QUESTIONS, FLOOR_MARGIN_SHARE * count) + 1.0
+            ceiling = min(cfg.max_usd_per_question, remaining * cfg.max_share_of_remaining)
+            for tier in tiers[tiers.index(chosen) + 1: floor_index + 1]:
+                cost = costs[tier.name]
+                if cost * ahead <= remaining and cost <= ceiling:
+                    chosen = tier
+                    reason = "floor: the budget pays this tier for every expected question"
 
         if minutes_to_close is not None and minutes_to_close < cfg.rush_minutes_before_close:
             # little time left: prefer a tier that finishes fast

@@ -73,19 +73,23 @@ def build_comment(q: Q, final: Final, runs: list[Run], research: Research, tier:
     parts.append(f"**Forecast: {describe_final(q, final)}**")
     how = (
         f"Method: web research ({_short_model(research.model) if research.model else 'none'}, "
-        f"{len(research.queries)} searches), then {len(ok)} independent forecasts "
-        f"combined by {final.method}."
+        f"{len(research.queries)} searches), then "
     )
+    if len(ok) == 1:
+        how += "one forecast."
+    else:
+        how += f"{len(ok)} independent forecasts combined by {final.method}."
     if q.qtype == "binary" and abs(final.value - final.raw) > 1e-9:
-        how += f" Aggregate before the bounds were applied: {final.raw:.1%}."
+        how += f" {'Aggregate' if len(ok) > 1 else 'Forecast'} before the bounds were applied: {final.raw:.1%}."
     parts.append(how + f" Configuration: {tier}.")
 
     lines = [f"- {_short_model(r.model)} ({r.effort}): {describe_run(q, r)}" for r in runs]
     parts.append("**Individual forecasts**\n" + "\n".join(lines))
 
     if main is not None:
+        which = "the run closest to the combined forecast, " if len(ok) > 1 else ""
         parts.append(
-            f"**Reasoning** (the run closest to the combined forecast, {_short_model(main.model)})\n\n"
+            f"**Reasoning** ({which}{_short_model(main.model)})\n\n"
             + _clip(main.rationale, MAIN_RATIONALE_CHARS)
         )
     if research.report:

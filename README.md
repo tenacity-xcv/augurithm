@@ -63,9 +63,11 @@ Before each question the bot computes what is left of the monthly budget, how ma
 more questions it expects until the budget renews, and how much a question of this
 tournament is worth relative to the others. From that it derives an allowance and
 picks the richest configuration ("tier": which models, how many independent
-forecasts, how much research) whose real average cost fits the allowance. Real costs
-come from the ledger, so the plan corrects itself. If the budget is used up, the bot
-stops forecasting and raises an alarm; it never continues on credit.
+forecasts, how much research) whose real average cost fits the allowance. No question
+gets less than the standard configuration (`floor_tier`) while the budget can pay it
+for every question still expected. Real costs come from the ledger, so the plan
+corrects itself. If the budget is used up, the bot stops forecasting and raises an
+alarm; it never continues on credit.
 
 ## If something goes wrong
 

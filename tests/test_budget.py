@@ -245,6 +245,86 @@ def test_higher_weight_gets_more(tmp_path):
     assert main.allowance_usd > mini.allowance_usd * 1.5
 
 
+def test_low_weight_question_gets_the_floor_tier_if_the_budget_pays_it_for_all(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    now = dt(2026, 12, 20, 10)  # a MiniBench round and a week of Fall tournament questions ahead
+    spend(state, dt(2026, 12, 15), 47.0)
+    expected = sum(brake.expected_remaining(now).values())
+    floor = cfg.floor_tier
+    cost = brake.expected_tier_costs()[floor]
+    assert floor == cfg.tiers[2].name
+    assert cost * (expected * 1.15 + 1) <= brake.remaining(now)  # affordable for all, with the margin
+    low = brake.plan("fall-futureeval-2026", now, question_weight=0.3)
+    assert low.allowance_usd < cost  # its own allowance would not pay for the tier
+    assert low.tier.name == floor and low.reason.startswith("floor")
+    assert low.expected_cost_usd == pytest.approx(cost)
+    # without a floor tier the same question drops to a cheaper tier
+    from dataclasses import replace
+
+    plain = Brake(replace(cfg, floor_tier=None), state).plan("fall-futureeval-2026", now, question_weight=0.3)
+    names = [t.name for t in cfg.tiers]
+    assert names.index(plain.tier.name) < names.index(floor)
+
+
+def test_floor_never_lifts_a_question_above_the_floor_tier(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    names = [t.name for t in cfg.tiers]
+    # plenty of money and nothing expected any more: the floor still stops at its tier
+    spend(state, dt(2026, 12, 15), 60.0)
+    plan = brake.plan("fall-futureeval-2026", dt(2027, 1, 7), question_weight=0.1)
+    if plan.reason.startswith("floor"):
+        assert names.index(plan.tier.name) <= names.index(cfg.floor_tier)
+    for spent in (0, 40, 80):
+        st = State(tmp_path / f"f{spent}")
+        if spent:
+            spend(st, dt(2026, 12, 15), spent)
+        p = Brake(cfg, st).plan("fall-futureeval-2026", dt(2026, 12, 20, 10), question_weight=0.1)
+        assert not p.reason.startswith("floor") or names.index(p.tier.name) <= names.index(cfg.floor_tier)
+
+
+def test_last_questions_of_a_cycle_are_not_starved(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    start = dt(2026, 12, 28, 17, 45)
+    for i, rec in enumerate(_round(mb.key, start, n=56)):
+        state.save_question({"question_id": 6000 + i, "status": "forecasted", **rec})
+    spend(state, dt(2026, 12, 15), 95.5)  # 4.50 USD left for the four questions still expected
+    now = start + timedelta(hours=50)
+    plan = brake.plan("minibench", now)
+    cost = brake.expected_tier_costs()[cfg.floor_tier]
+    assert plan.allowance_usd < cost  # the demand never drops below a minimum, so the allowance is small
+    assert plan.tier.name == cfg.floor_tier
+
+
+def test_floor_falls_with_the_budget_and_never_spends_what_is_not_there(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    names = [t.name for t in cfg.tiers]
+    now = dt(2026, 12, 20, 10)
+    seen = []
+    for spent in (0, 47, 75, 90, 97, 99.5):
+        state2 = State(tmp_path / f"s{spent}")
+        b = Brake(cfg, state2)
+        if spent:
+            spend(state2, dt(2026, 12, 15), spent)
+        plan = b.plan("fall-futureeval-2026", now, question_weight=0.3)
+        expected = sum(b.expected_remaining(now).values())
+        if not plan.stop and plan.reason.startswith("floor"):
+            assert plan.expected_cost_usd * (expected + 1) <= b.remaining(now)
+        seen.append(names.index(plan.tier.name))
+    assert seen == sorted(seen, reverse=True)
+    assert seen[-1] == 0
+
+
+def test_floor_respects_the_limits_per_question(tmp_path):
+    from dataclasses import replace
+
+    cfg = replace(load_config(), cycle_day=14, max_usd_per_question=0.30)
+    brake = Brake(cfg, State(tmp_path))
+    # half a day before the budget renews with everything left: the cap per question still holds
+    plan = brake.plan("minibench", dt(2026, 12, 13, 12), question_weight=0.3)
+    assert brake.expected_tier_costs()[plan.tier.name] <= 0.30
+
+
 def test_rush_uses_a_fast_tier(tmp_path):
     cfg, state, brake = make(tmp_path, cycle_day=14)
     plan = brake.plan("minibench", dt(2026, 12, 13, 12), minutes_to_close=10)

@@ -14,6 +14,11 @@ cost_safety_factor = 1.0
 max_usd_per_question = 4.00
 # Spend at most this share of the remaining budget on one question.
 max_share_of_remaining = 0.25
+# No question gets less than this tier while the remaining budget can pay it for every
+# question still expected (plus a margin), whatever its weight. It is the cheapest tier
+# in which the strongest model forecasts; the tiers below it are for a budget that is
+# nearly spent.
+floor_tier = "T2-single"
 
 [run]
 # Master switch for the scheduled forecasting on tournament questions. While false the
@@ -65,8 +70,9 @@ prior_per_day = 3.0
 # Last day (UTC) on which the brake expects new questions. The season's announcement
 # says that questions stop opening "a few weeks before January 1, 2027"; the day itself
 # is not published, so this is an estimate that is checked every week against the
-# arrivals. Questions that still arrive later are forecast as usual.
-questions_until = "2026-12-20"
+# arrivals (questions still opened on 2026-12-19 and 2026-12-20). Questions that still
+# arrive later are forecast as usual.
+questions_until = "2026-12-27"
 
 [minibench]
 # A known first day of a round (Monday) and the round length in days.
@@ -91,14 +97,27 @@ parser = "claude-haiku-5-5"
 
 # ---------------------------------------------------------------------------------
 # Tiers, cheapest first. The brake picks the richest tier whose expected cost fits
-# the allowance of a question. "est_usd" is only a prior (measured on practice
-# questions on 2026-11-29, T1 from 14 questions of the testing area on 2026-11-29 and
-# 2026-12-13, T3 from 66 tournament questions on 2026-12-02, T4 from 3 tournament
-# questions on 2026-12-06); real costs of tournament questions from the ledger replace
-# it as soon as a tier has been used a few times. Research is the main cost: every further search
-# makes the model re-read all earlier results.
+# the allowance of a question. "est_usd" is only a prior; real costs of tournament
+# questions from the ledger replace it as soon as a tier has been used a few times.
+# Research is the main cost: every further search makes the model re-read all earlier
+# results.
 #   research = [model, max_searches, max_fetches, effort]
 #   forecasters = list of [model, runs, effort]
+#
+# From the third tier on only the strongest model forecasts (since 2026-12-20). On the
+# 62 resolved questions that all three models had forecast, its runs alone scored 3.0
+# points per question more than the submitted mix, and one of its runs scored 7.0
+# points more than one run of the small model combined with two of the middle one
+# (see CHANGELOG.md). A second run of the same model added 0.4 points; a tier with two
+# runs is therefore not worth its price, and the richest tier is reached only with a
+# large surplus. The new tiers have new names, so that their costs are learned afresh;
+# the former T2-standard, T3-thorough and T4-max stay in the records of older questions.
+#
+# Where the priors come from: T0 practice questions (2026-11-29); T1 14 questions of
+# the testing area (2026-11-29 and 2026-12-13); T2 and T3 the research costs of 199
+# tournament questions (0.28 and 0.99 USD) plus 0.21 USD for every forecast of the
+# strongest model (159 runs up to 2026-12-20; a little more for a single run, whose
+# prompt is not cached).
 # ---------------------------------------------------------------------------------
 [[tier]]
 name = "T0-minimal"
@@ -113,19 +132,13 @@ research = ["haiku", 8, 2, "high"]
 forecasters = [["sonnet", 2, "high"], ["opus", 1, "high"]]
 
 [[tier]]
-name = "T2-standard"
-est_usd = 0.40
+name = "T2-single"
+est_usd = 0.50
 research = ["sonnet", 8, 3, "high"]
-forecasters = [["sonnet", 1, "high"], ["opus", 2, "high"]]
+forecasters = [["fable", 1, "xhigh"]]
 
 [[tier]]
-name = "T3-thorough"
-est_usd = 0.85
-research = ["sonnet", 10, 3, "high"]
-forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 2, "xhigh"]]
-
-[[tier]]
-name = "T4-max"
-est_usd = 2.00
+name = "T3-deep"
+est_usd = 1.65
 research = ["opus", 12, 4, "high"]
-forecasters = [["sonnet", 1, "high"], ["opus", 2, "xhigh"], ["fable", 3, "xhigh"]]
+forecasters = [["fable", 3, "xhigh"]]

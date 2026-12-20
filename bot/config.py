@@ -67,6 +67,9 @@ class Config:
     cost_safety_factor: float
     max_usd_per_question: float
     max_share_of_remaining: float
+    # No question gets less than this tier while the budget can pay it for every question
+    # still expected (None = no such floor).
+    floor_tier: str | None
 
     live: bool
     max_parallel_questions: int
@@ -165,6 +168,7 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
         cost_safety_factor=float(b.get("cost_safety_factor", 1.0)),
         max_usd_per_question=float(b["max_usd_per_question"]),
         max_share_of_remaining=float(b["max_share_of_remaining"]),
+        floor_tier=(str(b["floor_tier"]) if b.get("floor_tier") else None),
         live=bool(r.get("live", False)),
         max_parallel_questions=int(r["max_parallel_questions"]),
         max_parallel_llm_calls=int(r["max_parallel_llm_calls"]),
@@ -204,6 +208,8 @@ def validate_config(cfg: Config) -> None:
     costs = [t.est_usd for t in cfg.tiers]
     if costs != sorted(costs):
         raise ValueError("config: tiers must be listed from cheapest to most expensive")
+    if cfg.floor_tier is not None and cfg.floor_tier not in [t.name for t in cfg.tiers]:
+        raise ValueError(f"config: floor_tier {cfg.floor_tier!r} is not a tier")
     for t in cfg.tiers:
         if t.total_runs < 1:
             raise ValueError(f"config: tier {t.name} has no forecast runs")

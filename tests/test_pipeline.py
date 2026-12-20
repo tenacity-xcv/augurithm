@@ -73,14 +73,75 @@ def test_failed_runs_never_become_a_default_forecast(tmp_path):
 
 def test_partial_failure_still_forecasts_from_the_good_runs(tmp_path):
     ctx, questions, metaculus = make_ctx(tmp_path)
-    # a tier that uses the failing model, whatever the brake would pick on today's date
-    ctx.force_tier = next(t.name for t in ctx.cfg.tiers if any(f.model == "fable" for f in t.forecasters))
-    ctx.llm.fail_models = {ctx.cfg.model_id("fable")}
+    # a tier with forecasters of two models, whatever the brake would pick on today's date
+    tier = next(t for t in ctx.cfg.tiers if len({f.model for f in t.forecasters}) > 1)
+    ctx.force_tier = tier.name
+    failing = tier.forecasters[-1].model
+    ctx.llm.fail_models = {ctx.cfg.model_id(failing)}
     q = binary(questions)
     outcome = run(process_question(ctx, q, new_record(q)))
     assert outcome["result"] == "forecasted"
     record = ctx.state.load_question(q.question_id)
     assert record["n_runs_failed"] >= 1 and record["n_runs_ok"] >= 1
+    assert ctx.cfg.model_id(failing) not in record["run_models"]
+
+
+def single_model_tier(cfg, *, several_runs):
+    """A tier whose forecasts all come from one model, in one run or in several."""
+    return next(t for t in cfg.tiers if len(t.forecasters) == 1 and (t.total_runs > 1) == several_runs)
+
+
+def test_tier_with_a_single_run_submits_that_run(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    tier = single_model_tier(ctx.cfg, several_runs=False)
+    ctx.force_tier = tier.name
+    for q in questions:
+        outcome = run(process_question(ctx, q, new_record(q)))
+        assert outcome["result"] == "forecasted" and outcome["runs"] == 1, outcome
+        record = ctx.state.load_question(q.question_id)
+        assert record["tier"] == tier.name and record["n_runs_ok"] == 1 and record["n_runs_failed"] == 0
+        assert record["run_models"] == [ctx.cfg.model_id(tier.forecasters[0].model)]
+        comment = metaculus.comments[q.post_id][0]
+        assert "then one forecast." in comment and "combined by" not in comment
+        assert "**Reasoning** (" in comment and "closest to the combined forecast" not in comment
+        detail = ctx.state.read_sealed(q.question_id)
+        assert len(detail["runs"]) == 1 and detail["spread"] is None
+    # the one run is the forecast: the canned binary answer lies between 25% and 35%
+    assert 0.25 <= metaculus.forecasts[binary(questions).question_id] <= 0.35
+
+
+def test_tier_with_several_runs_of_one_model_combines_them(tmp_path):
+    import statistics
+
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    tier = single_model_tier(ctx.cfg, several_runs=True)
+    ctx.force_tier = tier.name
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    assert outcome["result"] == "forecasted" and outcome["runs"] == tier.total_runs
+    detail = ctx.state.read_sealed(q.question_id)
+    values = [r["value"] for r in detail["runs"]]
+    assert len(values) == tier.total_runs
+    assert metaculus.forecasts[q.question_id] == pytest.approx(statistics.median(values))
+    comment = metaculus.comments[q.post_id][0]
+    assert f"then {tier.total_runs} independent forecasts combined by median." in comment
+    assert "closest to the combined forecast" in comment
+
+
+def test_single_run_tier_is_rescued_by_another_model(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    tier = single_model_tier(ctx.cfg, several_runs=False)
+    ctx.force_tier = tier.name
+    only_model = ctx.cfg.model_id(tier.forecasters[0].model)
+    ctx.llm.fail_models = {only_model}
+    q = binary(questions)
+    outcome = run(process_question(ctx, q, new_record(q)))
+    # the only run failed: one run of another model is tried before the question is given up
+    assert outcome["result"] == "forecasted"
+    record = ctx.state.load_question(q.question_id)
+    assert record["n_runs_failed"] == 1 and record["n_runs_ok"] == 1
+    assert record["run_models"] and only_model not in record["run_models"]
+    assert q.question_id in metaculus.forecasts
 
 
 def test_provider_block_stops_cleanly(tmp_path):
