@@ -101,6 +101,11 @@ class Config:
     models: dict[str, str] = field(default_factory=dict)
     tiers: tuple[Tier, ...] = ()
 
+    # A public page with a notice the bot watches (see bot/notice.py); None = not watched.
+    credit_form_url: str | None = None
+    credit_page_marker: str = ""
+    credit_closed_notice: str = ""
+
     def model_id(self, alias: str) -> str:
         return self.models.get(alias, alias)
 
@@ -148,6 +153,7 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
 
     b, r, p = raw["budget"], raw["run"], raw["postprocess"]
     mb = raw["minibench"]
+    credits = raw.get("credits", {})
 
     tiers = []
     for t in raw["tier"]:
@@ -210,6 +216,9 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
         test_tournament=str(raw["test"]["tournament"]),
         models=dict(raw["models"]),
         tiers=tuple(tiers),
+        credit_form_url=(str(credits["form_url"]) if credits.get("form_url") else None),
+        credit_page_marker=str(credits.get("page_marker", "")),
+        credit_closed_notice=str(credits.get("closed_notice", "")),
     )
     validate_config(cfg)
     return cfg
@@ -231,6 +240,8 @@ def validate_config(cfg: Config) -> None:
         raise ValueError("config: tiers must be listed from cheapest to most expensive")
     if cfg.floor_tier is not None and cfg.floor_tier not in [t.name for t in cfg.tiers]:
         raise ValueError(f"config: floor_tier {cfg.floor_tier!r} is not a tier")
+    if cfg.credit_form_url and not (cfg.credit_page_marker and cfg.credit_closed_notice):
+        raise ValueError("config: [credits] needs page_marker and closed_notice next to form_url")
     for t in cfg.tiers:
         if t.total_runs < 1:
             raise ValueError(f"config: tier {t.name} has no forecast runs")

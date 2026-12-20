@@ -421,6 +421,7 @@ def build_status(state: State, brake: Brake, alarms: Alarms, cfg: Config, now: d
         "budget": brake.summary(now),
         "tournaments": per_tournament,
         "alarms": {k: {"title": v.get("title"), "since": v.get("first_seen"), "issue": v.get("issue")} for k, v in alarms.active().items()},
+        "credit_notice": state.load_json("meta.json", {}).get("credit_notice"),
         "config": {
             "tiers": [t.name for t in cfg.tiers],
             "tournaments": [t.key for t in cfg.tournaments if t.enabled],
@@ -480,6 +481,11 @@ def status_markdown(status: dict[str, Any]) -> str:
             lines.append(f"- {a['title']}{issue}, since {a['since']}")
     else:
         lines.append("None.")
+    from .notice import status_line
+
+    notice_line = status_line(status.get("credit_notice"))
+    if notice_line:
+        lines += ["", "## Notices", "", notice_line]
     run = status.get("last_run") or {}
     lines += ["", "## Last run", ""]
     if run.get("mode") in ("not live", "paused"):

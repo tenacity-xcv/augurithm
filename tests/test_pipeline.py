@@ -313,3 +313,28 @@ def test_status_page_says_when_the_bot_is_switched_off(tmp_path, monkeypatch):
     before = (tmp_path / "status.json").read_text()
     run_module._write_idle_status(cfg, "not live")
     assert (tmp_path / "status.json").read_text() == before
+
+
+def test_alarm_when_the_notice_about_credit_applications_is_gone(tmp_path, monkeypatch):
+    from bot import notice
+    from bot.run import watch_credit_notice
+
+    ctx, _questions, _metaculus = make_ctx(tmp_path)
+    form = "<title>FutureEval Participation and Credits Form</title>"
+    pages = {"now": form + "Credit requests are now closed for the Fall season."}
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: pages["now"])
+    watch_credit_notice(ctx, force=True)
+    assert "credit-applications" not in ctx.alarms.active()
+    pages["now"] = form + "Applications are open."
+    watch_credit_notice(ctx, force=True)
+    watch_credit_notice(ctx, force=True)
+    assert "credit-applications" in ctx.alarms.active()
+    assert ctx.alarms.raised_now.count("credit-applications") == 1  # once, no reminders
+    # a page that cannot be read neither raises nor closes anything, and never fails the run
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: 1 / 0)
+    watch_credit_notice(ctx, force=True)
+    assert "credit-applications" in ctx.alarms.active()
+    pages["now"] = form + "Credit requests are now closed for the Spring season."
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: pages["now"])
+    watch_credit_notice(ctx, force=True)
+    assert "credit-applications" not in ctx.alarms.active()

@@ -77,6 +77,10 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   and the log quote the provider's message, so that used-up credit and a reached spend
   limit can be told apart. Such a refusal no longer counts as a failed attempt of the
   question: the question stays eligible for the moment requests work again.
+- Operation (no effect on forecasts): the bot reads the tournament's participation form
+  every six hours and raises an alarm once when the notice that credit requests are
+  closed is gone (`[credits]` in `config.toml`, `bot/notice.py`). It reads the public
+  page only; it fills in and submits nothing. `STATUS.md` shows what it found.
 - Operation: a repository variable for the budget or the limit (`MONTHLY_BUDGET_USD`,
   `CALENDAR_MONTH_LIMIT_USD`) that is not a number of at least zero is ignored with a
   warning in the log instead of stopping every run.

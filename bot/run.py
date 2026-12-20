@@ -21,7 +21,7 @@ import sys
 import time
 from typing import Any
 
-from . import housekeeping
+from . import housekeeping, notice
 from .alarm import Alarms
 from .budget import Brake
 from .config import Config, Tournament, load_config
@@ -397,6 +397,27 @@ def _write_idle_status(cfg: Config, mode: str) -> None:
     state.sync(f"status: {mode}")
 
 
+def watch_credit_notice(ctx: Context, force: bool = False) -> None:
+    """Read the notice about applications for free LLM credits (a few times a day) and
+    raise an alarm once when it is gone. Never a reason for a run to fail."""
+    try:
+        entry = notice.check(ctx.state, ctx.cfg, utcnow(), force=force)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("credit notice check failed: %s", type(exc).__name__)
+        return
+    if entry and entry.get("new"):
+        ctx.alarms.raise_alarm(
+            "credit-applications",
+            "applications for free LLM credits may be open",
+            "The participation form of the tournament no longer carries the notice "
+            f"\"{ctx.cfg.credit_closed_notice}\". Applications for free LLM credits may be open; they are served "
+            f"in order of arrival, and the form has to be sent by a person: {ctx.cfg.credit_form_url}\n\n"
+            "This alarm is raised once. It closes when the notice is back.",
+        )
+    elif entry and entry.get("state") == "closed":
+        ctx.alarms.clear("credit-applications", "Resolved: the form carries the notice again.")
+
+
 def cmd_forecast(args: argparse.Namespace) -> int:
     cfg = load_config()
     if not cfg.live:
@@ -408,6 +429,7 @@ def cmd_forecast(args: argparse.Namespace) -> int:
         _write_idle_status(cfg, "paused")
         return 0
     ctx = build_context(args, cfg, publish=not args.dry_run)
+    watch_credit_notice(ctx)
     targets = [(t.id, t.key) for t in cfg.tournaments if t.enabled]
     from .metaculus import MetaculusAuthError
 
@@ -541,6 +563,7 @@ def cmd_housekeeping(args: argparse.Namespace) -> int:
     housekeeping.mark_missed(ctx.state, now)
     opened = housekeeping.unseal_closed(ctx.state, now)
     scored, _unseen = housekeeping.periodic_checks(ctx.state, ctx.metaculus, cfg, now, force=True)
+    watch_credit_notice(ctx, force=True)
     status = housekeeping.build_status(
         ctx.state, ctx.brake, ctx.alarms, cfg, now,
         ctx.state.load_json("status.json", {}).get("last_run", {"mode": "housekeeping"}),
