@@ -3,18 +3,22 @@
   "api-credit": {
    "issue": 3,
    "since": "2026-12-20T10:19:24+00:00",
-   "title": "the model API has no credit left"
+   "title": "the model API refuses requests (credit or spend limit)"
   }
  },
  "budget": {
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 19.6,
+  "days_left": 19.5,
   "expected_questions": {
-   "fall-futureeval-2026": 25.5,
+   "fall-futureeval-2026": 25.4,
    "minibench": 60.0
   },
+  "month": "2026-12",
+  "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
+  "month_limit_usd": 100.0,
+  "month_spent_usd": 102.7,
   "remaining_usd": 52.64,
   "spent_usd": 47.36,
   "tier_costs_usd": {
@@ -45,10 +49,10 @@
   "forecasted": 0,
   "mode": "test",
   "scores_updated": 0,
-  "seconds": 8.1,
+  "seconds": 3.4,
   "seen": 10,
-  "to_forecast": 3,
-  "ts": "2026-12-20T10:19:16+00:00",
+  "to_forecast": 1,
+  "ts": "2026-12-20T11:36:58+00:00",
   "unsealed": 0,
   "usd": 0.0
  },
@@ -91,5 +95,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-20T10:19:25+00:00"
+ "updated": "2026-12-20T11:37:01+00:00"
 }

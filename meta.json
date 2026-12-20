@@ -2,5 +2,12 @@
  "bot_user_id": 314445,
  "bot_username": "augurithm-bot",
  "go_live": "2026-11-29T23:19:26+00:00",
- "last_score_check": "2026-12-20T08:59:04+00:00"
+ "last_score_check": "2026-12-20T08:59:04+00:00",
+ "month_limit_refusal": {
+  "at": "2026-12-20T11:37:01+00:00",
+  "last_at": "2026-12-20T11:37:01+00:00",
+  "limit_usd": 100.0,
+  "month": "2026-12",
+  "month_spent_usd": 102.6951
+ }
 }
