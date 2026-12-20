@@ -10,11 +10,11 @@
   "title": "test of the alert path"
  },
  "api-credit": {
-  "count": 8,
+  "count": 9,
   "first_seen": "2026-12-20T10:19:24+00:00",
   "issue": 3,
   "last_comment": "2026-12-20T10:19:24+00:00",
-  "last_seen": "2026-12-20T13:30:48+00:00",
+  "last_seen": "2026-12-20T13:50:21+00:00",
   "open": true,
   "title": "the model API refuses requests (credit or spend limit)"
  }
