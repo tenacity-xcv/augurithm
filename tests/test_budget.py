@@ -144,6 +144,50 @@ def test_rounds_follow_the_data_not_the_calendar(tmp_path):
     assert late == pytest.approx(0.0)
 
 
+def _round(key, start, n=60, hours=48):
+    return [{"tournament": key, "first_seen": iso(start + timedelta(hours=hours * i / n))} for i in range(n)]
+
+
+def test_a_round_that_is_due_but_not_seen_yet_is_still_expected(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    records = _round(mb.key, dt(2026, 12, 14, 1, 30))
+    until = dt(2027, 1, 9)
+    due = dt(2026, 12, 28, 1, 30)  # two weeks after the start of the last round
+    # up to the moment it is due, the whole next round is expected
+    assert brake.expected_rounds(mb, records, due - timedelta(hours=1), until) == pytest.approx(60.0)
+    # no drop to zero when that moment passes without a question ...
+    assert brake.expected_rounds(mb, records, due + timedelta(minutes=1), until) == pytest.approx(60.0, abs=0.1)
+    # ... the expectation fades over the arrival window (6 days) ...
+    assert brake.expected_rounds(mb, records, due + timedelta(hours=16), until) == pytest.approx(60 * (1 - 16 / 144))
+    assert brake.expected_rounds(mb, records, due + timedelta(days=3), until) == pytest.approx(30.0)
+    # ... and after that the round is given up
+    assert brake.expected_rounds(mb, records, due + timedelta(days=6, hours=1), until) == pytest.approx(0.0)
+    # a late round cannot bring more questions than fit before the budget renews
+    assert brake.expected_rounds(mb, records, due + timedelta(hours=16), due + timedelta(hours=16 + 36)) == pytest.approx(60 * 36 / 144)
+
+
+def test_first_question_of_a_late_round_is_counted_like_any_new_round(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    late_start = dt(2026, 12, 28, 17, 45)
+    records = _round(mb.key, dt(2026, 12, 14, 1, 30)) + [{"tournament": mb.key, "first_seen": iso(late_start)}]
+    # one question of the new round has been seen: 59 more, and the round after starts after the cycle
+    assert brake.expected_rounds(mb, records, late_start + timedelta(minutes=5), dt(2027, 1, 9)) == pytest.approx(59.0)
+
+
+def test_question_of_another_tournament_gets_no_windfall_while_a_round_is_late(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    for i, rec in enumerate(_round(mb.key, dt(2026, 12, 14, 1, 30))):
+        state.save_question({"question_id": 5000 + i, "status": "forecasted", **rec})
+    spend(state, dt(2026, 12, 15), 45.0)  # 55 USD left for the round that is due
+    before = brake.plan("fall-futureeval-2026", dt(2026, 12, 28, 1, 0))
+    while_late = brake.plan("fall-futureeval-2026", dt(2026, 12, 28, 9, 0))
+    assert while_late.allowance_usd == pytest.approx(before.allowance_usd, rel=0.1)
+    assert while_late.tier.name != cfg.tiers[-1].name
+
+
 # ------------------------------------------------------------------------- the decision
 def test_rich_tier_when_budget_is_plentiful(tmp_path):
     cfg, state, brake = make(tmp_path, cycle_day=14)

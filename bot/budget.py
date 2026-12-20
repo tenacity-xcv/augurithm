@@ -150,7 +150,8 @@ class Brake:
         """Questions arrive in rounds: a burst in the first days, then nothing.
 
         The current round is detected from the data (a burst after a quiet gap). Only
-        if nothing has been seen yet does the configured calendar decide.
+        if nothing has been seen yet does the configured calendar decide. The next
+        rounds are expected every `round_days` after the start of the latest one.
         """
         cfg = self.cfg
         per_round = float(cfg.minibench_questions_per_round)
@@ -172,6 +173,13 @@ class Brake:
                 expected += max(0.0, per_round - count)
             next_start = cluster_start + round_len
             while next_start <= now:
+                # A round that is due and has not shown a question yet is most likely
+                # late, not cancelled: keep expecting it, with less weight the longer it
+                # stays away, and give it up once its arrival window has passed.
+                overdue = now - next_start
+                if overdue < window:
+                    still_possible = min(1.0, max(0.0, (until - now) / window))
+                    expected += per_round * min(1.0 - overdue / window, still_possible)
                 next_start += round_len
         else:
             start_day = self._config_round_start(now.date())
