@@ -273,6 +273,9 @@ async def forecast_round(
             "`ANTHROPIC_API_KEY` holds a valid key.",
         )
     elif ctx.provider_blocked == "credit":
+        if ctx.provider_usage_limit:
+            # the provider's limit of this calendar month is reached, whatever the ledger says
+            ctx.brake.note_limit_refusal(utcnow())
         alarms.raise_alarm(
             "api-credit",
             "the model API refuses requests (credit or spend limit)",
@@ -282,8 +285,9 @@ async def forecast_round(
             f"The provider's message: {ctx.provider_message or 'not recorded'}\n\n"
             "If the credit ran out early, raise `cost_safety_factor` in `config.toml`, so that the budget brake "
             "slows down earlier in the next cycle. If a spend limit of the account was reached (it may count by "
-            "calendar month, not by the cycle of the credit), raise that limit at the provider or lower "
-            "`monthly_budget_usd` to what the limit allows.",
+            "calendar month, not by the cycle of the credit), raise that limit at the provider, and set "
+            "`calendar_month_limit_usd` in `config.toml` (or the repository variable `CALENDAR_MONTH_LIMIT_USD`) "
+            "to the provider's limit.",
         )
     elif forecasted:
         alarms.clear("api-key")

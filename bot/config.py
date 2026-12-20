@@ -3,7 +3,9 @@ operational settings so that they can be changed without a commit."""
 
 from __future__ import annotations
 
+import math
 import os
+import sys
 import tomllib
 from dataclasses import dataclass, field
 from datetime import date
@@ -116,10 +118,20 @@ class Config:
 
 
 def _env_float(name: str) -> float | None:
+    """A setting from the environment (a repository variable). Empty means not set. A
+    value that is not a plain number of at least zero is ignored with a warning: a typing
+    mistake in a repository variable must not stop every run."""
     raw = os.getenv(name)
     if raw is None or not raw.strip():
         return None
-    return float(raw)
+    try:
+        value = float(raw.strip())
+    except ValueError:
+        value = float("nan")
+    if not math.isfinite(value) or value < 0:
+        print(f"config: ignoring {name}: not a number of at least zero", file=sys.stderr)
+        return None
+    return value
 
 
 def _env_int(name: str) -> int | None:

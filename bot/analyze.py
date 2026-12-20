@@ -137,22 +137,33 @@ def continuous_mass(cdf: list[float], scale: dict[str, Any], resolution: str, qt
     return max(cdf[index + 1] - cdf[index], 0.0)
 
 
-def continuous_position(cdf: list[float], scale: dict[str, Any], resolution: str, qtype: str) -> float | None:
-    """Height of a CDF at the resolution: the share of the forecast that lies below what
-    happened. Outcomes of calibrated forecasts spread evenly between 0 and 1."""
+def outcome_interval(
+    cdf: list[float], scale: dict[str, Any], resolution: str, qtype: str
+) -> tuple[float, float] | None:
+    """The stretch of a CDF that belongs to the bucket of the resolution: (height at the
+    lower edge, height at the upper edge). For a calibrated forecast the outcome is
+    equally likely to sit anywhere in that stretch. Numeric questions have 200 narrow
+    buckets; a discrete question may put most of its probability into one."""
     if not cdf or not scale:
         return None
     loc = _location(scale, resolution, qtype)
     if loc is None:
         return None
     if loc == "below":
-        return max(cdf[0], 0.0) / 2.0
+        return 0.0, max(cdf[0], 0.0)
     if loc == "above":
-        return (1.0 + min(cdf[-1], 1.0)) / 2.0
+        return min(cdf[-1], 1.0), 1.0
     inbound = len(cdf) - 1
-    pos = min(float(inbound), max(0.0, loc * inbound))
-    index = min(inbound - 1, int(math.floor(pos)))
-    return cdf[index] + (cdf[index + 1] - cdf[index]) * (pos - index)
+    index = min(inbound - 1, max(0, int(math.floor(loc * inbound))))
+    return cdf[index], cdf[index + 1]
+
+
+def share_inside(interval: tuple[float, float], lo: float, hi: float) -> float:
+    """Share of the interval that lies between the CDF heights lo and hi."""
+    a, b = interval
+    if b - a <= 1e-12:
+        return 1.0 if lo <= a <= hi else 0.0
+    return max(0.0, min(b, hi) - max(a, lo)) / (b - a)
 
 
 def outcome_probability(qtype: str, value: Any, resolution: str, detail: dict[str, Any]) -> float | None:
@@ -376,38 +387,46 @@ def _continuous_calibration(resolved: list[tuple[dict[str, Any], dict[str, Any],
     add = lines.append
     add("## 4. Numeric, discrete and date questions: calibration")
     add("")
-    positions: dict[str, list[float]] = defaultdict(list)
+    intervals: dict[str, list[tuple[float, float]]] = defaultdict(list)
     for _r, detail, res in resolved:
         qtype = detail.get("type")
         if qtype not in CONTINUOUS:
             continue
         scale = detail.get("scale") or {}
-        pos = continuous_position(detail.get("final") or [], scale, res, qtype)
-        if pos is not None:
-            positions["submitted forecast"].append(pos)
+        kind = "discrete" if qtype == "discrete" else "numeric and date"
+        found = outcome_interval(detail.get("final") or [], scale, res, qtype)
+        if found is not None:
+            intervals["submitted forecast"].append(found)
+            intervals[f"submitted forecast, {kind} only"].append(found)
         for run in detail.get("runs", []):
             if not run.get("ok"):
                 continue
-            pos = continuous_position(run.get("cdf") or [], scale, res, qtype)
-            if pos is not None:
-                positions[f"single runs of {short_model(run.get('model', '?'))}"].append(pos)
-    if not positions.get("submitted forecast"):
+            found = outcome_interval(run.get("cdf") or [], scale, res, qtype)
+            if found is not None:
+                intervals[f"single runs of {short_model(run.get('model', '?'))}"].append(found)
+    if not intervals.get("submitted forecast"):
         add("No resolved numeric, discrete or date questions yet.")
         add("")
         return lines
     add("Where the outcome fell in the forecast distribution. With calibrated forecasts half of the")
     add("outcomes lie inside the central 50% interval, nine in ten inside the central 90% interval, and")
     add("half below the median. More inside means the distributions are too wide, fewer too narrow.")
+    add("An outcome counts in proportion to the part of its bucket that lies in a band, so that a")
+    add("discrete question with much probability on one value is not counted as a hit by default.")
     add("")
     add("| Forecast | Outcomes | Inside the 50% interval | Inside the 90% interval | Below the 5th percentile | Above the 95th percentile | Below the median |")
     add("|---|---|---|---|---|---|---|")
-    for label in ["submitted forecast"] + sorted(k for k in positions if k != "submitted forecast"):
-        ps = positions[label]
-        n = len(ps)
+    first = [k for k in intervals if k.startswith("submitted forecast")]
+    for label in sorted(first, key=len) + sorted(k for k in intervals if k not in first):
+        found_all = intervals[label]
+        n = len(found_all)
+
+        def share(lo: float, hi: float) -> float:
+            return sum(share_inside(x, lo, hi) for x in found_all) / n
+
         add(
-            f"| {label} | {n} | {sum(1 for x in ps if 0.25 <= x <= 0.75) / n:.0%} | "
-            f"{sum(1 for x in ps if 0.05 <= x <= 0.95) / n:.0%} | {sum(1 for x in ps if x < 0.05) / n:.0%} | "
-            f"{sum(1 for x in ps if x > 0.95) / n:.0%} | {sum(1 for x in ps if x < 0.5) / n:.0%} |"
+            f"| {label} | {n} | {share(0.25, 0.75):.0%} | {share(0.05, 0.95):.0%} | {share(0.0, 0.05):.0%} | "
+            f"{share(0.95, 1.0):.0%} | {share(0.0, 0.5):.0%} |"
         )
     add("")
     return lines

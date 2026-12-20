@@ -117,16 +117,119 @@ def test_cycle_binds_when_the_calendar_month_has_room(tmp_path):
     assert not plan.reason.endswith("(calendar month)")
 
 
-def test_when_the_ledger_is_at_the_limit_the_provider_decides(tmp_path):
+def test_at_the_limit_by_the_ledger_the_cheapest_tier_goes_on(tmp_path):
     cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
     spend(state, dt(2026, 12, 2), 55.0)
     spend(state, dt(2026, 12, 15), 47.7)  # 102.70 in the calendar month, 47.70 in the cycle
     now = dt(2026, 12, 20, 11)
     plan = brake.plan("fall-futureeval-2026", now)
-    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
-    # no stop of its own: if the provider accepts requests again (limit raised), the bot goes on
+    # the ledger runs a little ahead of the provider: no stop of its own, but nothing rich either
     assert not plan.stop
-    assert plan.tier.name == by_cycle.tier.name
+    assert plan.tier.name == cfg.tiers[0].name
+    assert plan.reason.startswith("limit of the calendar month reached by the ledger")
+
+
+def test_after_a_refusal_the_provider_decides_until_the_month_ends(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 47.7)
+    now = dt(2026, 12, 20, 11)
+    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    assert brake.limit_refusal(now) is None
+    brake.note_limit_refusal(now)
+    assert brake.limit_refusal(now)["month"] == "2026-12"
+    assert brake.limit_refusal(now)["month_spent_usd"] == pytest.approx(102.7)
+    # refused requests cost nothing; if one is accepted again the limit was raised:
+    # either way the billing cycle sets the tier, so the bot carries on by itself
+    plan = brake.plan("fall-futureeval-2026", now)
+    assert not plan.stop and plan.tier.name == by_cycle.tier.name
+    assert plan.tier.name != cfg.tiers[0].name
+    # the record belongs to its month: January is planned with the limit again
+    january = dt(2027, 1, 2)
+    assert brake.limit_refusal(january) is None
+    spend(state, dt(2027, 1, 1, 12), 99.95)
+    assert brake.plan("fall-futureeval-2026", january).tier.name == cfg.tiers[0].name
+
+
+def test_a_raised_limit_in_the_configuration_ends_the_override_of_a_refusal(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 47.7)  # 102.70 in the calendar month
+    now = dt(2026, 12, 20, 11)
+    brake.note_limit_refusal(now)
+    assert brake.limit_refusal(now)["limit_usd"] == 100.0
+    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    # the same value, or a lower one: the refusal still decides
+    for value in (100.0, 90.0):
+        same = Brake(replace_limit(cfg, value), state).plan("fall-futureeval-2026", now)
+        assert same.tier.name == by_cycle.tier.name and not same.reason.endswith("(calendar month)")
+    # raised to 104: the month is planned again, and 1.30 is left of it for all that is expected
+    raised = Brake(replace_limit(cfg, 104.0), state)
+    plan = raised.plan("fall-futureeval-2026", now)
+    assert not plan.stop
+    assert plan.reason.endswith("(calendar month)")
+    assert plan.remaining_usd == pytest.approx(1.3)
+    names = [t.name for t in cfg.tiers]
+    assert names.index(plan.tier.name) < names.index(by_cycle.tier.name)
+    # a refusal under the raised value counts against that value
+    raised.note_limit_refusal(dt(2026, 12, 21))
+    assert raised.limit_refusal(dt(2026, 12, 21))["limit_usd"] == 104.0
+    assert raised.plan("fall-futureeval-2026", dt(2026, 12, 21)).tier.name == by_cycle.tier.name
+
+
+def test_repeated_refusals_keep_the_moment_the_first_one_came(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 102.7)
+    brake.note_limit_refusal(dt(2026, 12, 20, 10, 19))
+    brake.note_limit_refusal(dt(2026, 12, 20, 10, 39))
+    entry = brake.limit_refusal(dt(2026, 12, 20, 11))
+    assert entry["at"] == "2026-12-20T10:19:00+00:00"
+    assert entry["last_at"] == "2026-12-20T10:39:00+00:00"
+    # a refusal in the next month starts a new record
+    brake.note_limit_refusal(dt(2027, 1, 30, 8))
+    assert brake.limit_refusal(dt(2027, 1, 30, 9))["at"] == "2027-01-30T08:00:00+00:00"
+    assert brake.limit_refusal(dt(2026, 12, 20, 11)) is None
+
+
+def test_spend_far_beyond_the_configured_limit_means_the_value_is_out_of_date(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 50.1)  # 105.10: the provider accepted well past 100
+    now = dt(2026, 12, 20, 11)
+    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    assert brake.plan("fall-futureeval-2026", now).tier.name == by_cycle.tier.name
+
+
+def test_tier_never_rises_while_the_rest_of_the_month_shrinks(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    names = [t.name for t in cfg.tiers]
+    costs = {t.name: t.est_usd for t in cfg.tiers}
+    spend(state, dt(2026, 12, 2), 58.5)
+    spend(state, dt(2026, 12, 12), 40.0)  # month at 98.50, the cycle has 60 left
+    seen = []
+    now = dt(2026, 12, 20, 12)
+    for hour in range(40):
+        when = now + timedelta(hours=hour)
+        plan = brake.plan("fall-futureeval-2026", when)
+        assert not plan.stop
+        seen.append(names.index(plan.tier.name))
+        spend(state, when, costs[plan.tier.name])
+        if brake.month_spent(when) >= 104.9:
+            break
+    assert seen == sorted(seen, reverse=True), seen
+    assert seen[-1] == 0 and max(seen[-10:]) == 0  # at the limit it stays on the cheapest tier
+
+
+def test_questions_in_work_do_not_lift_the_tier_at_the_limit(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 44.8)  # 0.20 left in the month by the ledger
+    now = dt(2026, 12, 20, 11)
+    cheapest = cfg.tiers[0].name
+    assert brake.plan("fall-futureeval-2026", now).tier.name == cheapest
+    # two questions of the cheapest tier are in work: the third gets the cheapest tier as well
+    busy = brake.plan("fall-futureeval-2026", now, committed_usd=0.18)
+    assert busy.tier.name == cheapest and not busy.stop
 
 
 def test_summary_shows_the_calendar_month(tmp_path):
@@ -143,6 +246,10 @@ def test_summary_shows_the_calendar_month(tmp_path):
     assert "- Calendar month 2026-12: spent $102.70 of the provider's limit of $100.00 per calendar month" in text
     plain = Brake(replace_limit(cfg, 0.0), state).summary(dt(2026, 12, 20, 11))
     assert plain["month_limit_usd"] is None
+    brake.note_limit_refusal(dt(2026, 12, 20, 10, 19))
+    text = status_markdown({"updated": "x", "budget": brake.summary(dt(2026, 12, 20, 11)), "tournaments": {},
+                            "alarms": {}, "last_run": {}})
+    assert "the provider has refused requests since 2026-12-20T10:19:00+00:00" in text
 
 
 # ------------------------------------------------------------------- expected questions

@@ -155,13 +155,32 @@ def test_provider_block_stops_cleanly(tmp_path):
     assert metaculus.forecasts == {}
     # a refusal by the provider does not use up the question's attempts
     assert ctx.state.load_question(q.question_id)["attempts"] == 0
+    calls_before = len(ctx.llm.calls) + ctx.llm._counter
     for _ in range(ctx.cfg.max_attempts_per_question + 2):
+        ctx.provider_blocked = None  # every scheduled run starts fresh and tries again
         run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+        assert ctx.provider_blocked == "credit"
+    assert len(ctx.llm.calls) + ctx.llm._counter > calls_before  # the rounds really asked the provider
     assert all((ctx.state.load_question(x.question_id) or {}).get("attempts", 0) == 0 for x in questions)
     ctx.llm.block_after_calls = None  # requests work again: the open questions are still forecast
     ctx.provider_blocked = None
     run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
     assert len(metaculus.forecasts) == len(questions)
+
+
+def test_refusal_for_a_usage_limit_is_remembered_for_the_brake(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    ctx.llm.block_after_calls = 0
+    run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    # used-up credit is not a limit of the calendar month
+    assert ctx.brake.limit_refusal(datetime.now(UTC)) is None
+    ctx.provider_blocked = None
+    ctx.llm.block_is_usage_limit = True
+    run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    assert ctx.provider_usage_limit
+    refusal = ctx.brake.limit_refusal(datetime.now(UTC))
+    assert refusal is not None and refusal["month"] == datetime.now(UTC).strftime("%Y-%m")
+    assert metaculus.forecasts == {}
 
 
 def test_alarm_for_a_blocked_provider_quotes_the_provider(tmp_path):

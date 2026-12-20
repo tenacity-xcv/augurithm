@@ -15,6 +15,10 @@ cycle_day = 9
 # the ledger showed 102.70 USD for December at that moment, and it counts about 3% more
 # than the provider. The repository variable CALENDAR_MONTH_LIMIT_USD overrides it
 # without a commit.
+# The value paces the spending and is no cap of its own: the provider enforces its
+# limit. When the ledger reaches the value, the bot goes on with the cheapest tier. Once
+# the provider has refused a request, the billing cycle alone sets the tier for the rest
+# of that month, or until this value is raised (see bot/budget.py).
 calendar_month_limit_usd = 100.0
 # Multiplier applied to our own cost estimates before comparing against the budget.
 # 1.0 = trust the token accounting; raise it if the provider's billing page shows more.
@@ -25,8 +29,9 @@ max_usd_per_question = 4.00
 max_share_of_remaining = 0.25
 # No question gets less than this tier while the remaining budget can pay it for every
 # question still expected (plus a margin), whatever its weight. It is the cheapest tier
-# in which the strongest model forecasts; the tiers below it are for a budget that is
-# nearly spent.
+# in which the strongest model forecasts. The tiers below it are used when the budget
+# does not cover this tier for every expected question, and for a question that is
+# about to close (rush_minutes_before_close).
 floor_tier = "T2-single"
 
 [run]
@@ -37,7 +42,10 @@ max_parallel_questions = 3
 max_parallel_llm_calls = 5
 # Skip a question that closes sooner than this (cannot finish in time).
 min_minutes_before_close = 4
-# Use the fastest tier when a question closes sooner than this.
+# A question that closes sooner than this gets the second tier at most: the tiers above
+# it can take several minutes (up to 11 on tournament questions so far). Questions are
+# open for three hours and are normally forecast within the first half hour, so this
+# applies only after an interruption; none of the 199 questions closed so far needed it.
 rush_minutes_before_close = 25
 per_question_timeout_minutes = 22
 research_timeout_seconds = 540
@@ -118,8 +126,8 @@ parser = "claude-haiku-5-5"
 # points per question more than the submitted mix, and one of its runs scored 7.0
 # points more than one run of the small model combined with two of the middle one
 # (see CHANGELOG.md). A second run of the same model added 0.4 points; a tier with two
-# runs is therefore not worth its price, and the richest tier is reached only with a
-# large surplus. The new tiers have new names, so that their costs are learned afresh;
+# runs of the strongest model is therefore not worth its price, and the richest tier is
+# reached only with a large surplus. The new tiers have new names, so that their costs are learned afresh;
 # the former T2-standard, T3-thorough and T4-max stay in the records of older questions.
 #
 # Where the priors come from: T0 practice questions (2026-11-29); T1 14 questions of

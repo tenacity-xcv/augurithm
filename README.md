@@ -69,9 +69,20 @@ forecasts, how much research) whose real average cost fits the allowance. No que
 gets less than the standard configuration (`floor_tier`) while the budget can pay it
 for every question still expected. Two periods limit the spending, the billing cycle
 of the credit and the provider's limit per calendar month; each is planned on its own,
-and a question gets the cheaper of the two configurations. Real costs come from the
-ledger, so the plan corrects itself. If the budget is used up, the bot stops
-forecasting and raises an alarm; it never continues on credit.
+and a question gets the cheaper of the two configurations. A question that is about to
+close (`rush_minutes_before_close`) gets the second configuration at most. Real costs
+come from the ledger, so the plan corrects itself. If the budget of the billing cycle
+is used up, the bot stops forecasting and raises an alarm; it never continues on
+credit.
+
+The configured limit of the calendar month (`calendar_month_limit_usd`) paces the
+spending; the provider enforces the limit itself. When the ledger reaches the
+configured value, the bot goes on with the cheapest configuration (the ledger counts a
+few per cent more than the provider). Once the provider has refused a request, the
+billing cycle alone sets the configuration for the rest of that month, or until the
+configured value is raised: refused requests cost nothing, and the bot carries on by
+itself as soon as the provider accepts requests again. If the provider accepts spend
+well beyond the configured value, that value is out of date and is ignored.
 
 ## If something goes wrong
 
@@ -83,7 +94,7 @@ forecasting and raises an alarm; it never continues on credit.
 | *questions closed without a forecast* | A question was missed | See `questions/<id>.json` on the `state` branch, field `last_error` |
 | *questions that keep failing* | The same question failed five times | Same file; usually an unusual question format |
 | *question type the bot cannot forecast* | A new question type appeared | Needs a code change |
-| *the model API refuses requests (credit or spend limit)* | The provider's credit ran out before the ledger expected it, or a spend limit of the account was reached; the issue quotes the provider's message | Credit: raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews. Limit: raise it at the provider, or wait until it resets (it may count by calendar month) |
+| *the model API refuses requests (credit or spend limit)* | The provider's credit ran out before the ledger expected it, or a spend limit of the account was reached; the issue quotes the provider's message | Credit: raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews. Limit: raise it at the provider and set `calendar_month_limit_usd` in `config.toml` to the provider's value, or wait until it resets (the provider's message names the day). The bot keeps trying and resumes by itself |
 | *monthly budget used up* | The ledger reached the budget | Wait for the next cycle or raise the budget |
 | *the model API rejects the key* | Invalid or revoked API key | Store a valid key in the secret `ANTHROPIC_API_KEY` |
 

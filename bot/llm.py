@@ -38,9 +38,11 @@ class LLMTruncated(LLMError):
 class ProviderBlockedError(LLMError):
     """The provider rejects all calls: credit used up, spend limit, or invalid key."""
 
-    def __init__(self, message: str, kind: str):
+    def __init__(self, message: str, kind: str, usage_limit: bool = False):
         super().__init__(message)
         self.kind = kind  # "credit" or "auth"
+        # True if the provider named a usage (spend) limit of the account, not used-up credit
+        self.usage_limit = usage_limit
 
 
 @dataclass
@@ -269,13 +271,17 @@ class AnthropicLLM:
                 raise ProviderBlockedError("API key lacks permission (403)", "auth") from exc
             except anthropic.RateLimitError as exc:
                 if _error_code(exc) == "enforced_spend_limit_reached":
-                    raise ProviderBlockedError(f"provider spend limit reached: {_provider_words(exc)}", "credit") from exc
+                    raise ProviderBlockedError(
+                        f"provider spend limit reached: {_provider_words(exc)}", "credit", usage_limit=True
+                    ) from exc
                 last_exc = exc
             except anthropic.BadRequestError as exc:
                 text = _error_text(exc).lower()
                 if any(k in text for k in ("credit balance", "usage limits", "billing")):
                     raise ProviderBlockedError(
-                        f"provider reports used-up credit or a usage limit: {_provider_words(exc)}", "credit"
+                        f"provider reports used-up credit or a usage limit: {_provider_words(exc)}",
+                        "credit",
+                        usage_limit="usage limit" in text,
                     ) from exc
                 raise LLMError(f"bad request: {_error_text(exc)[:300]}") from exc
             except anthropic.APIStatusError as exc:

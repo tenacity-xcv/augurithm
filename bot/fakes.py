@@ -108,6 +108,7 @@ class FakeLLM:
         self.calls: list[dict[str, Any]] = []
         self.fail_models: set[str] = set()  # models whose forecast answers are unparseable
         self.block_after_calls: int | None = None  # simulate "credit exhausted" after N calls
+        self.block_is_usage_limit = False  # ... or a reached spend limit of the account
         self._questions = {q.title: q for q in (questions or [])}
         self._counter = 0
 
@@ -120,6 +121,8 @@ class FakeLLM:
     async def call(self, *, model: str, system: str, user: str, meta: dict[str, Any] | None = None, **kwargs: Any) -> LLMResult:
         self._counter += 1
         if self.block_after_calls is not None and self._counter > self.block_after_calls:
+            if self.block_is_usage_limit:
+                raise ProviderBlockedError("simulated: usage limits reached", "credit", usage_limit=True)
             raise ProviderBlockedError("simulated: no credit", "credit")
         stage = (meta or {}).get("stage", "?")
         self.calls.append({"model": model, "stage": stage, "kwargs": kwargs})

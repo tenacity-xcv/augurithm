@@ -44,3 +44,20 @@ def test_unknown_floor_tier_is_rejected():
 
     with pytest.raises(ValueError):
         validate_config(replace(load_config(), floor_tier="no-such-tier"))
+
+
+def test_repository_variables_that_are_not_numbers_are_ignored(monkeypatch, capsys):
+    base = load_config()
+    for raw in ("100 USD", "100,5", "-1", "nan", "inf"):
+        monkeypatch.setenv("BOT_CALENDAR_MONTH_LIMIT_USD", raw)
+        monkeypatch.setenv("BOT_MONTHLY_BUDGET_USD", raw)
+        cfg = load_config()  # must not raise: a typing mistake would stop every run
+        assert cfg.calendar_month_limit_usd == base.calendar_month_limit_usd
+        assert cfg.monthly_budget_usd == base.monthly_budget_usd
+    assert "ignoring BOT_CALENDAR_MONTH_LIMIT_USD" in capsys.readouterr().err
+    monkeypatch.setenv("BOT_CALENDAR_MONTH_LIMIT_USD", " 250 ")
+    monkeypatch.setenv("BOT_MONTHLY_BUDGET_USD", "")
+    cfg = load_config()
+    assert cfg.calendar_month_limit_usd == 250.0 and cfg.monthly_budget_usd == base.monthly_budget_usd
+    monkeypatch.setenv("BOT_CALENDAR_MONTH_LIMIT_USD", "0")  # zero switches the limit off
+    assert load_config().calendar_month_limit_usd == 0.0

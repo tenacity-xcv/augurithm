@@ -48,18 +48,26 @@ def test_points_count_half_on_continuous_questions():
         assert math.isclose(analyze.points(0.02, 0.01, qtype), 50 * math.log(2))
 
 
-def test_continuous_position_is_the_cdf_at_the_outcome():
-    cdf = [0.1 + 0.8 * i / 10 for i in range(11)]  # 10% below the range, 10% above
+def test_outcome_interval_is_the_part_of_the_cdf_in_the_outcomes_bucket():
+    cdf = [0.1 + 0.8 * i / 10 for i in range(11)]  # 10 buckets, 10% below the range, 10% above
     scale = {"lower_bound": 0.0, "upper_bound": 100.0, "zero_point": None}
-    assert math.isclose(analyze.continuous_position(cdf, scale, "55", "numeric"), 0.1 + 0.8 * 0.55)
-    assert math.isclose(analyze.continuous_position(cdf, scale, "0", "numeric"), 0.1)
-    assert math.isclose(analyze.continuous_position(cdf, scale, "100", "numeric"), 0.9)
-    assert math.isclose(analyze.continuous_position(cdf, scale, "below_lower_bound", "numeric"), 0.05)
-    assert math.isclose(analyze.continuous_position(cdf, scale, "250", "numeric"), 0.95)
-    assert analyze.continuous_position(cdf, scale, "soon", "numeric") is None
-    # log scale: 10 is halfway between 1 and 100
+    lo, hi = analyze.outcome_interval(cdf, scale, "55", "numeric")
+    assert math.isclose(lo, 0.5) and math.isclose(hi, 0.58)
+    assert analyze.outcome_interval(cdf, scale, "below_lower_bound", "numeric") == (0.0, 0.1)
+    lo, hi = analyze.outcome_interval(cdf, scale, "250", "numeric")
+    assert math.isclose(lo, 0.9) and hi == 1.0
+    assert analyze.outcome_interval(cdf, scale, "soon", "numeric") is None
+    # log scale: 10 is the edge between the second and the third of four buckets
     log_scale = {"lower_bound": 1.0, "upper_bound": 100.0, "zero_point": 0.0}
-    assert math.isclose(analyze.continuous_position([0.0, 0.2, 0.6, 0.9, 1.0], log_scale, "10", "numeric"), 0.6)
+    assert analyze.outcome_interval([0.0, 0.2, 0.6, 0.9, 1.0], log_scale, "9", "numeric") == (0.2, 0.6)
+
+
+def test_share_inside_counts_the_part_of_a_bucket_in_a_band():
+    assert math.isclose(analyze.share_inside((0.2, 0.6), 0.25, 0.75), 0.35 / 0.4)
+    assert analyze.share_inside((0.8, 0.9), 0.25, 0.75) == 0.0
+    assert analyze.share_inside((0.3, 0.3), 0.25, 0.75) == 1.0  # an empty bucket counts where it lies
+    # a discrete question with 90% on one value: its outcome is no certain hit in the 50% interval
+    assert math.isclose(analyze.share_inside((0.05, 0.95), 0.25, 0.75), 0.5 / 0.9)
 
 
 def test_combine_follows_the_rules_of_the_bot():
@@ -190,14 +198,28 @@ def test_lineups_show_what_a_part_of_the_runs_would_have_scored(tmp_path):
 def test_calibration_of_continuous_questions(tmp_path):
     scale = {"lower_bound": 0.0, "upper_bound": 10.0, "zero_point": None,
              "open_lower_bound": False, "open_upper_bound": False}
-    cdf = [i / 10 for i in range(11)]  # flat: the position of an outcome is outcome / 10
-    for qid, outcome in enumerate(["0.2", "3", "4", "6", "9.8"], start=1):
+    cdf = [i / 100 for i in range(101)]  # flat over 100 narrow buckets: outcome x sits at height x / 10
+    for qid, outcome in enumerate(["0.25", "3.05", "4.05", "6.05", "9.85"], start=1):
         _write(tmp_path, qid, {"resolution": outcome, "scores": {"spot_peer_score": 1.0}, "type": "numeric"},
                {"type": "numeric", "method": "mixture", "final": cdf, "final_raw": None, "scale": scale,
                 "runs": [{"model": "claude-a", "ok": True, "value": {"50": 5}, "cdf": cdf, "usd": 0.05}]})
     report = analyze.build_report(analyze.load_state(tmp_path))
     assert "| submitted forecast | 5 | 60% | 60% | 20% | 20% | 60% |" in report
+    assert "| submitted forecast, numeric and date only | 5 | 60% | 60% | 20% | 20% | 60% |" in report
     assert "| single runs of a | 5 | 60% | 60% | 20% | 20% | 60% |" in report
+
+
+def test_calibration_counts_a_discrete_outcome_by_the_share_of_its_bucket(tmp_path):
+    # three possible values with 5%, 90% and 5%: the middle one happened
+    scale = {"lower_bound": -0.5, "upper_bound": 2.5, "zero_point": None,
+             "open_lower_bound": False, "open_upper_bound": False}
+    cdf = [0.0, 0.05, 0.95, 1.0]
+    _write(tmp_path, 1, {"resolution": "1", "scores": {"spot_peer_score": 1.0}, "type": "discrete"},
+           {"type": "discrete", "method": "mixture", "final": cdf, "final_raw": None, "scale": scale,
+            "runs": [{"model": "claude-a", "ok": True, "value": {"50": 1}, "cdf": cdf, "usd": 0.05}]})
+    report = analyze.build_report(analyze.load_state(tmp_path))
+    # 0.5 of the bucket's 0.9 lies in the central 50% interval, all of it in the central 90%
+    assert "| submitted forecast, discrete only | 1 | 56% | 100% | 0% | 0% | 50% |" in report
 
 
 def test_calibration_section_without_continuous_questions(tmp_path):

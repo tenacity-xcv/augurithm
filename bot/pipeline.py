@@ -42,6 +42,7 @@ class Context:
     plan_lock: asyncio.Lock = field(default_factory=asyncio.Lock)
     provider_blocked: str | None = None
     provider_message: str | None = None  # what the provider said when it blocked (account state, no forecast content)
+    provider_usage_limit: bool = False  # the block was a spend limit of the account, not used-up credit
     budget_stopped: bool = False
     results: list[dict[str, Any]] = field(default_factory=list)
 
@@ -185,6 +186,7 @@ async def process_question(ctx: Context, q: Q, record: dict[str, Any]) -> dict[s
             logger.error("provider blocked (%s): %s", exc.kind, str(exc)[:300])
         ctx.provider_blocked = exc.kind
         ctx.provider_message = str(exc)[:300]
+        ctx.provider_usage_limit = ctx.provider_usage_limit or bool(getattr(exc, "usage_limit", False))
         # not the question's fault: it must stay eligible for the moment requests work again
         record["attempts"] = max(0, int(record.get("attempts", 1)) - 1)
         record.update({"status": "failed", "last_error": f"provider blocked ({exc.kind})"})

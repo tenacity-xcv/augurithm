@@ -21,6 +21,15 @@ Two periods limit the spending. The credit renews on a fixed day of the month (t
 billing cycle), and the provider also caps the spend per calendar month. Each period
 gets its own plan (what is left in it, and the questions expected until it ends), and
 the question gets the cheaper of the two tiers.
+
+The configured limit of the calendar month paces the spending; the provider enforces
+it. The bot's ledger runs a few per cent ahead of the provider's count, so:
+  - ledger at the limit, provider still accepting: cheapest tier, no stop;
+  - the provider has refused a request in this month: the limit is reached, whatever
+    the ledger says. Requests that are refused cost nothing, and if one is accepted
+    again the limit was raised, so the billing cycle alone decides until the month ends
+    or the configured limit is raised (then the month is planned with the new value);
+  - ledger far beyond the configured value: that value is not the provider's limit.
 """
 
 from __future__ import annotations
@@ -31,7 +40,7 @@ from datetime import date, datetime, timedelta
 from typing import Any, Iterable
 
 from .config import Config, Tier, Tournament
-from .state import UTC, State, parse_iso
+from .state import UTC, State, iso, parse_iso
 
 PRIOR_WEIGHT_DAYS = 10.0  # how many days of evidence the prior rate is worth
 OBSERVATION_WINDOW_DAYS = 14.0
@@ -41,6 +50,11 @@ MIN_WEIGHTED_DEMAND = 5.0  # never assume fewer weighted questions than this are
 # for this many more questions than expected (whichever is larger).
 FLOOR_MARGIN_QUESTIONS = 2.0
 FLOOR_MARGIN_SHARE = 0.15
+# Spend accepted by the provider this far beyond the configured limit of the calendar
+# month shows that the configured value is out of date (the ledger itself counts about
+# 3% more than the provider).
+MONTH_LIMIT_TOLERANCE = 0.05
+MONTH_LIMIT_REFUSAL = "month_limit_refusal"  # key in meta.json
 ROUND_GAP_DAYS = 5.0  # a gap this long between arrivals marks a new round
 
 
@@ -135,6 +149,39 @@ class Brake:
     def month_spent(self, now: datetime) -> float:
         start, end = month_bounds(now)
         return self.state.spent_between(start, end) * self.cfg.cost_safety_factor
+
+    def note_limit_refusal(self, now: datetime) -> None:
+        """The provider refused a request because its limit of the calendar month is reached.
+
+        The entry keeps the configured limit of that moment: the refusal overrides the
+        configured value until that value is raised (see `plan`)."""
+        meta = self.state.load_json("meta.json", {})
+        month = month_bounds(now)[0].strftime("%Y-%m")
+        configured = float(self.cfg.calendar_month_limit_usd or 0.0)
+        previous = meta.get(MONTH_LIMIT_REFUSAL)
+        first = iso(now)
+        if (
+            isinstance(previous, dict)
+            and previous.get("month") == month
+            and previous.get("limit_usd") == configured
+            and previous.get("at")
+        ):
+            first = previous["at"]  # refused all along: keep the moment it began
+        meta[MONTH_LIMIT_REFUSAL] = {
+            "at": first,
+            "last_at": iso(now),
+            "month": month,
+            "month_spent_usd": round(self.state.spent_between(*month_bounds(now)), 4),
+            "limit_usd": configured,
+        }
+        self.state.save_json("meta.json", meta)
+
+    def limit_refusal(self, now: datetime) -> dict[str, Any] | None:
+        """The provider's refusal recorded for the calendar month of `now`, if any."""
+        entry = self.state.load_json("meta.json", {}).get(MONTH_LIMIT_REFUSAL)
+        if isinstance(entry, dict) and entry.get("month") == month_bounds(now)[0].strftime("%Y-%m"):
+            return entry
+        return None
 
     # ------------------------------------------------------- expected question flow
     def _arrivals(self, records: Iterable[dict[str, Any]], tournament: Tournament) -> list[datetime]:
@@ -293,15 +340,37 @@ class Brake:
         limit = self.month_limit()
         if limit is None or plan.stop:
             return plan
-        month_left = limit - self.month_spent(now) - committed_usd
-        if month_left < self.expected_tier_costs()[tiers[0].name]:
-            # By the ledger the limit of this calendar month is reached. The provider has
-            # the last word: it refuses requests until the month ends or the limit is
-            # raised. Until then the plan follows the billing cycle alone, so that the bot
-            # carries on by itself as soon as requests are accepted again.
+        refusal = self.limit_refusal(now)
+        if refusal is not None and limit <= float(refusal.get("limit_usd") or limit):
+            # The provider has refused a request in this calendar month, and the configured
+            # limit has not been raised since. Until the month ends the provider decides: a
+            # refused request costs nothing, and an accepted one means that its limit was
+            # raised. The billing cycle alone sets the tier.
             return plan
-        _, month_end = month_bounds(now)
-        by_month = self._plan_period(tournament_key, now, month_left, month_end, question_weight, minutes_to_close)
+        spent = self.month_spent(now)
+        if spent >= limit * self.cfg.cost_safety_factor * (1.0 + MONTH_LIMIT_TOLERANCE):
+            # accepted far beyond the configured value: it is not the provider's limit
+            return plan
+        costs = self.expected_tier_costs()
+        cheapest = tiers[0]
+        ledger_left = limit - spent
+        by_month = None
+        if ledger_left >= costs[cheapest.name]:
+            _, month_end = month_bounds(now)
+            by_month = self._plan_period(
+                tournament_key, now, ledger_left - committed_usd, month_end, question_weight, minutes_to_close
+            )
+        if by_month is None or by_month.stop:
+            # At the limit by the ledger, or the rest is handed out to questions in work:
+            # the cheapest tier, and no stop, because the ledger runs ahead of the provider.
+            return Plan(
+                tier=cheapest,
+                allowance_usd=costs[cheapest.name],
+                remaining_usd=max(0.0, ledger_left - committed_usd),
+                expected_cost_usd=costs[cheapest.name],
+                weighted_demand=plan.weighted_demand,
+                reason="limit of the calendar month reached by the ledger: cheapest tier",
+            )
         mine, other = names.index(plan.tier.name), names.index(by_month.tier.name)
         if other < mine or (other == mine and by_month.allowance_usd < plan.allowance_usd):
             by_month.reason += " (calendar month)"
@@ -415,6 +484,7 @@ class Brake:
             "month": month_bounds(now)[0].strftime("%Y-%m"),
             "month_spent_usd": round(self.month_spent(now), 2),
             "month_limit_usd": self.month_limit(),
+            "month_limit_refused_at": (self.limit_refusal(now) or {}).get("at"),
         }
 
 

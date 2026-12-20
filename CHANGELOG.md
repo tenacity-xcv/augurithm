@@ -8,9 +8,9 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   forecast of the strongest model, `claude-fable-5-2` (`T2-single`). With a large
   budget surplus the bot uses deeper research by a stronger research model and three
   forecasts of the strongest model (`T3-deep`). Until now the configurations from the
-  third on combined one run of the small model and two of the middle model, and the two
-  richer ones added two or three runs of the strongest (`T2-standard`, `T3-thorough`,
-  `T4-max`). Reason: the paired comparison on the 62 resolved questions that all three
+  third on combined one run of the small model (`claude-sonnet-5-5`) and two of the
+  middle model (`claude-opus-5-5`), and the two richer ones added two or three runs of
+  the strongest (`T2-standard`, `T3-thorough`, `T4-max`). Reason: the paired comparison on the 62 resolved questions that all three
   models had forecast (57 of the MiniBench round of 2026-11-30, 5 of the Fall
   tournament). The runs of the strongest model alone would have scored 3.0 ± 1.8 points
   per question more than the submitted combination (better on 42 questions, worse on
@@ -19,11 +19,16 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   without both +3.0). Nearly all of these questions come from a single MiniBench round,
   so the size of the effect is uncertain; the next rounds are compared with it.
   Research, prompts, parsing, bounds and the rules of aggregation are unchanged; a
-  single run is the forecast. The two cheapest configurations (`T0-minimal`, `T1-lean`),
-  used only when the budget is nearly spent, are unchanged.
-- Forecasting: no configuration with two runs any more. On the same questions a second
-  run of the same model added 0.4 points; at its price it would use up the reserve that
-  late questions of a season need.
+  single run is the forecast. The two cheapest configurations are unchanged: one
+  forecast of `claude-sonnet-5-5` (`T0-minimal`), and two forecasts of it combined with
+  one of `claude-opus-5-5` (`T1-lean`). They are used when the budget does not cover
+  the standard configuration for every question still expected, and for a question that
+  closes in less than 25 minutes when the bot gets to it (it then gets `T1-lean` at
+  most; this rule is unchanged and has not applied to any of the 199 questions closed
+  so far, which were all forecast more than two and a half hours before they closed).
+- Forecasting: no configuration with two runs of the strongest model any more. On the
+  same questions a second run of the same model added 0.4 points; at its price it would
+  use up the reserve that late questions of a season need.
 - Budget brake: no question gets less than `T2-single` while the remaining budget can
   pay that configuration for every question still expected, with a margin (`floor_tier`
   in `config.toml`). Otherwise a question of low weight in its tournament, or one of
@@ -38,13 +43,14 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   the brake dropped the round from its plan at the moment it was due; a question of
   the other tournament that arrived before the round's first question would have been
   given the most expensive configuration. This had not happened yet.
-- Private comment: reads "one forecast" when a configuration makes a single forecast.
+- Private comment: reads "one forecast" when the forecast comes from a single run.
 - Analysis (`bot/analyze.py`, no effect on forecasts): paired comparisons count
   numeric, discrete and date questions with half the weight, as the tournament does
   (the recorded baseline scores of all 33 resolved questions of these types equal
   Metaculus' halved log score); until now they were counted in full. New tables: what
   a part of the runs would have scored, and where the outcomes fell in the numeric
-  forecast distributions.
+  forecast distributions (an outcome of a discrete question is counted by the share of
+  its value's probability that lies in each band).
 - Operation: deadline of the temporary trigger 2027-01-05.
 - Outage since 2026-12-20 10:19 UTC: the model provider refuses every request ("You
   have reached your specified API usage limits. You will regain access on 2027-01-01 at
@@ -56,13 +62,24 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
 - Budget brake: plans the calendar month as well (`calendar_month_limit_usd` in
   `config.toml`, 100 USD, inferred from the ledger at the moment of the refusal). A
   question gets the cheaper of the two configurations that the billing cycle and the
-  calendar month allow. Once the ledger shows the month's limit as reached, the bot
-  keeps trying with the plan of the billing cycle, so that it carries on by itself as
-  soon as the provider accepts requests again.
+  calendar month allow. The configured value paces the spending and the provider
+  enforces its limit, so the brake does not stop at that value:
+  - when the ledger reaches it, the bot goes on with the cheapest configuration (the
+    ledger counts about 3% more than the provider);
+  - once the provider has refused a request, the billing cycle alone sets the
+    configuration for the rest of that month, or until the configured value is raised.
+    Refused requests cost nothing, and the bot carries on by itself as soon as the
+    provider accepts requests again (the refusal is recorded in `meta.json` on the
+    `state` branch and shown in `STATUS.md`);
+  - if the provider accepts spend more than 5% beyond the configured value, that value
+    is out of date and is ignored.
 - Operation: when the model provider refuses requests for a billing reason, the alarm
   and the log quote the provider's message, so that used-up credit and a reached spend
   limit can be told apart. Such a refusal no longer counts as a failed attempt of the
   question: the question stays eligible for the moment requests work again.
+- Operation: a repository variable for the budget or the limit (`MONTHLY_BUDGET_USD`,
+  `CALENDAR_MONTH_LIMIT_USD`) that is not a number of at least zero is ignored with a
+  warning in the log instead of stopping every run.
 
 ## 2026-12-13: budget brake knows when the season's questions end; operation
 
