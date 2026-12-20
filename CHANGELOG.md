@@ -2,7 +2,7 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
-## 2026-12-20: forecasts come from the strongest model alone
+## 2026-12-20: forecasts come from the strongest model alone; spend limit per calendar month
 
 - Forecasting: the standard configuration is now research as before, followed by one
   forecast of the strongest model, `claude-fable-5-2` (`T2-single`). With a large
@@ -46,10 +46,23 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   a part of the runs would have scored, and where the outcomes fell in the numeric
   forecast distributions.
 - Operation: deadline of the temporary trigger 2027-01-05.
+- Outage since 2026-12-20 10:19 UTC: the model provider refuses every request ("You
+  have reached your specified API usage limits. You will regain access on 2027-01-01 at
+  00:00 UTC"). The account has a spend limit per calendar month, apart from the credit
+  that renews on the 9th. The budget brake planned the billing cycle only: the 55 USD
+  spent from 1 to 8 December had come out of the previous cycle's credit, so the cycle
+  looked half unspent when December's limit was reached. No forecasts are made until
+  the provider accepts requests again.
+- Budget brake: plans the calendar month as well (`calendar_month_limit_usd` in
+  `config.toml`, 100 USD, inferred from the ledger at the moment of the refusal). A
+  question gets the cheaper of the two configurations that the billing cycle and the
+  calendar month allow. Once the ledger shows the month's limit as reached, the bot
+  keeps trying with the plan of the billing cycle, so that it carries on by itself as
+  soon as the provider accepts requests again.
 - Operation: when the model provider refuses requests for a billing reason, the alarm
   and the log quote the provider's message, so that used-up credit and a reached spend
-  limit of the account can be told apart (on 2026-12-20 the provider refused requests
-  while the bot's ledger showed half of the monthly budget as unspent).
+  limit can be told apart. Such a refusal no longer counts as a failed attempt of the
+  question: the question stays eligible for the moment requests work again.
 
 ## 2026-12-13: budget brake knows when the season's questions end; operation
 

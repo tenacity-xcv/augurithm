@@ -185,6 +185,8 @@ async def process_question(ctx: Context, q: Q, record: dict[str, Any]) -> dict[s
             logger.error("provider blocked (%s): %s", exc.kind, str(exc)[:300])
         ctx.provider_blocked = exc.kind
         ctx.provider_message = str(exc)[:300]
+        # not the question's fault: it must stay eligible for the moment requests work again
+        record["attempts"] = max(0, int(record.get("attempts", 1)) - 1)
         record.update({"status": "failed", "last_error": f"provider blocked ({exc.kind})"})
         outcome["result"] = "provider-blocked"
     except (_QuestionFailed, AggregationError, NumericError) as exc:

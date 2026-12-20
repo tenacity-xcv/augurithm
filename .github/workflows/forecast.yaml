@@ -54,6 +54,7 @@ jobs:
           BOT_STATE_DIR: state
           BOT_STATE_PUSH: "1"
           BOT_MONTHLY_BUDGET_USD: ${{ vars.MONTHLY_BUDGET_USD }}
+          BOT_CALENDAR_MONTH_LIMIT_USD: ${{ vars.CALENDAR_MONTH_LIMIT_USD }}
           BOT_PAUSED: ${{ vars.BOT_PAUSED }}
       - name: Save state
         if: always()

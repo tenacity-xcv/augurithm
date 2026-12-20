@@ -16,6 +16,11 @@ How it decides, per question:
 
 The expected number of questions is a prior from the tournament pages that is updated
 with what the bot actually observes, so the plan corrects itself over time.
+
+Two periods limit the spending. The credit renews on a fixed day of the month (the
+billing cycle), and the provider also caps the spend per calendar month. Each period
+gets its own plan (what is left in it, and the questions expected until it ends), and
+the question gets the cheaper of the two tiers.
 """
 
 from __future__ import annotations
@@ -54,6 +59,14 @@ def cycle_bounds(now: datetime, cycle_day: int) -> tuple[datetime, datetime]:
     y, m = _month_add(start.year, start.month, 1)
     end = datetime(y, m, cycle_day, tzinfo=UTC)
     return start, end
+
+
+def month_bounds(now: datetime) -> tuple[datetime, datetime]:
+    """Start (inclusive) and end (exclusive) of the calendar month (UTC) that contains `now`."""
+    now = now.astimezone(UTC)
+    start = datetime(now.year, now.month, 1, tzinfo=UTC)
+    y, m = _month_add(now.year, now.month, 1)
+    return start, datetime(y, m, 1, tzinfo=UTC)
 
 
 @dataclass
@@ -111,6 +124,17 @@ class Brake:
 
     def remaining(self, now: datetime) -> float:
         return self.budget() - self.spent(now)
+
+    def month_limit(self) -> float | None:
+        """The provider's spend limit per calendar month, if one is configured."""
+        limit = self.cfg.calendar_month_limit_usd
+        if self.budget_override_usd is not None or not limit or limit <= 0:
+            return None
+        return float(limit)
+
+    def month_spent(self, now: datetime) -> float:
+        start, end = month_bounds(now)
+        return self.state.spent_between(start, end) * self.cfg.cost_safety_factor
 
     # ------------------------------------------------------- expected question flow
     def _arrivals(self, records: Iterable[dict[str, Any]], tournament: Tournament) -> list[datetime]:
@@ -201,9 +225,10 @@ class Brake:
             next_start += round_len
         return expected
 
-    def expected_remaining(self, now: datetime) -> dict[str, float]:
-        """Expected number of further questions per tournament until the cycle ends."""
-        _, end = cycle_bounds(now, self.cfg.cycle_day)
+    def expected_remaining(self, now: datetime, until: datetime | None = None) -> dict[str, float]:
+        """Expected number of further questions per tournament until `until` (default:
+        the end of the billing cycle)."""
+        end = until if until is not None else cycle_bounds(now, self.cfg.cycle_day)[1]
         records = self.state.all_questions()
         out: dict[str, float] = {}
         for t in self.cfg.tournaments:
@@ -259,11 +284,45 @@ class Brake:
         committed_usd: allowances already handed to questions that are being worked
         on in parallel and have not been booked in the ledger yet.
         """
+        tiers = list(self.cfg.tiers)
+        names = [t.name for t in tiers]
+        _, cycle_end = cycle_bounds(now, self.cfg.cycle_day)
+        plan = self._plan_period(
+            tournament_key, now, self.remaining(now) - committed_usd, cycle_end, question_weight, minutes_to_close
+        )
+        limit = self.month_limit()
+        if limit is None or plan.stop:
+            return plan
+        month_left = limit - self.month_spent(now) - committed_usd
+        if month_left < self.expected_tier_costs()[tiers[0].name]:
+            # By the ledger the limit of this calendar month is reached. The provider has
+            # the last word: it refuses requests until the month ends or the limit is
+            # raised. Until then the plan follows the billing cycle alone, so that the bot
+            # carries on by itself as soon as requests are accepted again.
+            return plan
+        _, month_end = month_bounds(now)
+        by_month = self._plan_period(tournament_key, now, month_left, month_end, question_weight, minutes_to_close)
+        mine, other = names.index(plan.tier.name), names.index(by_month.tier.name)
+        if other < mine or (other == mine and by_month.allowance_usd < plan.allowance_usd):
+            by_month.reason += " (calendar month)"
+            return by_month
+        return plan
+
+    def _plan_period(
+        self,
+        tournament_key: str,
+        now: datetime,
+        remaining: float,
+        period_end: datetime,
+        question_weight: float,
+        minutes_to_close: float | None,
+    ) -> Plan:
+        """The plan for one spending period: `remaining` is what is left in it, and the
+        questions expected until `period_end` share it."""
         cfg = self.cfg
         tiers = list(cfg.tiers)
         cheapest = tiers[0]
         costs = self.expected_tier_costs()
-        remaining = self.remaining(now) - committed_usd
 
         t = cfg.tournament(tournament_key)
         weight = (t.weight if t else 0.5) * max(0.1, min(2.0, question_weight or 1.0))
@@ -271,7 +330,7 @@ class Brake:
         if self.budget_override_usd is not None:
             expected = {}
         else:
-            expected = self.expected_remaining(now)
+            expected = self.expected_remaining(now, period_end)
         demand = 0.0
         count = 0.0
         for key, n in expected.items():
@@ -308,7 +367,7 @@ class Brake:
         reason = "richest tier within allowance"
 
         # The allowance is small for a question of low weight, and for the last questions
-        # of a cycle (the demand above never drops below MIN_WEIGHTED_DEMAND). Such a
+        # of a period (the demand above never drops below MIN_WEIGHTED_DEMAND). Such a
         # question still gets the configured floor tier, or the richest tier below it,
         # if the budget can pay that tier for every question still expected, this one
         # and a margin included: the steps of the ladder up to the floor tier add far
@@ -353,6 +412,9 @@ class Brake:
             "remaining_usd": round(self.budget() - spent, 2),
             "expected_questions": {k: round(v, 1) for k, v in expected.items()},
             "tier_costs_usd": {k: round(v, 3) for k, v in self.expected_tier_costs().items()},
+            "month": month_bounds(now)[0].strftime("%Y-%m"),
+            "month_spent_usd": round(self.month_spent(now), 2),
+            "month_limit_usd": self.month_limit(),
         }
 
 

@@ -70,6 +70,8 @@ class Config:
     # No question gets less than this tier while the budget can pay it for every question
     # still expected (None = no such floor).
     floor_tier: str | None
+    # The provider's spend limit per calendar month (UTC); 0 = none.
+    calendar_month_limit_usd: float
 
     live: bool
     max_parallel_questions: int
@@ -169,6 +171,11 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
         max_usd_per_question=float(b["max_usd_per_question"]),
         max_share_of_remaining=float(b["max_share_of_remaining"]),
         floor_tier=(str(b["floor_tier"]) if b.get("floor_tier") else None),
+        calendar_month_limit_usd=(
+            _env_float("BOT_CALENDAR_MONTH_LIMIT_USD")
+            if _env_float("BOT_CALENDAR_MONTH_LIMIT_USD") is not None
+            else float(b.get("calendar_month_limit_usd", 0.0))
+        ),
         live=bool(r.get("live", False)),
         max_parallel_questions=int(r["max_parallel_questions"]),
         max_parallel_llm_calls=int(r["max_parallel_llm_calls"]),
@@ -205,6 +212,8 @@ def validate_config(cfg: Config) -> None:
         raise ValueError("config: cycle_day must be between 1 and 28")
     if cfg.monthly_budget_usd < 0:
         raise ValueError("config: monthly_budget_usd must not be negative")
+    if cfg.calendar_month_limit_usd < 0:
+        raise ValueError("config: calendar_month_limit_usd must not be negative")
     costs = [t.est_usd for t in cfg.tiers]
     if costs != sorted(costs):
         raise ValueError("config: tiers must be listed from cheapest to most expensive")

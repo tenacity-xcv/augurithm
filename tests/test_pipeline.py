@@ -153,6 +153,15 @@ def test_provider_block_stops_cleanly(tmp_path):
     assert ctx.provider_blocked == "credit"
     assert ctx.provider_message == "simulated: no credit"  # the provider's words are kept for the alarm
     assert metaculus.forecasts == {}
+    # a refusal by the provider does not use up the question's attempts
+    assert ctx.state.load_question(q.question_id)["attempts"] == 0
+    for _ in range(ctx.cfg.max_attempts_per_question + 2):
+        run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    assert all((ctx.state.load_question(x.question_id) or {}).get("attempts", 0) == 0 for x in questions)
+    ctx.llm.block_after_calls = None  # requests work again: the open questions are still forecast
+    ctx.provider_blocked = None
+    run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    assert len(metaculus.forecasts) == len(questions)
 
 
 def test_alarm_for_a_blocked_provider_quotes_the_provider(tmp_path):

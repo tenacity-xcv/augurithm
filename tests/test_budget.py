@@ -14,11 +14,12 @@ def dt(*args):
 
 
 def make(tmp_path, **overrides):
-    cfg = load_config()
-    if overrides:
-        from dataclasses import replace
+    """Config, state and brake. The provider's limit per calendar month is switched off
+    unless a test asks for it: most tests are about one billing cycle."""
+    from dataclasses import replace
 
-        cfg = replace(cfg, **overrides)
+    overrides.setdefault("calendar_month_limit_usd", 0.0)
+    cfg = replace(load_config(), **overrides)
     state = State(tmp_path)
     return cfg, state, Brake(cfg, state)
 
@@ -56,6 +57,92 @@ def test_safety_factor_scales_spend(tmp_path):
     cfg, state, brake = make(tmp_path, cycle_day=14, cost_safety_factor=1.2)
     spend(state, dt(2026, 12, 15), 10.0)
     assert brake.spent(dt(2026, 12, 16)) == pytest.approx(12.0)
+
+
+# ------------------------------------------------------- limit per calendar month
+def test_month_bounds():
+    from bot.budget import month_bounds
+
+    assert month_bounds(dt(2026, 12, 20, 10)) == (dt(2026, 12, 1), dt(2027, 1, 1))
+    assert month_bounds(dt(2027, 1, 1)) == (dt(2027, 1, 1), dt(2027, 2, 1))
+    assert month_bounds(dt(2027, 2, 28, 23, 59)) == (dt(2027, 2, 1), dt(2027, 3, 1))
+
+
+def test_calendar_month_limit_binds_although_the_cycle_has_money(tmp_path):
+    # December 2026 as it happened: 55 USD from 1 to 8 December came out of the previous
+    # cycle's credit, the new cycle started on the 9th and looked half full on the 20th.
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    names = [t.name for t in cfg.tiers]
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 41.0)
+    now = dt(2026, 12, 19, 12)
+    assert brake.remaining(now) == pytest.approx(59.0)  # the billing cycle looks comfortable
+    assert brake.month_spent(now) == pytest.approx(96.0)  # the calendar month is nearly used up
+    plan = brake.plan("fall-futureeval-2026", now)
+    unlimited = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    assert names.index(plan.tier.name) < names.index(unlimited.tier.name)
+    assert plan.reason.endswith("(calendar month)")
+    assert plan.remaining_usd == pytest.approx(4.0)
+    assert not plan.stop
+
+
+def replace_limit(cfg, limit):
+    from dataclasses import replace
+
+    return replace(cfg, calendar_month_limit_usd=limit)
+
+
+def test_calendar_month_limit_would_have_slowed_december_down_in_time(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    names = [t.name for t in cfg.tiers]
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 12), 6.0)
+    # 14 December, a MiniBench round starts: 39 USD are left in the calendar month for it
+    now = dt(2026, 12, 14, 2)
+    plan = brake.plan("minibench", now)
+    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("minibench", now)
+    assert names.index(plan.tier.name) < names.index(by_cycle.tier.name)
+    expected = sum(brake.expected_remaining(now, dt(2027, 1, 1)).values())
+    assert plan.expected_cost_usd * expected <= 39.0  # this tier fits for every question of the month
+
+
+def test_cycle_binds_when_the_calendar_month_has_room(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 20), 95.0)  # the credit of the cycle is nearly used up ...
+    now = dt(2027, 1, 3)  # ... and a new calendar month has begun
+    assert brake.month_spent(now) == 0.0
+    plan = brake.plan("fall-futureeval-2026", now)
+    same = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    assert plan.tier.name == same.tier.name and plan.allowance_usd == pytest.approx(same.allowance_usd)
+    assert not plan.reason.endswith("(calendar month)")
+
+
+def test_when_the_ledger_is_at_the_limit_the_provider_decides(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 47.7)  # 102.70 in the calendar month, 47.70 in the cycle
+    now = dt(2026, 12, 20, 11)
+    plan = brake.plan("fall-futureeval-2026", now)
+    by_cycle = Brake(replace_limit(cfg, 0.0), state).plan("fall-futureeval-2026", now)
+    # no stop of its own: if the provider accepts requests again (limit raised), the bot goes on
+    assert not plan.stop
+    assert plan.tier.name == by_cycle.tier.name
+
+
+def test_summary_shows_the_calendar_month(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9, calendar_month_limit_usd=100.0)
+    spend(state, dt(2026, 12, 2), 55.0)
+    spend(state, dt(2026, 12, 15), 47.7)
+    info = brake.summary(dt(2026, 12, 20, 11))
+    assert info["month"] == "2026-12" and info["month_limit_usd"] == 100.0
+    assert info["month_spent_usd"] == pytest.approx(102.7)
+    assert info["spent_usd"] == pytest.approx(47.7)
+    from bot.housekeeping import status_markdown
+
+    text = status_markdown({"updated": "x", "budget": info, "tournaments": {}, "alarms": {}, "last_run": {}})
+    assert "- Calendar month 2026-12: spent $102.70 of the provider's limit of $100.00 per calendar month" in text
+    plain = Brake(replace_limit(cfg, 0.0), state).summary(dt(2026, 12, 20, 11))
+    assert plain["month_limit_usd"] is None
 
 
 # ------------------------------------------------------------------- expected questions

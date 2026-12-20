@@ -48,7 +48,9 @@ kept current; significant changes are dated in [CHANGELOG.md](CHANGELOG.md).
 The bot has a fixed monthly budget. Before each question it derives an allowance from
 the remaining budget, the expected number of further questions until the budget
 renews (a tournament whose questions end earlier is counted only until then), and the
-relative value of the tournament, and picks the richest configuration that fits. No
+relative value of the tournament, and picks the richest configuration that fits. It
+does this for the billing cycle of its credit and for the provider's spend limit per
+calendar month, and takes the cheaper result. No
 question gets less than the standard configuration (research, then one forecast of the
 strongest model) while the budget can pay that configuration for every question still
 expected. Configurations differ in the research model and depth and in the number of

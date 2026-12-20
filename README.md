@@ -43,7 +43,9 @@ delays. An idle run takes about a minute and costs nothing.
 
 Everything tunable is in [`config.toml`](config.toml). The monthly budget is the
 single value `monthly_budget_usd`; the repository variable `MONTHLY_BUDGET_USD`
-overrides it without a commit. If the provider's billing page shows a different
+overrides it without a commit. The provider may also cap the spend per calendar month
+in its console: that limit goes into `calendar_month_limit_usd` (repository variable
+`CALENDAR_MONTH_LIMIT_USD`), so that the budget brake plans for it as well. If the provider's billing page shows a different
 amount spent than the bot's ledger, book the difference with the manual workflow
 (command `adjust`, arguments `--usd 3.20 --note reason`).
 
@@ -65,9 +67,11 @@ tournament is worth relative to the others. From that it derives an allowance an
 picks the richest configuration ("tier": which models, how many independent
 forecasts, how much research) whose real average cost fits the allowance. No question
 gets less than the standard configuration (`floor_tier`) while the budget can pay it
-for every question still expected. Real costs come from the ledger, so the plan
-corrects itself. If the budget is used up, the bot stops forecasting and raises an
-alarm; it never continues on credit.
+for every question still expected. Two periods limit the spending, the billing cycle
+of the credit and the provider's limit per calendar month; each is planned on its own,
+and a question gets the cheaper of the two configurations. Real costs come from the
+ledger, so the plan corrects itself. If the budget is used up, the bot stops
+forecasting and raises an alarm; it never continues on credit.
 
 ## If something goes wrong
 

@@ -449,6 +449,13 @@ def status_markdown(status: dict[str, Any]) -> str:
         "",
         f"- Cycle: {b['cycle_start']} to {b['cycle_end']} ({b['days_left']} days left)",
         f"- Spent: ${b['spent_usd']:.2f} of ${b['budget_usd']:.2f} (remaining ${b['remaining_usd']:.2f})",
+    ]
+    if b.get("month_limit_usd"):
+        lines.append(
+            f"- Calendar month {b.get('month')}: spent ${b.get('month_spent_usd', 0.0):.2f} of the provider's "
+            f"limit of ${b['month_limit_usd']:.2f} per calendar month"
+        )
+    lines += [
         "- Expected further questions this cycle: "
         + (", ".join(f"{k}: {v}" for k, v in b["expected_questions"].items()) or "n/a"),
         "- Average cost per question by tier: " + ", ".join(f"{k} ${v:.2f}" for k, v in b["tier_costs_usd"].items()),

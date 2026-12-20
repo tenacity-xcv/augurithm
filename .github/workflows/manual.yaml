@@ -68,6 +68,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           BOT_STATE_DIR: state
           BOT_STATE_PUSH: "1"
+          BOT_CALENDAR_MONTH_LIMIT_USD: ${{ vars.CALENDAR_MONTH_LIMIT_USD }}
       - name: Save state
         if: always()
         run: |
