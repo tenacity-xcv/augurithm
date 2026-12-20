@@ -11,15 +11,16 @@ cycle_day = 9
 # It is separate from the credit: on 2026-12-20 the provider refused every request
 # ("You have reached your specified API usage limits. You will regain access on
 # 2027-01-01") while half of the credit of the cycle was left, because the spend of
-# 1 to 8 December had come out of the previous cycle's credit. The value is inferred:
-# the ledger showed 102.70 USD for December at that moment, and it counts about 3% more
-# than the provider. The repository variable CALENDAR_MONTH_LIMIT_USD overrides it
-# without a commit.
+# 1 to 8 December had come out of the previous cycle's credit. The ledger showed 102.70
+# USD for December at that moment (it counts about 3% more than the provider), so the
+# limit stood at 100. It was raised to 200 on the same day: two cycles of credit cannot
+# exceed that within one calendar month. The repository variable
+# CALENDAR_MONTH_LIMIT_USD overrides the value without a commit.
 # The value paces the spending and is no cap of its own: the provider enforces its
 # limit. When the ledger reaches the value, the bot goes on with the cheapest tier. Once
 # the provider has refused a request, the billing cycle alone sets the tier for the rest
 # of that month, or until this value is raised (see bot/budget.py).
-calendar_month_limit_usd = 100.0
+calendar_month_limit_usd = 200.0
 # Multiplier applied to our own cost estimates before comparing against the budget.
 # 1.0 = trust the token accounting; raise it if the provider's billing page shows more.
 cost_safety_factor = 1.0

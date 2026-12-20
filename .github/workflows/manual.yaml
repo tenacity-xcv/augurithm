@@ -12,6 +12,7 @@ on:
           - test
           - url
           - housekeeping
+          - standing
           - probe
           - alarm-test
           - adjust

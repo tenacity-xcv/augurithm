@@ -21,7 +21,7 @@ import sys
 import time
 from typing import Any
 
-from . import housekeeping, notice
+from . import housekeeping, notice, standing
 from .alarm import Alarms
 from .budget import Brake
 from .config import Config, Tournament, load_config
@@ -576,6 +576,20 @@ def cmd_housekeeping(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_standing(args: argparse.Namespace) -> int:
+    """Read the leaderboards of the bot's tournaments and store where it stands."""
+    import json
+
+    cfg = load_config()
+    ctx = build_context(args, cfg, publish=False)
+    result = standing.update(ctx.state, ctx.metaculus, cfg, utcnow())
+    for line in standing.lines(result):
+        print(line)
+    print(json.dumps(result, indent=1, ensure_ascii=False))
+    ctx.state.sync("standing")
+    return 0 if result.get("boards") else 1
+
+
 def cmd_check(args: argparse.Namespace) -> int:
     """Online smoke test: do the secrets work, does every model answer, do the web tools work?
     Costs a few cents. Submits nothing."""
@@ -759,6 +773,9 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("housekeeping")
     p.set_defaults(func=cmd_housekeeping)
+
+    p = sub.add_parser("standing")
+    p.set_defaults(func=cmd_standing)
 
     p = sub.add_parser("selftest")
     p.set_defaults(func=cmd_selftest)

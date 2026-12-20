@@ -52,15 +52,17 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   forecast distributions (an outcome of a discrete question is counted by the share of
   its value's probability that lies in each band).
 - Operation: deadline of the temporary trigger 2027-01-05.
-- Outage since 2026-12-20 10:19 UTC: the model provider refuses every request ("You
-  have reached your specified API usage limits. You will regain access on 2027-01-01 at
-  00:00 UTC"). The account has a spend limit per calendar month, apart from the credit
-  that renews on the 9th. The budget brake planned the billing cycle only: the 55 USD
-  spent from 1 to 8 December had come out of the previous cycle's credit, so the cycle
-  looked half unspent when December's limit was reached. No forecasts are made until
-  the provider accepts requests again.
+- Outage on 2026-12-20 from 10:19 to 14:10 UTC: the model provider refused every
+  request ("You have reached your specified API usage limits. You will regain access on
+  2027-01-01 at 00:00 UTC"). The account has a spend limit per calendar month, apart
+  from the credit that renews on the 9th. The budget brake planned the billing cycle
+  only: the 55 USD spent from 1 to 8 December had come out of the previous cycle's
+  credit, so the cycle looked half unspent when December's limit was reached. The limit
+  was raised to 200 USD at the provider; the bot resumed by itself with the next run,
+  and no question was missed.
 - Budget brake: plans the calendar month as well (`calendar_month_limit_usd` in
-  `config.toml`, 100 USD, inferred from the ledger at the moment of the refusal). A
+  `config.toml`: first 100 USD, inferred from the ledger at the moment of the refusal;
+  200 USD since the limit was raised). A
   question gets the cheaper of the two configurations that the billing cycle and the
   calendar month allow. The configured value paces the spending and the provider
   enforces its limit, so the brake does not stop at that value:
@@ -77,6 +79,9 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   and the log quote the provider's message, so that used-up credit and a reached spend
   limit can be told apart. Such a refusal no longer counts as a failed attempt of the
   question: the question stays eligible for the moment requests work again.
+- Operation (no effect on forecasts): the command `standing` reads the leaderboards of
+  the bot's tournaments through the API (totals per participant only) and stores where
+  the bot stands in `standing.json` on the `state` branch.
 - Operation (no effect on forecasts): the bot reads the tournament's participation form
   every six hours and raises an alarm once when the notice that credit requests are
   closed is gone (`[credits]` in `config.toml`, `bot/notice.py`). It reads the public
