@@ -91,9 +91,12 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   the bot's tournaments through the API (totals per participant only) and stores where
   the bot stands in `standing.json` on the `state` branch.
 - Operation (no effect on forecasts): the bot reads the tournament's participation form
-  every two hours and raises an alarm once when the notice that credit requests are
-  closed is gone (`[credits]` in `config.toml`, `bot/notice.py`). It reads the public
-  page only; it fills in and submits nothing. `STATUS.md` shows what it found.
+  in every run (about every 20 minutes) and raises an alarm once when the notice that
+  credit requests are closed is gone; the alarm quotes what the form says instead
+  (`[credits]` in `config.toml`, `bot/notice.py`). It reads the public page only; it
+  fills in and submits nothing. `STATUS.md` shows what it found.
+- Operation: `STATUS.md` names the newest forecast on record as the last forecast; a
+  housekeeping run after a forecasting run used to put its own time there.
 - Operation: a repository variable for the budget or the limit (`MONTHLY_BUDGET_USD`,
   `CALENDAR_MONTH_LIMIT_USD`) that is not a number of at least zero is ignored with a
   warning in the log instead of stopping every run.

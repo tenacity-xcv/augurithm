@@ -21,7 +21,11 @@ from .state import State, iso, parse_iso
 
 logger = logging.getLogger("bot.notice")
 
-CHECK_EVERY = timedelta(hours=2)
+# Applications are served in order of arrival, so every run looks (a run starts about
+# every 20 minutes). An unchanged result is written to the state only every few hours:
+# a run that found nothing new should not leave a commit behind.
+CHECK_EVERY = timedelta(minutes=10)
+SAVE_EVERY = timedelta(hours=6)
 KEY = "credit_notice"  # in meta.json
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
@@ -80,12 +84,13 @@ def check(
     if not force and last is not None and now - last < CHECK_EVERY:
         return dict(previous, new=False)
 
-    found = "unknown"
+    found, words = "unknown", None
     try:
         page = (fetch or fetch_page)(cfg.credit_form_url)
         found = classify(page, cfg.credit_page_marker, cfg.credit_closed_notice)
         if found != "closed":
-            logger.info("credit notice: page reads %s: %s", found, excerpt(page, "LLM credits")[:500])
+            words = excerpt(page, "apply for free LLM credits", width=600)
+            logger.info("credit notice: page reads %s: %s", found, words)
     except Exception as exc:  # noqa: BLE001 - a courtesy check, never a reason to fail a run
         logger.warning("credit notice: the page could not be read: %s", type(exc).__name__)
 
@@ -97,10 +102,13 @@ def check(
         # the last state that was read for certain, and when
         "definite": found if found != "unknown" else definite_before,
         "definite_at": iso(now) if found != "unknown" else previous.get("definite_at"),
+        # what the form says where the notice used to be, once the notice is gone
+        "excerpt": words if found == "changed" else None,
     }
-    meta = state.load_json("meta.json", {})
-    meta[KEY] = entry
-    state.save_json("meta.json", meta)
+    if force or found != previous.get("state") or last is None or now - last >= SAVE_EVERY:
+        meta = state.load_json("meta.json", {})
+        meta[KEY] = entry
+        state.save_json("meta.json", meta)
     logger.info("credit notice: %s", found)
     return dict(entry, new=(found == "changed" and definite_before != "changed"))
 

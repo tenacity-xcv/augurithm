@@ -415,10 +415,15 @@ def build_status(state: State, brake: Brake, alarms: Alarms, cfg: Config, now: d
         bucket["cost_usd"] = round(bucket["cost_usd"], 2)
         bucket["score_sum"] = round(bucket["score_sum"], 1)
         bucket["score_avg"] = round(bucket["score_sum"] / bucket["scored"], 2) if bucket["scored"] else None
-    previous = state.load_json("status.json", {})
-    last_forecast = previous.get("last_forecast_ts")
-    if run_info.get("forecasted"):
-        last_forecast = iso(now)
+    # The newest forecast on record, not "now": a status written by a run that forecast
+    # nothing (housekeeping, an idle run) must not move this time.
+    stamps = [
+        parse_iso(rec.get("forecast_ts"))
+        for rec in records
+        if rec.get("status") == "forecasted" and rec.get("tournament") != "test"
+    ]
+    stamps = [s for s in stamps if s is not None]
+    last_forecast = iso(max(stamps)) if stamps else state.load_json("status.json", {}).get("last_forecast_ts")
     return {
         "updated": iso(now),
         "live": bool(cfg.live),

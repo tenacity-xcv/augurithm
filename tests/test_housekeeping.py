@@ -204,3 +204,20 @@ def test_the_number_of_single_reads_per_check_is_limited(tmp_path):
     found, report = housekeeping.find_resolved(source, cfg, 7, housekeeping.awaiting_scores(state, NOW), max_reads=2)
     assert len(source.read_posts) == 2 and sorted(found) == [1080, 1081]
     assert report["read one by one"] == (2, 2)
+
+
+def test_status_names_the_newest_forecast_on_record_whatever_run_writes_it(tmp_path):
+    from bot.alarm import Alarms
+    from bot.budget import Brake
+
+    cfg = load_config()
+    state = State(tmp_path)
+    state.save_question({"question_id": 1, "tournament": "minibench", "status": "forecasted",
+                         "first_seen": "2026-12-20T13:50:00+00:00", "forecast_ts": "2026-12-20T14:10:28+00:00"})
+    state.save_question({"question_id": 2, "tournament": "test", "status": "forecasted",
+                         "first_seen": "2026-12-20T15:00:00+00:00", "forecast_ts": "2026-12-20T15:00:00+00:00"})
+    now = datetime(2026, 12, 20, 14, 32, tzinfo=timezone.utc)
+    # a housekeeping run that carries the "last run" of an earlier forecasting run along
+    status = housekeeping.build_status(state, Brake(cfg, state), Alarms(state), cfg, now,
+                                       {"mode": "forecast", "forecasted": 1})
+    assert status["last_forecast_ts"] == "2026-12-20T14:10:28+00:00"

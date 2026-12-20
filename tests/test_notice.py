@@ -34,21 +34,35 @@ def test_classify_tells_the_form_with_and_without_the_notice_from_other_pages():
     assert notice.classify(hidden, c.credit_page_marker, c.credit_closed_notice) == "changed"
 
 
-def test_the_page_is_read_every_few_hours_only(tmp_path):
+def test_every_run_reads_the_page_and_an_unchanged_result_is_written_down_rarely(tmp_path):
     state, calls = State(tmp_path), []
 
     def fetch(url):
         calls.append(url)
         return CLOSED
 
+    def stored():
+        return state.load_json("meta.json", {})["credit_notice"]
+
     first = notice.check(state, cfg(), dt(2026, 12, 20, 14), fetch=fetch)
-    assert first["state"] == "closed" and first["new"] is False
-    again = notice.check(state, cfg(), dt(2026, 12, 20, 15), fetch=fetch)
-    assert again["state"] == "closed" and len(calls) == 1
-    notice.check(state, cfg(), dt(2026, 12, 20, 15), force=True, fetch=fetch)
-    notice.check(state, cfg(), dt(2026, 12, 20, 17, 1), fetch=fetch)
+    assert first["state"] == "closed" and first["new"] is False and stored()["checked"] == "2026-12-20T14:00:00+00:00"
+    notice.check(state, cfg(), dt(2026, 12, 20, 14, 5), fetch=fetch)  # the same run again: not read twice
+    assert len(calls) == 1
+    notice.check(state, cfg(), dt(2026, 12, 20, 14, 20), fetch=fetch)  # the next runs read the page ...
+    notice.check(state, cfg(), dt(2026, 12, 20, 14, 40), fetch=fetch)
     assert len(calls) == 3
-    assert state.load_json("meta.json", {})["credit_notice"]["since"] == "2026-12-20T14:00:00+00:00"
+    assert stored()["checked"] == "2026-12-20T14:00:00+00:00"  # ... and leave nothing to commit
+    notice.check(state, cfg(), dt(2026, 12, 20, 20, 1), fetch=fetch)  # after six hours it is written down again
+    assert stored()["checked"] == "2026-12-20T20:01:00+00:00"
+    assert stored()["since"] == "2026-12-20T14:00:00+00:00"
+
+
+def test_the_words_of_the_form_are_kept_when_the_notice_is_gone(tmp_path):
+    state = State(tmp_path)
+    notice.check(state, cfg(), dt(2026, 12, 20, 14), fetch=lambda url: CLOSED)
+    gone = notice.check(state, cfg(), dt(2026, 12, 20, 14, 20), fetch=lambda url: OPEN)
+    assert gone["new"] is True and "Applications for the Spring season are open." in gone["excerpt"]
+    assert state.load_json("meta.json", {})["credit_notice"]["state"] == "changed"  # a change is written down at once
 
 
 def test_the_change_is_reported_once(tmp_path):

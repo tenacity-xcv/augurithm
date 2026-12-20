@@ -412,6 +412,7 @@ def watch_credit_notice(ctx: Context, force: bool = False) -> None:
             "The participation form of the tournament no longer carries the notice "
             f"\"{ctx.cfg.credit_closed_notice}\". Applications for free LLM credits may be open; they are served "
             f"in order of arrival, and the form has to be sent by a person: {ctx.cfg.credit_form_url}\n\n"
+            f"The form now reads: \"{(entry.get('excerpt') or 'not recorded')[:600]}\"\n\n"
             "This alarm is raised once. It closes when the notice is back.",
         )
     elif entry and entry.get("state") == "closed":
