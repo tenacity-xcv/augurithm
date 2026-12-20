@@ -39,6 +39,19 @@ def test_unrunnable_tool_calls_are_answered_and_the_turn_continues():
     assert last["role"] == "user"
     assert last["content"][0]["type"] == "tool_result" and last["content"][0]["tool_use_id"] == "tu_1"
     assert seen[1][-2]["role"] == "assistant"
+    # the answer names the wrong call and says how pages are opened: "not available" alone
+    # made the model report that pages could not be read
+    text = last["content"][0]["content"]
+    assert "`something_else`" in text and "call `web_fetch` with the URL" in text
+    assert "not available" not in text
+
+
+def test_research_instructions_name_the_tools_as_the_api_does():
+    from bot import prompts
+
+    source = open(prompts.__file__, encoding="utf-8").read()
+    assert "`web_fetch`" in source and "`web_search`" in source
+    assert "the fetch tool" not in source  # the model called a tool named "fetch", which does not exist
 
 
 def test_a_tool_stop_without_calls_to_answer_continues_like_a_pause():

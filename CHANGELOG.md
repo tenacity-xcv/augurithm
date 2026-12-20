@@ -26,6 +26,13 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   closes in less than 25 minutes when the bot gets to it (it then gets `T1-lean` at
   most; this rule is unchanged and has not applied to any of the 199 questions closed
   so far, which were all forecast more than two and a half hours before they closed).
+- Research: the instructions name the two web tools as the API does (`web_search` and
+  `web_fetch`), and the answer to a call of a tool that does not exist says how a page
+  is opened. Until now the instructions spoke of "the fetch tool". The research model
+  sometimes called a tool named `fetch`, was told "This tool is not available here",
+  and then wrote in its report that pages could not be opened: 46 of the 199 research
+  reports so far were written without a single page opened. The effect is measured by
+  the share of research runs that open at least one page (77% so far).
 - Forecasting: no configuration with two runs of the strongest model any more. On the
   same questions a second run of the same model added 0.4 points; at its price it would
   use up the reserve that late questions of a season need.
@@ -51,7 +58,8 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   a part of the runs would have scored, and where the outcomes fell in the numeric
   forecast distributions (an outcome of a discrete question is counted by the share of
   its value's probability that lies in each band).
-- Operation: deadline of the temporary trigger 2027-01-05.
+- Operation: deadline of the temporary trigger 2027-02-02 (a fixed date instead of a
+  weekly extension).
 - Outage on 2026-12-20 from 10:19 to 14:10 UTC: the model provider refused every
   request ("You have reached your specified API usage limits. You will regain access on
   2027-01-01 at 00:00 UTC"). The account has a spend limit per calendar month, apart

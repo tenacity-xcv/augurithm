@@ -133,6 +133,17 @@ def digest_blocks(content: list[Any], result: LLMResult) -> str:
     return "".join(texts)
 
 
+def wrong_tool_reply(name: str) -> str:
+    """What the model is told when it calls a tool that does not exist. Until 2026-12-20 the
+    reply read "This tool is not available here", after a call of `fetch` (the research
+    instructions spoke of "the fetch tool"); the model then often reported that pages
+    could not be opened, although `web_fetch` was there."""
+    return (
+        f"There is no tool named `{name}`. Opening pages works: call `web_fetch` with the URL of the page. "
+        "The only tools are `web_search` and `web_fetch`. Go on with them, then write the report."
+    )
+
+
 def web_tools(max_searches: int, max_fetches: int, max_fetch_tokens: int = 6000) -> list[dict[str, Any]]:
     tools: list[dict[str, Any]] = []
     if max_searches > 0:
@@ -235,7 +246,7 @@ class AnthropicLLM:
                     {
                         "type": "tool_result",
                         "tool_use_id": _block_get(b, "id"),
-                        "content": "This tool is not available here. Use web_search and web_fetch, then write the report.",
+                        "content": wrong_tool_reply(str(_block_get(b, "name") or "")),
                         "is_error": True,
                     }
                     for b in pending
