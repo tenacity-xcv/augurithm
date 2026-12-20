@@ -82,6 +82,11 @@ def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, user
             mine = dict(r, position=index + 1, share_by_scores=share)
             break
     scores = [r["score"] for r in rows]
+    paid = [r for r in rows if (r["prize"] or 0.0) >= MIN_PAYOUT_USD]
+    # Prizes are proportional to the squared score among those who are paid, so one paid
+    # entry gives the price of a squared point; with it a score can be turned into money.
+    per_squared_point = (paid[0]["prize"] / paid[0]["score"] ** 2) if paid and paid[0]["score"] > 0 else None
+    season_questions = max((r["questions"] or 0) for r in rows[:10]) if rows else 0
     out: dict[str, Any] = {
         "project_id": project.get("id"),
         "name": project.get("name") or board.get("project_name"),
@@ -95,6 +100,16 @@ def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, user
         "third_score": scores[2] if len(scores) > 2 else None,
         "tenth_score": scores[9] if len(scores) > 9 else None,
         "median_score": statistics.median(scores) if scores else None,
+        "paid_participants": len(paid),
+        "lowest_paid_score": round(min(r["score"] for r in paid), 1) if paid else None,
+        "usd_per_squared_point": per_squared_point,
+        "questions_scored_so_far": season_questions,
+        # the tournament's own bots: the same models in known set-ups, a yardstick for free
+        "house_bots": [
+            {"position": i + 1, "username": r["username"], "score": round(r["score"], 1), "questions": r["questions"]}
+            for i, r in enumerate(rows)
+            if str(r["username"] or "").startswith("metac-")
+        ][:60],
         "top": [
             {
                 "position": i + 1,
@@ -122,6 +137,14 @@ def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, user
             "percent_prize_listed": mine["percent_prize"],
             "best_score_is_x_times_mine": round(scores[0] / mine["score"], 2) if mine["score"] > 0 else None,
         }
+        answered = mine["questions"] or 0
+        if answered and season_questions and per_squared_point:
+            # what the bot's average per question would earn had it answered every question
+            # scored so far (it joined late); below the minimum payout that is nothing
+            average = mine["score"] / answered
+            full = (average * season_questions) ** 2 * per_squared_point
+            out["mine"]["points_per_question"] = round(average, 1)
+            out["mine"]["prize_at_this_average_on_all_questions_usd"] = round(full, 0) if full >= MIN_PAYOUT_USD else 0.0
     return out
 
 
@@ -186,16 +209,25 @@ def lines(result: dict[str, Any] | None) -> list[str]:
             continue
         prize = mine.get("prize_listed_usd")
         by_scores = mine.get("prize_by_scores_usd")
-        money = (
-            f"prize listed ${prize:,.2f}" if prize
-            else (f"share by current scores {mine['share_by_scores']:.1%}" + (f" = ${by_scores:,.0f}" if by_scores is not None else ""))
-        )
-        if not prize and by_scores is not None and by_scores < MIN_PAYOUT_USD:
-            money += f" (below the minimum payout of ${MIN_PAYOUT_USD:.0f})"
+        if prize is not None:
+            # the leaderboard itself says what this standing pays (nothing below the minimum payout)
+            money = f"prize at this standing ${prize:,.2f}"
+            if prize < MIN_PAYOUT_USD:
+                money += f" (below the minimum payout of ${MIN_PAYOUT_USD:.0f} nothing is paid)"
+        else:
+            money = f"share by current scores {mine['share_by_scores']:.1%}" + (
+                f" = ${by_scores:,.0f}" if by_scores is not None else ""
+            )
+        full = mine.get("prize_at_this_average_on_all_questions_usd")
+        if full is not None and not b.get("finalized"):
+            money += f"; its average of {mine.get('points_per_question')} points per question on all {b.get('questions_scored_so_far')} questions scored so far would pay ${full:,.0f}"
+        threshold = b.get("lowest_paid_score")
         out.append(
             head
             + f"; the bot is number {mine['position']} with {mine['score']:.1f} points on {mine.get('questions')} questions; "
             + f"best {b.get('best_score'):.1f}, third {b.get('third_score') or 0:.1f}, tenth {b.get('tenth_score') or 0:.1f}, "
-            + f"median {b.get('median_score'):.1f}; {money}"
+            + f"median {b.get('median_score'):.1f}; "
+            + (f"{b.get('paid_participants')} participants are paid, from {threshold:.1f} points; " if threshold else "")
+            + money
         )
     return out

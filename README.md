@@ -97,7 +97,7 @@ well beyond the configured value, that value is out of date and is ignored.
 | *the model API refuses requests (credit or spend limit)* | The provider's credit ran out before the ledger expected it, or a spend limit of the account was reached; the issue quotes the provider's message | Credit: raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews. Limit: raise it at the provider and set `calendar_month_limit_usd` in `config.toml` to the provider's value, or wait until it resets (the provider's message names the day). The bot keeps trying and resumes by itself |
 | *monthly budget used up* | The ledger reached the budget | Wait for the next cycle or raise the budget |
 | *the model API rejects the key* | Invalid or revoked API key | Store a valid key in the secret `ANTHROPIC_API_KEY` |
-| *applications for free LLM credits may be open* | The tournament's participation form no longer says that credit requests are closed (the bot reads the page every six hours, see `[credits]` in `config.toml`). Raised once | Open the form and apply; a person has to send it. Applications are served in order of arrival |
+| *applications for free LLM credits may be open* | The tournament's participation form no longer says that credit requests are closed (the bot reads the page every two hours, see `[credits]` in `config.toml`). Raised once | Open the form and apply; a person has to send it. Applications are served in order of arrival |
 
 An alarm closes itself when the problem no longer occurs.
 

@@ -21,7 +21,7 @@ from .state import State, iso, parse_iso
 
 logger = logging.getLogger("bot.notice")
 
-CHECK_EVERY = timedelta(hours=6)
+CHECK_EVERY = timedelta(hours=2)
 KEY = "credit_notice"  # in meta.json
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"

@@ -46,7 +46,7 @@ def test_the_page_is_read_every_few_hours_only(tmp_path):
     again = notice.check(state, cfg(), dt(2026, 12, 20, 15), fetch=fetch)
     assert again["state"] == "closed" and len(calls) == 1
     notice.check(state, cfg(), dt(2026, 12, 20, 15), force=True, fetch=fetch)
-    notice.check(state, cfg(), dt(2026, 12, 20, 21, 1), fetch=fetch)
+    notice.check(state, cfg(), dt(2026, 12, 20, 17, 1), fetch=fetch)
     assert len(calls) == 3
     assert state.load_json("meta.json", {})["credit_notice"]["since"] == "2026-12-20T14:00:00+00:00"
 

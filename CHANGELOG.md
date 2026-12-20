@@ -91,7 +91,7 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   the bot's tournaments through the API (totals per participant only) and stores where
   the bot stands in `standing.json` on the `state` branch.
 - Operation (no effect on forecasts): the bot reads the tournament's participation form
-  every six hours and raises an alarm once when the notice that credit requests are
+  every two hours and raises an alarm once when the notice that credit requests are
   closed is gone (`[credits]` in `config.toml`, `bot/notice.py`). It reads the public
   page only; it fills in and submits nothing. `STATUS.md` shows what it found.
 - Operation: a repository variable for the budget or the limit (`MONTHLY_BUDGET_USD`,
