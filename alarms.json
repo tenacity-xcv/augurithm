@@ -8,5 +8,14 @@
   "last_seen": "2026-11-29T23:16:58+00:00",
   "open": false,
   "title": "test of the alert path"
+ },
+ "api-credit": {
+  "count": 1,
+  "first_seen": "2026-12-20T10:19:24+00:00",
+  "issue": 3,
+  "last_comment": "2026-12-20T10:19:24+00:00",
+  "last_seen": "2026-12-20T10:19:24+00:00",
+  "open": true,
+  "title": "the model API has no credit left"
  }
 }
