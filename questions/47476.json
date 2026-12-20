@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.78325,
  "duration_s": 119.8,
+ "final": 0.06,
+ "final_raw": 0.06,
  "first_seen": "2026-12-20T00:15:43+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-20T00:17:42+00:00",
@@ -34,10 +36,44 @@
   "claude-fable-5-2",
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01972,
+   "value": 0.14
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06932,
+   "value": 0.05
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.03185,
+   "value": 0.07
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.16468,
+   "value": 0.06
+  },
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14111,
+   "value": 0.06
+  }
+ ],
  "scheduled_resolve_time": "2027-01-03T02:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "6.0% Yes",
  "tier": "T3-thorough",
+ "title": "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47230"
