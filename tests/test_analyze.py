@@ -38,7 +38,48 @@ def test_continuous_mass_log_scale_and_dates():
 
 def test_points_is_log_ratio():
     assert math.isclose(analyze.points(0.8, 0.4), 100 * math.log(2))
+    assert math.isclose(analyze.points(0.8, 0.4, "multiple_choice"), 100 * math.log(2))
     assert analyze.points(None, 0.4) is None
+
+
+def test_points_count_half_on_continuous_questions():
+    # Metaculus divides the log score of numeric, discrete and date questions by two
+    for qtype in ("numeric", "discrete", "date"):
+        assert math.isclose(analyze.points(0.02, 0.01, qtype), 50 * math.log(2))
+
+
+def test_continuous_position_is_the_cdf_at_the_outcome():
+    cdf = [0.1 + 0.8 * i / 10 for i in range(11)]  # 10% below the range, 10% above
+    scale = {"lower_bound": 0.0, "upper_bound": 100.0, "zero_point": None}
+    assert math.isclose(analyze.continuous_position(cdf, scale, "55", "numeric"), 0.1 + 0.8 * 0.55)
+    assert math.isclose(analyze.continuous_position(cdf, scale, "0", "numeric"), 0.1)
+    assert math.isclose(analyze.continuous_position(cdf, scale, "100", "numeric"), 0.9)
+    assert math.isclose(analyze.continuous_position(cdf, scale, "below_lower_bound", "numeric"), 0.05)
+    assert math.isclose(analyze.continuous_position(cdf, scale, "250", "numeric"), 0.95)
+    assert analyze.continuous_position(cdf, scale, "soon", "numeric") is None
+    # log scale: 10 is halfway between 1 and 100
+    log_scale = {"lower_bound": 1.0, "upper_bound": 100.0, "zero_point": 0.0}
+    assert math.isclose(analyze.continuous_position([0.0, 0.2, 0.6, 0.9, 1.0], log_scale, "10", "numeric"), 0.6)
+
+
+def test_combine_follows_the_rules_of_the_bot():
+    runs = [{"value": 0.9}, {"value": 0.6}, {"value": 0.2}]
+    assert analyze.combine({"type": "binary", "method": "median"}, runs) == 0.6
+    assert math.isclose(analyze.combine({"type": "binary", "method": "mean"}, runs), (0.9 + 0.6 + 0.2) / 3)
+    assert analyze.combine({"type": "binary"}, [{"value": 0.999}]) == 0.99  # bounds of the bot
+    assert analyze.combine({"type": "binary"}, []) is None
+
+    detail = {"type": "multiple_choice", "method": "mean", "options": ["Red", "Blue", "Green"]}
+    probs = analyze.combine(detail, [{"value": {"Red": 0.7, "Blue": 0.3, "Green": 0.0}},
+                                     {"value": {"Red": 0.5, "Blue": 0.5, "Green": 0.0}}])
+    assert math.isclose(sum(probs.values()), 1.0)
+    assert math.isclose(probs["Green"], 0.005)  # floor per option
+    assert math.isclose(probs["Red"] / probs["Blue"], 0.6 / 0.4)
+
+    closed = {"type": "numeric", "scale": {"open_lower_bound": False, "open_upper_bound": True}}
+    cdf = analyze.combine(closed, [{"cdf": [0.001, 0.2, 0.9]}, {"cdf": [0.003, 0.4, 0.7]}])
+    assert cdf[0] == 0.0 and math.isclose(cdf[1], 0.3) and math.isclose(cdf[2], 0.8)
+    assert analyze.combine(closed, [{"cdf": [0.0, 1.0]}, {"cdf": [0.0, 0.5, 1.0]}]) is None  # different sizes
 
 
 def _write(root, qid, record, detail):
@@ -96,3 +137,72 @@ def test_tier_table_leaves_out_the_testing_area(tmp_path):
 
 def test_main_reports_missing_directory(tmp_path, capsys):
     assert analyze.main([str(tmp_path)]) == 2
+
+
+def _line(report, start):
+    return next(l for l in report.splitlines() if l.startswith(start))
+
+
+def test_lineups_show_what_a_part_of_the_runs_would_have_scored(tmp_path):
+    # binary, resolved Yes: submitted the median of 0.9, 0.8 (model a) and 0.5 (model b) = 0.8
+    _write(tmp_path, 1, {"resolution": "yes", "scores": {"spot_peer_score": 10.0}, "type": "binary"},
+           {"type": "binary", "method": "median", "final": 0.8, "final_raw": 0.8,
+            "runs": [{"model": "claude-a", "ok": True, "value": 0.9, "usd": 0.05},
+                     {"model": "claude-a", "ok": True, "value": 0.8, "usd": 0.05},
+                     {"model": "claude-b", "ok": True, "value": 0.5, "usd": 0.02}]})
+    # numeric, resolved in the second of two buckets: model a puts 0.5 there, model b 0.3, the mixture 0.4
+    scale = {"lower_bound": 0.0, "upper_bound": 10.0, "zero_point": None,
+             "open_lower_bound": False, "open_upper_bound": False}
+    _write(tmp_path, 2, {"resolution": "7", "scores": {"spot_peer_score": 4.0}, "type": "numeric"},
+           {"type": "numeric", "method": "mixture", "final": [0.0, 0.6, 1.0], "final_raw": None, "scale": scale,
+            "runs": [{"model": "claude-a", "ok": True, "value": {"50": 5}, "cdf": [0.0, 0.5, 1.0], "usd": 0.05},
+                     {"model": "claude-b", "ok": True, "value": {"50": 4}, "cdf": [0.0, 0.7, 1.0], "usd": 0.02}]})
+    # a submitted forecast that the rules do not reproduce from the runs is left out
+    _write(tmp_path, 3, {"resolution": "no", "scores": {"spot_peer_score": 1.0}, "type": "binary"},
+           {"type": "binary", "method": "median", "final": 0.3, "final_raw": 0.3,
+            "runs": [{"model": "claude-a", "ok": True, "value": 0.6, "usd": 0.05},
+                     {"model": "claude-b", "ok": True, "value": 0.5, "usd": 0.02}]})
+
+    report = analyze.build_report(analyze.load_state(tmp_path))
+    assert "Left out: 1 question(s) whose submitted forecast these rules do not reproduce." in report
+    assert "Questions forecast by a, b (n=2), using all runs of the models named:" in report
+
+    only_a_binary = 100 * math.log(0.85 / 0.8)  # median of 0.9 and 0.8
+    only_a_numeric = 50 * math.log(0.5 / 0.4)  # continuous questions count half
+    cells = [c.strip() for c in _line(report, "| a |").split("|")]
+    assert cells[2].startswith(f"{(only_a_binary + only_a_numeric) / 2:+.2f}") and "(n=2)" in cells[2]
+    assert cells[3].startswith(f"{only_a_binary:+.2f}")
+    assert cells[5].startswith(f"{only_a_numeric:+.2f}")
+    cells = [c.strip() for c in _line(report, "| b |").split("|")]
+    assert cells[3].startswith(f"{100 * math.log(0.5 / 0.8):+.2f}")
+    assert cells[5].startswith(f"{50 * math.log(0.3 / 0.4):+.2f}")
+
+    # fewer runs of the same model: one run of a is the average of its two runs taken alone
+    one_run = (100 * math.log(0.9 / 0.8) + 100 * math.log(0.8 / 0.8)) / 2
+    assert [c.strip() for c in _line(report, "| a: 1 run |").split("|")][2].startswith(f"{one_run:+.2f}")
+    assert [c.strip() for c in _line(report, "| a: 2 runs |").split("|")][2].startswith(f"{only_a_binary:+.2f}")
+
+    # the model table uses the same scale: model b on the numeric question
+    row = [c.strip() for c in _line(report, "| claude-b |").split("|")]
+    assert row[5].startswith(f"{50 * math.log(0.3 / 0.4):+.2f}")
+
+
+def test_calibration_of_continuous_questions(tmp_path):
+    scale = {"lower_bound": 0.0, "upper_bound": 10.0, "zero_point": None,
+             "open_lower_bound": False, "open_upper_bound": False}
+    cdf = [i / 10 for i in range(11)]  # flat: the position of an outcome is outcome / 10
+    for qid, outcome in enumerate(["0.2", "3", "4", "6", "9.8"], start=1):
+        _write(tmp_path, qid, {"resolution": outcome, "scores": {"spot_peer_score": 1.0}, "type": "numeric"},
+               {"type": "numeric", "method": "mixture", "final": cdf, "final_raw": None, "scale": scale,
+                "runs": [{"model": "claude-a", "ok": True, "value": {"50": 5}, "cdf": cdf, "usd": 0.05}]})
+    report = analyze.build_report(analyze.load_state(tmp_path))
+    assert "| submitted forecast | 5 | 60% | 60% | 20% | 20% | 60% |" in report
+    assert "| single runs of a | 5 | 60% | 60% | 20% | 20% | 60% |" in report
+
+
+def test_calibration_section_without_continuous_questions(tmp_path):
+    _write(tmp_path, 1, {"resolution": "yes", "scores": {"spot_peer_score": 12.0}, "type": "binary"},
+           {"type": "binary", "final": 0.7, "final_raw": 0.7, "runs": [{"model": "a", "ok": True, "value": 0.7}]})
+    report = analyze.build_report(analyze.load_state(tmp_path))
+    assert "No resolved numeric, discrete or date questions yet." in report
+    assert "No question was forecast by more than one model." in report
