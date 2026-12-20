@@ -359,6 +359,12 @@ def periodic_checks(state: State, metaculus: Any, cfg: Config, now: datetime, fo
     except Exception as exc:  # noqa: BLE001
         logger.warning("check for unseen questions failed: %s", type(exc).__name__)
         unseen = []
+    try:
+        from . import standing
+
+        standing.update(state, metaculus, cfg, now)
+    except Exception as exc:  # noqa: BLE001 - the leaderboards are for the report, not for forecasting
+        logger.warning("reading the leaderboards failed: %s", type(exc).__name__)
     return scored, unseen
 
 
@@ -422,6 +428,7 @@ def build_status(state: State, brake: Brake, alarms: Alarms, cfg: Config, now: d
         "tournaments": per_tournament,
         "alarms": {k: {"title": v.get("title"), "since": v.get("first_seen"), "issue": v.get("issue")} for k, v in alarms.active().items()},
         "credit_notice": state.load_json("meta.json", {}).get("credit_notice"),
+        "standing": state.load_json("standing.json", None),
         "config": {
             "tiers": [t.name for t in cfg.tiers],
             "tournaments": [t.key for t in cfg.tournaments if t.enabled],
@@ -486,8 +493,13 @@ def status_markdown(status: dict[str, Any]) -> str:
             lines.append(f"- {a['title']}{issue}, since {a['since']}")
     else:
         lines.append("None.")
+    from . import standing
     from .notice import status_line
 
+    standing_lines = standing.lines(status.get("standing"))
+    if standing_lines:
+        lines += ["", f"## Standing (leaderboards read {(status.get('standing') or {}).get('updated')})", ""]
+        lines += standing_lines
     notice_line = status_line(status.get("credit_notice"))
     if notice_line:
         lines += ["", "## Notices", "", notice_line]

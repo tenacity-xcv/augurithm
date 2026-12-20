@@ -140,6 +140,11 @@ def read_one(metaculus: Any, key: str, user_id: Any, username: str | None) -> di
     except MetaculusError as exc:
         logger.info("standing: no leaderboard for %s (%s)", key, str(exc)[:80])
         return None
+    if isinstance(board, list):
+        # a project can have several leaderboards; the primary one decides the prizes
+        candidates = [b for b in board if isinstance(b, dict)]
+        primary = [b for b in candidates if b.get("is_primary_leaderboard")]
+        board = (primary or candidates or [None])[0]
     if not isinstance(board, dict):
         logger.info("standing: unexpected leaderboard for %s: %s", key, str(board)[:200])
         return None
