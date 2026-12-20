@@ -2,9 +2,10 @@
  "bot_user_id": 314445,
  "bot_username": "augurithm-bot",
  "credit_notice": {
-  "checked": "2026-12-20T16:45:23+00:00",
+  "checked": "2026-12-20T22:54:19+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-20T16:45:23+00:00",
+  "definite_at": "2026-12-20T22:54:19+00:00",
+  "excerpt": null,
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
