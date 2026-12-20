@@ -249,7 +249,11 @@ def test_summary_shows_the_calendar_month(tmp_path):
     brake.note_limit_refusal(dt(2026, 12, 20, 10, 19))
     text = status_markdown({"updated": "x", "budget": brake.summary(dt(2026, 12, 20, 11)), "tournaments": {},
                             "alarms": {}, "last_run": {}})
-    assert "the provider has refused requests since 2026-12-20T10:19:00+00:00" in text
+    assert "the provider refused requests in this month, first at 2026-12-20T10:19:00+00:00, last at 2026-12-20T10:19:00+00:00" in text
+    brake.note_limit_refusal(dt(2026, 12, 20, 13, 50))
+    text = status_markdown({"updated": "x", "budget": brake.summary(dt(2026, 12, 20, 15)), "tournaments": {},
+                            "alarms": {}, "last_run": {}})
+    assert "first at 2026-12-20T10:19:00+00:00, last at 2026-12-20T13:50:00+00:00" in text
 
 
 # ------------------------------------------------------------------- expected questions

@@ -485,6 +485,7 @@ class Brake:
             "month_spent_usd": round(self.month_spent(now), 2),
             "month_limit_usd": self.month_limit(),
             "month_limit_refused_at": (self.limit_refusal(now) or {}).get("at"),
+            "month_limit_refused_last": (self.limit_refusal(now) or {}).get("last_at"),
         }
 
 

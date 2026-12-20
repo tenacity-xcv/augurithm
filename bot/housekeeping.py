@@ -456,7 +456,12 @@ def status_markdown(status: dict[str, Any]) -> str:
         lines.append(
             f"- Calendar month {b.get('month')}: spent ${b.get('month_spent_usd', 0.0):.2f} of the provider's "
             f"limit of ${b['month_limit_usd']:.2f} per calendar month"
-            + (f"; the provider has refused requests since {refused}" if refused else "")
+            + (
+                f"; the provider refused requests in this month, first at {refused}, "
+                f"last at {b.get('month_limit_refused_last') or refused}"
+                if refused
+                else ""
+            )
         )
     lines += [
         "- Expected further questions this cycle: "
