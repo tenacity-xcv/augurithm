@@ -4,17 +4,17 @@
  "cost_usd": 0.0,
  "duration_s": 0.3,
  "first_seen": "2026-12-20T12:13:03+00:00",
- "last_attempt": "2026-12-20T12:13:04+00:00",
+ "last_attempt": "2026-12-20T12:18:13+00:00",
  "last_error": "provider blocked (credit)",
  "open_time": "2026-12-20T12:00:00+00:00",
  "plan": {
-  "allowance_usd": 0.6101,
+  "allowance_usd": 0.6102,
   "expected_cost_usd": 0.5,
   "reason": "richest tier within allowance",
   "remaining_usd": 52.6423,
   "stop": false,
   "tier": "T2-single",
-  "weighted_demand": 42.64
+  "weighted_demand": 42.63
  },
  "post_id": 47048,
  "question_id": 47299,
