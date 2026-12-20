@@ -1,11 +1,5 @@
 {
- "alarms": {
-  "api-credit": {
-   "issue": 3,
-   "since": "2026-12-20T10:19:24+00:00",
-   "title": "the model API refuses requests (credit or spend limit)"
-  }
- },
+ "alarms": {},
  "budget": {
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
@@ -18,13 +12,13 @@
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_usd": 100.0,
-  "month_spent_usd": 102.7,
-  "remaining_usd": 52.64,
-  "spent_usd": 47.36,
+  "month_spent_usd": 103.02,
+  "remaining_usd": 52.32,
+  "spent_usd": 47.68,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.5,
+   "T2-single": 0.455,
    "T3-deep": 1.65
   }
  },
@@ -49,26 +43,26 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-20T10:04:13+00:00",
+ "last_forecast_ts": "2026-12-20T14:10:32+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 0,
+  "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 5.5,
+  "seconds": 49.8,
   "seen": 1,
   "to_forecast": 1,
-  "ts": "2026-12-20T13:50:15+00:00",
+  "ts": "2026-12-20T14:09:42+00:00",
   "unsealed": 0,
-  "usd": 0.0
+  "usd": 0.3204
  },
  "live": true,
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 41.31,
-   "failed": 1,
-   "forecasted": 80,
+   "cost_usd": 41.63,
+   "failed": 0,
+   "forecasted": 81,
    "missed": 0,
    "open": 0,
    "resolved": 13,
@@ -102,5 +96,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-20T13:59:50+00:00"
+ "updated": "2026-12-20T14:10:32+00:00"
 }
