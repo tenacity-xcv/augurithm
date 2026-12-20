@@ -269,16 +269,20 @@ class AnthropicLLM:
                 raise ProviderBlockedError("API key lacks permission (403)", "auth") from exc
             except anthropic.RateLimitError as exc:
                 if _error_code(exc) == "enforced_spend_limit_reached":
-                    raise ProviderBlockedError("provider spend limit reached", "credit") from exc
+                    raise ProviderBlockedError(f"provider spend limit reached: {_provider_words(exc)}", "credit") from exc
                 last_exc = exc
             except anthropic.BadRequestError as exc:
                 text = _error_text(exc).lower()
                 if any(k in text for k in ("credit balance", "usage limits", "billing")):
-                    raise ProviderBlockedError("provider reports no credit", "credit") from exc
+                    raise ProviderBlockedError(
+                        f"provider reports used-up credit or a usage limit: {_provider_words(exc)}", "credit"
+                    ) from exc
                 raise LLMError(f"bad request: {_error_text(exc)[:300]}") from exc
             except anthropic.APIStatusError as exc:
                 if exc.status_code == 402:
-                    raise ProviderBlockedError("provider reports a billing problem (402)", "credit") from exc
+                    raise ProviderBlockedError(
+                        f"provider reports a billing problem (402): {_provider_words(exc)}", "credit"
+                    ) from exc
                 if exc.status_code >= 500 or exc.status_code in (408, 409):
                     last_exc = exc
                 else:
@@ -309,6 +313,12 @@ def _error_code(exc: Any) -> str | None:
         if isinstance(details, dict):
             return details.get("error_code")
     return None
+
+
+def _provider_words(exc: Any) -> str:
+    """The provider's own error message on one line. It describes the state of the
+    account (credit, limits), never a forecast, and tells credit and limits apart."""
+    return " ".join(_error_text(exc).split())[:240]
 
 
 def _error_text(exc: Any) -> str:

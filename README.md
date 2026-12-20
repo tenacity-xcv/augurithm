@@ -79,7 +79,7 @@ alarm; it never continues on credit.
 | *questions closed without a forecast* | A question was missed | See `questions/<id>.json` on the `state` branch, field `last_error` |
 | *questions that keep failing* | The same question failed five times | Same file; usually an unusual question format |
 | *question type the bot cannot forecast* | A new question type appeared | Needs a code change |
-| *the model API has no credit left* | The provider's credit ran out before the ledger expected it | Raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews |
+| *the model API refuses requests (credit or spend limit)* | The provider's credit ran out before the ledger expected it, or a spend limit of the account was reached; the issue quotes the provider's message | Credit: raise `cost_safety_factor` in `config.toml`; forecasting resumes when the credit renews. Limit: raise it at the provider, or wait until it resets (it may count by calendar month) |
 | *monthly budget used up* | The ledger reached the budget | Wait for the next cycle or raise the budget |
 | *the model API rejects the key* | Invalid or revoked API key | Store a valid key in the secret `ANTHROPIC_API_KEY` |
 

@@ -151,7 +151,20 @@ def test_provider_block_stops_cleanly(tmp_path):
     outcome = run(process_question(ctx, q, new_record(q)))
     assert outcome["result"] == "provider-blocked"
     assert ctx.provider_blocked == "credit"
+    assert ctx.provider_message == "simulated: no credit"  # the provider's words are kept for the alarm
     assert metaculus.forecasts == {}
+
+
+def test_alarm_for_a_blocked_provider_quotes_the_provider(tmp_path):
+    ctx, questions, metaculus = make_ctx(tmp_path)
+    ctx.llm.block_after_calls = 0
+    bodies = []
+    ctx.alarms.raise_alarm = lambda key, title, body: bodies.append((key, title, body))
+    run(forecast_round(ctx, [("fake", "minibench")], mode="forecast", limit=None, types=None))
+    assert metaculus.forecasts == {}
+    key, title, body = next(b for b in bodies if b[0] == "api-credit")
+    assert "credit or spend limit" in title
+    assert "The provider's message: simulated: no credit" in body
 
 
 def test_comment_failure_is_retried_later(tmp_path):

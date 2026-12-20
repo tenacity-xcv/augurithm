@@ -275,10 +275,15 @@ async def forecast_round(
     elif ctx.provider_blocked == "credit":
         alarms.raise_alarm(
             "api-credit",
-            "the model API has no credit left",
-            "The model provider reports that no credit is left, earlier than the bot's own ledger expected. "
-            "Forecasting pauses until the credit renews. The cost estimate in `config.toml` "
-            "(`cost_safety_factor`) should be raised so that the budget brake slows down earlier next cycle.",
+            "the model API refuses requests (credit or spend limit)",
+            "The model provider refuses requests for a billing reason although the bot's own ledger still shows "
+            "budget: either the credit is used up or a spend limit of the account is reached. Forecasting pauses "
+            "until the provider accepts requests again.\n\n"
+            f"The provider's message: {ctx.provider_message or 'not recorded'}\n\n"
+            "If the credit ran out early, raise `cost_safety_factor` in `config.toml`, so that the budget brake "
+            "slows down earlier in the next cycle. If a spend limit of the account was reached (it may count by "
+            "calendar month, not by the cycle of the credit), raise that limit at the provider or lower "
+            "`monthly_budget_usd` to what the limit allows.",
         )
     elif forecasted:
         alarms.clear("api-key")

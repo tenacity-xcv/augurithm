@@ -41,6 +41,7 @@ class Context:
     committed_usd: float = 0.0
     plan_lock: asyncio.Lock = field(default_factory=asyncio.Lock)
     provider_blocked: str | None = None
+    provider_message: str | None = None  # what the provider said when it blocked (account state, no forecast content)
     budget_stopped: bool = False
     results: list[dict[str, Any]] = field(default_factory=list)
 
@@ -180,7 +181,10 @@ async def process_question(ctx: Context, q: Q, record: dict[str, Any]) -> dict[s
         if ctx.show:
             outcome["shown"] = _show_text(q, final, runs, research)
     except ProviderBlockedError as exc:
+        if ctx.provider_message is None:
+            logger.error("provider blocked (%s): %s", exc.kind, str(exc)[:300])
         ctx.provider_blocked = exc.kind
+        ctx.provider_message = str(exc)[:300]
         record.update({"status": "failed", "last_error": f"provider blocked ({exc.kind})"})
         outcome["result"] = "provider-blocked"
     except (_QuestionFailed, AggregationError, NumericError) as exc:

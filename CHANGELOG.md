@@ -46,6 +46,10 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   a part of the runs would have scored, and where the outcomes fell in the numeric
   forecast distributions.
 - Operation: deadline of the temporary trigger 2027-01-05.
+- Operation: when the model provider refuses requests for a billing reason, the alarm
+  and the log quote the provider's message, so that used-up credit and a reached spend
+  limit of the account can be told apart (on 2026-12-20 the provider refused requests
+  while the bot's ledger showed half of the monthly budget as unspent).
 
 ## 2026-12-13: budget brake knows when the season's questions end; operation
 
