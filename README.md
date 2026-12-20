@@ -1,3 +1,5 @@
+> **Deprecated branch.** `lineup-check` is not updated any more; use `main`. See [DEPRECATED.md](DEPRECATED.md).
+
 # Forecasting bot for the Metaculus bot tournaments
 
 An autonomous bot that forecasts every new question in the Metaculus FutureEval bot
