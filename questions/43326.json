@@ -1,5 +1,5 @@
 {
- "attempts": 3,
+ "attempts": 4,
  "close_time": "2027-05-27T21:00:00+00:00",
  "comment_posted": true,
  "cost_usd": 0.75007,
@@ -7,20 +7,20 @@
  "first_seen": "2026-11-29T23:04:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-13T10:20:28+00:00",
- "last_attempt": "2026-12-13T10:19:25+00:00",
+ "last_attempt": "2026-12-20T09:58:12+00:00",
  "method": "mixture",
  "n_runs_failed": 0,
  "n_runs_ok": 3,
  "open_time": "2026-04-27T15:08:00+00:00",
  "parse_fallbacks": 0,
  "plan": {
-  "allowance_usd": 0.6195,
-  "expected_cost_usd": 0.3671,
-  "reason": "capped by command line",
-  "remaining_usd": 91.8654,
+  "allowance_usd": 0.6523,
+  "expected_cost_usd": 0.49,
+  "reason": "tier forced by command line",
+  "remaining_usd": 56.4868,
   "stop": false,
-  "tier": "T1-lean",
-  "weighted_demand": 73.65
+  "tier": "T2-single",
+  "weighted_demand": 42.8
  },
  "post_id": 43324,
  "question_id": 43326,
@@ -35,7 +35,7 @@
  "scheduled_resolve_time": "2027-05-28T21:00:00+00:00",
  "sealed": true,
  "status": "forecasted",
- "tier": "T1-lean",
+ "tier": "T2-single",
  "tournament": "test",
  "type": "date",
  "url": "https://www.metaculus.com/questions/43324"

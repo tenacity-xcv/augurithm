@@ -1,0 +1,14 @@
+{
+ "attempts": 0,
+ "close_time": "2028-12-31T06:00:00+00:00",
+ "first_seen": "2026-12-20T09:58:08+00:00",
+ "open_time": "2026-12-18T03:25:00+00:00",
+ "post_id": 47236,
+ "question_id": 47482,
+ "question_weight": 1.0,
+ "scheduled_resolve_time": "2029-01-01T06:00:00+00:00",
+ "status": "new",
+ "tournament": "test",
+ "type": "binary",
+ "url": "https://www.metaculus.com/questions/47236"
+}
