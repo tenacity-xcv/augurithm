@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.22613,
  "duration_s": 45.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-21T18:02:11+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-21T18:02:57+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.10078,
+   "value": {
+    "1": 257.120633687943,
+    "25": 275.9349467438641,
+    "5": 272.6382127360644,
+    "50": 277.202859455085,
+    "75": 278.47505730095054,
+    "95": 281.5911764723223,
+    "99": 304.99383971657346
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 277.2, 50% interval 275.9 to 278.5, 90% interval 272.6 to 281.6",
  "tier": "T2-single",
+ "title": "What will the total stablecoin market capitalization be on December 31, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47050"
