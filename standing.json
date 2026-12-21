@@ -1,25 +1,25 @@
 {
  "boards": {
   "fall-futureeval-2026": {
-   "best_score": 3597.880681668745,
+   "best_score": 3589.028623619436,
    "finalized": false,
    "house_bots": [
     {
      "position": 11,
-     "questions": 128,
-     "score": 3009.9,
+     "questions": 129,
+     "score": 3011.5,
      "username": "metac-autocast-experimental"
     },
     {
      "position": 17,
-     "questions": 128,
-     "score": 2713.8,
+     "questions": 129,
+     "score": 2706.4,
      "username": "metac-codex-latest"
     },
     {
-     "position": 19,
-     "questions": 128,
-     "score": 2666.7,
+     "position": 20,
+     "questions": 129,
+     "score": 2662.9,
      "username": "metac-autocast"
     },
     {
@@ -30,8 +30,8 @@
     },
     {
      "position": 30,
-     "questions": 128,
-     "score": 2463.1,
+     "questions": 129,
+     "score": 2472.0,
      "username": "metac-agent-claude-opus-5-5"
     },
     {
@@ -42,8 +42,8 @@
     },
     {
      "position": 36,
-     "questions": 127,
-     "score": 2330.4,
+     "questions": 128,
+     "score": 2324.6,
      "username": "metac-claude-code-latest"
     },
     {
@@ -54,38 +54,38 @@
     },
     {
      "position": 53,
-     "questions": 129,
-     "score": 1954.6,
+     "questions": 130,
+     "score": 1950.5,
      "username": "metac-asknews-deepnews[research-only]"
     },
     {
-     "position": 72,
-     "questions": 128,
-     "score": 1690.2,
+     "position": 70,
+     "questions": 129,
+     "score": 1697.6,
      "username": "metac-agent-grok-4-7"
     },
     {
-     "position": 77,
+     "position": 78,
      "questions": 83,
      "score": 1601.2,
      "username": "metac-agent-gemini-4-argon"
     },
     {
-     "position": 82,
+     "position": 81,
      "questions": 115,
      "score": 1534.5,
      "username": "metac-agent-gemini-3-8-flash"
     },
     {
-     "position": 97,
-     "questions": 128,
-     "score": 1236.1,
+     "position": 96,
+     "questions": 129,
+     "score": 1236.8,
      "username": "metac-agent-kimi-k3"
     },
     {
-     "position": 102,
-     "questions": 38,
-     "score": 1177.9,
+     "position": 103,
+     "questions": 39,
+     "score": 1179.6,
      "username": "metac-agent-claude-fable-5-2"
     },
     {
@@ -95,118 +95,118 @@
      "username": "metac-agent-qwen-3-8-max"
     },
     {
-     "position": 138,
-     "questions": 128,
-     "score": 817.9,
+     "position": 136,
+     "questions": 129,
+     "score": 825.0,
      "username": "metac-agent-glm-5-3"
     },
     {
-     "position": 194,
-     "questions": 128,
-     "score": 465.1,
+     "position": 191,
+     "questions": 129,
+     "score": 474.0,
      "username": "metac-claude-fable-5-1-high+asknews"
     },
     {
-     "position": 205,
-     "questions": 129,
-     "score": 435.5,
+     "position": 216,
+     "questions": 130,
+     "score": 405.7,
      "username": "metac-claude-opus-5-5-high+asknews"
     },
     {
-     "position": 220,
-     "questions": 13,
-     "score": 400.7,
+     "position": 218,
+     "questions": 14,
+     "score": 404.5,
      "username": "metac-agent-gpt-6-2-astra"
     },
     {
-     "position": 232,
-     "questions": 39,
-     "score": 352.2,
-     "username": "metac-claude-fable-5-2-high+asknews"
-    },
-    {
-     "position": 242,
-     "questions": 13,
-     "score": 331.1,
+     "position": 241,
+     "questions": 14,
+     "score": 324.9,
      "username": "metac-agent-gpt-6-2-sol"
     },
     {
-     "position": 245,
-     "questions": 13,
-     "score": 316.8,
+     "position": 242,
+     "questions": 40,
+     "score": 324.2,
+     "username": "metac-claude-fable-5-2-high+asknews"
+    },
+    {
+     "position": 247,
+     "questions": 14,
+     "score": 315.8,
      "username": "metac-agent-gemini-4-hydrogen"
     },
     {
-     "position": 254,
-     "questions": 13,
-     "score": 297.9,
+     "position": 256,
+     "questions": 14,
+     "score": 295.0,
      "username": "metac-agent-gemini-4-neon"
     },
     {
-     "position": 259,
+     "position": 260,
      "questions": 13,
      "score": 291.0,
      "username": "metac-agent-muse-wonder"
     },
     {
-     "position": 264,
-     "questions": 13,
-     "score": 273.9,
+     "position": 262,
+     "questions": 14,
+     "score": 286.1,
      "username": "metac-agent-gemini-4-carbon"
     },
     {
-     "position": 288,
-     "questions": 99,
-     "score": 234.2,
+     "position": 285,
+     "questions": 100,
+     "score": 238.4,
      "username": "metac-gemini-4-argon-high+asknews"
     },
     {
-     "position": 316,
-     "questions": 129,
-     "score": 167.5,
+     "position": 323,
+     "questions": 130,
+     "score": 156.4,
      "username": "metac-gpt-6-astra-high+asknews"
     },
     {
-     "position": 323,
-     "questions": 13,
-     "score": 160.3,
+     "position": 326,
+     "questions": 14,
+     "score": 152.5,
      "username": "metac-agent-qwen-4-max"
     },
     {
-     "position": 330,
-     "questions": 13,
-     "score": 149.3,
-     "username": "metac-gemini-4-carbon-high+asknews"
-    },
-    {
-     "position": 331,
-     "questions": 13,
-     "score": 146.7,
+     "position": 333,
+     "questions": 14,
+     "score": 146.6,
      "username": "metac-gemini-4-hydrogen-high+asknews"
     },
     {
-     "position": 335,
-     "questions": 13,
-     "score": 143.4,
+     "position": 334,
+     "questions": 14,
+     "score": 145.2,
+     "username": "metac-gemini-4-carbon-high+asknews"
+    },
+    {
+     "position": 338,
+     "questions": 14,
+     "score": 143.3,
      "username": "metac-gemini-4-neon-high+asknews"
     },
     {
-     "position": 377,
-     "questions": 13,
-     "score": 99.5,
+     "position": 412,
+     "questions": 14,
+     "score": 74.3,
      "username": "metac-gpt-6-2-sol-high+asknews"
     },
     {
-     "position": 429,
-     "questions": 13,
-     "score": 56.6,
-     "username": "metac-gpt-6-2-astra-high+asknews"
+     "position": 432,
+     "questions": 14,
+     "score": 52.9,
+     "username": "metac-qwen-4-max-high+asknews"
     },
     {
-     "position": 434,
-     "questions": 13,
-     "score": 53.0,
-     "username": "metac-qwen-4-max-high+asknews"
+     "position": 443,
+     "questions": 14,
+     "score": 45.5,
+     "username": "metac-gpt-6-2-astra-high+asknews"
     },
     {
      "position": 444,
@@ -221,99 +221,99 @@
      "username": "metac-gpt-6-3-astra-high+asknews"
     },
     {
-     "position": 548,
-     "questions": 127,
-     "score": 7.6,
+     "position": 536,
+     "questions": 128,
+     "score": 11.8,
      "username": "metac-gpt-6-1-sol-high+asknews"
     },
     {
-     "position": 650,
-     "questions": 127,
-     "score": -18.0,
-     "username": "metac-claude-sonnet-5-5-high+asknews"
-    },
-    {
-     "position": 663,
-     "questions": 127,
-     "score": -23.7,
+     "position": 642,
+     "questions": 128,
+     "score": -14.8,
      "username": "metac-glm-5-3-flash+asknews"
     },
     {
-     "position": 700,
+     "position": 684,
+     "questions": 128,
+     "score": -38.0,
+     "username": "metac-claude-sonnet-5-5-high+asknews"
+    },
+    {
+     "position": 704,
      "questions": 27,
      "score": -52.6,
      "username": "metac-gemini-3-5-flash-lite+asknews"
     },
     {
-     "position": 713,
+     "position": 714,
      "questions": 45,
      "score": -63.5,
      "username": "metac-agent-muse-spark-1-3"
     },
     {
      "position": 772,
-     "questions": 13,
-     "score": -121.6,
+     "questions": 14,
+     "score": -122.6,
      "username": "metac-inkling-2-mini-high+asknews"
     },
     {
      "position": 811,
-     "questions": 13,
-     "score": -186.2,
+     "questions": 14,
+     "score": -182.1,
      "username": "metac-inkling-2-small-high+asknews"
     },
     {
-     "position": 833,
-     "questions": 127,
-     "score": -239.0,
+     "position": 831,
+     "questions": 128,
+     "score": -230.1,
      "username": "metac-glm-5-3+asknews"
     },
     {
-     "position": 863,
-     "questions": 129,
-     "score": -306.2,
+     "position": 857,
+     "questions": 130,
+     "score": -286.2,
      "username": "metac-gemini-3-8-flash+asknews"
     },
     {
-     "position": 870,
-     "questions": 124,
-     "score": -323.3,
+     "position": 872,
+     "questions": 125,
+     "score": -327.3,
      "username": "metac-kimi-k3+asknews"
     },
     {
      "position": 875,
-     "questions": 129,
-     "score": -345.5,
+     "questions": 130,
+     "score": -349.6,
      "username": "metac-gpt-6-sol-high+asknews"
     },
     {
-     "position": 907,
+     "position": 908,
      "questions": 40,
      "score": -426.4,
      "username": "metac-deepseek-r1+asknews"
     },
     {
-     "position": 944,
+     "position": 946,
      "questions": 40,
      "score": -547.8,
      "username": "metac-deepseek-r1+asknews(variance-test)"
     },
     {
-     "position": 948,
+     "position": 949,
      "questions": 40,
      "score": -583.9,
      "username": "metac-deepseek-r1-exa-online[research-only-bot]"
     },
     {
-     "position": 951,
+     "position": 953,
      "questions": 40,
      "score": -589.8,
      "username": "metac-deepseek-r1+deepseek-r1-exa-online"
     },
     {
-     "position": 958,
-     "questions": 119,
-     "score": -624.0,
+     "position": 956,
+     "questions": 120,
+     "score": -604.1,
      "username": "metac-inkling-small+asknews"
     },
     {
@@ -323,158 +323,158 @@
      "username": "metac-deepseek-r1+sonar-pro"
     },
     {
-     "position": 965,
-     "questions": 127,
-     "score": -655.0,
+     "position": 962,
+     "questions": 128,
+     "score": -635.0,
      "username": "metac-glm-5-2+asknews"
     },
     {
-     "position": 973,
-     "questions": 82,
-     "score": -676.1,
+     "position": 974,
+     "questions": 83,
+     "score": -676.2,
      "username": "metac-muse-wonder-high+asknews"
     },
     {
-     "position": 983,
-     "questions": 129,
-     "score": -705.6,
+     "position": 979,
+     "questions": 130,
+     "score": -685.6,
      "username": "metac-claude-sonnet-5+asknews"
     },
     {
      "position": 987,
-     "questions": 129,
-     "score": -721.6,
+     "questions": 130,
+     "score": -712.7,
      "username": "metac-deepseek-v4-flash+asknews"
     },
     {
-     "position": 990,
+     "position": 991,
      "questions": 40,
      "score": -740.9,
      "username": "metac-deepseek-r1+exa-answer"
     },
     {
-     "position": 995,
-     "questions": 112,
-     "score": -778.0,
+     "position": 994,
+     "questions": 113,
+     "score": -769.1,
      "username": "metac-muse-spark-1-3+asknews"
     },
     {
      "position": 996,
-     "questions": 40,
-     "score": -786.4,
-     "username": "metac-deepseek-r1+sonar-reasoning-pro"
+     "questions": 130,
+     "score": -785.3,
+     "username": "metac-grok-4-6+asknews"
     }
    ],
-   "lowest_paid_score": 696.5,
-   "median_score": 1.5755473367380004,
+   "lowest_paid_score": 691.3,
+   "median_score": 1.3885574183130023,
    "mine": {
-    "best_score_is_x_times_mine": 15.84,
-    "coverage": 13.0,
+    "best_score_is_x_times_mine": 15.41,
+    "coverage": 14.0,
     "percent_prize_listed": 0.0,
-    "points_per_question": 17.5,
-    "position": 291,
-    "prize_at_this_average_on_all_questions_usd": 560.0,
-    "prize_by_scores_usd": 4.66,
+    "points_per_question": 16.6,
+    "position": 287,
+    "prize_at_this_average_on_all_questions_usd": 515.0,
+    "prize_by_scores_usd": 4.9,
     "prize_listed_usd": 0.0,
-    "questions": 13,
-    "rank": 263,
-    "score": 227.2,
+    "questions": 14,
+    "rank": 259,
+    "score": 232.9,
     "share_by_scores": 0.0001
    },
    "name": "Fall 2026 FutureEval Bot Tournament",
    "paid_participants": 136,
-   "participants": 1134,
-   "participants_with_positive_score": 577,
+   "participants": 1135,
+   "participants_with_positive_score": 576,
    "prize_pool_usd": 50000.0,
    "project_id": 33121,
-   "questions_scored_so_far": 129,
+   "questions_scored_so_far": 130,
    "score_type": "spot_peer_tournament",
    "slug": "fall-futureeval-2026",
-   "tenth_score": 3033.5361454142244,
-   "third_score": 3343.412807925248,
+   "tenth_score": 3020.6207721937694,
+   "third_score": 3340.318674074535,
    "top": [
     {
      "position": 1,
-     "prize": 1425.9958119824964,
-     "questions": 122,
-     "score": 3597.9,
-     "share_by_scores": 0.0234,
+     "prize": 1419.0346441418549,
+     "questions": 123,
+     "score": 3589.0,
+     "share_by_scores": 0.0233,
      "username": "preseen"
     },
     {
      "position": 2,
-     "prize": 1351.9213831625552,
-     "questions": 127,
-     "score": 3503.2,
-     "share_by_scores": 0.0222,
+     "prize": 1343.3160530687448,
+     "questions": 128,
+     "score": 3492.0,
+     "share_by_scores": 0.022,
      "username": "prolepsia_bot"
     },
     {
      "position": 3,
-     "prize": 1231.4158539107705,
-     "questions": 125,
-     "score": 3343.4,
-     "share_by_scores": 0.0202,
+     "prize": 1229.1785060759362,
+     "questions": 126,
+     "score": 3340.3,
+     "share_by_scores": 0.0201,
      "username": "laertes"
     },
     {
      "position": 4,
-     "prize": 1199.8733670748386,
-     "questions": 123,
-     "score": 3300.3,
-     "share_by_scores": 0.0197,
-     "username": "RMrPeanutButter"
-    },
-    {
-     "position": 5,
-     "prize": 1194.4610841851247,
-     "questions": 127,
-     "score": 3292.9,
-     "share_by_scores": 0.0196,
-     "username": "future-perfect-hindsight"
-    },
-    {
-     "position": 6,
-     "prize": 1187.7399404242187,
-     "questions": 127,
-     "score": 3283.6,
+     "prize": 1192.4801237402057,
+     "questions": 128,
+     "score": 3290.1,
      "share_by_scores": 0.0195,
      "username": "Panshul42"
     },
     {
+     "position": 5,
+     "prize": 1192.216025780772,
+     "questions": 128,
+     "score": 3289.7,
+     "share_by_scores": 0.0195,
+     "username": "future-perfect-hindsight"
+    },
+    {
+     "position": 6,
+     "prize": 1187.3512432116934,
+     "questions": 124,
+     "score": 3283.0,
+     "share_by_scores": 0.0195,
+     "username": "RMrPeanutButter"
+    },
+    {
      "position": 7,
-     "prize": 1151.3550326172729,
-     "questions": 129,
-     "score": 3232.9,
+     "prize": 1152.8951656225292,
+     "questions": 130,
+     "score": 3235.0,
      "share_by_scores": 0.0189,
      "username": "manticAI"
     },
     {
      "position": 8,
-     "prize": 1133.8199830695905,
-     "questions": 127,
-     "score": 3208.2,
-     "share_by_scores": 0.0186,
+     "prize": 1128.5989891260658,
+     "questions": 128,
+     "score": 3200.7,
+     "share_by_scores": 0.0185,
      "username": "notatrollBotV1"
     },
     {
      "position": 9,
-     "prize": 1029.931307506156,
-     "questions": 119,
-     "score": 3057.7,
-     "share_by_scores": 0.0169,
+     "prize": 1027.1140275894593,
+     "questions": 120,
+     "score": 3053.4,
+     "share_by_scores": 0.0168,
      "username": "hypotrochoid-bot"
     },
     {
      "position": 10,
-     "prize": 1013.7318347602439,
-     "questions": 128,
-     "score": 3033.5,
-     "share_by_scores": 0.0166,
+     "prize": 1005.1515893188991,
+     "questions": 129,
+     "score": 3020.6,
+     "share_by_scores": 0.0165,
      "username": "takeoff.watch"
     }
    ],
-   "usd_per_squared_point": 0.00011016020539382764
+   "usd_per_squared_point": 0.0001101638624867678
   },
   "minibench": {
    "best_score": null,
@@ -1437,5 +1437,5 @@
    "usd_per_squared_point": 4.972499494479219e-05
   }
  },
- "updated": "2026-12-21T08:57:42+00:00"
+ "updated": "2026-12-21T15:06:48+00:00"
 }
