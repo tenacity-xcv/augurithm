@@ -247,7 +247,7 @@ def test_question_texts_are_kept_with_the_details_and_added_to_older_ones(tmp_pa
                              "status": "forecasted", "close_time": iso(close), "sealed": False})
         detail = {"title": q.title, "type": q.qtype}
         if q is with_text:
-            detail["question"] = {"title": "kept as it is"}
+            detail["question"] = {"title": "kept as it is", "resolution_criteria": "already on record"}
         state.save_json(f"details/{q.question_id}.json", detail)
     read = []
     get_post = metaculus.get_post
@@ -257,5 +257,12 @@ def test_question_texts_are_kept_with_the_details_and_added_to_older_ones(tmp_pa
     added = state.load_json(f"details/{closed.question_id}.json", {})["question"]
     assert added["background"] == closed.background and added["tournament"] == "minibench"
     assert "question" not in state.load_json(f"details/{still_open.question_id}.json", {})
-    assert state.load_json(f"details/{with_text.question_id}.json", {})["question"] == {"title": "kept as it is"}
+    assert state.load_json(f"details/{with_text.question_id}.json", {})["question"]["title"] == "kept as it is"
     assert housekeeping.add_question_texts(state, metaculus, now) == (0, 0)
+    # a text without its description (as the list of posts delivers closed questions) is read again
+    path = f"details/{closed.question_id}.json"
+    detail = state.load_json(path, {})
+    detail["question"].update(background="", resolution_criteria="")
+    state.save_json(path, detail)
+    assert housekeeping.add_question_texts(state, metaculus, now) == (1, 0)
+    assert state.load_json(path, {})["question"]["resolution_criteria"] == closed.resolution_criteria

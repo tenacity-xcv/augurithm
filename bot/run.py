@@ -602,7 +602,7 @@ def cmd_texts(args: argparse.Namespace) -> int:
     ctx = build_context(args, cfg, publish=False)
     filled, missing = housekeeping.add_question_texts(ctx.state, ctx.metaculus, utcnow(), max_reads=args.limit)
     ctx.state.sync("question texts")
-    print(f"question texts added: {filled}, still missing: {missing}")
+    print(f"question texts added: {filled}, still without text: {missing}")
     return 0
 
 
@@ -847,7 +847,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_standing)
 
     p = sub.add_parser("texts")
-    p.add_argument("--limit", type=int, default=60, help="read at most this many questions one by one")
+    p.add_argument("--limit", type=int, default=250, help="read at most this many questions")
     p.set_defaults(func=cmd_texts)
 
     p = sub.add_parser("form")

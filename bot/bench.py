@@ -56,8 +56,9 @@ def candidates(
         if resolves_after and (resolve is None or resolve < resolves_after):
             continue
         detail = state.load_json(f"details/{int(rec['question_id'])}.json", None)
-        if not isinstance(detail, dict) or not isinstance(detail.get("question"), dict):
-            continue
+        text = detail.get("question") if isinstance(detail, dict) else None
+        if not isinstance(text, dict) or not (text.get("resolution_criteria") or text.get("background")):
+            continue  # without the question's own text there is nothing to show a model
         found.append((rec, from_stored(detail["question"])))
     found.sort(key=lambda pair: (pair[0].get("close_time") or "", int(pair[0]["question_id"])))
     return found
