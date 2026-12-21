@@ -1,14 +1,14 @@
 # Bot status
 
-Updated: 2026-12-21T03:26:37+00:00
+Updated: 2026-12-21T09:37:00+00:00
 Last forecast submitted: 2026-12-20T14:10:28+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (18.9 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (18.6 days left)
 - Spent: $47.68 of $100.00 (remaining $52.32)
 - Calendar month 2026-12: spent $103.02 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 22.9
+- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 22.0
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.46, T3-deep $1.65
 
 ## Questions
@@ -23,7 +23,7 @@ Last forecast submitted: 2026-12-20T14:10:28+00:00
 
 None.
 
-## Standing (leaderboards read 2026-12-21T02:44:33+00:00)
+## Standing (leaderboards read 2026-12-21T08:57:42+00:00)
 
 - Fall 2026 FutureEval Bot Tournament: 1134 participants with a score, prize pool $50,000, running; the bot is number 291 with 227.2 points on 13 questions; best 3597.9, third 3343.4, tenth 3033.5, median 1.6; 136 participants are paid, from 696.5 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 17.5 points per question on all 129 questions scored so far would pay $560
 - MiniBench: 0 participants with a score, prize pool $1,000, running; the bot is not on the leaderboard
@@ -32,7 +32,7 @@ None.
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2026-12-21T00:32:11+00:00
+- Applications for free LLM credits (participation form): closed, read 2026-12-21T06:41:26+00:00
 
 ## Last run
 
