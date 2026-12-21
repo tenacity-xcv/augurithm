@@ -14,7 +14,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 | `forecast.yaml` | by schedule every 10 minutes, and about every 20 minutes through `bridge.yaml` | Finds open tournament questions without a forecast, forecasts them, posts a private comment with the reasoning, updates the ledger |
 | `watchdog.yaml` | every 30 minutes | Starts a forecasting run if the last one is more than 30 minutes old, restarts the bridge if its chain broke, re-enables the schedules if GitHub switched them off, raises an alarm if nothing ran for 90 minutes while the bot is live |
 | `bridge.yaml` | by hand or by the watchdog, then by itself | Temporary: starts `forecast.yaml` about every 20 minutes while GitHub drops most scheduled runs of this repository. Each link first starts its successor, which waits until the link has finished, so a lost runner does not break the chain. While it waits, a link checks every two minutes that its successor and the forecasting run really started (GitHub can accept a start and still fail the run), starts them again if not, and leaves only when a successor is waiting; until then it keeps starting forecasting runs itself, for up to two and a half hours. Ends by itself once the schedule works, or at the deadline in `.github/bridge-until` (with an alarm); a past time in that file stops it |
-| `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping. The command `check` tests the secrets, the models and the web tools and reports whether the score check finds the resolved questions; `standing` reads the leaderboards; `form` records the questions of the participation form (see the alarm about credit applications below) |
+| `manual.yaml` | by hand | Tests in the bot testing area, dry runs on single questions or on built-in practice questions, housekeeping. The command `check` tests the secrets, the models and the web tools and reports whether the score check finds the resolved questions; `standing` reads the leaderboards; `form` records the questions of the participation form (see the alarm about credit applications below); `texts` adds the question's own text to the published details of closed questions that lack it |
 
 Questions are open for about three hours, so a run every 20 minutes leaves room for
 delays. An idle run takes about a minute and costs nothing.
@@ -108,6 +108,7 @@ uv sync
 uv run python -m pytest -q            # unit tests, no network
 uv run python -m bot.run selftest     # the whole pipeline on synthetic questions, no network
 uv run python -m bot.analyze state    # report on resolved questions (needs a checkout of the state branch in ./state)
+BOT_STATE_DIR=state uv run python -m bot.bench export --out bench   # closed questions without an outcome, as the models are shown them
 ```
 
 Rules that matter when changing the bot (tournament rules):

@@ -65,6 +65,59 @@ def unseal_closed(state: State, now: datetime) -> int:
     return opened
 
 
+def add_question_texts(state: State, metaculus: Any, now: datetime, max_reads: int = 60) -> tuple[int, int]:
+    """Add the question's own text (background, resolution criteria, fine print, scale) to
+    published details that lack it. Details written since 2026-12-21 carry it from the
+    start; this fills in the older ones. Only questions that have closed are read.
+    Returns (filled, still missing)."""
+    from .questions import as_stored
+
+    missing: dict[int, dict[str, Any]] = {}
+    for rec in state.all_questions():
+        close = parse_iso(rec.get("close_time"))
+        if close is None or close >= now or rec.get("sealed"):
+            continue
+        detail = state.load_json(f"details/{int(rec['question_id'])}.json", None)
+        if isinstance(detail, dict) and not detail.get("question"):
+            missing[int(rec["question_id"])] = rec
+    if not missing:
+        return 0, 0
+
+    def take(post: dict[str, Any]) -> int:
+        questions, error = metaculus.questions_from_post(post, "")
+        if error:
+            return 0
+        done = 0
+        for q in questions:
+            rec = missing.get(int(q.question_id))
+            if rec is None:
+                continue
+            q.tournament = str(rec.get("tournament") or "")
+            path = f"details/{int(q.question_id)}.json"
+            detail = state.load_json(path, None)
+            if isinstance(detail, dict):
+                detail["question"] = as_stored(q)
+                state.save_json(path, detail)
+                del missing[int(q.question_id)]
+                done += 1
+        return done
+
+    filled = 0
+    user_id = state.load_json("meta.json", {}).get("bot_user_id")
+    if user_id:
+        try:  # everything the bot account forecast, in a few requests
+            for post in metaculus.list_posts(None, ["closed", "resolved"], extra={"forecaster_id": user_id}):
+                filled += take(post)
+        except Exception as exc:  # noqa: BLE001 - the single reads below remain
+            logger.warning("question texts: the list could not be read: %s", type(exc).__name__)
+    for rec in list(missing.values())[:max_reads]:  # what the list did not contain, one by one
+        try:
+            filled += take(metaculus.get_post(int(rec["post_id"])))
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("question texts: post %s could not be read: %s", rec.get("post_id"), type(exc).__name__)
+    return filled, len(missing)
+
+
 def awaiting_scores(state: State, now: datetime) -> dict[int, dict[str, Any]]:
     """Forecast questions whose resolution or score is not on record yet.
 

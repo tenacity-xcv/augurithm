@@ -596,6 +596,16 @@ def cmd_standing(args: argparse.Namespace) -> int:
     return 0 if result.get("boards") else 1
 
 
+def cmd_texts(args: argparse.Namespace) -> int:
+    """Add the question's own text to the published details of closed questions that lack it."""
+    cfg = load_config()
+    ctx = build_context(args, cfg, publish=False)
+    filled, missing = housekeeping.add_question_texts(ctx.state, ctx.metaculus, utcnow(), max_reads=args.limit)
+    ctx.state.sync("question texts")
+    print(f"question texts added: {filled}, still missing: {missing}")
+    return 0
+
+
 def cmd_form(args: argparse.Namespace) -> int:
     """Read the questions of the participation form and record them (see bot/notice.py).
     --echo also opens the form through a pre-filled link with made-up answers and reports
@@ -835,6 +845,10 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("standing")
     p.set_defaults(func=cmd_standing)
+
+    p = sub.add_parser("texts")
+    p.add_argument("--limit", type=int, default=60, help="read at most this many questions one by one")
+    p.set_defaults(func=cmd_texts)
 
     p = sub.add_parser("form")
     p.add_argument("--raw", action="store_true", help="also print the form's items as the page carries them")

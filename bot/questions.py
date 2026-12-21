@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, fields
 from datetime import datetime, timezone
 from typing import Any
 
@@ -104,3 +104,28 @@ def from_forecasting_tools(ftq: Any, tournament: str) -> Q:
         q.zero_point = ftq.zero_point
         q.cdf_size = int(ftq.cdf_size)
     return q
+
+
+_TIMES = ("open_time", "close_time", "scheduled_resolve_time")
+_NOT_STORED = ("ft", "already_forecasted", "status")
+
+
+def as_stored(q: Q) -> dict[str, Any]:
+    """What the question says and how it is scaled, as plain data: kept with the details of
+    a forecast, so that the question can be shown again exactly as the models saw it."""
+    out: dict[str, Any] = {}
+    for f in fields(Q):
+        if f.name in _NOT_STORED:
+            continue
+        value = getattr(q, f.name)
+        out[f.name] = value.astimezone(timezone.utc).isoformat(timespec="seconds") if isinstance(value, datetime) else value
+    return out
+
+
+def from_stored(data: dict[str, Any]) -> Q:
+    known = {f.name for f in fields(Q)} - set(_NOT_STORED)
+    values = {k: v for k, v in data.items() if k in known}
+    for name in _TIMES:
+        if isinstance(values.get(name), str):
+            values[name] = _aware(datetime.fromisoformat(values[name].replace("Z", "+00:00")))
+    return Q(**values)

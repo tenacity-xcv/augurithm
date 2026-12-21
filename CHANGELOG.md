@@ -15,6 +15,14 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   command opens the form through a pre-filled link with made-up answers and reports
   which of them the page shows. The bot reads the public page only; it never fills in
   or sends the form.
+- Records (no effect on forecasts): the details of a forecast now carry the question's
+  own text (background, resolution criteria, fine print, range), sealed like the rest
+  until the question has closed. The command `texts` (manual run) adds the text to the
+  details of questions that closed earlier. `python -m bot.bench export` writes closed
+  questions without a known outcome as the models are shown them (question and answer
+  format, nothing of the submitted forecast), so that a change of method can be
+  compared on them outside the tournament before it is used in it. It reads the state
+  only and never a question that is still open.
 
 ## 2026-12-20: forecasts come from the strongest model alone; spend limit per calendar month
 

@@ -1,3 +1,4 @@
+import json
 from datetime import datetime, timedelta, timezone
 
 from bot import housekeeping
@@ -221,3 +222,40 @@ def test_status_names_the_newest_forecast_on_record_whatever_run_writes_it(tmp_p
     status = housekeeping.build_status(state, Brake(cfg, state), Alarms(state), cfg, now,
                                        {"mode": "forecast", "forecasted": 1})
     assert status["last_forecast_ts"] == "2026-12-20T14:10:28+00:00"
+
+
+def test_question_texts_are_kept_with_the_details_and_added_to_older_ones(tmp_path):
+    from datetime import timedelta
+
+    from bot.fakes import FakeMetaculus, sample_questions
+    from bot.questions import as_stored, from_stored
+
+    now = datetime(2026, 12, 21, tzinfo=UTC)
+    questions = sample_questions(now)
+    numeric = next(q for q in questions if q.qtype == "numeric")
+    stored = as_stored(numeric)
+    assert stored["resolution_criteria"] == numeric.resolution_criteria and "ft" not in stored and "status" not in stored
+    back = from_stored(json.loads(json.dumps(stored)))  # survives the trip through a file
+    assert (back.title, back.qtype, back.lower_bound, back.upper_bound, back.close_time) == (
+        numeric.title, numeric.qtype, numeric.lower_bound, numeric.upper_bound, numeric.close_time)
+
+    state = State(tmp_path)
+    metaculus = FakeMetaculus(questions)
+    closed, still_open, with_text = questions[0], questions[1], questions[2]
+    for q, close in ((closed, now - timedelta(hours=1)), (still_open, now + timedelta(hours=1)), (with_text, now - timedelta(hours=1))):
+        state.save_question({"question_id": q.question_id, "post_id": q.post_id, "tournament": "minibench",
+                             "status": "forecasted", "close_time": iso(close), "sealed": False})
+        detail = {"title": q.title, "type": q.qtype}
+        if q is with_text:
+            detail["question"] = {"title": "kept as it is"}
+        state.save_json(f"details/{q.question_id}.json", detail)
+    read = []
+    get_post = metaculus.get_post
+    metaculus.get_post = lambda post_id: (read.append(post_id), get_post(post_id))[1]
+    assert housekeeping.add_question_texts(state, metaculus, now) == (1, 0)
+    assert read == [closed.post_id]  # an open question is never read for this
+    added = state.load_json(f"details/{closed.question_id}.json", {})["question"]
+    assert added["background"] == closed.background and added["tournament"] == "minibench"
+    assert "question" not in state.load_json(f"details/{still_open.question_id}.json", {})
+    assert state.load_json(f"details/{with_text.question_id}.json", {})["question"] == {"title": "kept as it is"}
+    assert housekeeping.add_question_texts(state, metaculus, now) == (0, 0)

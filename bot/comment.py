@@ -8,7 +8,7 @@ from typing import Any
 from .aggregate import Final
 from .forecast import Research, Run
 from .numeric import format_value, quantiles_from_cdf
-from .questions import Q
+from .questions import Q, as_stored
 
 # Metaculus asks bots to keep comments within reasonable limits, also private ones. The
 # comment carries the reasoning of the run closest to the combined forecast and the
@@ -143,6 +143,7 @@ def detail_record(
         "title": q.title,
         "type": q.qtype,
         "options": q.options,
+        "question": as_stored(q),
         "scale": scale,
         "tier": tier,
         "plan": plan,

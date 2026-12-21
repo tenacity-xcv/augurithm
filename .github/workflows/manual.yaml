@@ -14,6 +14,7 @@ on:
           - housekeeping
           - standing
           - form
+          - texts
           - probe
           - alarm-test
           - adjust
