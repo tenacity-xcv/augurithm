@@ -243,14 +243,20 @@ def test_command_form_records_the_questions(tmp_path, monkeypatch, capsys):
         return "https://docs.google.com/forms/d/e/abc/viewform?usp=send_form", form_page()
 
     monkeypatch.setattr(notice, "open_page", open_page)
-    filled = form_page() + '<input name="entry.1001" value="echo1001"><input type="hidden" name="entry.1002" value="No">'
+    # the page carries the answers as [null, field, [answers], false], escaped inside an attribute
+    filled = form_page() + ('<div data-x="[[&quot;1001&quot;,[null,1001,[&quot;echo1001&quot;],false]],'
+                            '[&quot;1002&quot;,[null,1002,[&quot;No&quot;],false]],'
+                            '[&quot;1004&quot;,[null,1004,[&quot;Iterating&quot;,&quot;Manual review&quot;],false]],'
+                            '[&quot;1005&quot;,[null,1005,[&quot;3&quot;],false]]]"></div>')
     monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: filled)
-    assert run_module.main(["form", "--raw", "--echo", "--long", "50"]) == 0
+    assert run_module.main(["form", "--raw", "--echo"]) == 1  # one answer is not carried
     out = capsys.readouterr().out
     assert "address: https://docs.google.com/forms/d/e/abc/viewform\n" in out and "notice: closed" in out
     assert out.count("item: ") == len(QUESTIONS)
     assert "shown            short text     Bot name" in out and "NOT SHOWN        long text      Describe your bot idea" in out
-    assert "?                one of         Do you want to apply" in out and 'name="entry.1002" value="No"' in out
+    assert "shown            one of         Do you want to apply" in out and "shown            any of         Development process" in out
+    assert "shown            scale          How critical" in out and "answers the page does not show: 1" in out
+    assert notice.carried_answers(filled)[1004] == ["Iterating", "Manual review"]
     assert len(State(tmp_path).load_json("form.json", {})["fields"]) == 5
     assert run_module.main(["form"]) == 0
     assert "the same questions" in capsys.readouterr().out

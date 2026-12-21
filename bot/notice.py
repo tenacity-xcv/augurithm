@@ -162,18 +162,16 @@ def prefill_url(address: str, values: dict[int, Any]) -> str:
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(pairs), ""))
 
 
-def carried(page: str, entry: int, width: int = 170, limit: int = 6) -> list[str]:
-    """The places where a page names a field outside the list of questions, with the text
-    that follows: this is where a pre-filled page carries the answer."""
-    text = re.sub(r"(?s)FB_PUBLIC_LOAD_DATA_\s*=.*?</script>", "", page)
-    text = re.sub(r'(?s)data-params="[^"]*"', "", text)
-    text = html.unescape(text)
-    places = []
-    for found in re.finditer(rf"(?<!\d){entry}(?!\d)", text):
-        places.append(" ".join(text[max(0, found.start() - 60): found.end() + width].split()))
-        if len(places) >= limit:
-            break
-    return places
+def carried_answers(page: str) -> dict[int, list[str]]:
+    """The answers a pre-filled page carries, by field. The page lists them as
+    [null, <field>, ["answer", ...], false] (seen on 2026-12-21)."""
+    answers: dict[int, list[str]] = {}
+    for found in re.finditer(r'\[null,(\d+),(\[(?:"(?:[^"\\]|\\.)*",?)*\]),(?:false|true|0|1)\]', html.unescape(page)):
+        try:
+            answers[int(found.group(1))] = [str(a) for a in json.loads(found.group(2))]
+        except ValueError:
+            continue
+    return answers
 
 
 def echo_values(fields: list[dict[str, Any]], long_text: int = 0) -> dict[int, Any]:

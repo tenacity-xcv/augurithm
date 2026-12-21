@@ -634,16 +634,18 @@ def cmd_form(args: argparse.Namespace) -> int:
         except Exception as exc:  # noqa: BLE001
             print(f"the pre-filled link could not be opened: {type(exc).__name__}: {str(exc)[:200]}")
             return 1
+        carried = notice.carried_answers(shown)
+        missing = 0
         for f in fields:
             if f["entry"] not in values:
                 print(f"  no test answer   {f['kind']:14} {f['title'][:70]}")
                 continue
-            places = notice.carried(shown, f["entry"])
-            hit = f"echo{f['entry']}" in shown if not f["options"] else None
-            print(f"  {'shown' if hit else '?' if hit is None else 'NOT SHOWN':16} {f['kind']:14} {f['title'][:70]}")
-            if args.raw or hit is None:
-                for place in places:
-                    print(f"      {place}")
+            sent = values[f["entry"]]
+            hit = carried.get(f["entry"]) == [str(v) for v in (sent if isinstance(sent, list) else [sent])]
+            missing += 0 if hit else 1
+            print(f"  {'shown' if hit else 'NOT SHOWN':16} {f['kind']:14} {f['title'][:70]}")
+        print(f"answers the page does not show: {missing}")
+        return 1 if missing else 0
     return 0
 
 
