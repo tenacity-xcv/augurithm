@@ -51,6 +51,32 @@
   "tier": "T2-standard",
   "weighted_demand": 66.99
  },
+ "question": {
+  "background": "",
+  "cdf_size": 37,
+  "close_time": "2026-12-14T08:17:53+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 14.5,
+  "nominal_lower_bound": 15.0,
+  "nominal_upper_bound": 50.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T05:17:53+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47077,
+  "qtype": "discrete",
+  "question_id": 47328,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T06:30:00+00:00",
+  "title": "What will the minimum temperature at Central Park be on December 24, 2026?",
+  "tournament": "minibench",
+  "unit": "°F",
+  "upper_bound": 50.5,
+  "url": "https://www.metaculus.com/questions/47077",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

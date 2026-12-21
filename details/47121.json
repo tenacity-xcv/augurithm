@@ -28,6 +28,37 @@
   "tier": "T3-thorough",
   "weighted_demand": 28.01
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T05:58:34+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T02:58:34+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Kp 2.67 or lower",
+   "Kp 3.00, 3.33 or 3.67",
+   "Kp 4.00, 4.33 or 4.67",
+   "Kp 5.00 or higher"
+  ],
+  "post_id": 46863,
+  "qtype": "multiple_choice",
+  "question_id": 47121,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+  "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46863",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

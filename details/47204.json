@@ -96,6 +96,32 @@
   "tier": "T2-standard",
   "weighted_demand": 49.54
  },
+ "question": {
+  "background": "",
+  "cdf_size": 82,
+  "close_time": "2026-12-15T09:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 9.95,
+  "nominal_lower_bound": 10.0,
+  "nominal_upper_bound": 18.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-15T06:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46950,
+  "qtype": "discrete",
+  "question_id": 47204,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "%",
+  "upper_bound": 18.05,
+  "url": "https://www.metaculus.com/questions/46950",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -28,6 +28,37 @@
   "tier": "T2-standard",
   "weighted_demand": 48.35
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-15T11:45:04+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-15T08:45:04+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Dune: Part Three",
+   "Jumanji: Open World",
+   "The Angry Birds Movie 3",
+   "Any other film"
+  ],
+  "post_id": 47110,
+  "qtype": "multiple_choice",
+  "question_id": 47361,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T15:00:00+00:00",
+  "title": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47110",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

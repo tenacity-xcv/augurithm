@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 14.24
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T20:49:19+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 40000.0,
+  "nominal_lower_bound": 40000.0,
+  "nominal_upper_bound": 80000.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T17:49:19+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46896,
+  "qtype": "numeric",
+  "question_id": 47154,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
+  "title": "What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?",
+  "tournament": "minibench",
+  "unit": "$",
+  "upper_bound": 80000.0,
+  "url": "https://www.metaculus.com/questions/46896",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

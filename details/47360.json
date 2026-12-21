@@ -216,6 +216,32 @@
   "tier": "T2-standard",
   "weighted_demand": 48.92
  },
+ "question": {
+  "background": "",
+  "cdf_size": 202,
+  "close_time": "2026-12-15T10:54:30+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 4.795,
+  "nominal_lower_bound": 4.8,
+  "nominal_upper_bound": 6.8,
+  "open_lower_bound": true,
+  "open_time": "2026-12-15T07:54:30+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47109,
+  "qtype": "discrete",
+  "question_id": 47360,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T18:00:00+00:00",
+  "title": "What will the Paraná River level at the Santa Fe port be on 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "m",
+  "upper_bound": 6.805,
+  "url": "https://www.metaculus.com/questions/47109",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -23,6 +23,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 35.38
  },
+ "question": {
+  "background": "",
+  "cdf_size": 9,
+  "close_time": "2026-11-30T23:31:19+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 7.0,
+  "open_lower_bound": false,
+  "open_time": "2026-11-30T20:31:19+00:00",
+  "open_upper_bound": false,
+  "options": null,
+  "post_id": 46846,
+  "qtype": "discrete",
+  "question_id": 47104,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T23:00:00+00:00",
+  "title": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+  "tournament": "minibench",
+  "unit": "MPs",
+  "upper_bound": 7.5,
+  "url": "https://www.metaculus.com/questions/46846",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

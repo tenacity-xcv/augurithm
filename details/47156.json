@@ -28,6 +28,37 @@
   "tier": "T4-max",
   "weighted_demand": 12.68
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-02T02:03:45+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T23:03:45+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+   "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+   "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+   "Neither chamber has passed FY2027 NDAA compromise text"
+  ],
+  "post_id": 46898,
+  "qtype": "multiple_choice",
+  "question_id": 47156,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
+  "title": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46898",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

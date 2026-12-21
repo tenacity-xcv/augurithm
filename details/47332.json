@@ -28,6 +28,37 @@
   "tier": "T2-standard",
   "weighted_demand": 64.87
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-14T10:04:03+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T07:04:03+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "The KMT holds both the speakership and the deputy speakership",
+   "The KMT holds the speakership but not the deputy speakership",
+   "The DPP holds the speakership",
+   "Any other outcome not covered above"
+  ],
+  "post_id": 47081,
+  "qtype": "multiple_choice",
+  "question_id": 47332,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
+  "title": "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47081",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

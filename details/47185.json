@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 46.71
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-15T13:30:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 6.0,
+  "nominal_lower_bound": 6.0,
+  "nominal_upper_bound": 22.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-15T10:30:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46931,
+  "qtype": "numeric",
+  "question_id": 47185,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-31T17:00:00+00:00",
+  "title": "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "Admission Rate",
+  "upper_bound": 22.0,
+  "url": "https://www.metaculus.com/questions/46931",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

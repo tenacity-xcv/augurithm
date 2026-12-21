@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 28.72
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T05:24:11+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 650.0,
+  "nominal_lower_bound": 650.0,
+  "nominal_upper_bound": 1200.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T02:24:11+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46857,
+  "qtype": "numeric",
+  "question_id": 47115,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T00:00:00+00:00",
+  "title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+  "tournament": "minibench",
+  "unit": "bp",
+  "upper_bound": 1200.0,
+  "url": "https://www.metaculus.com/questions/46857",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 7.43
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-04T14:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -15.0,
+  "nominal_lower_bound": -15.0,
+  "nominal_upper_bound": 15.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-04T11:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46915,
+  "qtype": "numeric",
+  "question_id": 47169,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
+  "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "tournament": "fall-futureeval-2026",
+  "unit": "pp",
+  "upper_bound": 15.0,
+  "url": "https://www.metaculus.com/questions/46915",
+  "weight": 0.69,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

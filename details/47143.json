@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 19.86
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T15:00:49+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T12:00:49+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46885,
+  "qtype": "binary",
+  "question_id": 47143,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T04:59:00+00:00",
+  "title": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46885",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -31,6 +31,38 @@
   "tier": "T3-thorough",
   "weighted_demand": 6.96
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-05T06:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-05T03:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "≤$37.00",
+   ">$37.00 and <$39.00",
+   "≥$39.00 and ≤$41.00",
+   ">$41.00 and <$43.00",
+   "≥$43.00"
+  ],
+  "post_id": 46818,
+  "qtype": "multiple_choice",
+  "question_id": 47076,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-18T00:00:00+00:00",
+  "title": "What will the first reported earnings per share after November 2026 be for Micron?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46818",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [],

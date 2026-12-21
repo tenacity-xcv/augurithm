@@ -20,6 +20,32 @@
   "tier": "T2-standard",
   "weighted_demand": 42.04
  },
+ "question": {
+  "background": "",
+  "cdf_size": 6,
+  "close_time": "2026-12-16T00:19:16+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 0.5,
+  "nominal_lower_bound": 1.0,
+  "nominal_upper_bound": 5.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-15T21:19:16+00:00",
+  "open_upper_bound": false,
+  "options": null,
+  "post_id": 47121,
+  "qtype": "discrete",
+  "question_id": 47372,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+  "title": "How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?",
+  "tournament": "minibench",
+  "unit": "orgs",
+  "upper_bound": 5.5,
+  "url": "https://www.metaculus.com/questions/47121",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

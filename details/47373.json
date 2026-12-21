@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 41.4
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-16T02:18:42+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-15T23:18:42+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47122,
+  "qtype": "binary",
+  "question_id": 47373,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T18:00:00+00:00",
+  "title": "Will Minneapolis–St. Paul International Airport record at least 0.1 inch of snowfall on December 24 or December 25, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47122",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

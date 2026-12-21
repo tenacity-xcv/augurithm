@@ -166,6 +166,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 31.47
  },
+ "question": {
+  "background": "",
+  "cdf_size": 152,
+  "close_time": "2026-12-01T03:17:10+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 150.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-01T00:17:10+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46853,
+  "qtype": "discrete",
+  "question_id": 47111,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T18:00:00+00:00",
+  "title": "What will the daily international sunspot number be for 10 December 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": 150.5,
+  "url": "https://www.metaculus.com/questions/46853",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

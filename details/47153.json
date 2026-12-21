@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 14.87
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T19:33:09+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T16:33:09+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46895,
+  "qtype": "binary",
+  "question_id": 47153,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
+  "title": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46895",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 7.09
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-04T12:30:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -10.0,
+  "nominal_lower_bound": -10.0,
+  "nominal_upper_bound": 10.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-04T09:30:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46913,
+  "qtype": "numeric",
+  "question_id": 47167,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
+  "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "tournament": "fall-futureeval-2026",
+  "unit": "pp",
+  "upper_bound": 10.0,
+  "url": "https://www.metaculus.com/questions/46913",
+  "weight": 0.69,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

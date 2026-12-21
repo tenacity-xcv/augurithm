@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 32.55
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T02:34:38+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-11-30T23:34:38+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46850,
+  "qtype": "binary",
+  "question_id": 47108,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T22:00:00+00:00",
+  "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46850",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

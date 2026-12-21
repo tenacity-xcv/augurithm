@@ -76,6 +76,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 19.25
  },
+ "question": {
+  "background": "",
+  "cdf_size": 62,
+  "close_time": "2026-12-01T15:55:27+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 66.95,
+  "nominal_lower_bound": 67.0,
+  "nominal_upper_bound": 73.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T12:55:27+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46887,
+  "qtype": "discrete",
+  "question_id": 47145,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T17:00:00+00:00",
+  "title": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+  "tournament": "minibench",
+  "unit": "%",
+  "upper_bound": 73.05,
+  "url": "https://www.metaculus.com/questions/46887",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

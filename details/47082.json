@@ -28,6 +28,37 @@
   "tier": "T2-standard",
   "weighted_demand": 5.0
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-07T21:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-07T18:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Two or fewer",
+   "Three or Four",
+   "Five or Six",
+   "Seven or more"
+  ],
+  "post_id": 46824,
+  "qtype": "multiple_choice",
+  "question_id": 47082,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46824",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

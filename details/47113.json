@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 30.33
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T04:29:46+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 1.0,
+  "nominal_lower_bound": 1.0,
+  "nominal_upper_bound": 8.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T01:29:46+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46855,
+  "qtype": "numeric",
+  "question_id": 47113,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+  "title": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+  "tournament": "minibench",
+  "unit": "per 100k",
+  "upper_bound": 8.0,
+  "url": "https://www.metaculus.com/questions/46855",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 58.23
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-14T21:46:08+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T18:46:08+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47092,
+  "qtype": "binary",
+  "question_id": 47343,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+  "title": "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47092",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

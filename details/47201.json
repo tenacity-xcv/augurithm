@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 108.07
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-13T12:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 2.0,
+  "nominal_lower_bound": 2.0,
+  "nominal_upper_bound": 3.5,
+  "open_lower_bound": true,
+  "open_time": "2026-12-13T09:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46947,
+  "qtype": "numeric",
+  "question_id": 47201,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
+  "title": "What will be the Japanese 10Y Bond Yield on December 30, 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "%",
+  "upper_bound": 3.5,
+  "url": "https://www.metaculus.com/questions/46947",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

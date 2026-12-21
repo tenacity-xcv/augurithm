@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 59.85
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T17:06:07+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 5.0,
+  "nominal_lower_bound": 5.0,
+  "nominal_upper_bound": 70.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T14:06:07+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47090,
+  "qtype": "numeric",
+  "question_id": 47341,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
+  "title": "What will Avengers: Doomsday gross domestically on Christmas Eve (December 24, 2026)?",
+  "tournament": "minibench",
+  "unit": "million $",
+  "upper_bound": 70.0,
+  "url": "https://www.metaculus.com/questions/47090",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

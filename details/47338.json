@@ -40,6 +40,41 @@
   "tier": "T2-standard",
   "weighted_demand": 61.49
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-14T15:04:42+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T12:04:42+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Less than €80.00",
+   "€80.00 to less than €82.00",
+   "€82.00 to less than €84.00",
+   "€84.00 to less than €86.00",
+   "€86.00 to less than €88.00",
+   "€88.00 to less than €90.00",
+   "€90.00 to less than €92.00",
+   "€92.00 or more"
+  ],
+  "post_id": 47087,
+  "qtype": "multiple_choice",
+  "question_id": 47338,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-24T18:00:00+00:00",
+  "title": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47087",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -136,6 +136,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 25.87
  },
+ "question": {
+  "background": "",
+  "cdf_size": 122,
+  "close_time": "2026-12-01T07:12:10+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 7.995,
+  "nominal_lower_bound": 8.0,
+  "nominal_upper_bound": 9.2,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T04:12:10+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46871,
+  "qtype": "discrete",
+  "question_id": 47129,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+  "title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+  "tournament": "minibench",
+  "unit": "mb/d",
+  "upper_bound": 9.205,
+  "url": "https://www.metaculus.com/questions/46871",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

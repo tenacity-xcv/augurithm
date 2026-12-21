@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 54.88
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-15T02:49:14+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T23:49:14+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47098,
+  "qtype": "binary",
+  "question_id": 47349,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
+  "title": "Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47098",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

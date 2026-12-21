@@ -25,6 +25,36 @@
   "tier": "T2-standard",
   "weighted_demand": 114.41
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-09T06:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-09T03:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "FDA Approval",
+   "New complete response letter",
+   "Neither occurs before January 1, 2027"
+  ],
+  "post_id": 46829,
+  "qtype": "multiple_choice",
+  "question_id": 47087,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "Which will occur next in the FDA’s review of Camurus’s CAM2029 for acromegaly before January 1, 2027?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46829",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [],

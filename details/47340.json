@@ -28,6 +28,37 @@
   "tier": "T2-standard",
   "weighted_demand": 60.37
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-14T16:48:14+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T13:48:14+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Liu Chien-kuo (劉建國)",
+   "Chang Chia-chun (張嘉郡)",
+   "Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate)",
+   "No one is sworn in as Yunlin County magistrate on December 25, 2026"
+  ],
+  "post_id": 47089,
+  "qtype": "multiple_choice",
+  "question_id": 47340,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+  "title": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47089",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [],

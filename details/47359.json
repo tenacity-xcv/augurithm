@@ -36,6 +36,32 @@
   "tier": "T2-standard",
   "weighted_demand": 49.44
  },
+ "question": {
+  "background": "",
+  "cdf_size": 22,
+  "close_time": "2026-12-15T08:56:13+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 20.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-15T05:56:13+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47108,
+  "qtype": "discrete",
+  "question_id": 47359,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
+  "title": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "advisories",
+  "upper_bound": 20.5,
+  "url": "https://www.metaculus.com/questions/47108",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

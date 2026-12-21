@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 37.28
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-17T00:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-16T21:00:00+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47040,
+  "qtype": "binary",
+  "question_id": 47291,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-28T00:00:00+00:00",
+  "title": "Will Radomir Saičić win the 2026 Serbian Presidential Election in the 1st round?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47040",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

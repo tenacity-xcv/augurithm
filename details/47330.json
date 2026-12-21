@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 65.89
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T09:29:25+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 600.0,
+  "nominal_lower_bound": 600.0,
+  "nominal_upper_bound": 1200.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T06:29:25+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47079,
+  "qtype": "numeric",
+  "question_id": 47330,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-24T22:00:00+00:00",
+  "title": "What will the Treasury General Account balance be for the week ended December 23, 2026, as reported in the H.4.1 released December 24, 2026?",
+  "tournament": "minibench",
+  "unit": "$bn",
+  "upper_bound": 1200.0,
+  "url": "https://www.metaculus.com/questions/47079",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

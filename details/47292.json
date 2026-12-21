@@ -31,6 +31,38 @@
   "tier": "T2-standard",
   "weighted_demand": 36.26
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-17T15:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-17T12:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Life imprisonment",
+   "30 years or more, short of life",
+   "25 years to under 30 years",
+   "Under 25 years",
+   "No sentence"
+  ],
+  "post_id": 47041,
+  "qtype": "multiple_choice",
+  "question_id": 47292,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
+  "title": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47041",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

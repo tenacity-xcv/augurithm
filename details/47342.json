@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 58.89
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T19:41:17+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 0.0,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 40.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-14T16:41:17+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47091,
+  "qtype": "numeric",
+  "question_id": 47342,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
+  "title": "What will be the total precipitation recorded at Brest-Guipavas on 25 December 2026 (mm)?",
+  "tournament": "minibench",
+  "unit": "mm",
+  "upper_bound": 40.0,
+  "url": "https://www.metaculus.com/questions/47091",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

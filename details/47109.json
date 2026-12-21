@@ -216,6 +216,32 @@
   "tier": "T2-standard",
   "weighted_demand": 32.55
  },
+ "question": {
+  "background": "",
+  "cdf_size": 202,
+  "close_time": "2026-12-01T02:41:44+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 59.5,
+  "nominal_lower_bound": 60.0,
+  "nominal_upper_bound": 260.0,
+  "open_lower_bound": true,
+  "open_time": "2026-11-30T23:41:44+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46851,
+  "qtype": "discrete",
+  "question_id": 47109,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T08:00:00+00:00",
+  "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+  "tournament": "minibench",
+  "unit": "clashes",
+  "upper_bound": 260.5,
+  "url": "https://www.metaculus.com/questions/46851",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

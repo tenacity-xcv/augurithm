@@ -37,6 +37,32 @@
   "tier": "T2-standard",
   "weighted_demand": 68.58
  },
+ "question": {
+  "background": "",
+  "cdf_size": 23,
+  "close_time": "2026-12-14T06:57:57+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 22.5,
+  "nominal_lower_bound": 23.0,
+  "nominal_upper_bound": 44.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T03:57:57+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47073,
+  "qtype": "discrete",
+  "question_id": 47324,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-24T23:59:00+00:00",
+  "title": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
+  "tournament": "minibench",
+  "unit": "cases",
+  "upper_bound": 44.5,
+  "url": "https://www.metaculus.com/questions/47073",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

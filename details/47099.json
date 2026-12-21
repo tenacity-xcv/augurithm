@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 38.06
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-11-30T22:06:36+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 12400.0,
+  "nominal_lower_bound": 12400.0,
+  "nominal_upper_bound": 13700.0,
+  "open_lower_bound": true,
+  "open_time": "2026-11-30T19:06:36+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46841,
+  "qtype": "numeric",
+  "question_id": 47099,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T00:00:00+00:00",
+  "title": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+  "tournament": "minibench",
+  "unit": "cases",
+  "upper_bound": 13700.0,
+  "url": "https://www.metaculus.com/questions/46841",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

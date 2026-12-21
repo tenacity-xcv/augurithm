@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 41.52
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-11-30T12:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-11-30T09:00:00+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46765,
+  "qtype": "binary",
+  "question_id": 47022,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46765",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

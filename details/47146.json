@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 18.61
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T17:19:02+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T14:19:02+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46888,
+  "qtype": "binary",
+  "question_id": 47146,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T23:00:00+00:00",
+  "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46888",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

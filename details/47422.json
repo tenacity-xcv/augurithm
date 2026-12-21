@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 34.38
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-18T15:30:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 10.0,
+  "nominal_lower_bound": 10.0,
+  "nominal_upper_bound": 50.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-18T12:30:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47175,
+  "qtype": "numeric",
+  "question_id": 47422,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T21:00:00+00:00",
+  "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 21 - Jan 1)",
+  "tournament": "fall-futureeval-2026",
+  "unit": "pp",
+  "upper_bound": 50.0,
+  "url": "https://www.metaculus.com/questions/47175",
+  "weight": 0.69,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

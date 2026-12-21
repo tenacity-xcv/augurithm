@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 68.58
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T06:56:26+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 600.0,
+  "nominal_lower_bound": 600.0,
+  "nominal_upper_bound": 2500.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T03:56:26+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47072,
+  "qtype": "numeric",
+  "question_id": 47323,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T09:00:00+00:00",
+  "title": "What will Deribit's ETH-USD delivery price be on 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "$",
+  "upper_bound": 2500.0,
+  "url": "https://www.metaculus.com/questions/47072",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

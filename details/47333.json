@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 64.25
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T11:38:15+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 65.0,
+  "nominal_lower_bound": 65.0,
+  "nominal_upper_bound": 110.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T08:38:15+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47082,
+  "qtype": "numeric",
+  "question_id": 47333,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
+  "title": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
+  "tournament": "minibench",
+  "unit": "$/bbl",
+  "upper_bound": 110.0,
+  "url": "https://www.metaculus.com/questions/47082",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

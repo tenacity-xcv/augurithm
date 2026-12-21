@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 52.72
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-15T04:48:47+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 13600.0,
+  "nominal_lower_bound": 13600.0,
+  "nominal_upper_bound": 14800.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-15T01:48:47+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47102,
+  "qtype": "numeric",
+  "question_id": 47353,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T23:59:00+00:00",
+  "title": "How many cumulative confirmed Bundibugyo Ebola cases will the DRC's INSP bulletin for 23 December 2026 report?",
+  "tournament": "minibench",
+  "unit": "cases",
+  "upper_bound": 14800.0,
+  "url": "https://www.metaculus.com/questions/47102",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

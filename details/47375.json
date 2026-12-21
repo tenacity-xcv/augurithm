@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 40.11
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-16T06:10:08+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-16T03:10:08+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47124,
+  "qtype": "binary",
+  "question_id": 47375,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T12:00:00+00:00",
+  "title": "Will Anthropic publish at least one Claude changelog entry dated December 24 or 25, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47124",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

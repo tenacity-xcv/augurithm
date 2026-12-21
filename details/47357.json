@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 50.04
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-15T07:25:35+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 30000.0,
+  "nominal_lower_bound": 30000.0,
+  "nominal_upper_bound": 70000.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-15T04:25:35+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47106,
+  "qtype": "numeric",
+  "question_id": 47357,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T08:00:00+00:00",
+  "title": "What will the Deribit BTC_USD index settlement price be at the 25DEC26 expiry (08:00 UTC on 25 December 2026)?",
+  "tournament": "minibench",
+  "unit": "$",
+  "upper_bound": 70000.0,
+  "url": "https://www.metaculus.com/questions/47106",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

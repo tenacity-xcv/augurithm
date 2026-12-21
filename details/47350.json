@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 54.31
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-15T03:48:59+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 0.0,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 6.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-15T00:48:59+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47099,
+  "qtype": "numeric",
+  "question_id": 47350,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T12:30:00+00:00",
+  "title": "What will Dune: Part Three's India net collection be on Thursday, 24 December 2026?",
+  "tournament": "minibench",
+  "unit": "₹ cr",
+  "upper_bound": 6.0,
+  "url": "https://www.metaculus.com/questions/47099",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

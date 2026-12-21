@@ -40,6 +40,41 @@
   "tier": "T2-standard",
   "weighted_demand": 68.06
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-14T07:27:59+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T04:27:59+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Gemini 4 Carbon (Google, any reasoning level)",
+   "Gemini 4 Argon (Google, any reasoning level)",
+   "Gemini 4 Neon (Google, any reasoning level)",
+   "Any other Google model",
+   "Any Anthropic (Claude) model",
+   "Any Meta (Muse) model",
+   "Any OpenAI (GPT) model",
+   "Any other model not listed above"
+  ],
+  "post_id": 47075,
+  "qtype": "multiple_choice",
+  "question_id": 47326,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+  "title": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47075",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

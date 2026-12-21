@@ -34,6 +34,39 @@
   "tier": "T2-standard",
   "weighted_demand": 5.0
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-09T00:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-08T21:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Anthropic",
+   "Google",
+   "OpenAI",
+   "xAI",
+   "Meta",
+   "Other"
+  ],
+  "post_id": 46827,
+  "qtype": "multiple_choice",
+  "question_id": 47085,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46827",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -166,6 +166,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 28.01
  },
+ "question": {
+  "background": "",
+  "cdf_size": 152,
+  "close_time": "2026-12-01T06:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -35.05,
+  "nominal_lower_bound": -35.0,
+  "nominal_upper_bound": -20.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T03:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46766,
+  "qtype": "discrete",
+  "question_id": 47023,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "What will Donald Trump's net approval be on December 31, 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "%",
+  "upper_bound": -19.95,
+  "url": "https://www.metaculus.com/questions/46766",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

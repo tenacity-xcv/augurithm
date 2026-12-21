@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 113.36
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-10T12:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 13.8,
+  "nominal_lower_bound": 13.8,
+  "nominal_upper_bound": 16.3,
+  "open_lower_bound": true,
+  "open_time": "2026-12-10T09:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46937,
+  "qtype": "numeric",
+  "question_id": 47191,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
+  "title": "What will Lake Okeechobee's daily stage (feet, NGVD29) be on December 21, 2026, according to the USACE Jacksonville District?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "feet",
+  "upper_bound": 16.3,
+  "url": "https://www.metaculus.com/questions/46937",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

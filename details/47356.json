@@ -13,6 +13,32 @@
   "tier": "T2-standard",
   "weighted_demand": 51.06
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-15T07:10:12+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-15T04:10:12+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 47105,
+  "qtype": "binary",
+  "question_id": 47356,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
+  "title": "Will at least one person be reported killed or injured in Saudi Arabia by a Houthi aerial attack on 24–25 December 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47105",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -116,6 +116,32 @@
   "tier": "T2-standard",
   "weighted_demand": 35.07
  },
+ "question": {
+  "background": "",
+  "cdf_size": 102,
+  "close_time": "2026-12-18T06:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 149.5,
+  "nominal_lower_bound": 150.0,
+  "nominal_upper_bound": 250.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-18T03:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47043,
+  "qtype": "discrete",
+  "question_id": 47294,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
+  "title": "What will US seasonally-adjusted initial jobless claims be for the week of December 26, 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "thousand claims",
+  "upper_bound": 250.5,
+  "url": "https://www.metaculus.com/questions/47043",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

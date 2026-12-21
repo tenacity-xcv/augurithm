@@ -26,6 +26,32 @@
   "tier": "T2-standard",
   "weighted_demand": 61.49
  },
+ "question": {
+  "background": "",
+  "cdf_size": 12,
+  "close_time": "2026-12-14T15:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 10.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-14T12:00:00+00:00",
+  "open_upper_bound": false,
+  "options": null,
+  "post_id": 46948,
+  "qtype": "discrete",
+  "question_id": 47202,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "How many days will Colorado City experience rain during the last 10 days of 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "days",
+  "upper_bound": 10.5,
+  "url": "https://www.metaculus.com/questions/46948",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

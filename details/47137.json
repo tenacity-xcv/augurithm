@@ -13,6 +13,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 23.48
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-01T10:49:52+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-01T07:49:52+00:00",
+  "open_upper_bound": null,
+  "options": null,
+  "post_id": 46879,
+  "qtype": "binary",
+  "question_id": 47137,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T23:59:00+00:00",
+  "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/46879",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

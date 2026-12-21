@@ -31,6 +31,38 @@
   "tier": "T2-standard",
   "weighted_demand": 38.14
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-16T19:19:53+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-16T16:19:53+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Grok 4.7 (any variant)",
+   "A Grok 4.8 model (any variant)",
+   "A Grok 4.9 model (any variant)",
+   "Grok 5 (any variant)",
+   "Any other outcome, including a different Grok model not listed above"
+  ],
+  "post_id": 47126,
+  "qtype": "multiple_choice",
+  "question_id": 47377,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-26T23:59:00+00:00",
+  "title": "On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship model?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47126",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

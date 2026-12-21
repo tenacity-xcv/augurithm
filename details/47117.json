@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 28.72
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T05:30:46+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 0.0,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 600.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-01T02:30:46+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46859,
+  "qtype": "numeric",
+  "question_id": 47117,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
+  "title": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
+  "tournament": "minibench",
+  "unit": "drones",
+  "upper_bound": 600.0,
+  "url": "https://www.metaculus.com/questions/46859",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

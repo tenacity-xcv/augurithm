@@ -26,6 +26,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 29.76
  },
+ "question": {
+  "background": "",
+  "cdf_size": 12,
+  "close_time": "2026-12-01T05:13:49+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 10.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-01T02:13:49+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46856,
+  "qtype": "discrete",
+  "question_id": 47114,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-11T18:00:00+00:00",
+  "title": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+  "tournament": "minibench",
+  "unit": "quakes",
+  "upper_bound": 10.5,
+  "url": "https://www.metaculus.com/questions/46856",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

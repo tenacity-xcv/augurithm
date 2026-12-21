@@ -31,6 +31,32 @@
   "tier": "T2-standard",
   "weighted_demand": 56.12
  },
+ "question": {
+  "background": "",
+  "cdf_size": 17,
+  "close_time": "2026-12-14T23:37:24+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 6.5,
+  "nominal_lower_bound": 7.0,
+  "nominal_upper_bound": 22.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-14T20:37:24+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47096,
+  "qtype": "discrete",
+  "question_id": 47347,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T15:00:00+00:00",
+  "title": "How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "cases",
+  "upper_bound": 22.5,
+  "url": "https://www.metaculus.com/questions/47096",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

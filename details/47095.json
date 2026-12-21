@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 40.14
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-11-30T21:29:08+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 100.0,
+  "nominal_lower_bound": 100.0,
+  "nominal_upper_bound": 400.0,
+  "open_lower_bound": true,
+  "open_time": "2026-11-30T18:29:08+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46837,
+  "qtype": "numeric",
+  "question_id": 47095,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-10T23:00:00+00:00",
+  "title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+  "tournament": "minibench",
+  "unit": "$bn",
+  "upper_bound": 400.0,
+  "url": "https://www.metaculus.com/questions/46837",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 71.39
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-14T05:15:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 450.0,
+  "nominal_lower_bound": 450.0,
+  "nominal_upper_bound": 950.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T02:15:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47069,
+  "qtype": "numeric",
+  "question_id": 47320,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
+  "title": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
+  "tournament": "minibench",
+  "unit": "yards",
+  "upper_bound": 950.0,
+  "url": "https://www.metaculus.com/questions/47069",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

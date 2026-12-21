@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 40.34
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-11-30T18:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 150.0,
+  "nominal_lower_bound": 150.0,
+  "nominal_upper_bound": 300.0,
+  "open_lower_bound": true,
+  "open_time": "2026-11-30T15:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46772,
+  "qtype": "numeric",
+  "question_id": 47029,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-02T17:00:00+00:00",
+  "title": "What will Moderna's closing stock price be on December 31, 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "$",
+  "upper_bound": 300.0,
+  "url": "https://www.metaculus.com/questions/46772",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

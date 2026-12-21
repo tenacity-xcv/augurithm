@@ -46,6 +46,32 @@
   "tier": "T2-standard",
   "weighted_demand": 64.87
  },
+ "question": {
+  "background": "",
+  "cdf_size": 32,
+  "close_time": "2026-12-14T10:01:22+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 1.45,
+  "nominal_lower_bound": 1.5,
+  "nominal_upper_bound": 4.5,
+  "open_lower_bound": true,
+  "open_time": "2026-12-14T07:01:22+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47080,
+  "qtype": "discrete",
+  "question_id": 47331,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-24T23:30:00+00:00",
+  "title": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "%",
+  "upper_bound": 4.55,
+  "url": "https://www.metaculus.com/questions/47080",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

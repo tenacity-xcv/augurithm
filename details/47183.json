@@ -215,6 +215,32 @@
   "tier": "T2-standard",
   "weighted_demand": 110.5
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-12T18:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 40.0,
+  "nominal_lower_bound": 40.0,
+  "nominal_upper_bound": 80.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-12T15:00:00+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46929,
+  "qtype": "numeric",
+  "question_id": 47183,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2027-01-03T23:59:00+00:00",
+  "title": "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "%",
+  "upper_bound": 80.0,
+  "url": "https://www.metaculus.com/questions/46929",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

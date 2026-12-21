@@ -25,6 +25,36 @@
   "tier": "T2-standard",
   "weighted_demand": 55.52
  },
+ "question": {
+  "background": "",
+  "cdf_size": null,
+  "close_time": "2026-12-15T00:50:45+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-14T21:50:45+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "A new human A(H5) case (H5N1, H5N6 or unsubtyped H5) is reported, whether or not a non-H5 case is also reported",
+   "No new human A(H5) case, but at least one new human case of another avian influenza A virus (e.g. A(H9N2)) is reported",
+   "No new human case of any avian influenza A virus is reported"
+  ],
+  "post_id": 47097,
+  "qtype": "multiple_choice",
+  "question_id": 47348,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
+  "title": "Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47097",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [],

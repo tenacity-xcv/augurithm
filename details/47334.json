@@ -28,6 +28,32 @@
   "tier": "T2-standard",
   "weighted_demand": 63.43
  },
+ "question": {
+  "background": "",
+  "cdf_size": 14,
+  "close_time": "2026-12-14T14:11:33+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": -0.25,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 6.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-14T11:11:33+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47083,
+  "qtype": "discrete",
+  "question_id": 47334,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
+  "title": "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
+  "tournament": "minibench",
+  "unit": "queues",
+  "upper_bound": 6.25,
+  "url": "https://www.metaculus.com/questions/47083",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

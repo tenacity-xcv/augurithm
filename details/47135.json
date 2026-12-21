@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 24.05
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T10:18:34+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 1550.0,
+  "nominal_lower_bound": 1550.0,
+  "nominal_upper_bound": 1900.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T07:18:34+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46877,
+  "qtype": "numeric",
+  "question_id": 47135,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T00:00:00+00:00",
+  "title": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "ARS",
+  "upper_bound": 1900.0,
+  "url": "https://www.metaculus.com/questions/46877",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [

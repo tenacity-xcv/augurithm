@@ -215,6 +215,32 @@
   "tier": "T3-thorough",
   "weighted_demand": 16.44
  },
+ "question": {
+  "background": "",
+  "cdf_size": 201,
+  "close_time": "2026-12-01T18:53:15+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 3000.0,
+  "nominal_lower_bound": 3000.0,
+  "nominal_upper_bound": 4500.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-01T15:53:15+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 46892,
+  "qtype": "numeric",
+  "question_id": 47150,
+  "resolution_criteria": "",
+  "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
+  "title": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+  "tournament": "minibench",
+  "unit": "$/oz",
+  "upper_bound": 4500.0,
+  "url": "https://www.metaculus.com/questions/46892",
+  "weight": 1.0,
+  "zero_point": null
+ },
  "research": {
   "error": null,
   "fetched": [
