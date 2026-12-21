@@ -162,13 +162,28 @@ def prefill_url(address: str, values: dict[int, Any]) -> str:
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(pairs), ""))
 
 
+def carried(page: str, entry: int, width: int = 170, limit: int = 6) -> list[str]:
+    """The places where a page names a field outside the list of questions, with the text
+    that follows: this is where a pre-filled page carries the answer."""
+    text = re.sub(r"(?s)FB_PUBLIC_LOAD_DATA_\s*=.*?</script>", "", page)
+    text = re.sub(r'(?s)data-params="[^"]*"', "", text)
+    text = html.unescape(text)
+    places = []
+    for found in re.finditer(rf"(?<!\d){entry}(?!\d)", text):
+        places.append(" ".join(text[max(0, found.start() - 60): found.end() + width].split()))
+        if len(places) >= limit:
+            break
+    return places
+
+
 def echo_values(fields: list[dict[str, Any]], long_text: int = 0) -> dict[int, Any]:
     """Made-up answers for a test of the pre-filled link: a recognisable word for every
-    text field (long text padded to `long_text` characters), the first option otherwise."""
+    text field (long text padded to `long_text` characters), the last option otherwise
+    (the last two where several can be chosen)."""
     values: dict[int, Any] = {}
     for f in fields:
         if f["options"]:
-            values[f["entry"]] = f["options"][:2] if f["kind"] == "any of" else f["options"][0]
+            values[f["entry"]] = f["options"][-2:] if f["kind"] == "any of" else f["options"][-1]
         elif f["kind"] in ("short text", "long text"):
             word = f"echo{f['entry']}"
             pad = max(0, long_text - len(word)) if f["kind"] == "long text" else 0

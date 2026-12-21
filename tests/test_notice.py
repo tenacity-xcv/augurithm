@@ -223,8 +223,8 @@ def test_a_form_that_says_something_new_while_the_notice_is_away_is_reported_aga
 def test_prefilled_link_and_made_up_answers():
     fields = notice.form_fields(form_page())
     values = notice.echo_values(fields, long_text=40)
-    assert values[1001] == "echo1001" and values[1002] == "Yes" and values[1004] == ["Iterating", "Manual review"]
-    assert values[1003].startswith("echo1003 x") and 38 <= len(values[1003]) <= 40 and values[1005] == "1"
+    assert values[1001] == "echo1001" and values[1002] == "No" and values[1004] == ["Iterating", "Manual review"]
+    assert values[1003].startswith("echo1003 x") and 38 <= len(values[1003]) <= 40 and values[1005] == "3"
     link = notice.prefill_url("https://docs.google.com/forms/d/e/abc/viewform?usp=send_form", {1001: "a b&c", 1004: ["Iterating", {"other": "my own"}]})
     assert link == (
         "https://docs.google.com/forms/d/e/abc/viewform?usp=pp_url&entry.1001=a+b%26c&entry.1004=Iterating"
@@ -243,13 +243,14 @@ def test_command_form_records_the_questions(tmp_path, monkeypatch, capsys):
         return "https://docs.google.com/forms/d/e/abc/viewform?usp=send_form", form_page()
 
     monkeypatch.setattr(notice, "open_page", open_page)
-    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: form_page(answers=[[None, 1002, ["Yes"], 0]]) + "echo1001 echo1003")
+    filled = form_page() + '<input name="entry.1001" value="echo1001"><input type="hidden" name="entry.1002" value="No">'
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: filled)
     assert run_module.main(["form", "--raw", "--echo", "--long", "50"]) == 0
     out = capsys.readouterr().out
     assert "address: https://docs.google.com/forms/d/e/abc/viewform\n" in out and "notice: closed" in out
     assert out.count("item: ") == len(QUESTIONS)
-    assert "shown            short text     Bot name" in out and "shown            one of         Do you want to apply" in out
-    assert "NOT SHOWN        any of         Development process" in out
+    assert "shown            short text     Bot name" in out and "NOT SHOWN        long text      Describe your bot idea" in out
+    assert "?                one of         Do you want to apply" in out and 'name="entry.1002" value="No"' in out
     assert len(State(tmp_path).load_json("form.json", {})["fields"]) == 5
     assert run_module.main(["form"]) == 0
     assert "the same questions" in capsys.readouterr().out

@@ -634,19 +634,16 @@ def cmd_form(args: argparse.Namespace) -> int:
         except Exception as exc:  # noqa: BLE001
             print(f"the pre-filled link could not be opened: {type(exc).__name__}: {str(exc)[:200]}")
             return 1
-        try:
-            carried = json.dumps(notice._form_data(shown)[0], ensure_ascii=False)
-        except ValueError as exc:
-            carried = ""
-            print(f"no form data on the pre-filled page: {exc}")
-        print("answers as the page carries them: " + carried[:6000])
         for f in fields:
             if f["entry"] not in values:
                 print(f"  no test answer   {f['kind']:14} {f['title'][:70]}")
                 continue
-            # a text answer is recognised by its made-up word, a chosen option by the id of its field
-            hit = f"echo{f['entry']}" in shown if not f["options"] else str(f["entry"]) in carried
-            print(f"  {'shown' if hit else 'NOT SHOWN':16} {f['kind']:14} {f['title'][:70]}")
+            places = notice.carried(shown, f["entry"])
+            hit = f"echo{f['entry']}" in shown if not f["options"] else None
+            print(f"  {'shown' if hit else '?' if hit is None else 'NOT SHOWN':16} {f['kind']:14} {f['title'][:70]}")
+            if args.raw or hit is None:
+                for place in places:
+                    print(f"      {place}")
     return 0
 
 
