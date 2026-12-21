@@ -14,10 +14,10 @@
   "weighted_demand": 7.5
  },
  "question": {
-  "background": "",
+  "background": "ABC25 (Columbia, South Carolina): [Holiday gas prices falling at historic pace](https://www.abccolumbia.com/2026/11/23/holiday-gas-prices-falling-at-historic-pace/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"4bf0b3fbbeb8120a\", \"sheet_id\": \"164\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-04T15:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Please note that AAA is the sole resolution source of this question. If for any reason AAA does not report that price (including aaa.com being permanently unavailable or no longer publishing the national average for regular gasoline) the question resolves as **No**.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46817,
   "qtype": "binary",
   "question_id": 47075,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, for any day after November 30, 2026 and before December 25, 2026, the national average price of Regular gasoline is less than $3.4000 according to AAA, such as at https://gasprices.aaa.com/",
   "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
   "title": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
   "tournament": "fall-futureeval-2026",

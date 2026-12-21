@@ -38,10 +38,10 @@
   "weighted_demand": 9.88
  },
  "question": {
-  "background": "",
+  "background": "The Hill Times: [Six high-stakes byelections create opening for Carney to expand slim House majority as Poilievre fights to retain Conservative seats](https://www.hilltimes.com/2026/11/09/upcoming-six-high-stakes-byelections-opening-for-pm-carney-to-expand-slim-house-majority-as-poilievre-fights-to-retain-conservative-seats/525100/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"40dd8ac21cf55bd3\", \"sheet_id\": \"174\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-02T21:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If a by-election is delayed or otherwise not held before January 1, 2027, this question will consider the Liberal Party not to have won it.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -61,7 +61,7 @@
   "post_id": 46813,
   "qtype": "multiple_choice",
   "question_id": 47071,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the number of the following December 7, 2026 by-elections that are won by the Liberal Party of Canada:\n\nBrantford—Brant South\nLaurier—Sainte-Marie\nRosemont—La Petite-Patrie\nSaint-Hyacinthe—Bagot—Acton\nScarborough North\nYorkton—Melville",
   "scheduled_resolve_time": "2026-12-09T00:00:00+00:00",
   "title": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
   "tournament": "fall-futureeval-2026",

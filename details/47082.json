@@ -29,10 +29,10 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "According to the resolution source, \"Rockets from the Falcon 9 family have a success rate of 99.57% and have been launched 702 times over 16 years, resulting in 699 full successes, two in-flight failures (SpaceX CRS-7 and Starlink Group 9–3), one pre-flight failure (AMOS-6 while being prepared for an on-pad static fire test), and one partial failure (SpaceX CRS-1, which delivered its cargo to the International Space Station (ISS), but a secondary payload was stranded in a lower-than-planned orbit). The active version of the rocket, the Falcon 9 Block 5, has flown 632 times successfully and failed once (Starlink Group 9–3), resulting in a 99.84% success rate.\"\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"0bfdd9cc3b5375e0\", \"sheet_id\": \"161\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-07T21:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Admins will use their discretion if there appears to be an [edit war](https://en.wikipedia.org/wiki/Wikipedia:Edit_warring) or lack of Wikipedia [consensus](https://en.wikipedia.org/wiki/Wikipedia:Consensus) and may rely on [credible sources](https://www.metaculus.com/help/faq/#definitions) for additional verification.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -49,7 +49,7 @@
   "post_id": 46824,
   "qtype": "multiple_choice",
   "question_id": 47082,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the number of orbital launches of Falcon 9 and Falcon Heavy launch vehicles occurring between December 16, 2026 and December 31, 2026 (inclusive of both dates and in UTC), according to Wikipedia's [List of Falcon 9 and Falcon Heavy launches](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches#2026).",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
   "tournament": "fall-futureeval-2026",

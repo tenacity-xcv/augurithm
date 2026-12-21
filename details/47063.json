@@ -14,10 +14,10 @@
   "weighted_demand": 7.99
  },
  "question": {
-  "background": "",
+  "background": "[Israeli legislative elections](https://en.wikipedia.org/wiki/2026_Israeli_legislative_election) took place on October 27, 2026. The bloc led by Prime Minister Benjamin Netanyahu won 53 parliamentary seats, while Gadi Eisenkot’s opposition bloc secured 48. The Arab-led parties Ra’am and the Joint List won 19 seats. As neither bloc obtained the 61-member majority needed to govern without support or abstentions from other parties, Israel's President Herzog observed that [“not every commitment and promise can be fulfilled”](https://www.aljazeera.com/news/2026/11/4/israel-vote-results-confirmed-as-election-commission-rejects-fraud-claims) and new elections should be avoided. Eight days later, [Israel’s Central Elections Committee certified the results](https://www.aljazeera.com/news/2026/11/4/israel-vote-results-confirmed-as-election-commission-rejects-fraud-claims) after finding no evidence of fraud.\n\nOn November 8, 2026, [Herzog tasked Eisenkot](https://www.president.gov.il/en/president-herzog-tasks-gadi-eisenkot-with-forming-a-government/), the Leader of the Yashar Party, with forming a government, after Eisenkot received a mandate from the elected representatives, 67 to 46 for Netanyahu. Since then, the opposition leader has [progressed by making coalition deals](https://www.ft.com/content/a0731abb-c7bf-421b-9486-682114c705ff) across the Knesset. Although the deadline to form a government is December 6, the President can give a two-week extension.&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46799, \"question_id\": 47060}}`",
   "cdf_size": null,
   "close_time": "2026-12-04T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "It is not sufficient for resolution that Gadi Eisenkot holds a mandate to form a government or is slated to become Prime Minister of Israel some time after 2026.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46799) which opened on 2026-11-30 18:00:00.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46802,
   "qtype": "binary",
   "question_id": 47063,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves **Yes** if Gadi Eisenkot has assumed the office of Prime Minister of Israel and is serving in the role on December 31, 2026 at 11:59 PM UTC.&#x20;",
   "scheduled_resolve_time": "2027-01-01T12:00:00+00:00",
   "title": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
   "tournament": "fall-futureeval-2026",

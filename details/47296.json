@@ -216,7 +216,7 @@
   "weighted_demand": 31.85
  },
  "question": {
-  "background": "",
+  "background": "Anthropic is a newly public AI bellwether (IPO November 19, 2026 at $83), so year-end is a natural checkpoint for its first six weeks of trading. The stock is very volatile: up about 36% in a month, it jumped on the news of the safety-driven release pause, and OpenAI's funding troubles and the release pause both move it.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"488cb4ada569623e\", \"sheet_id\": \"202\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-20T00:00:00+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 47045,
   "qtype": "numeric",
   "question_id": 47296,
-  "resolution_criteria": "",
+  "resolution_criteria": "This resolves to the Nasdaq Official Closing Price, in US dollars per share, for Anthropic Class A common stock (ANT) on December 31, 2026. If Nasdaq sets no official closing price that day, use the most recent preceding official close.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "What will Anthropic's (Nasdaq: ANT) closing share price be on December 31, 2026?",
   "tournament": "fall-futureeval-2026",

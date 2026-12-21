@@ -14,10 +14,10 @@
   "weighted_demand": 113.55
  },
  "question": {
-  "background": "",
+  "background": "[Statement by President von der Leyen on the 22nd package of sanctions against Russia](https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-22nd-package-sanctions-against-russia_en?s=232)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"0f354d152b5f9654\", \"sheet_id\": \"185\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-10T15:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The relevant package is the one the European Commission [presented](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2563/STATEMENT_26_2563_EN.pdf) on November 23, 2026, including any amended version adopted by the Council.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46938,
   "qtype": "binary",
   "question_id": 47192,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before January 1, 2027, according to [credible sources](https://www.metaculus.com/faq/#definitions) the Council of the European Union formally adopts a 22nd package of sanctions against Russia.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
   "tournament": "fall-futureeval-2026",

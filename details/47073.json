@@ -216,7 +216,7 @@
   "weighted_demand": 7.55
  },
  "question": {
-  "background": "",
+  "background": "[Jim Chanos: The Magic Is Going To Come From What The Chips Produce Ultimately](https://acquirersmultiple.com/2025/12/jim-chanos-the-magic-is-going-to-come-from-what-the-chips-produce-ultimately/)\n\nA spreadsheet of some previous numbers can be found [here](https://docs.google.com/spreadsheets/d/1PIZPtYdzwGMR1_k8ui0y_NBmNqP88FpcBumX5Kq0Bug/edit?gid=0#gid=0).\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"a7c5eb7c6a7587c5\", \"sheet_id\": \"159\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-04T03:00:00+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 46815,
   "qtype": "numeric",
   "question_id": 47073,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as Oracle Corporation's annualized incremental return on invested capital, in percent, for its Q2 FY 2027. For purposes of this question, the figure will be calculated from Oracle's earnings report or 10-Q for the second quarter of its 2027 fiscal year, by taking four times Oracle's GAAP operating income growth from Q2 2026 to Q2 2027, dividing it by the growth in Oracle's invested capital from Q2 2026 to Q2 2027, and multiplying the answer by 100. For purposes of this question, invested capital is defined as total current and non-current debt added to its total stockholders' equity, minus its cash and cash equivalents and marketable securities.",
   "scheduled_resolve_time": "2026-12-15T00:00:00+00:00",
   "title": "What will be AI cloud infrastructure provider Oracle's return on incremental invested capital for Q2 2027?",
   "tournament": "fall-futureeval-2026",

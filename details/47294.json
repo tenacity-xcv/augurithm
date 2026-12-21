@@ -117,10 +117,10 @@
   "weighted_demand": 35.07
  },
  "question": {
-  "background": "",
+  "background": "CNBC:[Jobless claims near the lowest since the 1960s as low-fire trend continues](https://www.cnbc.com/2026/10/22/jobless-claims-record-low-weekly.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"8331535f18a4dc79\", \"sheet_id\": \"194\"}}`",
   "cdf_size": 102,
   "close_time": "2026-12-18T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question will resolve based upon the initial report, subsequent revisions will have no impact on this question.",
   "group_label": null,
   "lower_bound": 149.5,
   "nominal_lower_bound": 150.0,
@@ -132,7 +132,7 @@
   "post_id": 47043,
   "qtype": "discrete",
   "question_id": 47294,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the US seasonally-adjusted initial jobless claims for the week of December 26, 2026, in thousands, as reported by the [U.S. Department of Labor's Unemployment Insurance Weekly Claims Report](https://www.dol.gov/newsroom/releases/eta).",
   "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
   "title": "What will US seasonally-adjusted initial jobless claims be for the week of December 26, 2026?",
   "tournament": "fall-futureeval-2026",

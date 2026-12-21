@@ -216,7 +216,7 @@
   "weighted_demand": 68.58
  },
  "question": {
-  "background": "",
+  "background": "Deribit (now \"Deribit by Coinbase\") is the largest venue for crypto options, and its ETH options are European-style, cash-settled contracts that all expire at 08:00 UTC. 25 December 2026 is the last Friday of Q4 2026, so it is the December quarterly expiry — the largest ETH expiry of the quarter. Per the TrueHold expiry calendar (https://www.truehold.xyz/calendar/options-expiry), the 25 December 2026 quarterly carries roughly $1.09bn of ETH open interest (alongside about $9.0bn in BTC, whose max pain sits near $65,000). Reporting in early December put the ETH put/call open-interest ratio for this expiry at 0.44, with the largest ETH call strike at $3,200 — more than double spot at the time — implying heavy positioning for a downside or range-bound outcome.\n\nEthereum itself is deep in a bear market. As of 11 December 2026 ETH trades near $1,455, down about 55% over twelve months, roughly 30% below its 200-day moving average of $2,065, and 57% below its 52-week high of $3,397.90; the 52-week low of $1,245.52 was set in early December during a \"quantum-fear\" selloff. 30-day realised volatility is about 79% annualised. The macro backdrop is hawkish: the Fed delivered a 25bp hike to 4.00%–4.25% with further hikes projected for 2027, though spot ETH ETF inflows have resumed.\n\nDeribit's own daily 08:00 UTC ETH delivery prices trace the slide: 2047.69 on 12 Nov, 1937.81 on 13 Nov, 1801.21 on 19 Nov, 1745.06 on 20 Nov, 1699.36 on 1 Dec, 1575.31 on 3 Dec, 1547.55 on 4 Dec, 1487.77 on 7 Dec, 1438.98 on 8 Dec, 1437.62 on 9 Dec, 1482.83 on 10 Dec and 1437.51 on 11 Dec 2026 — a decline of about 30% in a month. Because crypto trades continuously, the Christmas Day holiday does not interrupt price discovery, and the 25 December settlement value will be published on Deribit's public data feed shortly after 08:00 UTC that day.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-12-14T06:56:26+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 47072,
   "qtype": "numeric",
   "question_id": 47323,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the ETH-USD delivery price that Deribit publishes for 25 December 2026 — i.e. the record in the `data` array of https://www.deribit.com/api/v2/public/get_delivery_prices?index_name=eth_usd&count=30 whose `date` field equals `2026-12-25`; the answer is that record's `delivery_price`. This is the 08:00 UTC index settlement value used for every Deribit ETH option and future expiring on 25 December 2026, including the ETH-25DEC26 quarterly contracts, and Deribit computes it as the time-weighted average of its ETH index between 07:30 and 08:00 UTC on that date. Values are in US dollars per ETH — for example, a published `delivery_price` of 1437.51 resolves as 1437.51. If the Deribit endpoint is unavailable, the value as reported by Deribit's official settlement records or [credible sources](https://www.metaculus.com/faq/#definitions) is used.",
   "scheduled_resolve_time": "2026-12-25T09:00:00+00:00",
   "title": "What will Deribit's ETH-USD delivery price be on 25 December 2026?",
   "tournament": "minibench",

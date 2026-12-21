@@ -216,10 +216,10 @@
   "weighted_demand": 110.5
  },
  "question": {
-  "background": "",
+  "background": "In Serbia, the president is responsible for nominating prime ministers and serves as commander-in-chief of the armed forces. On September 27, 2026, Serbia's populist President [Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) announced [his resignation](https://www.reuters.com/world/europe/serbias-president-vucic-resigns-paving-way-early-elections-2026-09-27/), ending his second and final five-year term seven months early. This would pave the way for him to become prime minister, but Serbia's snap parliamentary elections on October 25 led to [his historic defeat](https://www.reuters.com/world/europe/serbia-votes-students-seek-unseat-vucic-snap-election-2026-10-25/). The catalyst was [student-led demonstrations](https://www.reuters.com/world/europe/serbia-votes-students-emerge-greatest-threat-vucics-long-rule-2026-10-21/) against perceived corruption.\n\nSerbia is to hold a presidential election [on December 27](https://www.reuters.com/world/serbia-presidential-election-set-december-27-2026-11-26/). As of late November, [six candidates](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) have declared their candidacy. On November 27, Serbia’s student-backed movement named university chemistry professor[ Radomir Saičić](https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency) as the [Student List](https://en.wikipedia.org/wiki/Student_List) presidential candidate. With polling limited there remains uncertainty surrounding the presidential race.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46905, \"question_id\": 47163}}`",
   "cdf_size": 201,
   "close_time": "2026-12-12T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If the election is postponed or cancelled such that no result is declared on or before January 3, 2027, this question will be **annulled**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46905) which opened on 2026-12-07 18:00:00.",
   "group_label": null,
   "lower_bound": 40.0,
   "nominal_lower_bound": 40.0,
@@ -231,7 +231,7 @@
   "post_id": 46929,
   "qtype": "numeric",
   "question_id": 47183,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the percentage vote share received by Radomir Saičić in the first round of the Serbian presidential election scheduled to be held on December 27, 2026, as declared by the Serbian authorities or [credible sources](https://www.metaculus.com/faq/#definitions).",
   "scheduled_resolve_time": "2027-01-03T23:59:00+00:00",
   "title": "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?",
   "tournament": "fall-futureeval-2026",

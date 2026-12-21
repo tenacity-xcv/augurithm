@@ -117,10 +117,10 @@
   "weighted_demand": 113.59
  },
  "question": {
-  "background": "",
+  "background": "Yahoo Finance: [Nike gets hit with yet another bearish Wall Street hot take](https://finance.yahoo.com/markets/stocks/article/nike-gets-hit-with-yet-another-bearish-wall-street-hot-take-135125963.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"c3bc3209607b65a5\", \"sheet_id\": \"178\"}}`",
   "cdf_size": 102,
   "close_time": "2026-12-10T03:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Only the initially reported figures encompassing the entirety of the quarter will be considered. Any subsequent revisions, corrections, or restatements will not affect resolution.",
   "group_label": null,
   "lower_bound": -0.005,
   "nominal_lower_bound": -8.673617379884035e-19,
@@ -132,7 +132,7 @@
   "post_id": 46935,
   "qtype": "discrete",
   "question_id": 47189,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the diluted earnings per share (EPS) in conformity with US generally accepted accounting principles (GAAP) reported in Nike's first official quarterly [earnings release](https://investors.nike.com/news-events/ir-calendar) covering its Q2 FY 2027, expected to be released in December 2026.",
   "scheduled_resolve_time": "2026-12-17T00:00:00+00:00",
   "title": "What will NIKE report as its GAAP diluted earnings per share for Q2 FY2027?",
   "tournament": "fall-futureeval-2026",

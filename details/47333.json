@@ -216,10 +216,10 @@
   "weighted_demand": 64.25
  },
  "question": {
-  "background": "",
+  "background": "ICE Brent is the world's main benchmark for seaborne crude pricing, and the February 2027 contract (ICE code BG7, Barchart symbol CBG27) is the front-month Brent contract through December 2026, expiring at the end of that month.\n\nStatus quo as of 11 December 2026: the February 2027 contract traded around $84.5/bbl in the afternoon (US Eastern), down roughly 6% on the day, after settling at $90.18 on 10 December. The market has been extremely volatile — the contract's 52-week range is roughly $59–$110, and North Sea Dated fell $30/bbl in November to average $95/bbl while Brent futures fell $13.42/bbl over that month.\n\nDrivers: the IEA's December Oil Market Report (published 11 December) put global supply down 2.3 mb/d month-on-month to 103.1 mb/d in November as attacks on tankers around the Strait of Hormuz and on Russian energy infrastructure intensified, and cut its projected 2027 surplus to 2.5 mb/d from 3.8 mb/d. Prices nonetheless fell on 11 December as political developments in the US and Israel eased fears of further military escalation, and as record volumes of crude continued to leave the Persian Gulf. On the producer side, OPEC+ postponed its 2027 output decisions to June 2027 at its 29 November ministerial, so no scheduled OPEC+ meeting falls before year-end.\n\nPublished forecasts sit well above the current futures price: the EIA's December STEO has Brent averaging about $95/bbl in December 2026 and $85/bbl in 2027; Morgan Stanley cut its Dated Brent Q1-2027 forecast to $95; Kpler sees December Dated Brent at $97 with a 12-month base case of $84; Saxo's Ole Hansen expects an $85–$95 corridor for the rest of December.\n\nTrading conditions: 24 December is a half-session ahead of a two-day holiday, so volumes are thin and risk-reduction and algorithmic flows can move prices sharply; recent daily moves in this contract have exceeded 5%. Settlement prices for the contract are published after each session and are displayed with their date on the pages used to resolve this question.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-12-14T11:38:15+00:00",
-  "fine_print": "",
+  "fine_print": "ICE Brent runs an early close at 19:00 London time on 24 December 2026 and the exchange is closed on 25 December 2026, so the 24 December session is the last Brent settlement before the next session on 28 December 2026.",
   "group_label": null,
   "lower_bound": 65.0,
   "nominal_lower_bound": 65.0,
@@ -231,7 +231,7 @@
   "post_id": 47082,
   "qtype": "numeric",
   "question_id": 47333,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the official ICE daily settlement price, in US dollars per barrel, of the ICE Brent Crude Futures February 2027 contract (Barchart symbol CBG27) for the trading session on Thursday 24 December 2026. The resolving value is the daily settlement/close figure that Barchart reports for the CBG27 contract for the 24 December 2026 session on its historical prices page (https://www.barchart.com/futures/quotes/CBG27/price-history/historical); for example, a settlement of $84.55 per barrel resolves as 84.55. If that page does not display a value for 24 December 2026, the resolving value is the figure labelled \"Latest settlement\" dated 24 Dec 2026 on https://commoditypriceapi.com/tools/brentoil-fut-feb27/prices, and if neither page shows it, the value reported by [credible sources](https://www.metaculus.com/faq/#definitions) for the front-month Brent settlement of 24 December 2026.",
   "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
   "title": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
   "tournament": "minibench",

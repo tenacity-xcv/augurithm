@@ -14,10 +14,10 @@
   "weighted_demand": 113.74
  },
  "question": {
-  "background": "",
+  "background": "Radio France Internationale: [MPs unanimously reject 2027 French budget as political deadlock continues](https://www.rfi.fr/en/france/20261105-french-mps-unanimously-reject-2027-budget-as-political-deadlock-deepens)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"94989c0525f5ee1e\", \"sheet_id\": \"192\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-10T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question will use Central European Time (UTC+1).\n\nIf the budget is passed without a vote, such as through Article 49.3 or through ordinance, this question will resolve as No.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46939,
   "qtype": "binary",
   "question_id": 47193,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before January 1, 2027, Paris time, the French Parliament completes adoption of the [2027 state budget](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54629) (projet de loi de finances pour 2027) and the National Assembly has voted to approve the final text.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
   "tournament": "fall-futureeval-2026",

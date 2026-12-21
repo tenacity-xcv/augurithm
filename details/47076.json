@@ -32,10 +32,10 @@
   "weighted_demand": 6.96
  },
  "question": {
-  "background": "",
+  "background": "SeekingAlpha: [Micron: A $150 Billion AI Reckoning Is Coming](https://seekingalpha.com/article/4961486-micron-a-150-billion-ai-reckoning-is-coming)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1c02b0faf4256a38\", \"sheet_id\": \"162\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-05T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Only the initially reported figures encompassing the entirety of the quarter will be considered. Any subsequent revisions, corrections, or restatements will not affect resolution.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -53,7 +53,7 @@
   "post_id": 46818,
   "qtype": "multiple_choice",
   "question_id": 47076,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the diluted earnings per share (EPS) in conformity with US generally accepted accounting principles (GAAP) reported in Micron Technology's first official quarterly [earnings release](https://investors.micron.com/financials/quarterly-results/default.aspx) covering its Q1 FY 2027, expected to be released in December 2026.",
   "scheduled_resolve_time": "2026-12-18T00:00:00+00:00",
   "title": "What will the first reported earnings per share after November 2026 be for Micron?",
   "tournament": "fall-futureeval-2026",

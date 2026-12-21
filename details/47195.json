@@ -216,7 +216,7 @@
   "weighted_demand": 112.91
  },
  "question": {
-  "background": "",
+  "background": "[Bank of Russia to streamline approaches to setting official foreign exchange rates](https://cbr.ru/eng/press/pr/?id=40058)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"8d5df2d2f7b7dd74\", \"sheet_id\": \"182\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-11T06:00:00+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 46941,
   "qtype": "numeric",
   "question_id": 47195,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the official USD exchange rate against the RUB (rubles per 1 USD), as shown on the Bank of Russia's official [daily exchange rates page](https://www.cbr.ru/eng/currency_base/daily/) when the date December 22, 2026 is selected, when accessed by Metaculus on or after December 23, 2026 from the Eastern Time Zone of the United States. If the Bank of Russia's page is unavailable, the question may resolve according to [credible sources](https://www.metaculus.com/faq/#definitions).",
   "scheduled_resolve_time": "2026-12-23T00:00:00+00:00",
   "title": "What will be Russia's official US Dollar/Russian Ruble exchange rate on December 22, 2026?",
   "tournament": "fall-futureeval-2026",

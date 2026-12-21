@@ -97,7 +97,7 @@
   "weighted_demand": 49.54
  },
  "question": {
-  "background": "",
+  "background": "[More US firms turn to China’s DeepSeek over pricey Silicon Valley AI](https://www.scmp.com/tech/tech-trends/article/3355927/more-us-firms-turn-chinas-deepseek-over-pricey-silicon-valley-ai)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"9faa04462c7beb2c\", \"sheet_id\": \"190\"}}`",
   "cdf_size": 82,
   "close_time": "2026-12-15T09:00:00+00:00",
   "fine_print": "",
@@ -112,7 +112,7 @@
   "post_id": 46950,
   "qtype": "discrete",
   "question_id": 47204,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as DeepSeek’s percentage share of requests for December 30, 2026, as displayed on the Requests chart of Vercel’s [Top Labs leaderboard](https://vercel.com/ai-gateway/leaderboards/labs) when first accessed by Metaculus on or after January 1, 2027 UTC. Use the December 30 data point with All Labs, All Weights, and All Types selected.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?",
   "tournament": "fall-futureeval-2026",

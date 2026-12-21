@@ -167,10 +167,10 @@
   "weighted_demand": 28.01
  },
  "question": {
-  "background": "",
+  "background": "New York Times:[Democrats Project Power as G.O.P. Reels in a Reordered Washington](https://www.nytimes.com/live/2026/11/04/us/midterm-election-results-democrats)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"e9a2ed5e35d3d81f\", \"sheet_id\": \"153\"}}`",
   "cdf_size": 152,
   "close_time": "2026-12-01T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question will resolve as the December 31, 2026 value when first accessed by Metaculus on or after January 1, 2027. Later revisions to the data are immaterial. \n\nIf the value for that specific date is missing (and subsequent dates are posted), the question resolves to the most recent date before it.",
   "group_label": null,
   "lower_bound": -35.05,
   "nominal_lower_bound": -35.0,
@@ -182,7 +182,7 @@
   "post_id": 46766,
   "qtype": "discrete",
   "question_id": 47023,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Donald Trump's net approval rating, defined as approval minus disapproval, on December 31, 2026.\nThe source for this question will be [FiftyPlusOne](https://fiftyplusone.news/polls/approval/president). No other source will be used.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "What will Donald Trump's net approval be on December 31, 2026?",
   "tournament": "fall-futureeval-2026",

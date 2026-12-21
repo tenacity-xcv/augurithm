@@ -14,10 +14,10 @@
   "weighted_demand": 40.34
  },
  "question": {
-  "background": "",
+  "background": "[*Avengers: Doomsday*](https://en.wikipedia.org/wiki/Avengers:_Doomsday) is an upcoming Marvel Superhero movie and is intended to be the sequel to the highly successful *Avengers: Endgame*.\n\nSet to be released on December 18, 2026, the movie is widely expected to be one of the most successful movies of all time, with [ticket pre-sales](https://deadline.com/2026/09/avengers-doomsday-ticket-pre-sales-50-million-3-months-out-1237072759/) reaching \\$50 million over 3 months before release.\n\nThe current record, \\$360,091,572, is held by [*Spider-Man: Brand New Day*](https://www.boxofficemojo.com/release/rl2299756545), first released in the United States and Canada on July 31, 2026.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46720, \"question_id\": 46984}}`",
   "cdf_size": null,
   "close_time": "2026-11-30T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If *Avengers: Doomsday* is not released before January 1, 2027, or if Box Office Mojo ceases to report the relevant data, this question will be **annulled**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46720) which opened on 2026-11-23 18:00:00.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46773,
   "qtype": "binary",
   "question_id": 47030,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as **Yes** if [*Avengers: Doomsday*](https://www.boxofficemojo.com/title/tt21357150) earns >\\$360,091,572 in actual domestic box office gross during its opening weekend, according to Box Office Mojo.",
   "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
   "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
   "tournament": "fall-futureeval-2026",

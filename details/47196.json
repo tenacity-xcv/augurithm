@@ -14,10 +14,10 @@
   "weighted_demand": 113.07
  },
  "question": {
-  "background": "",
+  "background": "According to the resolution source, \"Since the start of the Iran War, the International Maritime Organization (IMO) has confirmed 146 maritime incidents involving commercial vessels across the Persian Gulf, Strait of Hormuz, and Gulf of Oman. According to the IMO, these incidents have resulted in 25 seafarer deaths.  UK Maritime Trade Operations (UKMTO) has recorded more attacks that have yet to be verified by the IMO.\"\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"b475cfca51f4c189\", \"sheet_id\": \"188\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-11T09:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "No other resolution source will be used in resolving this question. In the event of issues with accessing the resolution source or with it failing to update before January 8, 2027, the question resolves as **No**.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46942,
   "qtype": "binary",
   "question_id": 47196,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if 4 or more UKMTO-numbered incidents classified as an Attack occur in the Persian Gulf, Strait of Hormuz or Gulf of Oman with an incident timestamp after December 13, 2026 (UTC) and before December 21, 2026, as displayed at its [Recent Incidents](https://www.ukmto.org/recent-incidents) portal when accessed by a Metaculus admin.",
   "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
   "title": "Will the UK Maritime Trade Operations recent incidents portal record at least 4 ship attacks in the vicinity of Iran in the second complete week of December 2026?",
   "tournament": "fall-futureeval-2026",

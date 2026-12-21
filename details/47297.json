@@ -14,7 +14,7 @@
   "weighted_demand": 31.46
  },
  "question": {
-  "background": "",
+  "background": "AP:[China’s factory activity slips as new export orders weaken](https://apnews.com/article/china-manufacturing-economy-pmi-exports-f1e0e24004da425a1b3c8935b16a245c)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"095fe21de4a7d547\", \"sheet_id\": \"212\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-20T06:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 47046,
   "qtype": "binary",
   "question_id": 47297,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if China's [Manufacturing Purchasing Managers’ Index](https://www.stats.gov.cn/english/PressRelease/) for December 2026 is >49.4, as initially reported.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will China's Manufacturing PMI rise during December 2026?",
   "tournament": "fall-futureeval-2026",

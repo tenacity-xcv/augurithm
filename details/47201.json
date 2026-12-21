@@ -216,10 +216,10 @@
   "weighted_demand": 108.07
  },
  "question": {
-  "background": "",
+  "background": "At the start of 2026 the Japanese 10Y Bond Yield was ~2.07%, and has since risen to a peak of ~3.1%.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"3fc004ec2831faa0\", \"sheet_id\": \"191\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-13T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The primary source for this question will be [MarketWatch](https://www.marketwatch.com/investing/bond/TMBMKJP-10Y). Other sources may also be used.",
   "group_label": null,
   "lower_bound": 2.0,
   "nominal_lower_bound": 2.0,
@@ -231,7 +231,7 @@
   "post_id": 46947,
   "qtype": "numeric",
   "question_id": 47201,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the closing value of the Japanese 10Y Government Bond yield on December 30, 2026.",
   "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
   "title": "What will be the Japanese 10Y Bond Yield on December 30, 2026?",
   "tournament": "fall-futureeval-2026",

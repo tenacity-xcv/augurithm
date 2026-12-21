@@ -197,7 +197,7 @@
   "weighted_demand": 35.87
  },
  "question": {
-  "background": "",
+  "background": "Daily Sabah: [Turkish consumer confidence rebounds 2.4% in November](https://www.dailysabah.com/business/economy/turkish-consumer-confidence-rebounds-24-in-november)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"94e84ddf6a21672f\", \"sheet_id\": \"197\"}}`",
   "cdf_size": 182,
   "close_time": "2026-12-17T21:00:00+00:00",
   "fine_print": "",
@@ -212,7 +212,7 @@
   "post_id": 47042,
   "qtype": "discrete",
   "question_id": 47293,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as Turkey's headline Consumer Confidence Index value for December 2026 as first published by the [Turkish Statistical Institute](https://veriportali.tuik.gov.tr). If the TURKSTAT bulletin cannot be accessed, the question may resolve using [credible sources](https://www.metaculus.com/faq/#definitions).",
   "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
   "title": "What will Turkey's Consumer Confidence Index be for December 2026?",
   "tournament": "fall-futureeval-2026",

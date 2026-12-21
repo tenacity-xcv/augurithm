@@ -216,7 +216,7 @@
   "weighted_demand": 47.14
  },
  "question": {
-  "background": "",
+  "background": "Silver has had an extraordinary 2026. Spot silver (XAG/USD) peaked above $120/oz in late January 2026 — a 52-week high of $121.67 — before entering a sustained collapse; it traded as low as $38.20 on 25 November 2026 and is down roughly 42% year-to-date from about $75 at the end of 2025 (https://www.investing.com/currencies/xag-usd-historical-data).\n\nThe most recent catalyst came on 9–10 December 2026, when the Federal Reserve raised rates and signalled further tightening into 2027. Silver rallied about 4.3% to $47.02 on 9 December, then fell 8.2% to $43.15 on 10 December — its steepest one-day decline since May — as the US dollar index climbed to its highest level since March 2025. It rebounded about 1.6% to $43.85 on 11 December, leaving it roughly 17–18% lower over the past 30 days and well below its 50-day (~$47.9) and 200-day (~$59.6) moving averages. The gold/silver ratio sits near 85.\n\nRealised volatility is extreme: daily swings of 3–8% have been common in December, and the metal has moved more than 15% in a month in both directions this year. That matters for a question about the level on 24 December 2026, which is nine trading days after the 11 December quote. Spot silver trades nearly around the clock and closes early on Christmas Eve (24 December 2026 is a Thursday; Christmas Day, 25 December, is a market holiday), so the 24 December session is thin and its \"close\" is an early, illiquid print.\n\nResolution uses the daily \"Price\" (close) shown on Investing.com's XAG/USD historical data page.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-12-15T13:06:21+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 47111,
   "qtype": "numeric",
   "question_id": 47362,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the XAG/USD (spot silver, in US dollars per troy ounce) value shown for 24 December 2026 in the daily historical data table on Investing.com's XAG/USD page: https://www.investing.com/currencies/xag-usd-historical-data. Specifically, the value used is the \"Price\" entry in the row dated 24 December 2026 (the day's closing/last quoted level), not the day's open, high or low. For example, a close of $43.85 per ounce resolves as 43.85. If Investing.com does not display a value for 24 December 2026, the closing XAG/USD level for that date reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used. If no XAG/USD trading takes place at all on 24 December 2026, the question resolves to the most recent prior closing price.",
   "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
   "title": "What will the spot silver (XAG/USD) closing price be on 24 December 2026?",
   "tournament": "minibench",

@@ -216,10 +216,10 @@
   "weighted_demand": 42.23
  },
  "question": {
-  "background": "",
+  "background": "Iran has no single exchange rate: this question concerns the open (\"free\") market rate in Tehran as tracked by currency-tracking websites, not the Central Bank of Iran's far stronger official rate. On 30 November 2026, Alanchand (https://alanchand.com/en/currencies-price/usd) showed the dollar selling for 2,992,000 rials and buying at 2,962,000 rials, down 1.4% on the day from the all-time high of 3,052,000 rials set on 29 November. The rial has more than halved in 2026: the open-market rate was about 1,351,000 rials at the start of the year (+121% since) and about 1.15 million rials a year earlier (+154% year on year).\n\nMovements have been violent and accelerating: roughly 2,642,000 rials on 12 November, about 2,850,000 on 24 November, above 2,950,000 on 26 November, a record 3,052,000 on 29 November, and 2,992,000 on 30 November. Drivers include the war with the United States and Israel that began on 28 February 2026 and is now in its tenth month, a US naval blockade that has choked Iranian oil exports, and steadily tightening US financial sanctions — on 24 November Washington sanctioned 22 entities and 8 individuals tied to Iran's overseas financial networks, including exchange houses. October consumer-price inflation was 88.7% year on year (food and beverages 112.6%), per the Statistical Center of Iran, and on 30 November US Treasury Secretary Scott Bessent compared the currency's collapse to Weimar Germany's hyperinflation.\n\nThe Central Bank of Iran has said it is ready to intervene, and past episodes show the open-market quote can fall quickly on dollar injections, crackdowns on dealers or improved war news — so the 10-day direction is genuinely open. Trackers also disagree by roughly 1%: Bonbast (https://www.bon-bast.com/) quoted 298,500 toman (= 2,985,000 rials, since one toman equals ten rials) at 15:41 UTC on 30 November, and its dated archive listed 302,700 toman for 29 November. This question therefore fixes the source to Alanchand's date-stamped daily archive (https://alanchand.com/en/currencies-price/archive/usd), which lists one historical price per day for the dollar.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-11-30T20:48:53+00:00",
-  "fine_print": "",
+  "fine_print": "If Alanchand quotes the dollar on 10 December 2026 in new rials or any other rescaled unit rather than in existing rials — for example because the zero-removal law passed in 2025 has been applied to market quotes — the question is annulled. Continued quotation in existing rials is unaffected by that law.",
   "group_label": null,
   "lower_bound": 2300000.0,
   "nominal_lower_bound": 2300000.0,
@@ -231,7 +231,7 @@
   "post_id": 46833,
   "qtype": "numeric",
   "question_id": 47091,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves on the US Dollar price listed for the date 10 December 2026 in Alanchand's historical price archive at https://alanchand.com/en/currencies-price/archive/usd. If that archive shows separate buy and sell prices for the date, the sell price is used; if it shows a single price per day, that price is used; if it shows several values for the date (for example a high, a low and a close), the last/closing value for that date is used. The answer is that rate in rials, entered as a plain number (a listed value of 3,120,000 resolves as 3,120,000); if Alanchand lists the figure in toman rather than rials, it is multiplied by 10 to convert to rials (a listed 312,000 toman resolves as 3,120,000). If no figure for 10 December 2026 has been posted when the archive is checked, resolution waits until one appears; if Alanchand never publishes a figure for that date, resolution uses the most recent Alanchand figure published for a date before 11 December 2026, and if no such Alanchand figure exists the question is annulled.",
   "scheduled_resolve_time": "2026-12-11T00:00:00+00:00",
   "title": "What will the Tehran free-market US dollar sell rate be, in rials, on 10 December 2026?",
   "tournament": "minibench",

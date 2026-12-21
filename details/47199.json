@@ -14,7 +14,7 @@
   "weighted_demand": 111.85
  },
  "question": {
-  "background": "",
+  "background": "TSA: [TSA checkpoint travel numbers](https://www.tsa.gov/travel/passenger-volumes)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"af677af45e6cfc74\", \"sheet_id\": \"181\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-12T03:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 46945,
   "qtype": "binary",
   "question_id": 47199,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, according to the US Transportation Security Administration's [TSA checkpoint travel numbers](https://www.tsa.gov/travel/passenger-volumes) portal, the sum of the passenger numbers from Monday, December 21 through Sunday, December 27, 2026 exceeds 18,365,751.",
   "scheduled_resolve_time": "2026-12-28T00:00:00+00:00",
   "title": "Will US Christmas air travel in 2026 set a new record?",
   "tournament": "fall-futureeval-2026",

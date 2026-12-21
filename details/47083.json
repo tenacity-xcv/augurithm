@@ -14,7 +14,7 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "Global Times: [China, US extend Kuala Lumpur trade arrangement to Jan 10, pledge further talks](https://www.globaltimes.cn/page/202609/1371459.shtml)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"34efc921a6e7a797\", \"sheet_id\": \"170\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-08T15:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 46825,
   "qtype": "binary",
   "question_id": 47083,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before January 1, 2027, according to [credible sources](https://www.metaculus.com/faq/#definitions) the governments of China and the United States agree to continue the bilateral trade truce established under the October 2025 [Kuala Lumpur Economic and Trade Arrangement](https://www.cassidylevy.com/news/us-and-china-reach-trade-arrangement-begin-implementation/) beyond January 10, 2027.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the US and China extend their trade truce before 2027?",
   "tournament": "fall-futureeval-2026",

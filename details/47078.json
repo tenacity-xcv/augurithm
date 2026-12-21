@@ -216,7 +216,7 @@
   "weighted_demand": 6.36
  },
  "question": {
-  "background": "",
+  "background": "[AI Is Finding Software Vulnerabilities 5x Faster. Is Your Patching Keeping Up?](https://www.woodlandsonline.com/blps/article.cfm?page=16437)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"4d42b0d220c86794\", \"sheet_id\": \"171\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-05T15:00:00+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 46820,
   "qtype": "numeric",
   "question_id": 47078,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the number of distinct [Common Vulnerabilities and Exposures](https://epoch.ai/data/cve?view=graph) (CVE) IDs with a severity of “Critical” that Epoch AI reports for the December 8, 2026-December 21, 2026 time period (inclusive of both dates). The primary resolution source is the [individual CVE records CSV](https://epoch.ai/data/cve/cve_records.csv).",
   "scheduled_resolve_time": "2026-12-28T00:00:00+00:00",
   "title": "How many distinct critical CVEs will Epoch AI report as published in the December 8–21, 2026 time period?",
   "tournament": "fall-futureeval-2026",

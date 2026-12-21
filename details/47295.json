@@ -14,10 +14,10 @@
   "weighted_demand": 33.19
  },
  "question": {
-  "background": "",
+  "background": "Vanguard:[Beyond CCCs, high-yield appears resilient](https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/beyond-ccc-high-yield-appears-resilient.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"762ae4b502bdd23c\", \"sheet_id\": \"211\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-19T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The primary source for this question will be [FRED](https://fred.stlouisfed.org/series/BAMLH0A0HYM2).",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47044,
   "qtype": "binary",
   "question_id": 47295,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if the ICE BofA US High Yield Option-Adjusted Spread is higher on December 31, 2026, than on December 1, 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
   "tournament": "fall-futureeval-2026",

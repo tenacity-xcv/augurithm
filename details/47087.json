@@ -26,10 +26,10 @@
   "weighted_demand": 114.41
  },
  "question": {
-  "background": "",
+  "background": "[Camurus’ NDA resubmission for CAM2029 in acromegaly accepted for review by the US FDA](https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"482ee02de6bca76c\", \"sheet_id\": \"166\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-09T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Please note that the option for \"FDA approval\" is for any approval, including accelerated approval or emergency use authorization. Permission solely for clinical trials or expanded access does not count.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -45,7 +45,7 @@
   "post_id": 46829,
   "qtype": "multiple_choice",
   "question_id": 47087,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the next of the listed events occurring from December 1 through December 31, 2026, inclusive, with respect to the FDA's review of CAM2029 (Oclaiz) for acromegaly.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Which will occur next in the FDA’s review of Camurus’s CAM2029 for acromegaly before January 1, 2027?",
   "tournament": "fall-futureeval-2026",

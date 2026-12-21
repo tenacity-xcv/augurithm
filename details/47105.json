@@ -77,10 +77,10 @@
   "weighted_demand": 34.27
  },
  "question": {
-  "background": "",
+  "background": "The IPCA is Brazil's official broad consumer price index, published monthly by IBGE and used by the Central Bank of Brazil for its inflation target (3.0% for 2026, with a +/-1.5 percentage point tolerance band, i.e. a 4.5% ceiling). Recent monthly prints: August 2026 -0.32%, September 2026 +0.82%, October 2026 +0.14% (released 12 November), leaving the index up 4.10% year-to-date and 4.63% over 12 months — still above the 4.5% ceiling. October's soft print came from housing (-0.51%) and transport (-0.59%) as the green electricity tariff flag took effect (September's housing had jumped 2.31% on the return of the Itaipu bonus), while food and beverages rose 1.04% and contributed 0.22 pp.\n\nThe best available guide to November is the IPCA-15 released on 26 November 2026: +0.22% month-on-month (from +0.32% in October), below the lowest of roughly two dozen market forecasts (median 0.36–0.37%, range 0.27–0.41%), leaving the 12-month rate at 4.64%. Food and beverages rose 1.51% (0.33 pp impact), with tomatoes up 38.92% and food-at-home +2.02%, while transport fell 0.71% on cheaper fuels and airfares. The IPCA-15 is not the full-month index: its price collection ends in late November, whereas the November IPCA (collection period 31 October to 1 December) also captures the final days of the month and Black Friday/Christmas promotions, and the two have diverged materially in 2026 (October: IPCA-15 +0.32% versus IPCA +0.14%). After the IPCA-15, XP cut its November IPCA forecast from 0.42% to 0.31%, while Fecomércio-RS had projected 0.38% before the preview.\n\nKnown November influences cited by IBGE and analysts: ANEEL kept the green tariff flag for a second consecutive month (after five months of yellow), although distributor tariff revisions in São Paulo, Brasília and Goiânia from late October still enter the index; water and sewage tariffs rose in Recife and piped gas in Rio de Janeiro; federal tax relief on gasoline, diesel and ethanol remained in force but is partly expiring (an upside risk); and food prices — especially beef and fresh produce — remain pressured by seasonality, a weaker real and El Niño. Policy context: Copom's last 2026 decision is scheduled for 9 December 2026, with the Selic expected to be held at 13.75%, and late-November Focus survey medians already put 2026 IPCA near 5.2%.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 62,
   "close_time": "2026-12-01T00:31:50+00:00",
-  "fine_print": "",
+  "fine_print": "The figure used is the first one IBGE publishes for the November 2026 reference month; later revisions or errata do not change the resolution. Both bounds are open: a reported change below -0.10% resolves to the out-of-bounds region below the minimum, and a reported change above 0.50% resolves to the out-of-bounds region above the maximum.",
   "group_label": null,
   "lower_bound": -0.10500000000000001,
   "nominal_lower_bound": -0.1,
@@ -92,7 +92,7 @@
   "post_id": 46847,
   "qtype": "discrete",
   "question_id": 47105,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the month-on-month percentage change of Brazil's IPCA (Índice Nacional de Preços ao Consumidor Amplo) for the reference month of November 2026, as published by IBGE. The relevant figure is the \"variação mensal\" of the IPCA general index (\"índice geral\") in IBGE's official November 2026 release, scheduled for 11 December 2026 at 09:00 Brasília time and published on IBGE's IPCA results page: https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html?=&t=resultados . The answer is expressed in percent, e.g. a reported change of 0.31% resolves as 0.31. If IBGE's results page does not display the figure, the same IBGE figure as reported by [credible sources](https://www.metaculus.com/faq/#definitions) is used.",
   "scheduled_resolve_time": "2026-12-11T18:00:00+00:00",
   "title": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
   "tournament": "minibench",

@@ -27,10 +27,10 @@
   "weighted_demand": 26.94
  },
  "question": {
-  "background": "",
+  "background": "The ONS publishes a first estimate of monthly UK GDP roughly six weeks after the end of each month; the October 2026 edition is scheduled for 11 December 2026 at 07:00 UK time and will be released alongside the Index of Services for October. This print is the first hard data on how the economy performed at the start of the fourth quarter.\n\nRecent path: UK GDP grew 0.7% in Q3 2026 (July–September), following 0.5% in Q2 — three consecutive quarters of growth of at least 0.5% — leaving GDP 1.9% higher than a year earlier (ONS, 12 November 2026). Monthly growth was 0.4% in July, 0.0% in August (revised down from 0.1%) and 0.2% in September, when services rose 0.2%, production 0.3% and construction 0.8%. Over the three months to September, GDP rose 0.7%, with services +0.9%, production +0.1% and construction −0.7%.\n\nMomentum indicators point to continued expansion: the S&P Global flash UK PMI output index was 52.3 in November (52.9 in October), a pace the survey compiler says is consistent with roughly 0.6% quarterly GDP growth in Q4. The backdrop is an energy shock from the Middle East conflict, now in its ninth month: the Bank of England's MPC voted 8–1 on 4 November 2026 to raise Bank Rate by 25bp to 4.00% (one member preferred 50bp), citing continued increases in global energy prices, and HM Treasury's November 2026 compilation of independent forecasts has CPI at 3.7% in Q4 2026 (range 3.3–4.0%) and 2026 GDP growth at 1.5% (range 1.0–1.7%).\n\nMonthly GDP is volatile and first estimates are routinely revised, so the October print is genuinely uncertain; the figures above (0.0% to 0.4% across July–September) indicate the recent range of monthly outcomes. Resolution uses the first published figure, which appears in the bulletin's main points and accompanying monthly GDP table.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 12,
   "close_time": "2026-12-01T06:45:56+00:00",
-  "fine_print": "",
+  "fine_print": "If the bulletin describes October 2026 GDP as \"flat\", \"unchanged\", or showing \"no growth\", the question resolves as 0.0. If the ONS publishes the October 2026 figure only as part of a later combined release, that first-published figure is used.",
   "group_label": null,
   "lower_bound": -0.45,
   "nominal_lower_bound": -0.4,
@@ -42,7 +42,7 @@
   "post_id": 46867,
   "qtype": "discrete",
   "question_id": 47125,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves based on the Office for National Statistics (ONS) bulletin \"GDP monthly estimate, UK: October 2026\", scheduled for release at 07:00 UK time on 11 December 2026 (https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026). The resolved value is the headline month-on-month real GDP growth rate for October 2026, expressed in per cent, as stated in the bulletin's \"Main points\" section (for example, if the bulletin states \"Monthly GDP grew by 0.2% in October 2026\", the question resolves as 0.2). Only this first publication is used; later revisions to the October 2026 figure do not change the answer. If the ONS postpones the release, the question resolves when the October 2026 monthly estimate is first published.",
   "scheduled_resolve_time": "2026-12-11T09:00:00+00:00",
   "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
   "tournament": "minibench",

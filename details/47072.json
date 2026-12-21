@@ -32,10 +32,10 @@
   "weighted_demand": 7.64
  },
  "question": {
-  "background": "",
+  "background": "NY Post: [Fed officials expect to hike rates in December after last meeting marked by dissension: minutes](https://nypost.com/2026/11/18/business/fed-officials-expect-december-rate-hike-after-last-meeting-marked-by-dissension-minutes/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"2e8bf813d98c66ab\", \"sheet_id\": \"168\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-04T00:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question resolves based on the number of votes against reported. Thus, an alternate who votes on behalf of a voting member counts.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -53,7 +53,7 @@
   "post_id": 46814,
   "qtype": "multiple_choice",
   "question_id": 47072,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the number of Federal Open Market Committee members who vote against (i.e., dissent from) the monetary policy action announced in the wake of the meeting [scheduled for](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) December 8th and 9th, 2026. The question resolves according to the statement scheduled to be released on the 9th at 2 PM EST or according to credible sources. In the event the vote is not held before December 10, 2026, the question resolves as **Zero**.",
   "scheduled_resolve_time": "2026-12-10T00:00:00+00:00",
   "title": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
   "tournament": "fall-futureeval-2026",

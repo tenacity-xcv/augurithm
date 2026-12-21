@@ -14,10 +14,10 @@
   "weighted_demand": 42.5
  },
  "question": {
-  "background": "",
+  "background": "OpenAI has told investors it aims to close the round by year-end, and the window has already been extended once. The outcome is genuinely uncertain. The Financial Times (FT) reports weak demand: the target was cut from $30B at $1.4T or more to $20B at $1.25T, and only about $11B has been committed.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"d2137899c64f0f13\", \"sheet_id\": \"200\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-20T15:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The round may close below its $20 billion target.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47048,
   "qtype": "binary",
   "question_id": 47299,
-  "resolution_criteria": "",
+  "resolution_criteria": "This resolves as Yes if, before January 1, 2027, Pacific Time, OpenAI publicly announces the final close of its current private funding round at a pre-money valuation of at least $1.25 trillion.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will OpenAI announce the final close of its ~$20B funding round (at a valuation of at least $1.25T) before January 1, 2027?",
   "tournament": "fall-futureeval-2026",

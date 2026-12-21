@@ -14,10 +14,10 @@
   "weighted_demand": 38.74
  },
  "question": {
-  "background": "",
+  "background": "Valve has scheduled the sale from 10 a.m. Pacific on December 17, 2026, to 10 a.m. Pacific on January 4, 2027. As of December 3, SteamDB’s record stood at 43,505,724 concurrent users, set on October 11.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"50db7756f4c32451\", \"sheet_id\": \"206\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-16T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If SteamDB data are unavailable, another [credible source](https://www.metaculus.com/faq/#definitions) reporting both figures may be used.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47039,
   "qtype": "binary",
   "question_id": 47290,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if the highest number of users simultaneously online on Steam during the [2026 Winter Sale](https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english) exceeds the all-time high recorded before the sale began. Use SteamDB’s [Steam chart](https://steamdb.info/app/753/charts/) for both figures. All online users count, including those who are not playing a game. The sale period includes observations at or after 10 a.m. Pacific Time on December 17, 2026, and before 10 a.m. Pacific Time on January 4, 2027.",
   "scheduled_resolve_time": "2027-01-05T00:00:00+00:00",
   "title": "Will Steam set a new record for concurrent users during its 2026 Winter Sale?",
   "tournament": "fall-futureeval-2026",

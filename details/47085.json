@@ -35,10 +35,10 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "The Yale Review: [AI and the Future of Writing](https://yalereview.org/article/ai-and-the-future-of-writing)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1bf57de199a57692\", \"sheet_id\": \"160\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-09T00:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "A lab other than the ones listed (for example, Alibaba) resolves as **Other**.\n\nIn case of a tie for first, the tiebreaker is the lab with the higher model rank. \n\nIn case of accessibility issues with the main resolution source, the question may resolve from a Wayback Machine snapshot of the page closest in time to noon UTC at the forecast's target date. It may also resolve based on the \"creative_writing\" category of the official Arena leaderboard dataset (https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) or from a Wayback Machine snapshot thereof.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -57,7 +57,7 @@
   "post_id": 46827,
   "qtype": "multiple_choice",
   "question_id": 47085,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the lab with the highest Model Score at the Arena creative writing [leaderboard](https://arena.ai/leaderboard/chat/text/creative-writing?rankBy=labs) when checked by Metaculus on or after January 1, 2027.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
   "tournament": "fall-futureeval-2026",

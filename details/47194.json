@@ -35,10 +35,10 @@
   "weighted_demand": 113.86
  },
  "question": {
-  "background": "",
+  "background": "The Guardian: [United Nations at stalemate in vote to elect new secretary general](https://www.theguardian.com/world/2026/nov/30/united-nations-at-stalemate-in-vote-to-elect-new-secretary-general)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"d7575067d13c5d76\", \"sheet_id\": \"193\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-10T21:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If no selection is made during 2026, this question will resolve as No Selection in 2026. \n\nAn acting Secretary-General will qualify.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -57,7 +57,7 @@
   "post_id": 46940,
   "qtype": "multiple_choice",
   "question_id": 47194,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the person selected as the United Nations Secretary-General by the 2026 selection process.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Who will be the next UN Secretary-General?",
   "tournament": "fall-futureeval-2026",

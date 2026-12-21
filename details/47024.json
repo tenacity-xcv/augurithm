@@ -14,10 +14,10 @@
   "weighted_demand": 23.17
  },
  "question": {
-  "background": "",
+  "background": "Fox Weather:[The sun has gone blank as sunspots vanish for the first time since February](https://www.foxweather.com/earth-space/sun-goes-spotless-first-time-since-february)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"54977e144b98ee58\", \"sheet_id\": \"138\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-01T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "A spotless day means a daily total sunspot number of zero. The primary source for this question will be spaceweatherlive.com. Other sources may also be used.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46767,
   "qtype": "binary",
   "question_id": 47024,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if the sun has a spotless day during December 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the Sun have a spotless day during December 2026?",
   "tournament": "fall-futureeval-2026",

@@ -216,10 +216,10 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "KJZZ: [Feds planning Hoover Dam tests amid low water levels in Lake Mead](https://www.kjzz.org/science/2026-11-23/feds-planning-hoover-dam-tests-amid-low-water-levels-in-lake-mead)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"43d0e4d8b3a67aa3\", \"sheet_id\": \"167\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-08T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question will not re-resolve based on future revisions.",
   "group_label": null,
   "lower_bound": 1030.0,
   "nominal_lower_bound": 1030.0,
@@ -231,7 +231,7 @@
   "post_id": 46826,
   "qtype": "numeric",
   "question_id": 47084,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the value in feet for December 2026 presented by the Bureau of Reclamation at its [LAKE MEAD AT HOOVER DAM, END OF MONTH ELEVATION (FEET)](https://www.usbr.gov/lc/region/g4000/hourly/mead-elv.html) data set.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "What will be Lake Mead’s elevation at the end of 2026?",
   "tournament": "fall-futureeval-2026",

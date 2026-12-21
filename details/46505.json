@@ -97,10 +97,10 @@
   "weighted_demand": 9.95
  },
  "question": {
-  "background": "",
+  "background": "According to the [National Weather Service](https://www.weather.gov/wrh/Climate?wfo=okx), during a \"normal\" December, [New York's Central Park](https://en.wikipedia.org/wiki/Central_Park) sees 4.9 inches of snowfall. And in the past twenty years, the total snowfall has ranged from as little as none to over 20 inches [in 2010](https://en.wikipedia.org/wiki/December_2010_North_American_blizzard). According to the [Farmer's Almanac](https://www.almanac.com/winter-extended-forecast-farmers-almanac), December 2026 will be mild and dry, with \"slightly\" less snowfall than normal.&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45879, \"question_id\": 46060}}`",
   "cdf_size": 82,
   "close_time": "2026-12-02T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "To see the resolution data, visit the NWS's [NOWData page](https://www.weather.gov/wrh/Climate?wfo=okx\\&tab=nowdata), select Location: NY-Central Park Area; Product: Daily data for a month; and Options: 2026-12. The question will resolve as the value in the \"New Snow\" column in the row marked \"Sum.\"\n\nIf Central Park receives only a \"trace\" amount of snowfall (denoted by the NWS with a T), the question will resolve as 0.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/45879) which opened on 2026-10-26 17:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
   "group_label": null,
   "lower_bound": -0.05,
   "nominal_lower_bound": 0.0,
@@ -112,7 +112,7 @@
   "post_id": 46275,
   "qtype": "discrete",
   "question_id": 46505,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the total amount of snowfall in Central Park for the month of December 2026 according to the [National Weather Service](https://www.weather.gov/wrh/Climate?wfo=okx\\&tab=nowdata) when consulted by Metaculus on or around January 1, 2027.",
   "scheduled_resolve_time": "2027-01-01T21:00:00+00:00",
   "title": "How many inches of snow will fall in Central Park in December 2026?",
   "tournament": "fall-futureeval-2026",

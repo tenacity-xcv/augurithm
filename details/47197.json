@@ -216,7 +216,7 @@
   "weighted_demand": 111.57
  },
  "question": {
-  "background": "",
+  "background": "The concept of a White Christmas was first [popularized](https://www.usatoday.com/story/news/nation/2024/12/15/white-christmas-charles-dickens-ice-age/76927444007/) by Charles Dickens, as a nostalgic memory of his childhood, which occurred during the [Little Ice Age](https://en.wikipedia.org/wiki/Little_Ice_Age). In past years, the percentage of the contiguous United States covered in snow on Christmas have been: 52.7% in 2008, 63.0% in 2009, 50.2% in 2010, 29.2% in 2011, 51.1% in 2012, 41.7% in 2013, 35.5% in 2014, 37.2% in 2015, 44.1% in 2016, 49.0% in 2017, 24.6% in 2018, 28.1% in 2019, 26.5% in 2020, 26.6% in 2021, 53.0% in 2022, 17.6% in 2023, 26.4% in 2024, and 18.9% in 2025.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"8dccbf2b7aab83a0\", \"sheet_id\": \"177\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-11T21:00:00+00:00",
   "fine_print": "",
@@ -231,7 +231,7 @@
   "post_id": 46943,
   "qtype": "numeric",
   "question_id": 47197,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the percentage shown for “Area Covered By Snow” in NOAA’s [National Snow Analyses](https://www.nohrsc.noaa.gov/nsa/index.html?day=25&month=12&region=National&units=e&year=2026) for the National region dated December 25, 2026.",
   "scheduled_resolve_time": "2026-12-25T00:00:00+00:00",
   "title": "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
   "tournament": "fall-futureeval-2026",

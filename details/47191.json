@@ -216,10 +216,10 @@
   "weighted_demand": 113.36
  },
  "question": {
-  "background": "",
+  "background": "WGCU News: [Lake Okeechobee flood gates open into Caloosahatchee River after lake rises due to heavy rain](https://www.wgcu.org/top-story/2026-11-22/lake-okeechobee-flood-gates-open-into-caloosahatchee-river-after-lake-rises-due-to-heavy-rain-throughout-florida-this-month)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"345bd3b34181de1e\", \"sheet_id\": \"179\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-10T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If the table is unavailable, Metaculus may use [credible sources](https://www.metaculus.com/faq/#definitions) reporting the same daily lakewide elevation in the same vertical datum.",
   "group_label": null,
   "lower_bound": 13.8,
   "nominal_lower_bound": 13.8,
@@ -231,7 +231,7 @@
   "post_id": 46937,
   "qtype": "numeric",
   "question_id": 47191,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as Lake Okeechobee’s daily elevation for December 21, 2026, in feet relative to NGVD 29, as reported in the U.S. Army Corps of Engineers Jacksonville District’s [Lake Okeechobee Elevation Levels](https://w3.saj.usace.army.mil/h2o/reports/r-oke365.html) table. Use row 21 in the December column of the 2026 report when first accessed by Metaculus after the value is available.",
   "scheduled_resolve_time": "2026-12-21T00:00:00+00:00",
   "title": "What will Lake Okeechobee's daily stage (feet, NGVD29) be on December 21, 2026, according to the USACE Jacksonville District?",
   "tournament": "fall-futureeval-2026",

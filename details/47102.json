@@ -97,10 +97,10 @@
   "weighted_demand": 36.49
  },
  "question": {
-  "background": "",
+  "background": "In June 2026 Bolivia abandoned its long-standing official peg of 6.96 bolivianos per US dollar (in place since 2011) and moved to a flexible, market-based exchange regime. The Banco Central de Bolivia (BCB) now sets a daily Tipo de Cambio Oficial (TCO) — computed as the amount-weighted median of banks' dollar transactions with their clients — and publishes each quote with a cut-off date (\"fecha de corte\") and a validity period (\"vigencia\"). The new regime opened at Bs 9.73 per dollar on June 27, 2026, jumped to roughly Bs 12.15 by the end of July, retreated through August (Bs 12.13 on August 3, Bs 11.50 on August 24) and has since oscillated in the Bs 11.5–12.1 area. Recent quotes in force: Bs 12.09 (November 1–3), Bs 11.89 (November 6), Bs 11.81 (November 7–9), Bs 11.75 (November 10), Bs 11.78 (November 24), Bs 11.86 (November 25–26), Bs 11.85 (November 27) and Bs 11.90 in force for November 28–30, 2026 (cut-off November 27). Bloomberg reported in late November that the boliviano is the world's worst-performing currency in 2026, down about 41% against the dollar since January. In the parallel P2P market the dollar trades at roughly Bs 12.00–12.06, a gap of only about 1% over the official rate.\n\nMacro backdrop: the BCB's latest reading shows monthly inflation of 2.07% and 12-month inflation of 7.08%; the monetary base stood at Bs 126.9 billion on November 26 against a 2026 programme target of Bs 134.1 billion; the 7-day repo reference rate is 14.0% and 273-day auction yields about 10.4%. Bolivia is phasing in a fuel-subsidy reform (diesel was cut to Bs 18.86 per litre on November 30, 2026), operates under an IMF technical agreement and holds very low international reserves. Politically, President Rodrigo Paz's government has been under sustained pressure — the diffusion since late August of audio recordings attributed to his former adviser Fernando Cerimedo, protests and the May 2026 blockades — which has fed both inflation and exchange-rate uncertainty.\n\nThe daily path of the TCO has been volatile in both directions, with moves of Bs 0.05–0.15 per day common and several changes of direction between August and November 2026, so the level eleven days out is genuinely open. Research worth doing includes the BCB's publishing pattern and intervention stance, its monetary-programme targets, the parallel-market gap, inflation and reserve data, and the political situation.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 82,
   "close_time": "2026-11-30T22:35:32+00:00",
-  "fine_print": "",
+  "fine_print": "The value that counts is the TCO whose validity period (\"vigencia\") covers December 11, 2026 — normally the quote with a cut-off date of December 10, 2026 — regardless of whether the BCB's tables list quotes by cut-off or by validity date. The BCB's annual historical table of official quotes (https://www.bcb.gob.bo/tiposDeCambioHistorico/pdf.php?anio=2026) may be used to confirm the value.",
   "group_label": null,
   "lower_bound": 11.495,
   "nominal_lower_bound": 11.5,
@@ -112,7 +112,7 @@
   "post_id": 46844,
   "qtype": "discrete",
   "question_id": 47102,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the Banco Central de Bolivia (BCB) Tipo de Cambio Oficial (TCO) — the official boliviano/US dollar rate computed as the amount-weighted median of bank transactions — in force (\"vigente\") on Friday, December 11, 2026, as published on the BCB's website at https://www.bcb.gob.bo/bcb_tco_publico_ultima_cotizacion.php. The answer is the value in bolivianos per US dollar exactly as the BCB publishes it (e.g., a TCO of 11.90 resolves as 11.90). If the BCB does not publish a TCO in force on December 11, 2026 — for example because the date is declared a holiday — the most recent TCO in force on or before that date is used.",
   "scheduled_resolve_time": "2026-12-11T12:00:00+00:00",
   "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
   "tournament": "minibench",

@@ -14,10 +14,10 @@
   "weighted_demand": 41.52
  },
  "question": {
-  "background": "",
+  "background": "Solace Global: [US Military Preparations Accelerate Amid Stalled Iran Negotiations](https://www.solaceglobal.com/news/2026/11/07/gulf-sitrep-0711/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"22bc67536b3b894b\", \"sheet_id\": \"144\"}}`",
   "cdf_size": null,
   "close_time": "2026-11-30T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Iran includes the Islamic Revolutionary Guard Corps or other Iranian state military forces. Statements count even if the drone or missile projectile is intercepted. An \"official statement\" means a statement by that country's head of state or government, a ministry (e.g. defence, foreign affairs, interior), its armed forces or general staff, or its official state news agency attributing the statement to government or military authorities.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46765,
   "qtype": "binary",
   "question_id": 47022,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, after November 30, 2026 and before January 1, 2027, the government of at least one of Kuwait, the United Arab Emirates, Qatar, Bahrain, Saudi Arabia, Oman or Jordan issues an official statement accusing Iran of launching at least one missile or drone from Iranian land territory that targets or strikes that country's own territory, in an incident occurring during that time period.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
   "tournament": "fall-futureeval-2026",

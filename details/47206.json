@@ -14,10 +14,10 @@
   "weighted_demand": 39.28
  },
  "question": {
-  "background": "",
+  "background": "Metaculus: [FutureEval: Measuring the forecasting accuracy of AI](https://www.metaculus.com/futureeval/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"95473ea4baa5c44b\", \"sheet_id\": \"175\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-16T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question will resolve after all other questions in the Fall 2026 FutureEval Bot Tournament.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46952,
   "qtype": "binary",
   "question_id": 47206,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if the highest Total Score achieved by any bot in the Metaculus Fall 2026 FutureEval Bot Tournament (excluding this question) is >5803.",
   "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
   "title": "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
   "tournament": "fall-futureeval-2026",

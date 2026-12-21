@@ -14,10 +14,10 @@
   "weighted_demand": 114.9
  },
  "question": {
-  "background": "",
+  "background": "Bloomberg: [Global AI Trade Buckles as Anthropic Slides Following Record IPO](https://www.bloomberg.com/news/articles/2026-11-20/asian-chip-stocks-slide-as-anthropic-ipo-fails-to-dispel-ai-woes)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"531763c62ab44f00\", \"sheet_id\": \"172\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-09T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Pre-market and after-hours prices do not qualify.\n\nIf there is a stock split or similar price adjustment, the resolution value will adjust to account for the split. Typically this is done by multiplying forward split prices by the split factor and dividing reverse split prices by the split factor.\n\nThe primary source for this question will be [Yahoo Finance](https://finance.yahoo.com/quote/ANT/history/), other sources may also be used.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46831,
   "qtype": "binary",
   "question_id": 47089,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if Anthropic's (ANT) share price is less than $65 at any point before December 22, 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will Anthropic's share price fall below $65 before December 22, 2026?",
   "tournament": "fall-futureeval-2026",

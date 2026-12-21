@@ -14,10 +14,10 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "Time Magazine: [German Far-Right Expands Gains in ‘Disaster’ State Elections for Chancellor Merz](https://time.com/article/2026/09/21/german-far-right-expands-gains-in-disaster-to-chancellor-merz/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"d71e719e3b233115\", \"sheet_id\": \"163\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-06T15:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "No other resolution source will be used, and this question will resolve exactly according to what is displayed by the resolution source.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46822,
   "qtype": "binary",
   "question_id": 47080,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if the median of the most recent 5 polls of the Alternative für Deutschland (AfD) national polling share in the INSA Sonntagsfrage published before December 30, 2026 is greater than or equal to 29.0%, at the following link: https://www.wahlrecht.de/umfragen/insa.htm",
   "scheduled_resolve_time": "2026-12-30T00:00:00+00:00",
   "title": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
   "tournament": "fall-futureeval-2026",

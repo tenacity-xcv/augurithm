@@ -14,10 +14,10 @@
   "weighted_demand": 26.4
  },
  "question": {
-  "background": "",
+  "background": "Swara Baby Products Limited is an Indore, Madhya Pradesh-based manufacturer of baby hygiene and personal-care products (diapers, wipes and infant-care essentials) and is backed by FirstCry. Revenue from operations grew from ₹749.96 crore in FY2024 to ₹1,163.90 crore in FY2026, with an EBITDA margin of about 12.7%.\n\nIts ₹799.88 crore initial public offering comprises a fresh issue of up to ₹499.88 crore and an offer for sale of up to ₹300 crore by two promoter selling shareholders, at a price band of ₹105–111 per share (face value ₹2). The issue opens 2 December 2026 and closes 4 December 2026, with anchor bidding on 1 December, basis of allotment on 7 December, credit of shares around 8 December and listing on both BSE and NSE on 9 December 2026; NSE is the designated exchange and JM Financial is the lead manager. One lot is 135 shares (₹14,985 at the upper band); 50% of the issue is reserved for QIBs, 15% for non-institutional investors and 35% for retail. Fresh-issue proceeds are earmarked for a new manufacturing unit in Madhya Pradesh and for debt repayment.\n\nAs of 30 November 2026 the grey market premium is roughly ₹1–2 per share (+1% to +1.4% over ₹111), implying an expected listing price of about ₹112–113, i.e. an essentially flat debut; GMP has drifted down from ₹7 shortly after the price band was announced on 27 November.\n\nThe question concerns the closing price at the end of the second full trading session after listing: listing is Wednesday 9 December, and Thursday 10 December and Friday 11 December 2026 are normal trading days (the next exchange holiday is 25 December). Recent base rates are mixed: 2026 mainboard IPOs have averaged roughly +14.5% listing-day gains, yet studies of aftermarket retention find a large share of 2026 IPOs trading below their issue price after listing (one study of 1,264 IPOs puts about 51% below issue price at last observation, with the median gain falling from +8.99% at listing to −1.94%). Research that should move a forecast includes final subscription figures by investor category, the anchor-investor book (announced 1 December), the GMP trend through the bidding period, and the tone of the small-cap IPO market in the run-up to listing. Resolution is based on the exchange-reported closing price for 11 December 2026, measured against the ₹111 upper price band.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-01T06:54:24+00:00",
-  "fine_print": "",
+  "fine_print": "₹111.00 is the upper end of the IPO price band and serves as a fixed threshold; it does not change if the final issue price is set below ₹111. If the shares have not commenced trading on either NSE or BSE on or before 11 December 2026, the question is annulled.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46869,
   "qtype": "binary",
   "question_id": 47127,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves YES if the official closing price of Swara Baby Products Limited equity shares on the National Stock Exchange of India (NSE) for the trading session of 11 December 2026 is greater than ₹111.00, and NO if it is ₹111.00 or lower. The closing price is the value NSE reports for that session — for example in NSE's daily \"Security-wise price volume\" report, available under https://www.nseindia.com/all-reports, or on the NSE quote page for the listed symbol. If no NSE closing price is available for 11 December 2026, the BSE closing price for that date is used instead; if neither exchange trades the stock at all on 11 December 2026 (exchange holiday or full-day suspension), the closing price of the next session in which the stock trades on NSE, or failing that on BSE, is used.",
   "scheduled_resolve_time": "2026-12-11T14:30:00+00:00",
   "title": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
   "tournament": "minibench",

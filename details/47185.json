@@ -216,10 +216,10 @@
   "weighted_demand": 46.71
  },
  "question": {
-  "background": "",
+  "background": "According to the UK [National flu and Covid-19 surveillance report for week 49 of 2026](https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-3-december-2026-week-49),&#x20;\n\n> influenza activity increased and is circulating at moderate levels. Emergency department (ED) attendances for influenza-like-illness (ILI) increased and were above seasonally expected levels.\n\nIn early December 2026, [media reports](https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo) described the number of patients in hospital in England with flu at its highest for this time of year since records began in 2021. On average, more than double were in compared to the same period last year. UK Health Secretary Yvette Cooper [encouraged people](https://x.com/YvetteCooperMP/status/2128530718581985399) who are eligible to get vaccinated.\n\nFrom the 2026/27 winter season, [the UKHSA data dashboard](https://ukhsa-dashboard.data.gov.uk/respiratory-viruses/influenza) provides surveillance of influenza hospitalisations across all hospital trusts in England. The weekly overall influenza hospital admission rates per 100,000 trust catchment population table currently shows up to and including week beginning 23 Nov 2026:\n\n| Date of admission | Admission rate |\n| ----------------- | -------------- |\n| 23 Nov 2026       | 12.62          |\n| 16 Nov 2026       | 8.99           |\n| 9 Nov 2026        | 4.97           |\n| 2 Nov 2026        | 3.76           |\n| 26 Oct 2026       | 3.19           |\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46923, \"question_id\": 47177}}`",
   "cdf_size": 201,
   "close_time": "2026-12-15T13:30:00+00:00",
-  "fine_print": "",
+  "fine_print": "According to the UKHSA data dashboard for Influenza, during autumn and winter influenza healthcare and testing metrics are updated every Thursday at 16:00, UK time. Therefore, it is expected that on December 31 at 16:00 the resolution will be known.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46923) which opened on 2026-12-07 18:00:00.",
   "group_label": null,
   "lower_bound": 6.0,
   "nominal_lower_bound": 6.0,
@@ -231,7 +231,7 @@
   "post_id": 46931,
   "qtype": "numeric",
   "question_id": 47185,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the admission rate for the date of admission of (week commencing) December 21, 2026, in the \"Hospital admission rates per 100,000 population\" tabular field in [the UKHSA data dashboard](https://ukhsa-dashboard.data.gov.uk/respiratory-viruses/influenza) for Influenza.",
   "scheduled_resolve_time": "2026-12-31T17:00:00+00:00",
   "title": "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?",
   "tournament": "fall-futureeval-2026",

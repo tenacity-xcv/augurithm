@@ -14,10 +14,10 @@
   "weighted_demand": 56.64
  },
  "question": {
-  "background": "",
+  "background": "Giannis Antetokounmpo (b. Dec. 6, 1994) was traded from the Milwaukee Bucks to the Miami Heat on July 6, 2026, ending a 13-season run in Milwaukee, and is now Miami's primary scoring option. Through 22 Heat games (as of December 11, 2026) he is averaging 28.1 points, 12.4 rebounds and 5.1 assists per game on 60.4% shooting, per his [NBA.com player page](https://www.nba.com/player/203507/giannis-antetokounmpo). He missed Miami's Dec. 7 game against Indiana with left toe soreness — only his second absence of the season — but returned on Dec. 10 against Cleveland, scoring 21 points in 27 minutes in a win. His last five scoring outputs (most recent first): 21, 29, 27, 36, 22.\n\nThe Heat are 14-8 and third in the Eastern Conference. They host Chicago on Dec. 21 and Dec. 23 before traveling to Boston, so Antetokounmpo will have one day of rest ahead of the Christmas game. Boston is 16-8 and second in the East, with an elite defense (about 104.0 points allowed per 100 possessions and a +8.4 net rating), and has won 10 of the last 11 regular-season meetings with Miami.\n\nThe game is the first-ever Heat–Celtics meeting on Christmas Day and Miami's first Christmas appearance since 2023. It tips at 2:30 p.m. ET at TD Garden and airs on ABC/ESPN ([NBA Christmas Day schedule](https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27)). In six career Christmas Day games, Antetokounmpo has scored 30 or more points three times and grabbed 12 or more rebounds five times.\n\nSingle-game scoring is volatile: for a ~28-point-per-game scorer, game-to-game standard deviation is typically 8–9 points, so the 30-point threshold sits near the middle of his game-level distribution before adjusting for matchup quality and injury risk. The resolution source, the NBA box score for game 0022600011, lists each player's points in the \"PTS\" column.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-14T23:16:05+00:00",
-  "fine_print": "",
+  "fine_print": "If the game is postponed or canceled such that it is not completed by the end of December 26, 2026 (ET), this question is annulled.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47095,
   "qtype": "binary",
   "question_id": 47346,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves based on the official NBA box score for the Miami Heat at Boston Celtics game scheduled for December 25, 2026 (NBA game ID 0022600011), published at https://www.nba.com/game/mia-vs-bos-0022600011/box-score. It resolves YES if the \"PTS\" value listed for Giannis Antetokounmpo (Miami Heat) in that box score is 30 or greater. It resolves NO if his listed points total is 29 or fewer, or if he does not appear in the game at all. If the NBA box score page is unavailable, [credible sources](https://www.metaculus.com/faq/#definitions) reporting the official box score will be used instead.",
   "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
   "title": "Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?",
   "tournament": "minibench",

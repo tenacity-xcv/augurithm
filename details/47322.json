@@ -14,10 +14,10 @@
   "weighted_demand": 70.11
  },
  "question": {
-  "background": "",
+  "background": "The S&P 500 is the benchmark US large-cap equity index (ticker ^GSPC). It closed at 7,066.17 on Friday 11 December 2026, up 0.28% on the day and about 3.2% higher year-to-date (2025 year-end close: 6,845.50). The record close is 7,818.93, set on 6 October 2026, so the index sits roughly 9.6% below its high. The 7,000 threshold in this question is therefore 0.94% below the 11 December close.\n\nThe market has been turbulent. On Thursday 10 December 2026 the S&P 500 fell 2.91% to 7,046.57, its steepest one-day decline since 20 November 2026, one day after the Federal Reserve raised its target range by 25bp to 4.00-4.25% on a 12-0 vote and lifted its median end-2027 policy-rate projection to 4.6% from 4.1%. November CPI, released on 10 December, came in at -0.1% month-on-month and +3.7% year-on-year (core +0.2% m/m, +2.9% y/y). Worries about the financing of AI data-centre investment compounded the selling. The VIX closed at 26.23 on 10 December — implying a daily standard deviation near 1.6%, or roughly 4-5% over the nine sessions to 24 December — and the 10-year Treasury yield is near 4.9%.\n\nNine trading sessions remain between the 11 December close and the 24 December close (14, 15, 16, 17, 18, 21, 22, 23 and 24 December). No FOMC meeting, CPI release or monthly jobs report is scheduled in that stretch (next: jobs report 8 January 2027, CPI 13 January 2027, FOMC decision 27 January 2027), so it is likely to be driven by positioning, year-end flows and headlines rather than scheduled data.\n\nThursday 24 December 2026 is the final US equity session of Christmas week: NYSE and Nasdaq close early at 1:00 p.m. ET that day and are shut on Friday 25 December, reopening Monday 28 December (https://www.nasdaq.com/market-activity/stock-market-holiday-schedule; https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar). Early-close sessions are typically thin and light on volume, and 24 December is the first of the five trading days in the \"Santa Claus rally\" window (the last five sessions of the year plus the first two of January). December has historically been a strong month for US equities, which matters for whether a modest 0.9% gain from the current level is achieved by then.\n\nResolution uses the official daily closing level of the index as listed by Yahoo Finance's historical prices page for ^GSPC, which reports one row per trading day (Date, Open, High, Low, Close, Adj Close, Volume).\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-14T06:37:23+00:00",
-  "fine_print": "",
+  "fine_print": "Only the official regular-hours closing level of the 24 December 2026 session counts; pre-market, after-hours and futures prices are not used. If different outlets report slightly different values for that close, the value displayed on the linked Yahoo Finance page governs.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47071,
   "qtype": "binary",
   "question_id": 47322,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves Yes if the S&P 500 Index (ticker ^GSPC) closes above 7,000 on Thursday, 24 December 2026, as reported in the \"Close\" column for that date on the Yahoo Finance historical prices page: https://finance.yahoo.com/quote/%5EGSPC/history/, and No otherwise. That session is a scheduled early close, with the official closing level struck at 1:00 p.m. ET. If that page does not list a close for 24 December 2026, the official closing level reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used. If no closing level for a 24 December 2026 session is ever published (for example, because the session is cancelled), the question is annulled.",
   "scheduled_resolve_time": "2026-12-24T23:00:00+00:00",
   "title": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
   "tournament": "minibench",

@@ -14,10 +14,10 @@
   "weighted_demand": 73.5
  },
  "question": {
-  "background": "",
+  "background": "The [Tesla Cybercab](https://en.wikipedia.org/wiki/Tesla_Cybercab) is a two-passenger battery-electric robotaxi. It is designed exclusively for autonomous operation, so it has no steering wheel, pedals and side mirrors. Elon Musk [unveiled the model](https://www.reuters.com/technology/teslas-musk-unveil-robotaxis-amid-fanfare-skepticism-2024-10-10/) in October 2024 and it was [launched for paid rides](https://www.reuters.com/business/autos-transportation/teslas-cybercab-event-set-thursday-with-few-details-2026-09-03/) in September 2026 in Austin, Texas.\n\nIn 2024, Elon Musk and popular YouTuber Marques Brownlee (also known as MKBHD) bet whether Tesla could sell a driverless car with no steering wheel to the public for under \\$30,000 before 2027. Despite restrictions regarding the locations that the car can operate in, additional subscription fees required, and needing an invite to pre-order [Elon Musk has stated](https://www.businessinsider.com/elon-musk-mkbhd-marques-brownlee-tesla-cybercab-shave-head-bet-2026-12) that the Cybercab will be released for private ownership before 2027. [MKBHD has placed an order](https://finance.yahoo.com/markets/stocks/articles/mkbhd-says-honor-tesla-cybercab-061400552.html) and has stated he will honor the spirit of the bet.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46932, \"question_id\": 47186}}`",
   "cdf_size": null,
   "close_time": "2026-12-13T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If there is a dispute, other [credible sources](https://www.metaculus.com/faq/#definitions) will be used to determine whether a Cybercab sale has occurred.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46932) which opened on 2026-12-07 18:00:00.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46966,
   "qtype": "binary",
   "question_id": 47220,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves **Yes** if before January 1, 2027, Tesla confirms that at least one Cybercab has been delivered to and is in the legal possession of a retail customer that is not connected with Tesla.\n\nThe Cybercab must be able to perform the primary function of driving autonomously safely and legally but not every non-essential feature has to be in working order (such as a specific cosmetic feature).",
   "scheduled_resolve_time": "2027-01-01T23:59:00+00:00",
   "title": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
   "tournament": "fall-futureeval-2026",

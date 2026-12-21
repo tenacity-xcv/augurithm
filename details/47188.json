@@ -14,10 +14,10 @@
   "weighted_demand": 114.52
  },
  "question": {
-  "background": "",
+  "background": "Pew Research: [Migrant encounters at the U.S.-Mexico border are at their lowest level in more than 50 years](https://www.pewresearch.org/short-reads/2026/02/02/migrant-encounters-at-the-us-mexico-border-are-at-their-lowest-level-in-more-than-50-years/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"5af7e627a8010905\", \"sheet_id\": \"189\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-09T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If USCBP does not report November 2026 numbers, the question resolves as **No**. \n\nThe question will not reresolve based on later revisions to published numbers.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46934,
   "qtype": "binary",
   "question_id": 47188,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if the first monthly total published by U.S. Customs and Border Protection (CBP) for November 2026 [southwest land border encounters](https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters) exceeds 11,000 and CBP publishes it before January 1, 2027, US Eastern time.",
   "scheduled_resolve_time": "2026-12-15T00:00:00+00:00",
   "title": "Will USCBP report greater than 11 thousand southwest border encounters for November 2026?",
   "tournament": "fall-futureeval-2026",

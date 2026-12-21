@@ -14,10 +14,10 @@
   "weighted_demand": 5.0
  },
  "question": {
-  "background": "",
+  "background": "[Can the General Assembly appoint an Acting Secretary-General in the event of a prolonged Security Council deadlock?](https://www.ejiltalk.org/can-the-general-assembly-appoint-an-acting-secretary-general-in-the-event-of-a-prolonged-security-council-deadlock/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"0494b3f6ba564b57\", \"sheet_id\": \"165\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-06T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If the deadline passes with only a Security Council recommendation, an acting or interim designation, or an extension of Guterres’s term, the question resolves No. A qualifying appointment counts even if the appointee takes the oath or assumes office after the deadline.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46821,
   "qtype": "binary",
   "question_id": 47079,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before December 29, 2026, the UN General Assembly adopts a resolution appointing someone other than António Guterres as UN Secretary-General for a regular term of office. Otherwise, it resolves No.",
   "scheduled_resolve_time": "2026-12-29T00:00:00+00:00",
   "title": "Will the UN General Assembly appoint a successor to António Guterres before December 29, 2026?",
   "tournament": "fall-futureeval-2026",

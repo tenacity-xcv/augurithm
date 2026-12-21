@@ -216,10 +216,10 @@
   "weighted_demand": 7.09
  },
  "question": {
-  "background": "",
+  "background": "[Gold Futures](https://en.wikipedia.org/wiki/Gold_as_an_investment#Derivatives,_CFDs_and_spread_betting) represent physical gold trading, typically based on 100-troy-ounce contracts. Gold is viewed as a safe haven during periods of economic uncertainty, geopolitical tensions, and high inflation. The futures are influenced by global economic conditions, currency values, central bank policies, and international political events, making them a key indicator of global financial stability.\n\nThe [S\\&P 500](https://en.wikipedia.org/wiki/S%26P_500) represents 500 of the largest publicly traded U.S. companies across diverse sectors. It captures the broader market sentiment, including technology, healthcare, financial, and industrial giants like Apple, Microsoft, Amazon, JPMorgan Chase, and Alphabet (Google). The index is market-cap weighted, meaning larger companies have a more significant impact on its movement.\n\nA spreadsheet of past GC vs. ES returns can be found [here](https://docs.google.com/spreadsheets/d/1WFJ_GNmTTwrnPrCroArLgDR-K5kbtMW16VUlR8iRDS0/edit?gid=0#gid=0).&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46008, \"question_id\": 46210}}`",
   "cdf_size": 201,
   "close_time": "2026-12-04T12:30:00+00:00",
-  "fine_print": "",
+  "fine_print": "* If ES outperforms GC, the corresponding subquestion will resolve as a negative number.\n* If Yahoo Finance delays or ceases reporting these data or if it reports them in error, Metaculus might use alternative credible sources to resolve this question.\n\n***\n\nFor example, for the period Jun 9, 2025 - Jun 20, 2025, the subquestion would resolve based on the following calculations:\n\nGC\\_P₀ \\= 3,322.70 (the Adj Close price on Jun 6)\n\nGC\\_P₁ \\= 3,368.10 (the Close price on Jun 20)\n\nGC\\_return \\= 100 × (3,368.10 - 3,322.70) / 3,322.70 \\= 1.3663\n\nES\\_P₀ \\= 6,006.75 (the Adj Close price on Jun 6)\n\nES\\_P₁ \\= 6,010.21 (the Close price on Jun 20)\n\nES\\_return \\= 100 × (6,010.21 - 6,006.75) / 6,006.75 \\= 0.0576\n\nAnd the resolution would be 1.3663 - 0.0576 \\= **1.3087** percentage points (pp).\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46008) which opened on 2026-11-30 17:00:00.",
   "group_label": null,
   "lower_bound": -10.0,
   "nominal_lower_bound": -10.0,
@@ -231,7 +231,7 @@
   "post_id": 46913,
   "qtype": "numeric",
   "question_id": 47167,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question is a subquestion of a group question. This subquestion specifically pertains to (and resolves according to) the option 'Dec 7 - Dec 18'. The resolution criteria for the parent question is below. \n\nEach subquestion will resolve as the difference between the percent total price return of [Gold Futures (GC)](https://finance.yahoo.com/quote/GC%3DF/history/) and that of [S\\&P 500 Futures (ES)](https://finance.yahoo.com/quote/ES%3DF/history/) for the corresponding biweekly period, according to Yahoo Finance data.\n\nSpecifically, each subquestion will resolve as GC\\_return - ES\\_return.\n\nReturns will be calculated as follows: If P₀ is the Close price of an asset on the last trading day or half-day *before* the start of the period and P₁ is the Close price of the stock on the last trading day *of* the designated period, the percentage return will be calculated as:\n\n$$\n \\text{return} = 100 \\times \\frac{P1 - P0}{P0}\n$$",
   "scheduled_resolve_time": "2026-12-18T21:00:00+00:00",
   "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
   "tournament": "fall-futureeval-2026",

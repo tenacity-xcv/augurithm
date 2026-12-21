@@ -216,10 +216,10 @@
   "weighted_demand": 38.6
  },
  "question": {
-  "background": "",
+  "background": "The Cryptology ePrint Archive (https://eprint.iacr.org/) is the IACR's preprint server for cryptology research. Papers are numbered sequentially within each calendar year (2026/1, 2026/2, ...) in submission order, so the top of the numbering is an approximately real-time measure of new cryptology preprints. Each report page shows a \"received\" date (submission) and an \"approved\" date (publication); approval typically follows receipt by 0-3 days (e.g., 2026/3027 was received 2026-11-24 and approved 2026-11-27; 2026/3080 received 2026-11-27, approved 2026-11-29).\n\nStatus as of November 30, 2026: the 2026 series has reached 2026/3090, the most recent report (approved 2026-11-29, received 2026-11-28). The 2026 listing page (https://eprint.iacr.org/curr/) currently reports 3,086 entries, a little below the top number because the series has gaps (for instance, 2026/3010 is absent). 2026/3100 has not yet been assigned.\n\nRecent pace, by received date: 2026/2766 on November 4; 2026/3000 on November 23; 2026/3027 on November 24; 2026/3060 on November 26; 2026/3080 on November 27; 2026/3090 on November 28. That is roughly 12 new reports per day over November 4-23, accelerating to roughly 18 per day over November 23-28. Posting continues through the weekend (2026/3090 was approved on Sunday, November 29). Late November and early December are typically the busiest stretch of the ePrint year, ahead of the holiday slowdown in the second half of December; December 10, 2026 falls on a Thursday.\n\nWith the question's cutoff at December 10, 2026, the horizon from the current front of the archive is 11 days. Sustaining the recent pace of about 18 reports per day would leave the answer near 3,290; reverting to the mid-November pace of about 12 per day would leave it near 3,220; a pace of 14-16 per day implies roughly 3,245-3,265.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-11-30T21:50:05+00:00",
-  "fine_print": "",
+  "fine_print": "Where the date shown in the 2026 listing differs from the date on the report's own page, the date on the report page governs. A report that has been revised is dated by its original approval, not by the date of a later revision.",
   "group_label": null,
   "lower_bound": 3150.0,
   "nominal_lower_bound": 3150.0,
@@ -231,7 +231,7 @@
   "post_id": 46839,
   "qtype": "numeric",
   "question_id": 47097,
-  "resolution_criteria": "",
+  "resolution_criteria": "Resolution uses the IACR Cryptology ePrint Archive: the 2026 listing at https://eprint.iacr.org/curr/ and individual report pages such as https://eprint.iacr.org/2026/3090. This question resolves to the highest report number N (the N in 2026/N) among reports whose publication date is before December 11, 2026 (i.e., on or before December 10, 2026), reported as the number itself: if the last 2026 report published on or before December 10, 2026 is 2026/3283, the question resolves to 3283. A report's publication date is the calendar date labelled \"approved\" on its own report page, which the archive records in UTC; where a report page shows only a single date, that date is used. Reports approved on December 11, 2026 or later are excluded. Report numbers not present in the archive when resolution is assessed on December 11, 2026 (withdrawn, merged, or never published) are likewise excluded.",
   "scheduled_resolve_time": "2026-12-11T00:00:00+00:00",
   "title": "What will be the highest report number in the IACR ePrint 2026 archive published before December 11, 2026?",
   "tournament": "minibench",

@@ -14,10 +14,10 @@
   "weighted_demand": 32.55
  },
  "question": {
-  "background": "",
+  "background": "The 10-year Treasury yield is the benchmark rate on U.S. government debt maturing in ten years and the reference rate for mortgages, corporate credit and equity valuations. This question uses the U.S. Treasury's official Daily Treasury Par Yield Curve Rates — constant-maturity par yields derived from the Treasury curve and published each business day in the afternoon (U.S. Eastern) — in which the \"10 Yr\" column is the relevant series.\n\nStatus as of November 30, 2026: the 10 Yr par yield was 4.94% on November 27, 2026 (the latest published observation), up 9 basis points on the day and up from 4.85% on November 25; it traded around 4.93% on November 30. The curve is bear-steepening: on November 27 the 2 Yr was 4.69%, the 5 Yr 4.74% and the 30 Yr 5.33%. In 2026 the 10 Yr has ranged from 3.97% (February 27) to 5.31% (October 5); it was 5.29% at end-September, 5.15% on November 13, then fell 30 bp to 4.85% by November 25 before rebounding. Long-end stress has been a defining feature of this market: a new 30-year issue cleared at 5.441% on November 12, the highest auction yield since February 2001.\n\nMonetary policy is the key near-term driver. The Fed raised its target range 25 bp to 3.75%–4.00% on September 16, 2026, held there on October 28, and markets price another 25 bp increase at the December 8–9 meeting as close to certain (prediction markets around 96% on November 29), which would take the range to 4.00%–4.25%. Chair Kevin Warsh has argued policy remains insufficiently restrictive given inflation, and Governor Waller said on November 10 that he leaned toward a 25 bp hike in December. Headline CPI was 3.7% year-on-year in September, with core at 2.6%.\n\nThe relevant calendar: November payrolls on December 4, the FOMC decision with updated dot plot and Warsh press conference at 2 p.m. ET on December 9, and the November CPI report plus a 30-year reopening auction on December 10. Fed officials are in blackout from November 28 until after the decision. The question therefore asks whether, one day after the CPI print, the 10-year par yield sits at or above the 5.00% level it traded above for most of October.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-01T02:34:38+00:00",
-  "fine_print": "",
+  "fine_print": "Only the value in the \"10 Yr\" column of the Treasury's Daily Treasury Par Yield Curve Rates for December 11, 2026 counts; intraday market quotes, on-the-run benchmark yields and figures reported by data providers or news outlets (which may differ in the last decimal) are not used. If the Treasury does not publish a 10 Yr par yield for December 11, 2026 — for example because of a market closure — the question is annulled.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46850,
   "qtype": "binary",
   "question_id": 47108,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves using the \"10 Yr\" value in the U.S. Treasury's [Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) for December 11, 2026. It resolves YES if that published value is 5.00 or higher, and NO if it is below 5.00. For example, a published value of 5.00 resolves YES, and a published value of 4.99 resolves NO.",
   "scheduled_resolve_time": "2026-12-11T22:00:00+00:00",
   "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
   "tournament": "minibench",

@@ -14,10 +14,10 @@
   "weighted_demand": 45.66
  },
  "question": {
-  "background": "",
+  "background": "Pratica di Mare (41.65°N, 12.43°E, station elevation 32 m) is the central-Italy station of the Italian Air Force (MeteoAM) radiosonde network, which launches balloons at 00 and 12 UTC every day; its ascents are distributed internationally as TEMP reports and archived by the University of Wyoming. Viterbo (WMO 16216) is no longer part of the operational upper-air network and returns no data in the main archives, so Pratica di Mare is the reference sounding for central Italy. The 850 hPa temperature (a level near 1,450 m above sea level) is the standard indicator of the air mass over the region: values below 0 °C put the freezing level at or below roughly 1,500 m and allow snow at moderate Apennine elevations, while values of +5 °C or more imply a mild regime with a high snow line.\n\nAs of 11 December 2026, medium-range models disagree sharply about the Christmas period over Italy. Some GFS runs bring Arctic air from Greenland towards the central Apennines around 25 December with falling snow levels (Newsroom24, 9 Dec 2026: https://newsroom24.it/notizia/2026/12/09/meteo-natale-con-la-neve-gfs-cambia-lo-scenario-aria-artica-dalla-groenlandia-e-quota-neve-in-calo), while ECMWF-based outlooks stress maritime subpolar air that \"does not guarantee continuous cold\" and brings wide swings, and the dominant scenario for 24-26 December has a strong subtropical ridge with a high freezing level and no cold outbreak (Newsroom24, 8 Dec 2026: https://newsroom24.it/notizia/2026/12/08/meteo-natale-anticiclone-subtropicale-nel-cuore-di-dicembre-verso-una-svolta-mite). Meteogiornale (10 Dec 2026) forecasts a turn to winter with Apennine snow from 24 December, possibly easing on 25 December. Locally, Apennine basins have already recorded very low minimum temperatures (for example -14.7 °C at 1,250 m on 8 December 2026) while high peaks stayed mild, consistent with radiative cooling rather than a deep cold pool aloft - the 850 hPa temperature has not yet turned notably cold.\n\nLate-December 850 hPa temperatures at this station typically span roughly -8 °C in genuine cold outbreaks to +10 °C under subtropical ridges, with 0 to +5 °C most common. For illustration, the 12:00 UTC 25 December 2024 ascent sampled a dry, cold air mass (K index -0.5 °C, precipitable water 10.1 mm), whereas 12:00 UTC 25 December 2021 was mild and moist (K index 30.1 °C, precipitable water 26.9 mm).\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-15T14:17:38+00:00",
-  "fine_print": "",
+  "fine_print": "If the 12:00 UTC 25 December 2026 ascent is missing, or is present but reports no temperature at 850 hPa, the 00:00 UTC 25 December 2026 Pratica di Mare ascent is used instead. If neither ascent yields an 850 hPa temperature, the question is annulled. If the Wyoming archive is unavailable, the same TEMP report may be taken from another authoritative archive of radiosonde observations (for example NOAA NCEI's IGRA).",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47114,
   "qtype": "binary",
   "question_id": 47365,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves YES if the temperature at the 850 hPa pressure level in the 12:00 UTC radiosonde ascent from Pratica di Mare, Italy (WMO station 16245), on 25 December 2026 is below 0 °C, and NO otherwise. The value used is the TEMP entry in the row with PRES = 850.0 in the University of Wyoming radiosonde archive page for that ascent: https://weather.uwyo.edu/wsgi/sounding?datetime=2026-12-25%2012:00:00&id=16245&type=TEXT:LIST . Values are in degrees Celsius as reported by the archive: a reported value of -1.4 resolves YES, a reported value of +2.0 resolves NO.",
   "scheduled_resolve_time": "2026-12-25T18:00:00+00:00",
   "title": "Will the 850 hPa temperature at Pratica di Mare (central Italy) be below 0 °C at 12:00 UTC on 25 December 2026?",
   "tournament": "minibench",

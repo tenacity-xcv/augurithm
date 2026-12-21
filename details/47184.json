@@ -26,10 +26,10 @@
   "weighted_demand": 73.5
  },
  "question": {
-  "background": "",
+  "background": "The [UK Health Security Agency](https://www.gov.uk/government/organisations/uk-health-security-agency/about) (UKHSA) \"exists to protect people from health threats.\" The executive agency, sponsored by the [Department of Health and Social Care](https://www.gov.uk/government/organisations/department-of-health-and-social-care) aims to \"prevent and reduce the harm caused by infectious diseases, chemicals, radiation, the health effects of climate change and a range of environmental hazards including air quality.\"\n\nThe UKHSA publishes [a data dashboard](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold?type=cold) in partnership with the Met Office that provides an early warning system for \"when adverse temperatures are likely to impact on the health and wellbeing of the population.\" This supports \"the health and social care sector, the responder community, the voluntary and community sector and government departments.\" The Cold-Health Alerts (CHA) system runs from 1 November to 31 March each year.\n\nThe [Cold-Health Alert service](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/cold-weather-alerts) has four colour states: green, yellow, amber and red. A green state, or no alert, is issued in conditions that \"are likely to have minimal impact on health.\" The other three alerts require a response depending on the severity of the conditions. The UKHSA reports on all 9 regions in England. Since November, there has been [a number of yellow CHAs](https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627), affecting a number of different northern regions for varying lengths of time.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46904, \"question_id\": 47162}}`",
   "cdf_size": 11,
   "close_time": "2026-12-13T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The question resolves according to the latest update available at the resolution date and time, regardless of when the latest update occurred.\n\nIf the UKHSA materially changes its reporting of Cold-Health Alerts this question will be **annulled**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46904) which opened on 2026-12-07 18:00:00.",
   "group_label": null,
   "lower_bound": -0.5,
   "nominal_lower_bound": 0.0,
@@ -41,7 +41,7 @@
   "post_id": 46930,
   "qtype": "discrete",
   "question_id": 47184,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the total number of regions in England that have either a yellow, amber or red Cold-Health Alert as at 09:00am Greenwich Mean Time on December 28, 2026, according to [the UKHSA website](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold?type=cold).",
   "scheduled_resolve_time": "2026-12-28T09:00:00+00:00",
   "title": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
   "tournament": "fall-futureeval-2026",

@@ -26,7 +26,7 @@
   "weighted_demand": 111.72
  },
  "question": {
-  "background": "",
+  "background": "[Voyager 1 Stops Sending Science Data Just Days Before Hitting Historic One Light-Day From Earth in 49 Years](https://www.jagranjosh.com/general-knowledge/oyager-1-communication-glitch-one-lightday-record-1820013996-1)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"dbd01243920d285c\", \"sheet_id\": \"180\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-12T00:00:00+00:00",
   "fine_print": "",
@@ -45,7 +45,7 @@
   "post_id": 46944,
   "qtype": "multiple_choice",
   "question_id": 47198,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves based on Voyager 1's data-return status on December 23, 2026, using the public information available as of December 27, 2026, according to [NASA](https://science.nasa.gov/blogs/voyager/) or [credible sources](https://www.metaculus.com/faq/#definitions). \n\nThe question resolves as:\n- \"Science data resumed\" if Voyager 1 is reported to again be returning science data from at least one science instrument (e.g., the magnetometer) regardless of the status of the engineering data.\n- \"Usable engineering data restored\" if Voyager 1 is again returning engineering (spacecraft health and status) data, or says \"data\" has been restored without saying that science data has resumed.\n- \"No usable engineering or science data\" otherwise. This includes the case where no statement says data has been restored, the only confirmed reception is a carrier signal, and the case where the carrier signal is lost.",
   "scheduled_resolve_time": "2026-12-27T00:00:00+00:00",
   "title": "What will be Voyager 1's data-return status as of December 23, 2026?",
   "tournament": "fall-futureeval-2026",

@@ -14,7 +14,7 @@
   "weighted_demand": 39.9
  },
  "question": {
-  "background": "",
+  "background": "Bloomberg via Yahoo Finance: [Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term](https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"85023ed8f3e5863f\", \"sheet_id\": \"184\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-16T09:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 46951,
   "qtype": "binary",
   "question_id": 47205,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before January 7, 2027, the SEC or its [Chairman](https://www.sec.gov/about/sec-commissioners/paul-s-atkins) publicly state that they are developing, examining or considering a policy, proposal, or request for public comment to require the term \"super intelligence\" or \"SI\" to be used in lieu of \"artificial intelligence\" or \"AI\" in at least one type of SEC filing.",
   "scheduled_resolve_time": "2027-01-07T00:00:00+00:00",
   "title": "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
   "tournament": "fall-futureeval-2026",

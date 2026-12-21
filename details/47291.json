@@ -14,10 +14,10 @@
   "weighted_demand": 37.28
  },
  "question": {
-  "background": "",
+  "background": "AP:[Serbia sets presidential election for Dec. 27 after students won parliamentary vote](https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"2d0e9a50725c412d\", \"sheet_id\": \"210\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-17T00:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If the election is cancelled or delayed beyond December 31, 2026, this question will be annulled.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47040,
   "qtype": "binary",
   "question_id": 47291,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as Yes if Radomir Saičić wins the 2026 Serbian Presidential Election in the 1st round, according to Serbia’s Republic Electoral Commission or credible sources.",
   "scheduled_resolve_time": "2026-12-28T00:00:00+00:00",
   "title": "Will Radomir Saičić win the 2026 Serbian Presidential Election in the 1st round?",
   "tournament": "fall-futureeval-2026",

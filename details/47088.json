@@ -14,10 +14,10 @@
   "weighted_demand": 114.66
  },
  "question": {
-  "background": "",
+  "background": "[Venezuela Debt Restructuring: Status, Claims & Timeline](https://venezuelarestructuring.com/venezuela-debt-restructuring-tracker)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"9373251ebe515bdc\", \"sheet_id\": \"169\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-09T09:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The authorization must take effect before January 1, 2027.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46830,
   "qtype": "binary",
   "question_id": 47088,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, in December 2026, the U.S. Treasury Department’s Office of Foreign Assets Control (OFAC) issues a new authorization, or amends an existing authorization, permitting direct negotiations between creditors and Venezuela’s national executive government or Petróleos de Venezuela, S.A. concerning the restructuring of outstanding debt owed by either. If no such new issuance or amendment occurs during the month of December 2026, the question resolves as **No**.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will OFAC authorize direct Venezuelan debt-restructuring negotiations before January 1, 2027?",
   "tournament": "fall-futureeval-2026",

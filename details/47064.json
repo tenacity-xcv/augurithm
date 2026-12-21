@@ -38,10 +38,10 @@
   "weighted_demand": 6.31
  },
  "question": {
-  "background": "",
+  "background": "The [NBA Cup](https://en.wikipedia.org/wiki/NBA_Cup) is an in-season tournament held during the [NBA](https://en.wikipedia.org/wiki/National_Basketball_Association) regular season, which aims to attract viewership in the earlier part of the season. This year's tournament is [the fourth edition](https://www.nba.com/news/history-emirates-nba-cup-winners-index).\n\nThe NBA Cup begins with a group stage that includes all thirty teams in the league, followed by [an eight-team knockout stage](https://www.nba.com/news/nba-cup-101) that, unlike the NBA playoffs, consists of single-elimination games. In 2023, the Los Angeles Lakers won. In 2024, the Milwaukee Bucks won. In 2025, the New York Knicks won.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46800, \"question_id\": 47061}}`",
   "cdf_size": null,
   "close_time": "2026-12-05T18:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "This question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46800) which opened on 2026-11-30 18:00:00.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -61,7 +61,7 @@
   "post_id": 46803,
   "qtype": "multiple_choice",
   "question_id": 47064,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the team that wins the 2026 [Emirates NBA Cup](https://www.nba.com/nba-cup/2026), the championship game of which is scheduled to be held on December 11, 2026.",
   "scheduled_resolve_time": "2026-12-12T12:00:00+00:00",
   "title": "Who will win the 2026 NBA Cup?",
   "tournament": "fall-futureeval-2026",

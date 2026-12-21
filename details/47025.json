@@ -14,10 +14,10 @@
   "weighted_demand": 11.3
  },
  "question": {
-  "background": "",
+  "background": "As of November 20, 2026, the most recent new notice for a North American country was for Malaria in Panama on November 17, 2026.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"5cb945aae5baace7\", \"sheet_id\": \"140\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-02T09:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "No other resolution source will be used in resolving this question.\n\nA country being part of a newly-issued multicountry notice counts.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46768,
   "qtype": "binary",
   "question_id": 47025,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if a country in North America has a Travel Health Notice (THN) by the Centers for Disease Control at its [THN](https://wwwnc.cdc.gov/travel/notices) page newly issued in December 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will any North American country have a CDC travel advisory issued in December 2026?",
   "tournament": "fall-futureeval-2026",

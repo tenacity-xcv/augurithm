@@ -14,10 +14,10 @@
   "weighted_demand": 52.27
  },
  "question": {
-  "background": "",
+  "background": "[Russia, Ukraine Agree to Prisoner Swap After Abu Dhabi Talks — No Ceasefire, No Breakthrough](https://www.latintimes.com/abu-dhabi-russia-ukraine-pow-exchange-talks-601227)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"fa8efe2947713f48\", \"sheet_id\": \"187\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-15T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "No other resolution source will be used in resolving this question.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46949,
   "qtype": "binary",
   "question_id": 47203,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, after November 30, 2026 and before January 1, 2027 (UTC) the President of Ukraine's [news page](https://www.president.gov.ua/en/news/all) publishes one or more reports establishing that 1,000 or more living Ukrainian prisoners of war and/or civilian detainees are returned from Russian captivity back to Ukrainian jurisdiction during the month of December 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
   "tournament": "fall-futureeval-2026",

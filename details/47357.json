@@ -216,10 +216,10 @@
   "weighted_demand": 50.04
  },
  "question": {
-  "background": "",
+  "background": "Deribit runs a quarterly options and futures expiry at 08:00 UTC on the last Friday of each quarter, and Friday 25 December 2026 is the final and largest expiry of 2026. In data read on 11 December 2026, roughly 204,400 BTC (about $9.6bn) of Deribit BTC options open interest was set to expire at this 25 December 2026 expiry — a large share of all Deribit BTC options open interest — with the single largest call position at the $80,000 strike and the largest put clusters at $45,000 and $35,000. Options analytics services put \"max pain\" for this expiry near $64,000, roughly a third above spot, while roughly 60% of put open interest for the expiry was already in the money. Expiring BTC options and dated futures are cash-settled against the Deribit BTC_USD index at 08:00 UTC, and Deribit publishes the resulting delivery price in its public API (public/get_delivery_prices), which is the resolution source for this question. For reference, Deribit's most recent daily delivery prices were $46,464.58 (11 Dec), $48,490.89 (10 Dec) and $43,860.82 (6 Dec).\n\nThe market backdrop is severe. Bitcoin opened December 2026 at about $59,500 and then sold off hard: it fell as much as 14% on 3 December after Cloudflare CEO Matthew Prince posted that people should \"assume anything that uses RSA or Elliptic Curve cryptography\" is at risk, followed by an 8 December post claiming a Bitcoin break would \"not even require a quantum computer\" (he offered no technical detail). At least $2bn of leveraged positions were liquidated, mostly longs. BTC printed a December low of about $40,870 on 5 December — its lowest level since early 2024 — rebounded above $51,000 on 9 December, and then fell back below $48,000 on 10 December after sticky US inflation data and a Federal Reserve rate hike with guidance pointing to further hikes in 2027. On 11 December 2026 the Deribit BTC_USD index read about $47,100 (spot roughly $46,700–$47,000), down roughly 20% for the month, and the Fear and Greed Index was at 5 (extreme fear).\n\nUseful research angles for forecasters: Deribit's DVOL implied-volatility index and the put/call skew into the expiry, funding rates and open interest on perpetual futures, spot ETF flows, whether the quantum/cryptography story escalates or fades, and year-end positioning and liquidity effects around a large quarterly settlement.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-12-15T07:25:35+00:00",
-  "fine_print": "",
+  "fine_print": "If Deribit publishes no settlement price for the 2026-12-25 08:00 UTC expiry (for example because the expiry is postponed or cancelled), the question resolves using the value of the Deribit BTC_USD index at 08:00 UTC on 2026-12-25 as reported by [credible sources](https://www.metaculus.com/faq/#definitions); if no such value can be established, the question is annulled.",
   "group_label": null,
   "lower_bound": 30000.0,
   "nominal_lower_bound": 30000.0,
@@ -231,7 +231,7 @@
   "post_id": 47106,
   "qtype": "numeric",
   "question_id": 47357,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to Deribit's delivery price for the 2026-12-25 settlement of the BTC_USD index — the price at which the BTC-25DEC26 futures and options contracts expire at 08:00 UTC on 25 December 2026 — as published in Deribit's public delivery-price record: https://www.deribit.com/api/v2/public/get_delivery_prices?index_name=btc_usd&count=30 . Use the record whose \"date\" field is 2026-12-25 and its \"delivery_price\" value; for example, a delivery price of 51,234.56 resolves as 51234.56 US dollars. If that record cannot be retrieved from the endpoint, the same Deribit settlement price as reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
   "scheduled_resolve_time": "2026-12-25T08:00:00+00:00",
   "title": "What will the Deribit BTC_USD index settlement price be at the 25DEC26 expiry (08:00 UTC on 25 December 2026)?",
   "tournament": "minibench",

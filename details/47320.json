@@ -216,10 +216,10 @@
   "weighted_demand": 71.39
  },
  "question": {
-  "background": "",
+  "background": "Green Bay (7-5) visits Chicago (10-2) on Friday, December 25, 2026, at Soldier Field in Chicago (kickoff 1:00 p.m. ET / 12:00 p.m. CT), the first of three NFL games on Netflix's Christmas Day slate and a Week 16 NFC North rematch. Chicago leads the division, with Detroit and Minnesota close behind.\n\nChicago's offense averages 377.8 total yards per game (4th in the NFL), 239.5 passing yards (9th) and 138.2 rushing yards (4th), scores 27.3 points per game (6th), and leads the league in time of possession at 33:13. Chicago's defense allows 324.9 yards per game (216.6 passing, 108.3 rushing) and 20.1 points (7th).\n\nGreen Bay's offense averages 334.2 total yards per game (14th) and 22.7 points (17th), with a +5 turnover differential (7th); its defense allows 327.7 yards per game (194.6 passing, 133.1 rushing) and 22.3 points. The Packers rank 30th in time of possession (27:54), and Chicago's ball-control style shortens games — fewer possessions for both teams — which tends to hold down combined yardage in Bears games.\n\nRecent form: Chicago's last six games were 27-9 over Jacksonville, 39-35 at Detroit, 21-13 over New Orleans, 27-24 over Tampa Bay, 34-17 at Seattle and 30-24 over New England. Green Bay beat New Orleans 33-20 on Dec. 6, lost 26-13 at the Rams on Nov. 25, lost 30-10 to Minnesota on Nov. 15 and beat New England 45-27 on Nov. 9. In the first meeting this season, Green Bay won 31-7 at Lambeau Field on October 11.\n\nSportsbooks have posted point totals for this game around 47, implying roughly league-average scoring. Soldier Field is an open-air lakefront stadium, and late-December games there are typically cold and windy — conditions that can suppress passing yardage. Both teams also play twice before Christmas (Green Bay hosts Buffalo on Dec. 13 and Miami on Dec. 20; Chicago visits Miami on Dec. 13 and Buffalo on Dec. 19), so injuries and late-season form can still change the picture before kickoff.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 201,
   "close_time": "2026-12-14T05:15:00+00:00",
-  "fine_print": "",
+  "fine_print": "If the game is not completed by 11:59 p.m. ET on December 26, 2026 (for example, because it is postponed or cancelled), the question is annulled.",
   "group_label": null,
   "lower_bound": 450.0,
   "nominal_lower_bound": 450.0,
@@ -231,7 +231,7 @@
   "post_id": 47069,
   "qtype": "numeric",
   "question_id": 47320,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the sum of the two teams' total yards as listed in the \"Total Yards\" row of ESPN's team-stats box score for the Green Bay Packers at Chicago Bears game of December 25, 2026: https://www.espn.com/nfl/boxscore/_/gameId/401873141. For example, if Chicago is credited with 372 total yards and Green Bay with 310, the question resolves as 682. Yardage gained in overtime counts. If ESPN's box score is unavailable, the NFL's official game page (https://www.nfl.com/games/packers-at-bears-2026-reg-16) or [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
   "scheduled_resolve_time": "2026-12-25T23:00:00+00:00",
   "title": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
   "tournament": "minibench",

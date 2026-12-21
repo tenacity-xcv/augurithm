@@ -216,10 +216,10 @@
   "weighted_demand": 7.47
  },
  "question": {
-  "background": "",
+  "background": "Some such as Ed Zitron (see his [Cash Crunch](https://www.wheresyoured.at/credit-crunch/) article) have forecasted cash flow issues for Oracle Corporation, due to its investments in AI data centers.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"af1f86bee6857fd0\", \"sheet_id\": \"158\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-04T06:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "If Oracle provides cumulative 6-month figures in its cash flow statement, then the numbers from [Q1 2027](https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm) will be subtracted to calculate the Q2 2027 numbers.",
   "group_label": null,
   "lower_bound": -20000000000.0,
   "nominal_lower_bound": -20000000000.0,
@@ -231,7 +231,7 @@
   "post_id": 46816,
   "qtype": "numeric",
   "question_id": 47074,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as the free cash flow reported by Oracle Corporation for the quarter ended on (or closest to) November 30, 2026, according to its [SEC filings](https://www.sec.gov/edgar/browse/?CIK=1341439&owner=exclude) such as its 10-Q. For purposes of this question, free cash flow is defined as net cash provided by (used in) operating activities minus capital expenditures, as reported in its cash flow statement. For example, in [Q1 FY 2027](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm), net cash provided by operating activities was $23,103,000,000 and capital expenditures were $28,499,000,000, so free cash flow was -$5,396,000,000.",
   "scheduled_resolve_time": "2026-12-15T00:00:00+00:00",
   "title": "What will be Oracle's free cash flow for the second quarter of fiscal 2027?",
   "tournament": "fall-futureeval-2026",

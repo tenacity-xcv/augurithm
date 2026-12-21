@@ -14,10 +14,10 @@
   "weighted_demand": 30.94
  },
  "question": {
-  "background": "",
+  "background": "The Minnesota Vikings (8-3) visit the New England Patriots (6-5) at Gillette Stadium in Foxborough, Massachusetts on Thursday, December 10, 2026 (8:15 p.m. ET, Prime Video) in Week 14 of the 2026 NFL regular season. It is a short week for New England, which hosts Buffalo on Sunday, December 6.\n\nNew England's season was upended in Week 10, when starting quarterback Drake Maye suffered a fractured right fibula in a loss to the Lions in Munich. Maye has not played since, though the team has kept him on the active roster rather than placing him on injured reserve. Fourth-year veteran Tommy DeVito took over and, in his first start for New England, completed 17 of 22 passes for 188 yards, two touchdowns and one interception (113.4 passer rating) in a 35-10 win at the Chargers on November 29 that moved the Patriots to 6-5. Head coach Mike Vrabel has said \"Tommy's our starter\" and that the club was not looking outside the organization for a quarterback; Behren Morton was promoted to the backup role.\n\nMinnesota is 8-3 but statistically unusual. The offense ranks 26th in scoring (19.5 points per game) and 29th in yards (278.3 per game), while the defense leads the NFL with 41 sacks and has allowed roughly 17 points per game. The Vikings opened 6-0, then lost three of four before beating Atlanta 28-14 on November 29. Kirk Cousins — re-acquired from the Raiders for a 2027 third-round pick at the November 10 trade deadline — has started since arriving, with Kyler Murray (back from a hamstring strain that cost him three games) as the backup and Carson Wentz third on the depth chart. By contrast, New England's offense ranks 14th in scoring (23.3 ppg) and 12th in yards (345.6 per game), and its defense 17th in scoring (22.9 ppg allowed).\n\nThe Patriots' quarterback depth has been a live story. Daniel Jones, released by the Colts on November 20 after a 3-8 start, cleared waivers and is an unrestricted free agent; reports in the final week of November had roughly 14 teams interested, with Atlanta, Arizona and the Jets cited as likely landing spots and New England named earlier as a natural fit given Maye's injury. Any such signing would show up in the Week 14 matchup.\n\nPublic betting lines have made New England a home favorite in the range of 4.5 to 5.5 points with a total near 42.5, implying roughly a two-in-three chance for the Patriots, while at least one public power-rating model rates the two teams essentially even. That gap between markets and models is a reason reasonable forecasters may diverge here.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-01T03:22:40+00:00",
-  "fine_print": "",
+  "fine_print": "The game's result includes overtime. If the game is postponed and played at a later date, this question resolves on the result of that game; if the game is cancelled and never played, the question is annulled.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46854,
   "qtype": "binary",
   "question_id": 47112,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves Yes if the New England Patriots are the winning team in the Minnesota Vikings at New England Patriots Week 14 regular-season game scheduled for 8:15 p.m. ET on December 10, 2026, based on the final score shown on the official NFL game page (https://www.nfl.com/games/vikings-at-patriots-2026-reg-14), or on [credible sources](https://www.metaculus.com/faq/#definitions) if that page is unavailable. It resolves No if the Minnesota Vikings are the winning team, or if the game ends in a tie.",
   "scheduled_resolve_time": "2026-12-11T06:00:00+00:00",
   "title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
   "tournament": "minibench",

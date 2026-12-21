@@ -14,7 +14,7 @@
   "weighted_demand": 31.03
  },
  "question": {
-  "background": "",
+  "background": "A head-to-head between the two leading AI-exposed megacaps, which have been within about 5% of each other. The date is a natural one: the last trading day of 2026, so it ranks the two at year-end. Neither outcome is a foregone conclusion: Nvidia is down about 16% year over year, and Alphabet's Gemini 4 models lead the leaderboards.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"fc4621082412d04e\", \"sheet_id\": \"201\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-20T12:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 47047,
   "qtype": "binary",
   "question_id": 47298,
-  "resolution_criteria": "",
+  "resolution_criteria": "This resolves as Yes if CompaniesMarketCap reports a higher end-of-day market capitalization for Nvidia than for Alphabet (Google) for December 31, 2026.",
   "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
   "title": "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?",
   "tournament": "fall-futureeval-2026",

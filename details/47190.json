@@ -14,7 +14,7 @@
   "weighted_demand": 113.75
  },
  "question": {
-  "background": "",
+  "background": "The 2025 G20 Summit in Johannesburg, South Africa, failed to result in a consensus leaders' declaration due to Argentina [refusing](https://cancilleria.gob.ar/en/announcements/news/argentine-republic-did-not-join-final-document-circulated-during-g20-leaders) to join it\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"8c1313856ff41bab\", \"sheet_id\": \"186\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-10T06:00:00+00:00",
   "fine_print": "",
@@ -29,7 +29,7 @@
   "post_id": 46936,
   "qtype": "binary",
   "question_id": 47190,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if, before December 20, 2026, according to [credible sources](https://www.metaculus.com/faq/#definitions) a Leaders’ Declaration is adopted by consensus of G20 members represented at the [2026 G20 Miami summit](https://en.wikipedia.org/wiki/2026_G20_Miami_summit), before December 20, 2026, Eastern Standard Time. If any G20 member represented at the summit does not join the final declaration as a whole, then the question resolves as **No**.",
   "scheduled_resolve_time": "2026-12-20T00:00:00+00:00",
   "title": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
   "tournament": "fall-futureeval-2026",

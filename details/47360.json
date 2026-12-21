@@ -217,10 +217,10 @@
   "weighted_demand": 48.92
  },
  "question": {
-  "background": "",
+  "background": "The Paraná River at the port of Santa Fe, Argentina, is measured on a flood gauge read by the Prefectura Naval Argentina and compiled by the Instituto Nacional del Agua (INA), the national water institute. Santa Fe's civil-protection thresholds are 5.30 m (alerta / alert) and 5.70 m (evacuación / evacuation). The gauge's record high is 7.43 m (22 June 1992) and its record low −0.23 m (18 January 2022).\n\n2026 has been an active flood year on the middle Paraná. The river crested at 5.88 m at Santa Fe on 19–20 November 2026, the first peak of the current flood, then fell steadily: 5.50 m at 00:00 on 2 December and 5.21 m at 00:00 on 11 December, back below the 5.30 m alert level. About 330 people remained housed in municipal evacuation shelters in the city as of 11 December.\n\nINA's mid-December forecast calls for a renewed rise. Its 14-day hydrometric projection (as of 10–11 December) gives 5.34 m on 16 December (range 5.00–5.60 m) and 5.63 m on 23 December (range 5.10–5.90 m) — seven centimetres below the evacuation level, with the top of the range above it. INA's basin bulletin of 9 December (Mensaje Nº 10483) expects stabilisation in the Santa Fe–Paraná reach over 5–7 days followed by a gradual rising trend, driven by the passage of the Paraguay River pulse and increased Yacyretá discharges, with \"chances of approaching the Evacuación level in Santa Fe\". Upstream readings on 11 December: Corrientes 6.07 m, Barranqueras 5.97 m, Goya 5.48 m, La Paz 5.90 m, with Yacyretá outflow at 25,400 m³/s (above its 25,000 m³/s alert threshold). The independent tracker RioAlert is notably less bullish, with a central estimate of about 5.21 m for 25 December and a range of 4.65–5.77 m — a divergence of roughly 40 cm from INA's projection, which is why the level on 25 December is genuinely uncertain.\n\nThe outcome will hinge on rainfall over the Paraná and Paraguay basins in the second half of December and on upstream reservoir releases. INA publishes a dated daily hydrological report whose station table gives the 00:00 Prefectura Naval Argentina reading for Santa Fe; the same 00:00 observation is also stored in INA's Santa Fe station series (station id 30, \"escalas Prefectura Nacional\"). One of those two INA figures is the value used to resolve this question.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 202,
   "close_time": "2026-12-15T10:54:30+00:00",
-  "fine_print": "",
+  "fine_print": "The resolved value is the Prefectura Naval Argentina gauge reading taken at 00:00 local time (UTC−3) on the report's update date — e.g. the INA report dated 11/12/2026 lists 5.21 m for Santa Fe, matching the station observation timestamped 2026-12-11T03:00:00Z. The same table lists the Santa Fe thresholds as Alerta 5.30 m and Evacuación 5.70 m.",
   "group_label": null,
   "lower_bound": 4.795,
   "nominal_lower_bound": 4.8,
@@ -232,7 +232,7 @@
   "post_id": 47109,
   "qtype": "discrete",
   "question_id": 47360,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves to the river level, in metres, reported for the Santa Fe station (Río Paraná) in the \"Nivel (m)\" column of the Instituto Nacional del Agua (INA) daily hydrological report for the Cuenca del Plata dated 25 December 2026 (published at https://alerta.ina.gob.ar/a5/diario/reporte_diario; dated PDF versions follow the pattern alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-25.pdf). A reported value of 5.63 m resolves as 5.63. If that report is not published, or does not contain a Santa Fe value, the question resolves to the INA Santa Fe station observation timestamped 2026-12-25T03:00:00Z (00:00 local time on 25 December 2026) in INA's station series at https://alerta.ina.gob.ar/a5/obs/puntual/series/30. If neither figure can be established, the question is annulled.",
   "scheduled_resolve_time": "2026-12-25T18:00:00+00:00",
   "title": "What will the Paraná River level at the Santa Fe port be on 25 December 2026?",
   "tournament": "minibench",

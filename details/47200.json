@@ -14,10 +14,10 @@
   "weighted_demand": 111.43
  },
  "question": {
-  "background": "",
+  "background": "South Korea exported US$43.0 billion in goods during the first 20 days of December 2025. More recently, exports in the first 20 days totaled US$61.6 billion in October 2026 and US$77.4 billion in November 2026.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"4b9ee279044acfdd\", \"sheet_id\": \"183\"}}`",
   "cdf_size": null,
   "close_time": "2026-12-12T09:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "Specifically, the question resolves according to the exports (수출) row in the summary table and the December 1–20, 2026 (당월) column.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46946,
   "qtype": "binary",
   "question_id": 47200,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves as **Yes** if the Korea Customs Service’s first preliminary release for December 1–20, 2026 reports that South Korea’s goods exports exceeded US$75 billion during that period. It resolves as No if reported exports were US$75 billion or less.",
   "scheduled_resolve_time": "2026-12-30T00:00:00+00:00",
   "title": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
   "tournament": "fall-futureeval-2026",

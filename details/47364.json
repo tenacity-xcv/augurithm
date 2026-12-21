@@ -62,10 +62,10 @@
   "weighted_demand": 46.71
  },
  "question": {
-  "background": "",
+  "background": "LeBron James (born December 30, 1984 — he turns 42 five days after this game) left the Los Angeles Lakers in free agency in the summer of 2026 after eight seasons there, including the 2020 championship, and signed with the Philadelphia 76ers. The Christmas Day game at Crypto.com Arena is his first game in Los Angeles as a visitor and the first time he faces his son Bronny James, a Lakers player, in an NBA game. It also opens a five-game 76ers road trip.\n\nThrough 18 appearances (the 76ers have played 24 games) in 2026-27, James is averaging 18.1 points, 6.8 rebounds and 6.7 assists in 32.8 minutes, shooting 51.5% from the field and 38.4% from three (60.5% true shooting). He is managed carefully at this stage of his career: he has sat out games with lower-back/sciatica issues on Nov 12, Nov 16, Nov 28 and Dec 2, but has not missed a game since. His recent scoring, oldest to newest: 8 (Nov 6 at CLE), 11 (Nov 10 vs BOS), 15 (Nov 15 vs IND), 22 (Nov 18 at ORL), 21 (Nov 21 vs MIL), 23 (Nov 23 vs POR), 25 (Nov 25 vs MIA), 21 (Nov 27 at IND), DNP (Nov 28 at HOU), 20 (Dec 1 vs MEM), DNP (Dec 2 vs DEN), 28 (Dec 4 at ATL), 12 with 8 rebounds (Dec 10 vs DET, a 110-93 loss). Tyrese Maxey (24.7 ppg) and Joel Embiid (19.9 ppg, 9.1 rpg) carry more of the scoring load; James leads the team in assists. Philadelphia is 18-6 and first in the Eastern Conference, and hosts Houston on Dec 23 before flying to Los Angeles, so the Christmas game is not the second night of a back-to-back.\n\nJames is the NBA's all-time leading Christmas Day scorer with 525 points in 20 appearances (26.3 ppg) and holds the record for Christmas Day wins (11); this would be his 21st Christmas game. His per-game production on the holiday has nonetheless been close to his career norm rather than spectacular.\n\nResolution uses the official NBA box score for game 0022600012.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": 47,
   "close_time": "2026-12-15T13:33:56+00:00",
-  "fine_print": "",
+  "fine_print": "The official NBA box score as published on NBA.com after the game is authoritative; later retroactive statistical corrections to that box score are not considered.",
   "group_label": null,
   "lower_bound": -0.5,
   "nominal_lower_bound": 0.0,
@@ -77,7 +77,7 @@
   "post_id": 47113,
   "qtype": "discrete",
   "question_id": 47364,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves based on the official NBA box score for the Philadelphia 76ers at Los Angeles Lakers game on Friday, December 25, 2026 (5:00 PM ET, Crypto.com Arena), published at https://www.nba.com/game/phi-vs-lal-0022600012/box-score. The resolved value is LeBron James's total points in that game, as shown in the box score's PTS column (for example, a 24-point game resolves as 24). If James does not appear in the game, the resolved value is 0. If the game is not completed on December 25, 2026 (US Eastern time) — for example, because it is postponed — the question is annulled. If the NBA.com box score is unavailable, [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
   "scheduled_resolve_time": "2026-12-26T08:00:00+00:00",
   "title": "How many points will LeBron James score in the 76ers at Lakers game on December 25, 2026?",
   "tournament": "minibench",

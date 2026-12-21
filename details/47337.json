@@ -14,10 +14,10 @@
   "weighted_demand": 61.49
  },
  "question": {
-  "background": "",
+  "background": "Currency in circulation is the value of Federal Reserve Notes and coin held by the public and by depository institutions, and it appears as a liability in Table 1 of the Fed's weekly H.4.1 release (\"Factors Affecting Reserve Balances\"), published each Thursday at 4:30 p.m. ET for the week ended the preceding Wednesday (https://www.federalreserve.gov/releases/h41). The Fed's December 2026 calendar lists H.4.1 releases on December 3, 10, 17, 24 and 31, so the release on Thursday, December 24, 2026 covers the week ended Wednesday, December 23, 2026; Christmas Day (Friday, December 25) does not shift that release.\n\nThe most recent data (released December 10, 2026) put currency in circulation at $2,520,916 million as of Wednesday, December 9, 2026 — up $2,026 million week over week and up $91,642 million (+3.8%) year over year. Recent Wednesday levels: Nov 11 $2,496,094M; Nov 18 $2,497,723M; Nov 25 $2,512,364M; Dec 2 $2,518,890M; Dec 9 $2,520,916M. That is a much faster late-autumn rise than in 2025, when the level went from $2,423,504M (Nov 12) to only $2,425,673M (Dec 10).\n\nDemand for U.S. banknotes peaks around Christmas. In 2025 the Wednesday level rose from $2,428,092M (Dec 17) to $2,438,550M (Dec 24), a gain of $10,458M, then to $2,445,544M (Dec 31). In 2024 it rose from $2,359,435M (Dec 18) to $2,366,961M (Dec 25), a gain of $7,526M. Calendar alignment matters when comparing these: the 2024 week ended on Christmas Day itself, the 2025 week ended one day before Christmas, while the 2026 week ended December 23 is two days before Christmas — so the 2026 snapshot likely captures slightly less of the pre-holiday peak than the raw 2025 gain would suggest.\n\nThe $2,535,000 million threshold requires a $14,084 million increase over the two weeks from December 9 — slightly more than the $12,877 million two-week rise to December 24, 2025, but far above 2024's $8,114 million two-week rise, against a faster underlying 2026 trend. The December 16, 2026 figure, published on December 17, will already be available to forecasters before this question resolves.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-14T15:02:15+00:00",
-  "fine_print": "",
+  "fine_print": "Revisions published after the December 24, 2026 release do not affect resolution; the value as first published in that release governs. If the figure for the week ended December 23, 2026 appears only in a later H.4.1 release (for example because the December 24 release is postponed), the question resolves on that figure.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 47086,
   "qtype": "binary",
   "question_id": 47337,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves YES if the value shown for \"Currency in circulation\" in the Wednesday column (not the weekly average of daily figures) of the Federal Reserve's H.4.1 release for the week ended Wednesday, December 23, 2026 — published on December 24, 2026 at https://www.federalreserve.gov/releases/h41/20261224/ — is greater than 2,535,000 million U.S. dollars. Figures are published in millions of dollars, so a value of 2,535,412 resolves YES, while 2,535,000 or 2,534,900 resolves NO. If that release page is unavailable, the value recorded for the observation date 2026-12-23 in FRED series WCICL (https://fred.stlouisfed.org/data/WCICL) will be used.",
   "scheduled_resolve_time": "2026-12-24T22:00:00+00:00",
   "title": "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
   "tournament": "minibench",

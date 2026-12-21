@@ -14,10 +14,10 @@
   "weighted_demand": 18.61
  },
  "question": {
-  "background": "",
+  "background": "US spot bitcoin ETFs — funds that hold bitcoin directly and trade on US exchanges, first approved in January 2024 — are widely tracked as a gauge of institutional demand. Across the twelve US spot bitcoin funds, cumulative net inflows since launch were about US$51.3 billion as of 27 November 2026, with total net assets near US$71 billion (Farside; SoSoValue).\n\nFlows have swung hard in 2026. After roughly +US$35 billion of net inflows in 2024 and +US$21 billion in 2025, the funds are net negative year-to-date in 2026 (about −US$5.3 billion as of 27 November). November 2026 was the worst month on record: −US$5.78 billion across 19 sessions with only two inflow days, about 28% larger than the previous record of −US$4.51 billion set in June 2026. BlackRock's IBIT drove most of it (~US$4.83 billion in November, and ~82% of one week's withdrawals). Recent daily totals: −US$239.9M (17 Nov), −US$306.4M (18 Nov), −US$582.2M (19 Nov), −US$669.2M (20 Nov, the month's largest), −US$569.7M (23 Nov), −US$231.6M (24 Nov), −US$453.1M (25 Nov) and −US$389.0M (27 Nov) — eight consecutive outflow sessions, with a November daily average of about −US$304 million.\n\nThe backdrop is a bitcoin bear market: BTC traded near US$59,200 on 30 November 2026, roughly 53% below its 6 October 2025 all-time high of about US$126,000 and down more than 23% over the prior 30 days, with a cycle low of US$55,501 on 21 November 2026. ETF flows track spot moves closely, because authorized participants create and redeem shares in line with client demand and basis/arbitrage activity; individual sessions of several hundred million dollars in either direction are routine, with the largest outflow day in the past three months at −US$809.7 million (30 October 2026) and the largest inflow day at +US$1.30 billion (21 September 2026).\n\nThe 10 December 2026 session is macro-heavy: the FOMC's 8–9 December meeting ends with its rate decision and Summary of Economic Projections at 2:00 pm ET on 9 December, and the November CPI report is released at 8:30 am ET on 10 December, the same day as the session this question asks about. Farside's table lists each fund's daily flow with a Total column in millions of US dollars, displaying outflows in parentheses; SoSoValue reports the same aggregate as \"Daily Total Net Inflow\".\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
   "cdf_size": null,
   "close_time": "2026-12-01T17:19:02+00:00",
-  "fine_print": "",
+  "fine_print": "The session of 10 December 2026 means that date's regular US ETF trading session (US Eastern time); if US equity markets are closed that day, the question resolves using the value reported for the next US trading session. Values are taken as published by the named source at resolution time, without adjusting for later revisions.",
   "group_label": null,
   "lower_bound": null,
   "nominal_lower_bound": null,
@@ -29,7 +29,7 @@
   "post_id": 46888,
   "qtype": "binary",
   "question_id": 47146,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question resolves from the daily flow table on [Farside's Bitcoin ETF Flow (US$m) page](https://farside.co.uk/btc/), where daily net outflows are shown in parentheses in millions of US dollars. It resolves Yes if the \"Total\" figure in the row dated 10 Dec 2026 represents a net outflow greater than US$400 million, i.e. a figure more negative than −400.0 — for example a Total of (512.3) resolves Yes, while (400.0), (85.0) or any positive figure resolves No. If individual fund cells in that row are still pending when checked, the Total is read once all funds have reported; if the row is still incomplete at resolution time, or Farside has not published a Total for 10 Dec 2026, or the page is inaccessible, the \"Daily Total Net Inflow\" for 10 Dec 2026 on [SoSoValue's US spot Bitcoin ETF page](https://sosovalue.com/assets/etf/us-btc-spot) is used with the same threshold, and the two sources are not averaged or reconciled.",
   "scheduled_resolve_time": "2026-12-11T23:00:00+00:00",
   "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
   "tournament": "minibench",

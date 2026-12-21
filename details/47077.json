@@ -216,10 +216,10 @@
   "weighted_demand": 6.51
  },
  "question": {
-  "background": "",
+  "background": "Scroll:[How an El Niño winter could worsen pollution in Delhi](https://scroll.in/article/1096724/how-an-el-nino-winter-could-worsen-pollution-in-delhi)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"883ac3eaafa21e3a\", \"sheet_id\": \"157\"}}`",
   "cdf_size": 201,
   "close_time": "2026-12-05T12:00:00+00:00",
-  "fine_print": "",
+  "fine_print": "The primary source for this question will be [aqi.in](https://www.aqi.in/us/dashboard/india/delhi), specifically the daily average listed in the historical data. Other mirrors may also be used.\n\nThis question will use local New Delhi time.",
   "group_label": null,
   "lower_bound": 200.0,
   "nominal_lower_bound": 200.0,
@@ -231,7 +231,7 @@
   "post_id": 46819,
   "qtype": "numeric",
   "question_id": 47077,
-  "resolution_criteria": "",
+  "resolution_criteria": "This question will resolve as the average air quality in Delhi on December 20, 2026.",
   "scheduled_resolve_time": "2026-12-20T00:00:00+00:00",
   "title": "What will be the average air quality index in Delhi on December 20, 2026?",
   "tournament": "fall-futureeval-2026",
