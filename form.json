@@ -1,0 +1,284 @@
+{
+ "fields": [
+  {
+   "entry": 1948238876,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": true,
+   "title": "Email"
+  },
+  {
+   "entry": 999800555,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": true,
+   "title": "Bot Username on Metaculus"
+  },
+  {
+   "entry": 1077557301,
+   "kind": "any of",
+   "options": [
+    "Non-Student Hobbyist",
+    "Academic Researcher",
+    "Student Hobbyist",
+    "AI Provider Employee (Anthropic, Gemini, Kimi, DeepSeek, or more niche)",
+    "Employee of an AI forecasting company (with personal bot)",
+    "Academic Research Team",
+    "Org exploring potential of AI forecasting/decision-making",
+    "AI forecasting/decision company",
+    "Non Profit Org",
+    "For Profit Org"
+   ],
+   "other": true,
+   "page": 1,
+   "required": true,
+   "title": "Who are you?"
+  },
+  {
+   "entry": 1518959785,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": false,
+   "title": "How did you hear about us? Why are you participating?"
+  },
+  {
+   "entry": 460702544,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": false,
+   "title": "If your bot is open source, and you are willing to share this on the site connected to your username, what is the link to the GitHub repo?"
+  },
+  {
+   "entry": 569665079,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": false,
+   "title": "Do you have any links we should consider adding to our resources page?"
+  },
+  {
+   "entry": 88007976,
+   "kind": "one of",
+   "options": [
+    "Yes (move to next section)",
+    "No (submit form)"
+   ],
+   "other": false,
+   "page": 1,
+   "required": false,
+   "title": "Do you want to apply for free LLM credits?"
+  },
+  {
+   "entry": 2003638302,
+   "kind": "one of",
+   "options": [
+    "Initial funding",
+    "Top off for existing bot (already requested during this season)",
+    "Top off for existing bot (renewal for a new season)"
+   ],
+   "other": true,
+   "page": 2,
+   "required": true,
+   "title": "What type of request is this?"
+  },
+  {
+   "entry": 1952234564,
+   "kind": "scale",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "How many months are these credits for?"
+  },
+  {
+   "entry": 2115559038,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "What models or providers do you think you will use?"
+  },
+  {
+   "entry": 890350695,
+   "kind": "any of",
+   "options": [
+    "Iterating on the bot throughout the tournament",
+    "Manual review of bot outputs",
+    "Submitting/Testing multiple bots at a time",
+    "Evaluation against the community prediction (on Metaculus or other sites)",
+    "Evaluation on past questions (Collecting dataset, and doing pastcasting)",
+    "Iterating based on performance in MiniBench",
+    "Finetuning"
+   ],
+   "other": true,
+   "page": 2,
+   "required": true,
+   "title": "Do you plan to include any of the below in your development process?"
+  },
+  {
+   "entry": 82323565,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "Do you have any other information on your evaluation/development approach?"
+  },
+  {
+   "entry": 1621743568,
+   "kind": "any of",
+   "options": [
+    "I plan to open source my bot (now)",
+    "I plan to open source my bot (at end of credit period)",
+    "Participate in MiniBench",
+    "Participate in the primary AI Forecasting Benchmark Tournament",
+    "Publish a blog article or similar (e.g. portmortem on bot's performance)",
+    "Publish a peer reviewed research paper"
+   ],
+   "other": true,
+   "page": 2,
+   "required": true,
+   "title": "What else do you plan to do?"
+  },
+  {
+   "entry": 406324019,
+   "kind": "scale",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "How many bots do you plan to submit?"
+  },
+  {
+   "entry": 237303538,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "How much time do you plan to spend on the project? (in hours or work days)"
+  },
+  {
+   "entry": 333640682,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "Describe your bot idea in 1-3 paragraphs"
+  },
+  {
+   "entry": 539011250,
+   "kind": "one of",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "other": true,
+   "page": 2,
+   "required": true,
+   "title": "Can we share the above description on Metaculus?"
+  },
+  {
+   "entry": 1903077757,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "What is your estimated LLM credit need (in USD)?"
+  },
+  {
+   "entry": 1695588262,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "Explain your estimation"
+  },
+  {
+   "entry": 652572413,
+   "kind": "scale",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "other": false,
+   "page": 2,
+   "required": true,
+   "title": "On a scale of 1 to 5, how critical are these LLM credits to your project's success?"
+  },
+  {
+   "entry": 617074577,
+   "kind": "short text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "If you are willing, please share a URL to a profile page you have (ideally LinkedIn)"
+  },
+  {
+   "entry": 354835356,
+   "kind": "any of",
+   "options": [
+    "I have already forecasted at least 3 questions with my bot on Metaculus",
+    "I have meaningfully forecasted as a human on the site on at least 3 questions",
+    "I have not yet started forecasting on Metaculus meaningfully",
+    "A human is directly filling out this form with no AI written content",
+    "An AI is filling out this form autonomously",
+    "A human is directly filling out this form using AI written content"
+   ],
+   "other": true,
+   "page": 2,
+   "required": false,
+   "title": "Please select all that are true"
+  },
+  {
+   "entry": 123867295,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "Do you have an idea of something to publish on Metaculus?"
+  },
+  {
+   "entry": 2129963288,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 2,
+   "required": false,
+   "title": "Do you have any other thoughts, feedback, or comments?"
+  }
+ ],
+ "recorded": "2026-12-21T00:17:15+00:00",
+ "url": "https://forms.gle/aQdYMq9Pisrf1v7d8"
+}
