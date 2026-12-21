@@ -338,3 +338,37 @@ def test_alarm_when_the_notice_about_credit_applications_is_gone(tmp_path, monke
     monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: pages["now"])
     watch_credit_notice(ctx, force=True)
     assert "credit-applications" not in ctx.alarms.active()
+
+
+def test_alarm_about_credit_applications_names_changed_questions_and_comes_again_when_the_form_changes(tmp_path, monkeypatch):
+    import json
+
+    from bot import notice
+    from bot.run import watch_credit_notice
+
+    ctx, _questions, _metaculus = make_ctx(tmp_path)
+    questions = [[1, "Bot name", None, 0, [[11, None, 1]]], [2, "Apply for credits?", "closed", 2, [[12, [["Yes"], ["No"]], 1]]]]
+
+    def page(items, words):
+        data = [None, ["About", items], "/forms"]
+        return (f"<title>FutureEval Participation and Credits Form</title><p>{words}</p>"
+                f"<script>var FB_PUBLIC_LOAD_DATA_ = {json.dumps(data)};</script>")
+
+    pages = {"now": page(questions, "Credit requests are now closed for the Fall season.")}
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: pages["now"])
+    notice.record_fields(ctx.state, ctx.cfg, datetime(2026, 12, 21, tzinfo=UTC), pages["now"])
+    raised, cleared = [], []
+    ctx.alarms.raise_alarm = lambda key, title, body: raised.append(body)
+    ctx.alarms.clear = lambda key, note="": cleared.append(note)
+    ctx.alarms.active = lambda: {"credit-applications": {}} if raised else {}
+    watch_credit_notice(ctx, force=True)
+    assert raised == [] and len(cleared) == 1  # closed: nothing raised, an old alarm would be closed
+    more = questions + [[3, "Which season?", None, 0, [[13, None, 1]]]]
+    pages["now"] = page(more, "Applications are open.")
+    watch_credit_notice(ctx, force=True)
+    assert len(raised) == 1 and 'differ from those of 2026-12-21: new question "Which season?"' in raised[0]
+    watch_credit_notice(ctx, force=True)
+    assert len(raised) == 1  # the same form: not again
+    pages["now"] = page(more + [[4, "Anything else?", None, 1, [[14, None, 0]]]], "Applications are open.")
+    watch_credit_notice(ctx, force=True)
+    assert len(raised) == 2 and cleared[-1].startswith("The form has changed again")  # a new issue for the new version

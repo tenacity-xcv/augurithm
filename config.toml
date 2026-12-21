@@ -108,8 +108,10 @@ tournament = "bot-testing-area"
 # free LLM credits and says in one sentence whether they are closed; applications are
 # served in order of arrival. The bot reads the page in every run (without an
 # account; nothing is filled in or submitted), shows what it found in STATUS.md and
-# raises an alarm once when the sentence is gone. "page_marker" is text that tells the
-# form from an error page.
+# raises an alarm when the sentence is gone, and again when the form changes while the
+# sentence stays away. "page_marker" is text that tells the form from an error page.
+# The command "form" (manual run) records the questions of the form in form.json on
+# the state branch; the alarm says whether the questions are still those.
 # ---------------------------------------------------------------------------------
 [credits]
 form_url = "https://forms.gle/aQdYMq9Pisrf1v7d8"

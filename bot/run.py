@@ -406,6 +406,9 @@ def watch_credit_notice(ctx: Context, force: bool = False) -> None:
         logger.warning("credit notice check failed: %s", type(exc).__name__)
         return
     if entry and entry.get("new"):
+        if "credit-applications" in ctx.alarms.active():
+            # the form says something new while the notice stays away: a new issue, so that it is seen
+            ctx.alarms.clear("credit-applications", "The form has changed again; a new issue follows.")
         ctx.alarms.raise_alarm(
             "credit-applications",
             "applications for free LLM credits may be open",
@@ -413,7 +416,9 @@ def watch_credit_notice(ctx: Context, force: bool = False) -> None:
             f"\"{ctx.cfg.credit_closed_notice}\". Applications for free LLM credits may be open; they are served "
             f"in order of arrival, and the form has to be sent by a person: {ctx.cfg.credit_form_url}\n\n"
             f"The form now reads: \"{(entry.get('excerpt') or 'not recorded')[:600]}\"\n\n"
-            "This alarm is raised once. It closes when the notice is back.",
+            + (f"{entry['questions']}\n\n" if entry.get("questions") else "")
+            + "This alarm is raised when the notice goes, and again when the form changes while the notice "
+            "stays away. It closes when the notice is back.",
         )
     elif entry and entry.get("state") == "closed":
         ctx.alarms.clear("credit-applications", "Resolved: the form carries the notice again.")
@@ -589,6 +594,60 @@ def cmd_standing(args: argparse.Namespace) -> int:
     print(json.dumps(result, indent=1, ensure_ascii=False))
     ctx.state.sync("standing")
     return 0 if result.get("boards") else 1
+
+
+def cmd_form(args: argparse.Namespace) -> int:
+    """Read the questions of the participation form and record them (see bot/notice.py).
+    --echo also opens the form through a pre-filled link with made-up answers and reports
+    which of them the page shows. Nothing is sent to the form."""
+    import json
+
+    cfg = load_config()
+    if not cfg.credit_form_url:
+        print("No form configured ([credits] in config.toml).")
+        return 1
+    state = State(_state_dir(), seal_secret=None)
+    address, page = notice.open_page(cfg.credit_form_url)
+    print(f"address: {address.split('?')[0]}")
+    print(f"notice: {notice.classify(page, cfg.credit_page_marker, cfg.credit_closed_notice)}; content {notice.content_digest(page)}")
+    if args.raw:
+        for item in notice._form_data(page)[1][1]:
+            print("item: " + json.dumps(item, ensure_ascii=False)[:1500])
+    try:
+        fields = notice.form_fields(page)
+    except ValueError as exc:
+        print(f"The questions of the form could not be read: {exc}")
+        return 1
+    print(json.dumps(fields, indent=1, ensure_ascii=False))
+    before = state.load_json(notice.RECORD, None)
+    if isinstance(before, dict) and isinstance(before.get("fields"), list):
+        changed = notice.differences(before["fields"], fields)
+        print(f"compared with the record of {before.get('recorded')}: " + ("; ".join(changed) if changed else "the same questions"))
+    notice.record_fields(state, cfg, utcnow(), page)
+    state.sync("form")
+    if args.echo:
+        values = notice.echo_values(fields, long_text=args.long)
+        link = notice.prefill_url(address, values)
+        print(f"pre-filled link with made-up answers: {len(link)} characters")
+        try:
+            shown = notice.fetch_page(link)
+        except Exception as exc:  # noqa: BLE001
+            print(f"the pre-filled link could not be opened: {type(exc).__name__}: {str(exc)[:200]}")
+            return 1
+        try:
+            carried = json.dumps(notice._form_data(shown)[0], ensure_ascii=False)
+        except ValueError as exc:
+            carried = ""
+            print(f"no form data on the pre-filled page: {exc}")
+        print("answers as the page carries them: " + carried[:6000])
+        for f in fields:
+            if f["entry"] not in values:
+                print(f"  no test answer   {f['kind']:14} {f['title'][:70]}")
+                continue
+            # a text answer is recognised by its made-up word, a chosen option by the id of its field
+            hit = f"echo{f['entry']}" in shown if not f["options"] else str(f["entry"]) in carried
+            print(f"  {'shown' if hit else 'NOT SHOWN':16} {f['kind']:14} {f['title'][:70]}")
+    return 0
 
 
 def cmd_check(args: argparse.Namespace) -> int:
@@ -777,6 +836,12 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("standing")
     p.set_defaults(func=cmd_standing)
+
+    p = sub.add_parser("form")
+    p.add_argument("--raw", action="store_true", help="also print the form's items as the page carries them")
+    p.add_argument("--echo", action="store_true", help="test a pre-filled link with made-up answers")
+    p.add_argument("--long", type=int, default=0, help="with --echo: length of the made-up long answers")
+    p.set_defaults(func=cmd_form)
 
     p = sub.add_parser("selftest")
     p.set_defaults(func=cmd_selftest)

@@ -108,3 +108,148 @@ def test_status_line():
     assert "may be open" in notice.status_line({"state": "changed", "checked": "x", "since": "y"})
     line = notice.status_line({"state": "unknown", "checked": "x", "definite": "closed", "definite_at": "y"})
     assert "could not be read" in line and "closed at y" in line
+
+
+# ----------------------------------------------------------------- the questions of the form
+import json  # noqa: E402
+
+import pytest  # noqa: E402
+
+QUESTIONS = [
+    [101, "Bot  name", None, 0, [[1001, None, 1]]],
+    [102, "Do you want to apply for free LLM credits?", "UPDATE: Credit requests are now closed.", 2,
+     [[1002, [["Yes", None, None, None, 0], ["No", None, None, None, 0]], 1]]],
+    [103, "Credits", None, 8],
+    [104, "Describe your bot idea", None, 1, [[1003, None, 1]]],
+    [105, "Development process", None, 4,
+     [[1004, [["Iterating", None, None, None, 0], ["Manual review", None, None, None, 0], ["", None, None, None, 1]], 0]]],
+    [106, "How critical are these credits?", None, 5, [[1005, [["1"], ["2"], ["3"]], 1, ["not", "very"]]]],
+    [107, "Just text", "no field", 6],
+]
+
+
+def form_page(questions=QUESTIONS, closed=True, answers=None):
+    data = [answers, ["About the tournament", questions], "/forms", "FutureEval Participation and Credits Form"]
+    words = "UPDATE: Credit requests are now closed for the Fall season." if closed else "Applications are open."
+    return FORM.format(body=f"<div>Do you want to apply for free LLM credits?</div><div>{words}</div>"
+                            f"<script>var FB_PUBLIC_LOAD_DATA_ = {json.dumps(data)};</script>")
+
+
+def test_the_questions_of_the_form_are_read_from_its_page():
+    fields = notice.form_fields(form_page())
+    assert [f["entry"] for f in fields] == [1001, 1002, 1003, 1004, 1005]
+    assert [f["page"] for f in fields] == [1, 1, 2, 2, 2]  # item 103 starts the second page
+    assert fields[0] == {"page": 1, "title": "Bot name", "kind": "short text", "entry": 1001, "required": True, "options": [], "other": False}
+    assert fields[1]["kind"] == "one of" and fields[1]["options"] == ["Yes", "No"]
+    assert fields[3]["kind"] == "any of" and fields[3]["options"] == ["Iterating", "Manual review"] and fields[3]["other"] is True
+    assert fields[3]["required"] is False
+    assert fields[4]["kind"] == "scale" and fields[4]["options"] == ["1", "2", "3"]
+    with pytest.raises(ValueError):
+        notice.form_fields(CLOSED)  # a page without the list of questions
+    with pytest.raises(ValueError):
+        notice.form_fields("<script>var FB_PUBLIC_LOAD_DATA_ = [1, 2];</script>")
+
+
+def test_fingerprint_of_the_form_follows_its_words_not_the_rest_of_the_page():
+    same = form_page().replace("<body>", "<body><p>Sign in to Google to save your progress.</p>")
+    assert notice.content_digest(form_page()) == notice.content_digest(same)
+    reworded = json.loads(json.dumps(QUESTIONS))
+    reworded[1][2] = "Applications for the Spring season are open."
+    assert notice.content_digest(form_page(reworded)) != notice.content_digest(form_page())
+    assert notice.content_digest(CLOSED) is None
+
+
+def more_questions():
+    changed = json.loads(json.dumps(QUESTIONS))
+    changed.append([108, "Which season?", None, 3, [[1006, [["Spring"], ["Fall"]], 1]]])
+    changed[4][4][0][1].insert(0, ["Backtesting", None, None, None, 0])
+    del changed[0]
+    return changed
+
+
+def test_differences_between_two_lists_of_questions():
+    before, now = notice.form_fields(form_page()), notice.form_fields(form_page(more_questions()))
+    assert notice.differences(before, before) == []
+    assert notice.differences(before, now) == [
+        'new question "Which season?"',
+        'question gone "Bot name"',
+        'question "Development process" changed (options)',
+    ]
+
+
+def test_the_report_says_whether_the_questions_are_the_recorded_ones(tmp_path):
+    state = State(tmp_path)
+    first = notice.check(state, cfg(), dt(2026, 12, 20, 14), fetch=lambda url: form_page())
+    assert first["as_recorded"] is None and first["questions"] is None  # nothing on record yet
+    record = notice.record_fields(state, cfg(), dt(2026, 12, 21), form_page())
+    assert len(record["fields"]) == 5 and state.load_json("form.json", {})["recorded"] == "2026-12-21T00:00:00+00:00"
+    assert state.load_json("meta.json", {})["credit_notice"]["as_recorded"] is True
+    still = notice.check(state, cfg(), dt(2026, 12, 21, 1), fetch=lambda url: form_page())
+    assert still["as_recorded"] is True and still["new"] is False
+    # the form is edited while applications stay closed: no report, but it is written down and shown
+    edited = notice.check(state, cfg(), dt(2026, 12, 22), fetch=lambda url: form_page(more_questions()))
+    assert edited["state"] == "closed" and edited["new"] is False and edited["as_recorded"] is False
+    stored = state.load_json("meta.json", {})["credit_notice"]
+    assert stored["as_recorded"] is False and stored["content_since"] == "2026-12-22T00:00:00+00:00"
+    assert "no longer the recorded ones" in notice.status_line(stored)
+    # the notice goes: the report names what changed
+    gone = notice.check(state, cfg(), dt(2026, 12, 23), fetch=lambda url: form_page(more_questions(), closed=False))
+    assert gone["new"] is True
+    assert gone["questions"].startswith("The questions of the form differ from those of 2026-12-21: new question")
+    same = notice.check(State(tmp_path / "other"), cfg(), dt(2026, 12, 23), fetch=lambda url: form_page(closed=False))
+    assert same["questions"] is None
+    notice.record_fields(State(tmp_path / "other"), cfg(), dt(2026, 12, 23), form_page())
+    same = notice.check(State(tmp_path / "other"), cfg(), dt(2026, 12, 23, 1), fetch=lambda url: form_page(closed=False))
+    assert same["questions"] == "The questions of the form are the same as on 2026-12-23."
+
+
+def test_a_form_that_says_something_new_while_the_notice_is_away_is_reported_again(tmp_path):
+    state = State(tmp_path)
+    reworded = json.loads(json.dumps(QUESTIONS))
+    reworded[1][2] = "Credit requests are closed until January."  # other words, no opening
+    opened = json.loads(json.dumps(QUESTIONS))
+    opened[1][2] = "Applications for the Spring season are open."
+    notice.check(state, cfg(), dt(2026, 12, 20, 14), fetch=lambda url: form_page())
+    assert notice.check(state, cfg(), dt(2026, 12, 21), fetch=lambda url: form_page(reworded, closed=False))["new"] is True
+    assert notice.check(state, cfg(), dt(2026, 12, 21, 1), fetch=lambda url: form_page(reworded, closed=False))["new"] is False
+    assert notice.check(state, cfg(), dt(2026, 12, 22), fetch=lambda url: form_page(opened, closed=False))["new"] is True
+    # a page that alternates between versions it has shown before is not reported over and over
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 1), fetch=lambda url: form_page(reworded, closed=False))["new"] is False
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 2), fetch=lambda url: form_page(opened, closed=False))["new"] is False
+    # a page without the list of questions in between changes nothing
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 3), fetch=lambda url: OPEN)["new"] is False
+
+
+def test_prefilled_link_and_made_up_answers():
+    fields = notice.form_fields(form_page())
+    values = notice.echo_values(fields, long_text=40)
+    assert values[1001] == "echo1001" and values[1002] == "Yes" and values[1004] == ["Iterating", "Manual review"]
+    assert values[1003].startswith("echo1003 x") and 38 <= len(values[1003]) <= 40 and values[1005] == "1"
+    link = notice.prefill_url("https://docs.google.com/forms/d/e/abc/viewform?usp=send_form", {1001: "a b&c", 1004: ["Iterating", {"other": "my own"}]})
+    assert link == (
+        "https://docs.google.com/forms/d/e/abc/viewform?usp=pp_url&entry.1001=a+b%26c&entry.1004=Iterating"
+        "&entry.1004=__other_option__&entry.1004.other_option_response=my+own"
+    )
+
+
+def test_command_form_records_the_questions(tmp_path, monkeypatch, capsys):
+    from bot import run as run_module
+
+    monkeypatch.setattr(run_module, "_state_dir", lambda: str(tmp_path))
+    opened = []
+
+    def open_page(url, timeout=20.0):
+        opened.append(url)
+        return "https://docs.google.com/forms/d/e/abc/viewform?usp=send_form", form_page()
+
+    monkeypatch.setattr(notice, "open_page", open_page)
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: form_page(answers=[[None, 1002, ["Yes"], 0]]) + "echo1001 echo1003")
+    assert run_module.main(["form", "--raw", "--echo", "--long", "50"]) == 0
+    out = capsys.readouterr().out
+    assert "address: https://docs.google.com/forms/d/e/abc/viewform\n" in out and "notice: closed" in out
+    assert out.count("item: ") == len(QUESTIONS)
+    assert "shown            short text     Bot name" in out and "shown            one of         Do you want to apply" in out
+    assert "NOT SHOWN        any of         Development process" in out
+    assert len(State(tmp_path).load_json("form.json", {})["fields"]) == 5
+    assert run_module.main(["form"]) == 0
+    assert "the same questions" in capsys.readouterr().out

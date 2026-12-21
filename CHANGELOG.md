@@ -2,6 +2,20 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-21: the watch on the participation form knows the form's questions
+
+- Operation (no effect on forecasts): the command `form` (manual run) reads the
+  questions of the tournament's participation form from its public page and records
+  them in `form.json` on the state branch. When the notice that credit requests are
+  closed goes, the alarm says whether the questions are still the recorded ones and
+  names those that are new, gone or changed. The alarm is raised again when the form
+  changes once more while the notice stays away (until now it was raised once, so a
+  reworded notice would have hidden a later opening). `STATUS.md` says when the
+  questions differ from the record while applications are closed. With `--echo` the
+  command opens the form through a pre-filled link with made-up answers and reports
+  which of them the page shows. The bot reads the public page only; it never fills in
+  or sends the form.
+
 ## 2026-12-20: forecasts come from the strongest model alone; spend limit per calendar month
 
 - Forecasting: the standard configuration is now research as before, followed by one
