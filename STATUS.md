@@ -1,14 +1,14 @@
 # Bot status
 
-Updated: 2026-12-22T15:05:43+00:00
+Updated: 2026-12-22T18:00:20+00:00
 Last forecast submitted: 2026-12-22T15:05:39+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (17.4 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (17.2 days left)
 - Spent: $49.67 of $100.00 (remaining $50.33)
 - Calendar month 2026-12: spent $105.01 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 18.4
+- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 17.9
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.42, T3-deep $1.65
 
 ## Questions
@@ -23,7 +23,7 @@ Last forecast submitted: 2026-12-22T15:05:39+00:00
 
 None.
 
-## Standing (leaderboards read 2026-12-22T09:34:06+00:00)
+## Standing (leaderboards read 2026-12-22T15:43:49+00:00)
 
 - Fall 2026 FutureEval Bot Tournament: 1155 participants with a score, prize pool $50,000, running; the bot is number 277 with 257.2 points on 19 questions; best 3603.0, third 3365.0, tenth 3104.7, median 3.5; 135 participants are paid, from 689.5 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 13.5 points per question on all 135 questions scored so far would pay $356
 - MiniBench: 0 participants with a score, prize pool $1,000, running; the bot is not on the leaderboard
@@ -36,4 +36,4 @@ None.
 
 ## Last run
 
-- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.43, duration: 68s
+- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 2s
