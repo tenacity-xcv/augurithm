@@ -4,22 +4,22 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 17.6,
+  "days_left": 17.4,
   "expected_questions": {
-   "fall-futureeval-2026": 19.4,
+   "fall-futureeval-2026": 18.4,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 104.57,
-  "remaining_usd": 50.76,
-  "spent_usd": 49.24,
+  "month_spent_usd": 105.01,
+  "remaining_usd": 50.33,
+  "spent_usd": 49.67,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.422,
+   "T2-single": 0.424,
    "T3-deep": 1.65
   }
  },
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-22T07:18:03+00:00",
+  "checked": "2026-12-22T13:27:42+00:00",
   "content": "ea1bc94354f8fed1",
   "content_since": "2026-12-21T00:32:11+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-22T07:18:03+00:00",
+  "definite_at": "2026-12-22T13:27:42+00:00",
   "excerpt": null,
   "questions": null,
   "seen": [
@@ -52,19 +52,19 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-22T06:01:47+00:00",
+ "last_forecast_ts": "2026-12-22T15:05:39+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 0,
+  "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 1.9,
-  "seen": 0,
-  "to_forecast": 0,
-  "ts": "2026-12-22T09:14:25+00:00",
-  "unsealed": 1,
-  "usd": 0
+  "seconds": 67.8,
+  "seen": 1,
+  "to_forecast": 1,
+  "ts": "2026-12-22T15:04:35+00:00",
+  "unsealed": 0,
+  "usd": 0.4341
  },
  "live": true,
  "standing": {
@@ -1506,13 +1506,13 @@
     "usd_per_squared_point": 4.972499494479219e-05
    }
   },
-  "updated": "2026-12-22T03:25:13+00:00"
+  "updated": "2026-12-22T09:34:06+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 43.19,
+   "cost_usd": 43.62,
    "failed": 0,
-   "forecasted": 85,
+   "forecasted": 86,
    "missed": 0,
    "open": 0,
    "resolved": 19,
@@ -1546,5 +1546,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-22T09:14:26+00:00"
+ "updated": "2026-12-22T15:05:43+00:00"
 }
