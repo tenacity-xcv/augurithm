@@ -4,6 +4,20 @@
  "comment_posted": true,
  "cost_usd": 0.45143,
  "duration_s": 74.8,
+ "final": {
+  "1": 0.06,
+  "2": 0.5900000000000001,
+  "3": 0.24,
+  "4": 0.07,
+  "5+": 0.04
+ },
+ "final_raw": {
+  "1": 0.06,
+  "2": 0.59,
+  "3": 0.24,
+  "4": 0.07,
+  "5+": 0.04
+ },
  "first_seen": "2026-12-22T03:05:51+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-22T03:07:06+00:00",
@@ -30,10 +44,26 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.16598,
+   "value": {
+    "1": 0.06,
+    "2": 0.59,
+    "3": 0.24,
+    "4": 0.07,
+    "5+": 0.04
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "2: 59.0%; 3: 24.0%; 4: 7.0%; 1: 6.0%; 5+: 4.0%",
  "tier": "T2-single",
+ "title": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47051"

@@ -1,0 +1,115 @@
+{
+ "comment": "**Forecast: 2: 59.0%; 3: 24.0%; 4: 7.0%; 1: 6.0%; 5+: 4.0%**\n\nMethod: web research (sonnet-5-5, 5 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): 2 59%, 3 24%, 4 7%, 1 6%\n\n**Reasoning** (fable-5-2)\n\n(a) Time left: about 9–10 days until Dec 31, covering the Christmas and New Year holiday period, when attorney general filings typically slow down.\n\n(b) Status quo: the report shows two states newly entering litigation in December, California (Kalshi suit, Dec 2) and Nebraska (Kalshi suit, Dec 11). New York and Utah saw December Polymarket filings but already had Kalshi litigation, so they should be excluded. If nothing else happens, the answer is 2.\n\n(c) Base rate: new qualifying states have appeared at roughly 1.5–2 per month in late 2026 (Iowa and Utah in October, Arkansas and Louisiana in November, California and Nebraska in December). Over 9–10 days that implies about 0.5 expected, or about 0.3 after a holiday discount, so roughly a 20–25% chance of at least one more. The remaining pool of about 25 \"no action\" states skews friendly to prediction markets, which lowers the odds further. Against that, the CFTC rule fight and the 41-AG coalition suggest momentum.\n\n(d) Surprise scenarios:\n- **Higher count:** the report did not open the tracker's full lawsuit list, and a second tracker lists unverified cases in Alabama, Georgia, Oregon and Virginia. A missed December filing, or a Kalshi/Polymarket pre-emptive suit against a new state, would push the count to 3 or more.\n- **Resolver miscount upward:** a resolver could wrongly count New York or Utah as new.\n- **Lower count:** a resolver could read \"additional\" as beyond California, or find Nebraska or California had earlier litigation, giving 1.\n\n1: 6%\n2: 59%\n3: 24%\n4: 7%\n5+: 4%\n\n**Research report**\n\n**Bottom line for the forecaster:** The question text says \"additional\", but the answer options start at 1. The sources I found show at least two states newly in litigation with Kalshi or Polymarket in December 2026: California (Dec 2) and Nebraska (Dec 11). Neither had litigation against either company before December, as far as I could find. If California counts, the floor is already 2. If the question only counts states after it opened on Dec 22, the count is 0 so far.\n\n**CURRENT STATE (as of Dec 22, 2026; news and tracker checked Dec 21)**\n\nNew-in-December states, i.e. no earlier case against Kalshi or Polymarket found:\n- **California:** AG Bonta sued Kalshi on Dec 2, 2026 in Sacramento County Superior Court.\n  - Sources: https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports and https://www.espn.com/sports-betting/story/_/id/50665779/california-sues-kalshi-illegal-sports-gambling-platform\n  - A preliminary-injunction motion was announced Dec 15 (https://openclassactions.com/news/california-sues-kalshi-illegal-sports-betting.php).\n  - Crypto.com's exchange (OG.com) also sued California's AG in federal court on Dec 2. This is not Kalshi or Polymarket (https://ticker-tracker.com/legal/litigation-tracker).\n  - Bonta hinted that California could act against other platforms (Polymarket, Novig, etc.) (https://frontofficesports.com/article/california-sues-kalshi-for-running-an-illegal-sportsbook/).\n- **Nebraska:** AG Hilgers sued Kalshi on Dec 11, 2026 in Lancaster County District Court.\n  - Sources: https://nebraskapublicmedia.org/en/news/news-articles/nebraska-ag-sues-kalshi-over-online-sports-betting/ and https://predictionmarketlaws.com/states/nebraska\n  - Before this, Nebraska had only joined amicus briefs and the Dec 14 suit against the CFTC.\n  - On Dec 16 it also sued Underdog and OG.com. Those are not Kalshi or Polymarket, and Nebraska is already counted via Kalshi.\n\nDecember actions that probably do NOT count, because the state already had litigation with Kalshi or Polymarket before December:\n- **New York** sued Polymarket around Dec 14 (https://cbs6albany.com/news/local/new-york-sues-polymarket-seeks-to-halt-unlicensed-betting-operations-statewide-governor-kathy-hochul-new-york-state-attorney-general-letitia-james-wrgb). NY's Kalshi suit dates from summer 2026.\n- **Utah:** Polymarket US (QCX LLC) sued Utah officials on Dec 8 (https://www.pymnts.com/legal/2026/polymarket-opens-a-first-amendment-front-in-prediction-market-fight/). Utah's litigation with Kalshi dates from earlier in 2026.\n- **Arkansas:** the case against Kalshi dates from Nov 4, and Polymarket's federal case there was stayed Dec 18.\n- **Ohio, New Jersey, Tennessee:** these already had cases. Tracker entries dated Dec 1 to Dec 7 are further filings in existing disputes.\n- **24 states sued the CFTC on Dec 14.** That is not litigation against Kalshi or Polymarket.\n\nTracker status (https://predictionmarketlaws.com/, records checked Dec 21):\n- 5 states are \"court order in force\".\n- 19 are \"in litigation\".\n- 1 is \"enforcement, no lawsuit\" (Montana).\n- 1 has a \"law enacted\" (North Carolina).\n- 25 show \"no public action found\".\n- The \"no action\" list includes Alabama, Alaska, Colorado, Delaware, DC, Florida, Georgia, Hawaii, Idaho, Indiana, Kansas, Maine, Mississippi, New Hampshire, North Dakota, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Texas, Vermont, Virginia, West Virginia and Wyoming.\n- The defirate tracker (https://defirate.com/prediction-markets/legal/) lists cases involving Alabama, Georgia, Oregon and Virginia. Their entries are mostly operator-initiated suits or other platforms. Some, like Florida's, name DraftKings rather than Kalshi or Polymarket. I did not verify who sued whom in each.\n\nI found no new state suit against Kalshi or Polymarket dated Dec 17–22. This is a gap in coverage rather than confirmed absence.\n\n**SCHEDULED / UPCOMING**\n- The CFTC final rule (91 FR 8064 […]",
+ "final": {
+  "1": 0.06,
+  "2": 0.5900000000000001,
+  "3": 0.24,
+  "4": 0.07,
+  "5+": 0.04
+ },
+ "final_raw": {
+  "1": 0.06,
+  "2": 0.59,
+  "3": 0.24,
+  "4": 0.07,
+  "5+": 0.04
+ },
+ "method": "mean",
+ "options": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5+"
+ ],
+ "plan": {
+  "allowance_usd": 0.637,
+  "expected_cost_usd": 0.4183,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 51.6323,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 40.03
+ },
+ "question": {
+  "background": "LA Times:[California sues Kalshi, alleging it operates an ‘illegal sports gambling platform’](https://www.latimes.com/business/story/2026-12-02/california-sues-kalshi-alleging-it-operates-illegal-sports-gambling-platform)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"e98586b67a770a10\", \"sheet_id\": \"195\"}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-22T06:00:00+00:00",
+  "fine_print": "A lawsuit will count regardless of whether the State, or Kalshi/Polymarket file it.\n\nThis question will resolve based upon credible sources. Trackers such as [predictionmarketlaws.com](https://predictionmarketlaws.com/) may be used, but will be supplemented by media sources.",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-22T03:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5+"
+  ],
+  "post_id": 47051,
+  "qtype": "multiple_choice",
+  "question_id": 47302,
+  "resolution_criteria": "This question will resolve as the number of US states which enter litigation against Kalshi or Polymarket during December 2026.\n\nStates which are already in litigation against either Kalshi or Polymarket (including pending appeals) before December 2026 will not be considered for this question.",
+  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
+  "title": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47051",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://predictionmarketlaws.com/",
+   "https://predictionmarketlaws.com/updates",
+   "https://predictionmarketlaws.com/states/nebraska"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 47,
+  "ok": true,
+  "queries": [
+   "state sues Kalshi December 2026",
+   "Polymarket lawsuit state attorney general December 2026",
+   "attorney general files lawsuit against Kalshi state court this week",
+   "Nebraska Hilgers sues Kalshi; other states sue Kalshi December 2026 Pennsylvania Washington Colorado Florida",
+   "state sues Polymarket OR Kalshi \"latest state\" prediction market lawsuit December 21 2026"
+  ],
+  "report": "**Bottom line for the forecaster:** The question text says \"additional\", but the answer options start at 1. The sources I found show at least two states newly in litigation with Kalshi or Polymarket in December 2026: California (Dec 2) and Nebraska (Dec 11). Neither had litigation against either company before December, as far as I could find. If California counts, the floor is already 2. If the question only counts states after it opened on Dec 22, the count is 0 so far.\n\n**CURRENT STATE (as of Dec 22, 2026; news and tracker checked Dec 21)**\n\nNew-in-December states, i.e. no earlier case against Kalshi or Polymarket found:\n- **California:** AG Bonta sued Kalshi on Dec 2, 2026 in Sacramento County Superior Court.\n  - Sources: https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports and https://www.espn.com/sports-betting/story/_/id/50665779/california-sues-kalshi-illegal-sports-gambling-platform\n  - A preliminary-injunction motion was announced Dec 15 (https://openclassactions.com/news/california-sues-kalshi-illegal-sports-betting.php).\n  - Crypto.com's exchange (OG.com) also sued California's AG in federal court on Dec 2. This is not Kalshi or Polymarket (https://ticker-tracker.com/legal/litigation-tracker).\n  - Bonta hinted that California could act against other platforms (Polymarket, Novig, etc.) (https://frontofficesports.com/article/california-sues-kalshi-for-running-an-illegal-sportsbook/).\n- **Nebraska:** AG Hilgers sued Kalshi on Dec 11, 2026 in Lancaster County District Court.\n  - Sources: https://nebraskapublicmedia.org/en/news/news-articles/nebraska-ag-sues-kalshi-over-online-sports-betting/ and https://predictionmarketlaws.com/states/nebraska\n  - Before this, Nebraska had only joined amicus briefs and the Dec 14 suit against the CFTC.\n  - On Dec 16 it also sued Underdog and OG.com. Those are not Kalshi or Polymarket, and Nebraska is already counted via Kalshi.\n\nDecember actions that probably do NOT count, because the state already had litigation with Kalshi or Polymarket before December:\n- **New York** sued Polymarket around Dec 14 (https://cbs6albany.com/news/local/new-york-sues-polymarket-seeks-to-halt-unlicensed-betting-operations-statewide-governor-kathy-hochul-new-york-state-attorney-general-letitia-james-wrgb). NY's Kalshi suit dates from summer 2026.\n- **Utah:** Polymarket US (QCX LLC) sued Utah officials on Dec 8 (https://www.pymnts.com/legal/2026/polymarket-opens-a-first-amendment-front-in-prediction-market-fight/). Utah's litigation with Kalshi dates from earlier in 2026.\n- **Arkansas:** the case against Kalshi dates from Nov 4, and Polymarket's federal case there was stayed Dec 18.\n- **Ohio, New Jersey, Tennessee:** these already had cases. Tracker entries dated Dec 1 to Dec 7 are further filings in existing disputes.\n- **24 states sued the CFTC on Dec 14.** That is not litigation against Kalshi or Polymarket.\n\nTracker status (https://predictionmarketlaws.com/, records checked Dec 21):\n- 5 states are \"court order in force\".\n- 19 are \"in litigation\".\n- 1 is \"enforcement, no lawsuit\" (Montana).\n- 1 has a \"law enacted\" (North Carolina).\n- 25 show \"no public action found\".\n- The \"no action\" list includes Alabama, Alaska, Colorado, Delaware, DC, Florida, Georgia, Hawaii, Idaho, Indiana, Kansas, Maine, Mississippi, New Hampshire, North Dakota, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Texas, Vermont, Virginia, West Virginia and Wyoming.\n- The defirate tracker (https://defirate.com/prediction-markets/legal/) lists cases involving Alabama, Georgia, Oregon and Virginia. Their entries are mostly operator-initiated suits or other platforms. Some, like Florida's, name DraftKings rather than Kalshi or Polymarket. I did not verify who sued whom in each.\n\nI found no new state suit against Kalshi or Polymarket dated Dec 17–22. This is a gap in coverage rather than confirmed absence.\n\n**SCHEDULED / UPCOMING**\n- The CFTC final rule (91 FR 80646, published Dec 9) takes effect Feb 8, 2027 (https://settlementinsight.com/is-polymarket-legal).\n- Pending in the Supreme Court: the New Jersey v. Kalshi cert petition, with replies filed Dec 17, and Crypto.com v. Nevada.\n- Kalshi filed for Fourth Circuit rehearing (Maryland) on Dec 16.\n- Seventh Circuit appeal (Illinois): 41 AGs filed an amicus brief on Dec 21.\n- No scheduled event I found would trigger a new state suit before Dec 31.\n- Mississippi's gaming commission says it is watching other states' cases before acting. It had no suit as of Dec 21 (https://settlementinsight.com/is-kalshi-legal-in-mississippi).\n\n**HISTORY AND BASE RATES**\n- New state-initiated suits have been frequent in late 2026:\n  - Arkansas, Nov 4.\n  - Louisiana, a court order on Nov 12 after a suit.\n  - Iowa (Oct 28 entry).\n  - Utah criminal charges, October.\n  - Nebraska, Dec 11.\n  - California, Dec 2.\n- Reports at California's filing counted at least 14 states that had sued Kalshi (Reuters via https://piqmarkets.com/story/california-sues-kalshi-over-sports-event-contracts-14th-state-to-act). UPI cited 19 states with action as of October (https://www.upi.com/Top_News/US/2026/12/03/California-sues-Kalshi/9411796282931). These counts use different definitions.\n- Pace in December: 2 new states in the first 21 days, both Kalshi suits.\n- Of the 25 \"no action\" states, many are states where sports betting is legal or friendly to prediction markets (e.g. Texas, Florida, Pennsylvania, Colorado), which lowers their odds of suing.\n\n**MARKETS AND OTHER FORECASTS**\n- I did not search for a Polymarket, Kalshi, Manifold or Metaculus market on this question. Nothing found.\n\n**EVIDENCE EACH WAY**\n- **Toward more suits by Dec 31:**\n  - A momentum of state AG actions.\n  - A bipartisan 41-AG coalition.\n  - California hinting at more platforms.\n  - Mississippi, Pennsylvania and others calling prediction markets gambling.\n  - The CFTC rule fight and Ninth Circuit losses for Kalshi, which embolden states.\n- **Toward few or none:**\n  - Only about 9 days remain, including the holidays.\n  - Many remaining states have shown no action.\n  - Many of the most active states already count as pre-December litigants.\n  - Several have waited on court rulings.\n\n**RESOLUTION DETAILS TO WATCH**\n- **\"Additional\" vs. the options:** the options start at 1, with no 0. California (Dec 2) and Nebraska (Dec 11) were both new in December. The question was written after California's suit, so a resolver might or might not count it. This is the main ambiguity. If both count, the minimum is 2.\n- **Prior litigation:** it excludes states already in litigation with either company before December, including pending appeals. New York (Polymarket suit) and Utah (Polymarket's Dec 8 suit) are therefore excluded. Utah's earlier Kalshi litigation and criminal case are the basis.\n- **Who files:** either side can file, so a Kalshi or Polymarket suit against a state also counts. Operator-initiated suits (Kalshi, Polymarket) against states that were not previously litigating would count. Suits by other operators (Crypto.com/OG, Underdog, Robinhood) do not.\n- **Tracker definitions:** predictionmarketlaws.com defines \"litigation\" broadly and includes suits against other platforms. Check that a state's case is actually against Kalshi or Polymarket.\n- **Filing dates:** several outlets report different dates for Nebraska (Dec 11 vs 12, because of filing and publication times). All fall in December.\n- **Criminal charges:** the question says \"litigation\". Criminal charges are ambiguous (Utah's were dropped).\n\n**NOT FOUND**\n- Any prediction-market odds on this question.\n- Any new state suit dated Dec 17–22.\n- A full list of December-filed cases. The tracker's lawsuit list was not opened.\n- Confirmation that California and Nebraska had no earlier case against Kalshi or Polymarket. The trackers' \"first action\" entries suggest this, but I did not verify it directly.",
+  "seconds": 37.7,
+  "usd": 0.28545
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: about 9–10 days until Dec 31, covering the Christmas and New Year holiday period, when attorney general filings typically slow down.\n\n(b) Status quo: the report shows two states newly entering litigation in December, California (Kalshi suit, Dec 2) and Nebraska (Kalshi suit, Dec 11). New York and Utah saw December Polymarket filings but already had Kalshi litigation, so they should be excluded. If nothing else happens, the answer is 2.\n\n(c) Base rate: new qualifying states have appeared at roughly 1.5–2 per month in late 2026 (Iowa and Utah in October, Arkansas and Louisiana in November, California and Nebraska in December). Over 9–10 days that implies about 0.5 expected, or about 0.3 after a holiday discount, so roughly a 20–25% chance of at least one more. The remaining pool of about 25 \"no action\" states skews friendly to prediction markets, which lowers the odds further. Against that, the CFTC rule fight and the 41-AG coalition suggest momentum.\n\n(d) Surprise scenarios:\n- **Higher count:** the report did not open the tracker's full lawsuit list, and a second tracker lists unverified cases in Alabama, Georgia, Oregon and Virginia. A missed December filing, or a Kalshi/Polymarket pre-emptive suit against a new state, would push the count to 3 or more.\n- **Resolver miscount upward:** a resolver could wrongly count New York or Utah as new.\n- **Lower count:** a resolver could read \"additional\" as beyond California, or find Nebraska or California had earlier litigation, giving 1.\n\n1: 6%\n2: 59%\n3: 24%\n4: 7%\n5+: 4%",
+   "repaired": false,
+   "seconds": 33.3,
+   "usd": 0.16598,
+   "value": {
+    "1": 0.06,
+    "2": 0.59,
+    "3": 0.24,
+    "4": 0.07,
+    "5+": 0.04
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "2: 59.0%; 3: 24.0%; 4: 7.0%; 1: 6.0%; 5+: 4.0%",
+ "tier": "T2-single",
+ "title": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+ "type": "multiple_choice"
+}
