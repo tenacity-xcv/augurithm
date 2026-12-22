@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.41715,
  "duration_s": 70.7,
+ "final": {
+  "Anthropic": 0.08,
+  "Google": 0.13,
+  "Meta": 0.02,
+  "OpenAI": 0.74,
+  "Other": 0.01,
+  "xAI": 0.02
+ },
+ "final_raw": {
+  "Anthropic": 0.08,
+  "Google": 0.13,
+  "Meta": 0.02,
+  "OpenAI": 0.74,
+  "Other": 0.01,
+  "xAI": 0.02
+ },
  "first_seen": "2026-12-22T06:00:37+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-22T06:01:47+00:00",
@@ -30,10 +46,27 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.16538,
+   "value": {
+    "Anthropic": 0.08,
+    "Google": 0.13,
+    "Meta": 0.02,
+    "OpenAI": 0.74,
+    "Other": 0.01,
+    "xAI": 0.02
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-05T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "OpenAI: 74.0%; Google: 13.0%; Anthropic: 8.0%; Meta: 2.0%; xAI: 2.0%; Other: 1.0%",
  "tier": "T2-single",
+ "title": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47052"

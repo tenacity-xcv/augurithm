@@ -1,0 +1,119 @@
+{
+ "comment": "**Forecast: OpenAI: 74.0%; Google: 13.0%; Anthropic: 8.0%; Meta: 2.0%; xAI: 2.0%; Other: 1.0%**\n\nMethod: web research (sonnet-5-5, 6 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): OpenAI 74%, Google 13%, Anthropic 8%, Meta 2%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** About 14 days (Dec 22 to Jan 5), spanning the holiday period when releases are less common but not unheard of.\n\n**(b) Status quo:** OpenAI. The Dec 21 leaderboard copy shows GPT-6.3 Astra (Max) at 1,552, 24 points ahead of Gemini 4 Carbon (1,528), with a rank range of 1–1. Its score has drifted up slightly (1,549 to 1,552) as votes accumulated.\n\n**(c) Outside view:**\n- **Lead size:** #1 has changed hands roughly every 4–8 weeks this autumn (Argon in late September, Carbon in late October, Astra in mid-December). A 24-point lead is much larger than the 6–11 point margins seen earlier, so vote drift alone is unlikely to flip it in two weeks. The realistic path to a change is a new frontier release that Arena lists immediately.\n- **Markets:** Polymarket's end-of-2026 market reportedly has OpenAI at about 71–78% and Anthropic at about 17%. The figures are internally inconsistent and may be on a different board view, but they suggest traders see more release risk than the leaderboard alone implies. I shade my leaderboard-only estimate (low 80s) down toward the market.\n\n**(d) Surprise scenarios:**\n- **Google:** It ships Gemini 4.1 (rumoured for around Dec 23, unconfirmed) and it debuts above 1,552. That needs a gain of more than 24 points over Carbon, which is bigger than recent Gemini step-ups, but Google has shipped in late December before and already leads the Expert sub-category.\n- **Anthropic:** A surprise Claude release (a market-based tracker gives about 48% for a release within a week of Dec 24) that jumps 46+ points. This is possible but conflicts with the reported release pause.\n- **Astra regression:** Astra had only about 4,100 votes on Dec 18, so its score could fall as votes accumulate, though a 24-point drop is improbable.\n- **xAI and Meta:** Musk himself says Grok 4.8 is \"not yet a leading model\", and Meta's Muse would need about a 40-point jump.\n\nGoogle: 13%\nOpenAI: 74%\nAnthropic: 8%\nMeta: 2%\nxAI: 2%\nOther: 1%\n\n**Research report**\n\n**CURRENT STATE**\n- The question's background is out of date. It says Google held the top three spots as of Dec 3. OpenAI has since taken #1.\n- I fetched arena.ai/leaderboard/chat/text directly and could not open it. The search-engine copy of that page is dated Dec 21, 2026 (https://arena.ai/leaderboard/chat/text):\n  - #1 is GPT-6.3 Astra (Max) (OpenAI) at 1,552.\n  - #2 is Gemini 4 Carbon (High) at 1,528, which is 24 points behind.\n  - #3 is Gemini 4 Argon (High) at 1,523.\n  - #4 is Gemini 4 Neon (xHigh) at 1,514.\n  - #5 is Muse Wonder (Max) (Meta) at 1,514.\n  - #6 is Claude Fable 5.2 (Max) at 1,506.\n  - #7 is Claude Fable 5 (High) at 1,504.\n  - The page states GPT-6.3 Astra's estimated rank range is 1–1, so it is statistically alone at #1.\n  - The board has 9,544,044 votes.\n- Timeline of the change:\n  - GPT-6.3 Astra was released around Dec 11 (https://cryptobriefing.com/openai-gpt-6-3-astra-tops-arena-3d/).\n  - Arena announced it as the new #1 on Dec 15–16 at 1,549, 21 points ahead of Gemini 4 Carbon (https://www.advanceintelligence.ai/story/2026-12-15-20, https://agihunt.info/en/story/1a26680fd68ca6485eb9abf0e44).\n  - The suprmind.ai index, citing the Hugging Face dataset snapshot of Dec 18, shows Astra at 1550 and Carbon at 1527 (https://suprmind.ai/hub/ai-models-index/). That page says Astra had only about 4,100 votes at the time.\n  - Before that, Gemini 4 Carbon (High) was #1 at about 1,527–1,539 (page dated Nov 22). Sources disagree slightly on its score (https://trendarium.com/lmarena/, https://noometry.com/benchmarks/arena-text).\n- In the Expert sub-category, Gemini 4 Carbon is #1 at 1,560 and Astra is #2 at 1,559 (https://arena.ai/leaderboard/chat/text/expert). That is not the default view.\n\n**SCHEDULED / UPCOMING (before Jan 5, 2027)**\n- Google:\n  - A third-party estimate lists Gemini 4.1 Neon/Carbon/Argon for Dec 23 (https://waifuai.github.io/llm-countdowns/). That page is 81 days old and the dates are estimates only.\n  - Another estimate lists Gemini 4.1 Helium for Jan 23.\n  - Wikipedia lists a \"Helium\" stable release on Dec 18 (https://en.wikipedia.org/wiki/Gemini_(language_model)). I could not confirm whether it is on the leaderboard. Benchleader shows Gemini 4 Hydrogen at #14.\n  - Prediction-market-based tracker: \"Gemini Krypton\" about Jan 15, 2027, with 25% within a week of that date (https://releaseoracle.xyz/).\n  - I found no official Google announcement of Gemini 4.1.\n- xAI:\n  - Musk said Grok 4.8 ships the week of Dec 21 but is \"not yet a leading model\". Grok 4.9 would follow in 3–4 weeks (https://emergent.sh/news/grok-4-8-release-timeline-musk).\n  - On Dec 15, Grok (xAI's chatbot, replying on X) said Grok 4.8 was only in limited beta (https://x.com/grok/status/2132821362309775862).\n- Meta: Muse Spark 1.4/1.5 are rumored, with an estimated date of about Dec 23–25 and 19% within a week (https://releaseoracle.xyz/). Muse Wonder is currently #5 at 1,514.\n- Anthropic:\n  - A chatbot post says frontier releases are paused and the next pretraining starts no earlier than Jan 2027. That is a low-quality source (X, Dec 15). Fortune via applescoop says Anthropic plans to start training its next frontier Claude in January (https://applescoop.org/story/ai-2027-timeline-openai-google-anthropic-meta-models-devices).\n  - Market-based tracker: Claude Opus 5.6+ around Dec 24, with 48% within a week, but these are unconfirmed (https://releaseoracle.xyz/).\n  - The best Anthropic model on the Text board is Claude Fable 5.2 at 1,506, 46 points behind. A new release would have to jump a lot.\n- OpenAI: GPT-6.3 Astra is already out. An estimate site lists \"GPT-6.3 Sol\" and GPT-7 in January, but this is unverified.\n\n**HISTORY AND BASE RATES**\n- The #1 spot changed hands recently:\n  - Gemini 4 Argon launched about Sep 30.\n  - Gemini 4 Carbon passed Argon by about 8 points in late October, at 1,528 vs 1,520 (https://llmodds.com/news/google-gemini-4-carbon-launch-2026).\n  - Carbon held #1 through mid-December.\n  - GPT-6.3 Astra took # […]",
+ "final": {
+  "Anthropic": 0.08,
+  "Google": 0.13,
+  "Meta": 0.02,
+  "OpenAI": 0.74,
+  "Other": 0.01,
+  "xAI": 0.02
+ },
+ "final_raw": {
+  "Anthropic": 0.08,
+  "Google": 0.13,
+  "Meta": 0.02,
+  "OpenAI": 0.74,
+  "Other": 0.01,
+  "xAI": 0.02
+ },
+ "method": "mean",
+ "options": [
+  "Google",
+  "OpenAI",
+  "Anthropic",
+  "Meta",
+  "xAI",
+  "Other"
+ ],
+ "plan": {
+  "allowance_usd": 0.6328,
+  "expected_cost_usd": 0.4231,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 51.1809,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 39.94
+ },
+ "question": {
+  "background": "Google as of December 3, 2026 holds the top three spots, but its lead is small (about 6–11 Elo), and several releases are expected in December: Gemini 4.1 variants (around Dec 16), OpenAI GPT-6.x, xAI Grok 4.8, Meta Muse Spark 1.5. Anthropic's release pause weakens its chances. Resolve with a snapshot of the leaderboard page or the lmarena-ai Hugging Face leaderboard dataset on the stated date, with ties broken by displayed rank.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"4ea6a5f153bd13ae\", \"sheet_id\": \"204\"}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-22T09:00:00+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-22T06:00:00+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Google",
+   "OpenAI",
+   "Anthropic",
+   "Meta",
+   "xAI",
+   "Other"
+  ],
+  "post_id": 47052,
+  "qtype": "multiple_choice",
+  "question_id": 47303,
+  "resolution_criteria": "This resolves to the lab Arena credits with the first model listed in its default Text → Overall → Models ranking. Use the latest [leaderboard](https://arena.ai/leaderboard/chat/text) dated before January 6, 2027. A lab outside Google, OpenAI, Anthropic, Meta, and xAI resolves as Other.",
+  "scheduled_resolve_time": "2027-01-05T00:00:00+00:00",
+  "title": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
+  "tournament": "fall-futureeval-2026",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47052",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://arena.ai/leaderboard/chat/text"
+  ],
+  "model": "claude-sonnet-5-5",
+  "n_sources": 55,
+  "ok": true,
+  "queries": [
+   "LMArena text leaderboard #1 December 2026",
+   "GPT-6.3 Astra Arena text leaderboard first place",
+   "Arena leaderboard text top model December 21 2026",
+   "Gemini 4.1 release Grok 4.8 Muse Spark 1.5 Claude release January 2027",
+   "Polymarket which company has best AI model end of January 2027 Arena text",
+   "Gemini 4.1 Carbon release Google December 2026 Arena"
+  ],
+  "report": "**CURRENT STATE**\n- The question's background is out of date. It says Google held the top three spots as of Dec 3. OpenAI has since taken #1.\n- I fetched arena.ai/leaderboard/chat/text directly and could not open it. The search-engine copy of that page is dated Dec 21, 2026 (https://arena.ai/leaderboard/chat/text):\n  - #1 is GPT-6.3 Astra (Max) (OpenAI) at 1,552.\n  - #2 is Gemini 4 Carbon (High) at 1,528, which is 24 points behind.\n  - #3 is Gemini 4 Argon (High) at 1,523.\n  - #4 is Gemini 4 Neon (xHigh) at 1,514.\n  - #5 is Muse Wonder (Max) (Meta) at 1,514.\n  - #6 is Claude Fable 5.2 (Max) at 1,506.\n  - #7 is Claude Fable 5 (High) at 1,504.\n  - The page states GPT-6.3 Astra's estimated rank range is 1–1, so it is statistically alone at #1.\n  - The board has 9,544,044 votes.\n- Timeline of the change:\n  - GPT-6.3 Astra was released around Dec 11 (https://cryptobriefing.com/openai-gpt-6-3-astra-tops-arena-3d/).\n  - Arena announced it as the new #1 on Dec 15–16 at 1,549, 21 points ahead of Gemini 4 Carbon (https://www.advanceintelligence.ai/story/2026-12-15-20, https://agihunt.info/en/story/1a26680fd68ca6485eb9abf0e44).\n  - The suprmind.ai index, citing the Hugging Face dataset snapshot of Dec 18, shows Astra at 1550 and Carbon at 1527 (https://suprmind.ai/hub/ai-models-index/). That page says Astra had only about 4,100 votes at the time.\n  - Before that, Gemini 4 Carbon (High) was #1 at about 1,527–1,539 (page dated Nov 22). Sources disagree slightly on its score (https://trendarium.com/lmarena/, https://noometry.com/benchmarks/arena-text).\n- In the Expert sub-category, Gemini 4 Carbon is #1 at 1,560 and Astra is #2 at 1,559 (https://arena.ai/leaderboard/chat/text/expert). That is not the default view.\n\n**SCHEDULED / UPCOMING (before Jan 5, 2027)**\n- Google:\n  - A third-party estimate lists Gemini 4.1 Neon/Carbon/Argon for Dec 23 (https://waifuai.github.io/llm-countdowns/). That page is 81 days old and the dates are estimates only.\n  - Another estimate lists Gemini 4.1 Helium for Jan 23.\n  - Wikipedia lists a \"Helium\" stable release on Dec 18 (https://en.wikipedia.org/wiki/Gemini_(language_model)). I could not confirm whether it is on the leaderboard. Benchleader shows Gemini 4 Hydrogen at #14.\n  - Prediction-market-based tracker: \"Gemini Krypton\" about Jan 15, 2027, with 25% within a week of that date (https://releaseoracle.xyz/).\n  - I found no official Google announcement of Gemini 4.1.\n- xAI:\n  - Musk said Grok 4.8 ships the week of Dec 21 but is \"not yet a leading model\". Grok 4.9 would follow in 3–4 weeks (https://emergent.sh/news/grok-4-8-release-timeline-musk).\n  - On Dec 15, Grok (xAI's chatbot, replying on X) said Grok 4.8 was only in limited beta (https://x.com/grok/status/2132821362309775862).\n- Meta: Muse Spark 1.4/1.5 are rumored, with an estimated date of about Dec 23–25 and 19% within a week (https://releaseoracle.xyz/). Muse Wonder is currently #5 at 1,514.\n- Anthropic:\n  - A chatbot post says frontier releases are paused and the next pretraining starts no earlier than Jan 2027. That is a low-quality source (X, Dec 15). Fortune via applescoop says Anthropic plans to start training its next frontier Claude in January (https://applescoop.org/story/ai-2027-timeline-openai-google-anthropic-meta-models-devices).\n  - Market-based tracker: Claude Opus 5.6+ around Dec 24, with 48% within a week, but these are unconfirmed (https://releaseoracle.xyz/).\n  - The best Anthropic model on the Text board is Claude Fable 5.2 at 1,506, 46 points behind. A new release would have to jump a lot.\n- OpenAI: GPT-6.3 Astra is already out. An estimate site lists \"GPT-6.3 Sol\" and GPT-7 in January, but this is unverified.\n\n**HISTORY AND BASE RATES**\n- The #1 spot changed hands recently:\n  - Gemini 4 Argon launched about Sep 30.\n  - Gemini 4 Carbon passed Argon by about 8 points in late October, at 1,528 vs 1,520 (https://llmodds.com/news/google-gemini-4-carbon-launch-2026).\n  - Carbon held #1 through mid-December.\n  - GPT-6.3 Astra took #1 on Dec 15 by 21 points. That gap is now 24 points.\n- Astra's lead has grown slightly (1,549 → 1,552) as votes accumulated. Carbon has stayed flat at 1,527–1,528.\n- Past top-model margins in this series were about 6–11 points (the question background) and 8 points (Carbon over Argon). A 24-point lead is much larger than those.\n- I did not find data on how often #1 changes within a two-week window.\n\n**MARKETS AND OTHER FORECASTS**\n- Polymarket \"Which company has best AI model end of 2026\": OpenAI is shown at about 71–78% (page snapshot dated today; text says 78.1%, chart shows 71.4%), Anthropic 17% (https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026). The search result conflicts internally on the figures. Its resolution source is the Arena text board.\n- Unusual Whales:\n  - Dec 16: 56% that OpenAI is #1 at the end of 2026 (https://unusualwhales.com/news/chatgpt-best-ai-arena-odds-jump-2026-12-16).\n  - Dec 19: OpenAI at 45%, \"down from 96%\". This appears to be about a different market (possibly \"top-ranked AI model this year\"). It is unclear and I did not verify it (https://unusualwhales.com/news/openai-top-ranked-ai-model-odds-fall-2026-12-19).\n- Polymarket \"Best AI Lab end of January\" (ranking by labs, scoring=raw, a different board view): Google 60%, OpenAI 40% (https://polymarket.com/event/best-ai-lab-end-of-january-2027). This page is 7 days old and may be stale. Its resolution view differs from the default \"Models\" view.\n- I did not find a Polymarket \"best AI model end of January 2027\" market for the Text board with current prices.\n- The Polymarket pages are search snippets and I could not confirm their dates exactly.\n\n**EVIDENCE EACH WAY**\n- OpenAI stays #1:\n  - It leads by 24 points, and its rank range is 1–1 on the Dec 21 snapshot.\n  - The model is new, but its score has been stable or rising.\n  - Only 14 days remain.\n- Google overtakes OpenAI:\n  - Google has three models in the top 4 and tends to answer quickly.\n  - A Gemini 4.1 release before Jan 5 is rumored but unconfirmed. It would need to gain more than 24 points over Carbon.\n  - Google leads the Expert category, where Astra is only 1 point behind. Astra's score is a new-model estimate that could shift.\n- Others:\n  - Grok 4.8 is described by Musk as not a leading model.\n  - Meta Muse 1.5 would need to gain about 40 points over Muse Wonder.\n  - Anthropic is paused and far behind (1,506).\n\n**RESOLUTION DETAILS TO WATCH**\n- The criteria use the latest leaderboard dated before Jan 6, 2027 (default Text → Overall → Models). The question says \"snapshot on Jan 5\". Use the first row's lab.\n- The Hugging Face dataset snapshots may lag. For example, the dataset snapshot of Dec 18 shows Astra at 1550, while the site shows 1,552 on Dec 21.\n- The default view appears to be style control on. Benchleader says \"with style control\". Polymarket's other markets use \"style control off\" or \"adjustments off\", which can reorder models. Check that the question's default view matches.\n- The \"Lab view\" (rankBy=labs) and the \"Models\" view can differ. The question specifies Models.\n- Rank ties are broken by displayed rank. Astra currently shows a rank range of 1–1, so it is clear #1.\n- Model-name oddities: \"GPT-6.3 Astra (Max)\" is OpenAI. \"Muse\" is Meta. \"Fable/Opus\" is Anthropic.\n\n**NOT FOUND**\n- A direct fetch of arena.ai (it failed). I relied on the search-engine copy dated Dec 21.\n- Any confirmed Gemini 4.1, Grok 4.8 or Muse 1.5 release or Arena score.\n- A Polymarket price for the Jan 2027 model-level Text board, and a dated, verified Polymarket price as of today.\n- The Hugging Face dataset's latest snapshot after Dec 18.",
+  "seconds": 32.5,
+  "usd": 0.25178
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 14 days (Dec 22 to Jan 5), spanning the holiday period when releases are less common but not unheard of.\n\n**(b) Status quo:** OpenAI. The Dec 21 leaderboard copy shows GPT-6.3 Astra (Max) at 1,552, 24 points ahead of Gemini 4 Carbon (1,528), with a rank range of 1–1. Its score has drifted up slightly (1,549 to 1,552) as votes accumulated.\n\n**(c) Outside view:**\n- **Lead size:** #1 has changed hands roughly every 4–8 weeks this autumn (Argon in late September, Carbon in late October, Astra in mid-December). A 24-point lead is much larger than the 6–11 point margins seen earlier, so vote drift alone is unlikely to flip it in two weeks. The realistic path to a change is a new frontier release that Arena lists immediately.\n- **Markets:** Polymarket's end-of-2026 market reportedly has OpenAI at about 71–78% and Anthropic at about 17%. The figures are internally inconsistent and may be on a different board view, but they suggest traders see more release risk than the leaderboard alone implies. I shade my leaderboard-only estimate (low 80s) down toward the market.\n\n**(d) Surprise scenarios:**\n- **Google:** It ships Gemini 4.1 (rumoured for around Dec 23, unconfirmed) and it debuts above 1,552. That needs a gain of more than 24 points over Carbon, which is bigger than recent Gemini step-ups, but Google has shipped in late December before and already leads the Expert sub-category.\n- **Anthropic:** A surprise Claude release (a market-based tracker gives about 48% for a release within a week of Dec 24) that jumps 46+ points. This is possible but conflicts with the reported release pause.\n- **Astra regression:** Astra had only about 4,100 votes on Dec 18, so its score could fall as votes accumulate, though a 24-point drop is improbable.\n- **xAI and Meta:** Musk himself says Grok 4.8 is \"not yet a leading model\", and Meta's Muse would need about a 40-point jump.\n\nGoogle: 13%\nOpenAI: 74%\nAnthropic: 8%\nMeta: 2%\nxAI: 2%\nOther: 1%",
+   "repaired": false,
+   "seconds": 34.0,
+   "usd": 0.16538,
+   "value": {
+    "Anthropic": 0.08,
+    "Google": 0.13,
+    "Meta": 0.02,
+    "OpenAI": 0.74,
+    "Other": 0.01,
+    "xAI": 0.02
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "OpenAI: 74.0%; Google: 13.0%; Anthropic: 8.0%; Meta: 2.0%; xAI: 2.0%; Other: 1.0%",
+ "tier": "T2-single",
+ "title": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
+ "type": "multiple_choice"
+}
