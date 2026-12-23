@@ -251,7 +251,9 @@
     "An AI is filling out this form autonomously",
     "A human is directly filling out this form using AI written content",
     "My bot has a ranking in a past MiniBench",
-    "My bot has a ranking in a past FutureEval seasonal bot tournament"
+    "My bot has a ranking in a past FutureEval seasonal bot tournament",
+    "I have read or skimmed some of the research shared on the resources page",
+    "I have read or skimmed more than 30% of the research shared on the resources page"
    ],
    "other": true,
    "page": 2,
@@ -277,6 +279,6 @@
    "title": "Do you have any other thoughts, feedback, or comments?"
   }
  ],
- "recorded": "2026-12-23T20:45:35+00:00",
+ "recorded": "2026-12-23T20:53:39+00:00",
  "url": "https://forms.gle/aQdYMq9Pisrf1v7d8"
 }

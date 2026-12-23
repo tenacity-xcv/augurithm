@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [f26bb3c210b719b7]
+LLM Credit Request and FutureEval Participation Form [cfda4550d0f8d644]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -71,21 +71,21 @@ We want people to try novel approaches, and sharing what people are doing, can h
 Options: Yes | No | (other)
 
 ## What is your estimated LLM credit need (in USD)?
-Please put this as a number with no dollar sign. We usually give a range of $50 min to $750 max, you can ask for more than the max if you think you can utilize it. Consider giving a "ambitious" and "conservative" estimate. In the conservative estimate, also factor in how much you can self-fund if you have the means.
+Please put this as a number with no dollar sign. We usually give a range of $50 min to $750 max.Consider giving a "ambitious" and "conservative" estimate. In the conservative estimate, also factor in how much you can self-fund if you have the means.
 
 ## Explain your estimation
-Bot costs vary a lot due to model choice, complexity, and evaluation sample sizes. Our bot survey analyses can give a good reference point (i.e. $0.1-$10 per question)
+Bot costs vary a lot due to model choice, complexity, and evaluation rigor. Our bot survey analyses can give a good reference point (i.e. $0.1-$10 per question)
 
 ## On a scale of 1 to 5, how critical are these LLM credits to your project's success?
 Options: 1 | 2 | 3 | 4 | 5
 
 ## If you are willing, please share a URL to a profile page you have (ideally LinkedIn)
-We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly preferred and not having one will probably mean you won't get funding. Github profiles do not count.
+We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly preferred and not having one will probably mean you won't get support. Please don't share a GitHub profile.
 
 ## Please select all that are true
-Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | (other)
+Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | I have read or skimmed some of the research shared on the resources page | I have read or skimmed more than 30% of the research shared on the resources page | (other)
 
 ## Do you have an idea of something to publish on Metaculus?
-Metaculus is collecting proposals and may give an additional funding for those who write a post on Metaculus helping to shed research insight into bot making. We are passively collecting interest and may reach out at a future date if we get bandwidth to iterate with botmakers. Feel free to publish independently and as we can cross-link with less overhead.
+Metaculus is collecting proposals and may give an additional support for those who write a post on Metaculus helping to shed research insight into bot making. We are passively collecting interest and may reach out at a future date if we get bandwidth to iterate with botmakers. Feel free to publish independently and as we can cross-link with less overhead.
 
 ## Do you have any other thoughts, feedback, or comments?
