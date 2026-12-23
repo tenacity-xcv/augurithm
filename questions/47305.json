@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.40634,
  "duration_s": 61.7,
+ "final": 0.11,
+ "final_raw": 0.11,
  "first_seen": "2026-12-23T00:09:33+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-23T00:10:34+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1295,
+   "value": 0.11
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "11.0% Yes",
  "tier": "T2-single",
+ "title": "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47054"

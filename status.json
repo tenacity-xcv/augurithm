@@ -4,22 +4,22 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 17.0,
+  "days_left": 16.9,
   "expected_questions": {
-   "fall-futureeval-2026": 16.9,
+   "fall-futureeval-2026": 16.6,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 105.41,
-  "remaining_usd": 49.92,
-  "spent_usd": 50.08,
+  "month_spent_usd": 105.79,
+  "remaining_usd": 49.54,
+  "spent_usd": 50.46,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.422,
+   "T2-single": 0.418,
    "T3-deep": 1.65
   }
  },
@@ -53,19 +53,19 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-23T00:10:34+00:00",
+ "last_forecast_ts": "2026-12-23T03:04:53+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
   "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 67.3,
+  "seconds": 53.1,
   "seen": 1,
   "to_forecast": 1,
-  "ts": "2026-12-23T00:09:30+00:00",
-  "unsealed": 0,
-  "usd": 0.4063
+  "ts": "2026-12-23T03:04:03+00:00",
+  "unsealed": 1,
+  "usd": 0.3792
  },
  "live": true,
  "standing": {
@@ -1511,9 +1511,9 @@
  },
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 44.03,
+   "cost_usd": 44.41,
    "failed": 0,
-   "forecasted": 87,
+   "forecasted": 88,
    "missed": 0,
    "open": 0,
    "resolved": 22,
@@ -1547,5 +1547,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-23T00:10:38+00:00"
+ "updated": "2026-12-23T03:04:56+00:00"
 }
