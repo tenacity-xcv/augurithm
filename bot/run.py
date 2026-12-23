@@ -398,15 +398,23 @@ def _write_idle_status(cfg: Config, mode: str) -> None:
 
 
 def watch_credit_notice(ctx: Context, force: bool = False) -> None:
-    """Read the notice about applications for free LLM credits (a few times a day) and
-    raise an alarm once when it is gone. Never a reason for a run to fail."""
+    """Read the notice about applications for free LLM credits and raise an alarm once when
+    it is gone, when it reads differently and when the form cannot be found any more. Never
+    a reason for a run to fail."""
     try:
         entry = notice.check(ctx.state, ctx.cfg, utcnow(), force=force)
     except Exception as exc:  # noqa: BLE001
         logger.warning("credit notice check failed: %s", type(exc).__name__)
         return
-    if entry and entry.get("new"):
-        if "credit-applications" in ctx.alarms.active():
+    if not entry:
+        return
+    active = ctx.alarms.active()
+    # an alarm whose issue could not be written has reached nobody: it is raised again
+    unheard = (
+        entry.get("state") == "changed" and ctx.alarms.enabled and not active.get("credit-applications", {}).get("issue")
+    )
+    if entry.get("new") or unheard:
+        if "credit-applications" in active:
             # the form says something new while the notice stays away: a new issue, so that it is seen
             ctx.alarms.clear("credit-applications", "The form has changed again; a new issue follows.")
         ctx.alarms.raise_alarm(
@@ -420,8 +428,35 @@ def watch_credit_notice(ctx: Context, force: bool = False) -> None:
             + "This alarm is raised when the notice goes, and again when the form changes while the notice "
             "stays away. It closes when the notice is back.",
         )
-    elif entry and entry.get("state") == "closed":
+    elif entry.get("state") == "closed":
         ctx.alarms.clear("credit-applications", "Resolved: the form carries the notice again.")
+
+    if entry.get("reworded"):
+        if "credit-notice" in active:
+            ctx.alarms.clear("credit-notice", "The form has changed again; a new issue follows.")
+        ctx.alarms.raise_alarm(
+            "credit-notice",
+            "the form says something new about free LLM credits",
+            f"The participation form still says \"{ctx.cfg.credit_closed_notice}\", but the passages around that "
+            f"sentence read differently. Applications may be open for another season: {ctx.cfg.credit_form_url}\n\n"
+            f"{notice.sentence_changes(entry['reworded'], entry.get('passages') or [])}\n\n"
+            "The whole text of the form is in `form.txt` on the state branch. This alarm closes after a day.",
+        )
+    elif "credit-notice" in active:
+        raised = parse_iso(active["credit-notice"].get("last_seen"))
+        if raised is None or utcnow() - raised >= timedelta(days=1):
+            ctx.alarms.clear("credit-notice", "Closed after a day; the text of the form is in `form.txt` on the state branch.")
+
+    if entry.get("unreadable"):
+        ctx.alarms.raise_alarm(
+            "credit-form",
+            "the form for free LLM credits cannot be read",
+            f"Since {entry.get('since')} the address of the participation form has not shown the form: "
+            f"{ctx.cfg.credit_form_url}. It may have been moved or closed, and applications for free LLM credits may "
+            "be taken somewhere else. If there is a new form, set `form_url` under `[credits]` in `config.toml`.",
+        )
+    elif "credit-form" in active and entry.get("state") != "unknown":
+        ctx.alarms.clear("credit-form", "Resolved: the form can be read again.")
 
 
 def cmd_forecast(args: argparse.Namespace) -> int:
@@ -621,6 +656,7 @@ def cmd_form(args: argparse.Namespace) -> int:
     print(f"address: {address.split('?')[0]}")
     print(f"notice: {notice.classify(page, cfg.credit_page_marker, cfg.credit_closed_notice)}; content {notice.content_digest(page)}")
     if args.raw:
+        print("description: " + json.dumps(notice._form_data(page)[1][0], ensure_ascii=False))
         for item in notice._form_data(page)[1][1]:
             print("item: " + json.dumps(item, ensure_ascii=False)[:1500])
     try:

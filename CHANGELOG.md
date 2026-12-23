@@ -2,6 +2,19 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-23: the watch on the participation form no longer hangs on one sentence
+
+- Operation (no effect on forecasts): until now the bot reported only that the sentence
+  "Credit requests are now closed" had gone. A form that takes applications for the next
+  season and still says that those for the last one are closed would have gone unnoticed,
+  and a form with a new title would have passed for a page that cannot be read. Now the
+  bot also raises an alarm when the passages with that sentence read differently and when
+  the address has not shown the form for an hour, it recognises the form by its list of
+  questions whatever its title, and it raises an alarm again whose issue could not be
+  written. Everything the form says is kept as plain text in `form.txt` on the state
+  branch and written anew only when it changes, so that the history of the file shows
+  what was reworded. The bot reads the public page only; it never fills in or sends it.
+
 ## 2026-12-21: the watch on the participation form knows the form's questions
 
 - Operation (no effect on forecasts): the command `form` (manual run) reads the
