@@ -696,39 +696,54 @@ def cmd_form(args: argparse.Namespace) -> int:
 
 
 def cmd_news(args: argparse.Namespace) -> int:
-    """First look at the list behind the tournament's news page: how the API carries it."""
+    """Which entries of the list speak of credits, and what a light request returns."""
     import json
     import re
 
     from .metaculus import Metaculus
 
     m = Metaculus(_env("METACULUS_TOKEN") or "")
-    data = m._get("posts/", {"tournaments": ["futureeval-posts"], "order_by": "-published_at", "limit": 40})
-    posts = data.get("results", [])
-    print(f"{len(posts)} posts, {len(json.dumps(data))} characters, next {data.get('next')}")
-    print("keys of a post: " + ", ".join(sorted(posts[0])))
-    print("keys of its notebook: " + ", ".join(sorted(posts[0].get("notebook") or {})))
-    for p in posts:
-        nb = p.get("notebook") or {}
-        print(f"post {p['id']} published {p.get('published_at')} edited {p.get('edited_at')} / {nb.get('edited_at')} status {p.get('status')} "
-              f"comments {p.get('comment_count')} text {len(nb.get('markdown') or '')} slug {p.get('slug')} title {p.get('title')!r}")
-    for p in posts:
-        if p["id"] in (45615, 43340, 41189, 38928):
-            text = (p.get("notebook") or {}).get("markdown") or ""
-            print(f"--- {p['id']} {p.get('title')}: beginning {json.dumps(text[:700])}")
-            for line in text.splitlines():
-                if re.search(r"credit|forms\.gle|docs\.google\.com/forms", line, re.I):
-                    print(f"  {p['id']} line: {json.dumps(line[:900])}")
-    comments = m._get("comments/", {"post": 38928, "limit": 4, "sort": "-created_at"})
-    print("comments: " + json.dumps({k: v for k, v in comments.items() if k != "results"}) if isinstance(comments, dict) else type(comments).__name__)
-    for c in (comments.get("results", []) if isinstance(comments, dict) else comments)[:4]:
-        print("comment keys: " + ", ".join(sorted(c)) if c is comments.get("results", [None])[0] else "", c.get("id"), c.get("created_at"), (c.get("author") or {}).get("username"), json.dumps(str(c.get("text"))[:500]))
-    for path in ("projects/tournaments/",):
-        found = m._get(path)
-        rows = found.get("results", []) if isinstance(found, dict) else found
-        print(f"{path}: {len(rows)} rows, {len(json.dumps(found))} characters, keys {sorted(rows[0]) if rows else None}")
+
+    def clean(text: str) -> str:
+        text = re.sub(r"!\[[^\]]*\]\([^)]*\)|<img[^>]*>|data:[a-z]+/[^)\"' >]*", "", text or "")
+        text = re.sub(r"</?u>", "", text).replace("&nbsp;", " ")
+        text = re.sub(r"\[([^\]]*)\]\(([^)\s]*)\)", r"\1 (\2)", text)
+        return re.sub(r"\\([\\~$_*\[\]&#.-])", r"\1", text)
+
+    def passages(text: str) -> list[str]:
+        out, level = [], 0
+        for line in clean(text).splitlines():
+            depth = len(line) - len(line.lstrip("#"))
+            if depth and (not level or depth <= level):
+                level = depth if "credit" in line.lower() else 0
+            if line.strip() and (level or "credit" in line.lower()):
+                out.append(" ".join(line.split()))
+        return out
+
+    one = m._get("posts/", {"tournaments": ["futureeval-posts"], "forecast_type": ["notebook"], "order_by": "-published_at", "limit": 1})
+    print(f"light request: {len(one['results'])} posts, {len(json.dumps(one))} characters, newest {one['results'][0]['id']}")
+    data = m._get("posts/", {"tournaments": ["futureeval-posts"], "forecast_type": ["notebook"], "order_by": "-published_at", "limit": 40})
+    print(f"with notebooks only: {len(data['results'])} posts")
+    for p in data["results"]:
+        said = passages((p.get("notebook") or {}).get("markdown"))
+        print(f"entry {p['id']} {p['published_at'][:10]} {p['title']!r}: {len(said)} passages, {sum(map(len, said))} characters")
+        if p["id"] not in (38928, 45615, 43340, 41189):
+            for line in said[:6]:
+                print(f"    {p['id']}: {line[:260]}")
+    single = m._get("posts/38928/")
+    print(f"single post: {len(json.dumps(single))} characters, edited {single['notebook'].get('edited_at')}, comments {single.get('comment_count')}")
+    for line in passages(single["notebook"]["markdown"]):
+        print("  resources: " + line[:200])
+    for path in ("projects/tournaments/spring-futureeval-2027/", "projects/tournaments/"):
+        try:
+            found = m._get(path)
+        except Exception as exc:
+            print(f"{path}: {type(exc).__name__} {str(exc)[:120]}")
+            continue
+        rows = found.get("results", [found]) if isinstance(found, dict) else found
+        print(f"{path}: {len(rows)} rows, {len(json.dumps(found))} characters")
         for t in rows:
-            if re.search(r"futureeval|benchmark|aib|bench|bot", f"{t.get('name')} {t.get('slug')}", re.I):
+            if re.search(r"futureeval|aib|bench|bot", f"{t.get('name')} {t.get('slug')}", re.I):
                 print("  tournament " + json.dumps({k: t.get(k) for k in ("id", "slug", "name", "type", "start_date", "close_date", "forecasting_end_date", "is_ongoing", "created_at")}))
     return 0
 
