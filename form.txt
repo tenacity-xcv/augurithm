@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [cfda4550d0f8d644]
+LLM Credit Request and FutureEval Participation Form [37913740eec57c6f]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -26,7 +26,7 @@ Consider:
 - A blog page or research paper where you have written about AI forecasting or your bot
 
 ## What should other bot makers learn from your experience?
-Answer this only if you've competed in a past FutureEval tournament or MiniBench. Answers may be shared anonymously in our research posts (like this one)
+What made you successful or unsuccessful? Answer this only if you've competed in a past FutureEval tournament or MiniBench. Answers may be shared publicly and anonymously in our research posts (like this one)
 
 ## Do you want to apply for free LLM credits?
 UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.
@@ -41,30 +41,23 @@ Please fill out this form to request LLM credits for your bot. Please see more i
 - Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email support@metaculus.com if you don't get a response in this time.
 - For context, each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season.
 - As of Spring 2026, due to increase in demand for credits, only bots with existing track records can receive credits. We encourage participants to start in a lower stakes MiniBench. Credits will only be given to those with ranks in the top 5%.
-- Only non-commercial bots can receive credits, and more credits will be given to those who open source their bots
+- Only non-commercial bots can receive credits, and more credits will be given to those who open source their bots (this requires sharing an open source link to your bot in this form)
 
 ## Have we already provided you an OpenRouter key?
 Options: No, I will need a new one | Yes, please top off my old one
 
-## Do you plan to include any of the below in your development process?
-There isn't a "right" answer here. We just want to make sure we give enough credits for people's evaluation approach.
-Options: Iterating on the bot throughout the tournament | Manual review of bot outputs | Submitting/Testing multiple bots at a time | Evaluation against the community prediction (on Metaculus or other sites) | Evaluation on past questions (Collecting dataset, and doing pastcasting) | Iterating based on performance in MiniBench | Finetuning | (other)
-
-## Do you have any other information on your evaluation/development approach?
-
-## What else do you plan to do?
-Options: I plan to open source my bot (now) | I plan to open source my bot (at end of credit period) | Participate in MiniBench | Participate in the primary AI Forecasting Benchmark Tournament | Publish a blog article or similar (e.g. portmortem on bot's performance) | Publish a peer reviewed research paper | (other)
-
 ## How many bots do you plan to submit?
-Only your first will be considered for prizes. Others are for testing. See rules for important info on this
+Only your first will be considered for prizes. Others are for testing. See tournament rules for more information.
 Options: 1 | 2 | 3 | 4 | 5
 
-## How much time do you plan to spend on the project? (in hours or work days)
+## How much time do you plan to spend on the project? (in total hours)
 
 ## Describe your bot idea in 1-3 paragraphs
+Share both your default approach and development/evaluation methodology
+
 We also encourage you to check out our research section of the resource page to see what people have already done along with having your coding assistant (cautiously) read the open source designs of bot makers. Avoid redoing the most common bot designs in order to help maximize the research strength of the tournament (i.e. consider explore/exploit tradeoffs)
 
-Separately, we encourage you to add this description to your bot account's bio so site users can know what your bot is about. Make sure to make it not sound like a sales pitch and to not include links to avoid our spam filter.
+Separately, we encourage you to add a description to your bot account's bio so site users can know what your bot is about. Make sure to make it not sound like a sales pitch and to not include links to avoid our spam filter.
 
 ## Can we share the above description on Metaculus?
 We want people to try novel approaches, and sharing what people are doing, can help others not repeat the wheel. If you only want to share a subsection please label part of your description as "For publishing on site". If you are not open sourcing, we highly encourage saying yes to this question. Also please share any links to postmortems you may have from previous tournaments.
@@ -83,7 +76,7 @@ Options: 1 | 2 | 3 | 4 | 5
 We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly preferred and not having one will probably mean you won't get support. Please don't share a GitHub profile.
 
 ## Please select all that are true
-Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | I have read or skimmed some of the research shared on the resources page | I have read or skimmed more than 30% of the research shared on the resources page | (other)
+Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | I have read or skimmed some of the research shared on the resources page | I have read this option's text (just checking if you are skimming!) | I have read or skimmed more than 30% of the research shared on the resources page | I plan to publish a blog article or similar (e.g. portmortem on bot's performance) | I plan to publish a peer reviewed research paper related to FutureEval or my bot | (other)
 
 ## Do you have an idea of something to publish on Metaculus?
 Metaculus is collecting proposals and may give an additional support for those who write a post on Metaculus helping to shed research insight into bot making. We are passively collecting interest and may reach out at a future date if we get bandwidth to iterate with botmakers. Feel free to publish independently and as we can cross-link with less overhead.
