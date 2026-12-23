@@ -11,11 +11,10 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   of the next tournament, which exists some days before a season is announced. It keeps
   what they say about credits, with dates and links, in `news.txt` on the state branch
   (written anew only when it changes) and raises an alarm when something new is said
-  about credits or a new form is linked. Among the 27 entries published so far, all three
-  announcements of a season with a separate application would have raised it, and one
-  other entry in the last twelve months. The command `news` (manual run) reads the pages
-  at once; with `--read` it prints one notebook in full. Only notebooks and the
-  description of the tournament are read, never a question.
+  about credits. Tried on the entries published since December 2025, the alarm would have
+  come for all three announcements of a season and on one other day. The command `news`
+  (manual run) reads the pages at once; with `--read` it prints one notebook in full.
+  Only notebooks and the description of the tournament are read, never a question.
 
 ## 2026-12-23: the watch on the participation form no longer hangs on one sentence
 

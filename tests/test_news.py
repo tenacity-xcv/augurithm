@@ -68,12 +68,11 @@ def test_plain_words_of_a_notebook_and_of_a_description():
     assert news.plain(None) == ""
 
 
-def test_passages_are_lines_about_credits_or_forms_and_everything_under_a_heading_about_them():
-    text = ("# Overview\nWelcome.\nCompetitors can apply for free LLM credits.\nSign up with [this](https://forms.gle/new).\n"
+def test_passages_are_lines_about_credits_and_everything_under_a_heading_about_them():
+    text = ("# Overview\nWelcome.\nCompetitors can apply for free LLM credits [here](https://forms.gle/new).\nBring friends.\n"
             "## More about Free LLM Credits\n\n* **When**: The window opens on January 5.\n### Details\nAsk Ben.\n## Prizes\nMoney.")
     assert news.passages(text) == [
-        "Competitors can apply for free LLM credits.",
-        "Sign up with this (https://forms.gle/new).",
+        "Competitors can apply for free LLM credits here (https://forms.gle/new).",
         "## More about Free LLM Credits",
         "* **When**: The window opens on January 5.",
         "### Details",

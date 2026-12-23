@@ -31,8 +31,7 @@ TEXT = "news.txt"  # written anew only when it changes; its history shows what w
 SITE = "https://www.metaculus.com"
 LISTED = 12  # entries of the news page that are kept in the list
 QUOTED = 5  # ... and of those that came after the first look, how many are quoted
-# a new form counts as well, even in a line that does not speak of credits
-SUBJECT = re.compile(r"credit|forms\.gle/|google\.com/forms/", re.I)
+SUBJECT = re.compile(r"credit", re.I)
 
 
 def plain(text: str | None) -> str:
@@ -49,8 +48,7 @@ def plain(text: str | None) -> str:
 
 
 def passages(text: str | None) -> list[str]:
-    """The lines that speak of credits or link to a form, and every line under a heading
-    that does."""
+    """The lines that speak of credits, and every line under a heading that does."""
     out: list[str] = []
     under = 0  # depth of the heading about credits above the line; 0 = there is none
     for line in plain(text).splitlines():
