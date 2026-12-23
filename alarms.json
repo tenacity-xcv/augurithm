@@ -18,5 +18,23 @@
   "last_seen": "2026-12-20T13:50:21+00:00",
   "open": false,
   "title": "the model API refuses requests (credit or spend limit)"
+ },
+ "credit-news": {
+  "count": 1,
+  "first_seen": "2026-12-23T20:39:09+00:00",
+  "issue": 7,
+  "last_comment": "2026-12-23T20:39:09+00:00",
+  "last_seen": "2026-12-23T20:39:09+00:00",
+  "open": true,
+  "title": "Metaculus has news about free LLM credits"
+ },
+ "credit-notice": {
+  "count": 1,
+  "first_seen": "2026-12-23T20:39:04+00:00",
+  "issue": 6,
+  "last_comment": "2026-12-23T20:39:04+00:00",
+  "last_seen": "2026-12-23T20:39:04+00:00",
+  "open": true,
+  "title": "the form says something new about free LLM credits"
  }
 }

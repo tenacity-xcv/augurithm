@@ -1,4 +1,4 @@
-LLM Credit Request and Participation Form [38a1080df3ec90b1]
+LLM Credit Request and FutureEval Participation Form [2c2002ca509cbf15]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -38,17 +38,13 @@ NOTE: Given our response emails are short, mention a monetary value, and have ra
 Please fill out this form to request LLM credits for your bot. Please see more information at https://www.metaculus.com/futureeval/participate/.
 - This form is human-only and should not be filled out by your bot if its fully autonomous.
 - Please read our documentation about free credits and search here
-- Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email ben [at] metaculus [.com] if you don't get a response in this time.
-- For context (as of Summer 2026), each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season.
+- Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email support@metaculus.com if you don't get a response in this time.
+- For context, each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season.
+- As of Spring 2026, due to increase in demand for credits, only bots with existing track records can receive credits. We encourage participants to start in a lower stakes MiniBench. Credits will only be given to those with ranks in the top 5%.
+- Only non-commercial bots can receive credits, and more credits will be given to those who open source their bots
 
-UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.
-
-## What type of request is this?
-Options: Initial funding | Top off for existing bot (already requested during this season) | Top off for existing bot (renewal for a new season) | (other)
-
-## How many months are these credits for?
-Just this 4 month season, or finishing up this season and the continuing for the next? We generally only give credits for only one season at a time, and may only give enough to finish this season.
-Options: 1 | 2 | 3 | 4 | 5 | 6
+## Have we already provided you an OpenRouter key?
+Options: No, I will need a new one | Yes, please top off my old one
 
 ## What models or providers do you think you will use?
 
@@ -89,7 +85,7 @@ Options: 1 | 2 | 3 | 4 | 5
 We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly prefered and not having may count against you.
 
 ## Please select all that are true
-Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | (other)
+Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | (other)
 
 ## Do you have an idea of something to publish on Metaculus?
 Metaculus is collecting proposals and may give an additional funding for those who write a post on Metaculus helping to shed research insight into bot making. We are passively collecting interest and may reach out at a future date if we get bandwidth to iterate with botmakers. Feel free to publish independently and as we can cross-link with less overhead.

@@ -1,12 +1,23 @@
 {
- "alarms": {},
+ "alarms": {
+  "credit-news": {
+   "issue": 7,
+   "since": "2026-12-23T20:39:09+00:00",
+   "title": "Metaculus has news about free LLM credits"
+  },
+  "credit-notice": {
+   "issue": 6,
+   "since": "2026-12-23T20:39:04+00:00",
+   "title": "the form says something new about free LLM credits"
+  }
+ },
  "budget": {
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 16.2,
+  "days_left": 16.1,
   "expected_questions": {
-   "fall-futureeval-2026": 14.7,
+   "fall-futureeval-2026": 14.3,
    "minibench": 60.0
   },
   "month": "2026-12",
@@ -38,21 +49,22 @@
   ]
  },
  "credit_notice": {
-  "as_recorded": true,
-  "checked": "2026-12-23T17:57:49+00:00",
-  "content": "5e7bb929f7722127",
-  "content_since": "2026-12-22T21:14:40+00:00",
+  "as_recorded": false,
+  "checked": "2026-12-23T20:39:03+00:00",
+  "content": "2c2002ca509cbf15",
+  "content_since": "2026-12-23T20:39:03+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-23T17:57:49+00:00",
+  "definite_at": "2026-12-23T20:39:03+00:00",
   "excerpt": null,
   "passages": [
-   "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.",
-   "NOTE: Given our response emails are short, mention a monetary value, and have random digits in the API key, our response to you may go to spam. Please check your spam folder if you don't hear back, and move the email to your inbox from your spam folder (to help signal to your email provider that this type of email from us is not spam). We aren't sure how often this happens, so please reply and let us know if it went to spam. Please fill out this form to request LLM credits for your bot. Please see more information at https://www.metaculus.com/futureeval/participate/. - This form is human-only and should not be filled out by your bot if its fully autonomous. - Please read our documentation about free credits and search here - Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email ben [at] metaculus [.com] if you don't get a response in this time. - For context (as of Summer 2026), each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season. UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
+   "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
   ],
   "questions": null,
   "seen": [
    "ea1bc94354f8fed1",
-   "5e7bb929f7722127"
+   "5e7bb929f7722127",
+   "38a1080df3ec90b1",
+   "2c2002ca509cbf15"
   ],
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
@@ -72,6 +84,7 @@
   "usd": 0.4297
  },
  "live": true,
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-23T20:39:05+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -1511,7 +1524,7 @@
     "usd_per_squared_point": 4.972499494479219e-05
    }
   },
-  "updated": "2026-12-23T17:57:20+00:00"
+  "updated": "2026-12-23T20:38:36+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -1551,5 +1564,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-23T18:10:25+00:00"
+ "updated": "2026-12-23T20:38:36+00:00"
 }
