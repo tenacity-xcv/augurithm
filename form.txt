@@ -1,0 +1,91 @@
+LLM Credit Request Form [5e7bb929f7722127]
+
+This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
+
+## Email
+Please share your email (ideally the one you used to sign up for a Metaculus account)
+
+## Bot Username on Metaculus
+Share your primary bot's username. Instructions for making a bot account can be found here
+
+## Who are you?
+Options: Non-Student Hobbyist | Academic Researcher | Student Hobbyist | AI Provider Employee (Anthropic, Gemini, Kimi, DeepSeek, or more niche) | Employee of an AI forecasting company (with personal bot) | Academic Research Team | Org exploring potential of AI forecasting/decision-making | AI forecasting/decision company | Non Profit Org | For Profit Org | (other)
+
+## How did you hear about us? Why are you participating?
+
+## If your bot is open source, and you are willing to share this on the site connected to your username, what is the link to the GitHub repo?
+Your bot will be shared in this list. Please give the link to the actual GitHub repo, and not your GitHub profile.
+
+## Do you have any links we should consider adding to our resources page?
+Consider:
+- Your home page if you are a AI forecasting startup or a company in a related field
+- A project page if your company is running this as a public project
+- A blog page or research paper where you have written about AI forecasting or your bot
+
+## Do you want to apply for free LLM credits?
+UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.
+Options: Yes (move to next section) | No (submit form)
+
+== next page: Credit Request Form
+NOTE: Given our response emails are short, mention a monetary value, and have random digits in the API key, our response to you may go to spam. Please check your spam folder if you don't hear back, and move the email to your inbox from your spam folder (to help signal to your email provider that this type of email from us is not spam). We aren't sure how often this happens, so please reply and let us know if it went to spam.
+
+Please fill out this form to request LLM credits for your bot. Please see more information at https://www.metaculus.com/futureeval/participate/.
+- This form is human-only and should not be filled out by your bot if its fully autonomous.
+- Please read our documentation about free credits and search here
+- Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email ben [at] metaculus [.com] if you don't get a response in this time.
+- For context (as of Summer 2026), each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season.
+
+UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.
+
+## What type of request is this?
+Options: Initial funding | Top off for existing bot (already requested during this season) | Top off for existing bot (renewal for a new season) | (other)
+
+## How many months are these credits for?
+Just this 4 month season, or finishing up this season and the continuing for the next? We generally only give credits for only one season at a time, and may only give enough to finish this season.
+Options: 1 | 2 | 3 | 4 | 5 | 6
+
+## What models or providers do you think you will use?
+
+## Do you plan to include any of the below in your development process?
+There isn't a "right" answer here. We just want to make sure we give enough credits for people's evaluation approach.
+Options: Iterating on the bot throughout the tournament | Manual review of bot outputs | Submitting/Testing multiple bots at a time | Evaluation against the community prediction (on Metaculus or other sites) | Evaluation on past questions (Collecting dataset, and doing pastcasting) | Iterating based on performance in MiniBench | Finetuning | (other)
+
+## Do you have any other information on your evaluation/development approach?
+
+## What else do you plan to do?
+Options: I plan to open source my bot (now) | I plan to open source my bot (at end of credit period) | Participate in MiniBench | Participate in the primary AI Forecasting Benchmark Tournament | Publish a blog article or similar (e.g. portmortem on bot's performance) | Publish a peer reviewed research paper | (other)
+
+## How many bots do you plan to submit?
+Only your first will be considered for prizes. Others are for testing. See rules for important info on this
+Options: 1 | 2 | 3 | 4 | 5
+
+## How much time do you plan to spend on the project? (in hours or work days)
+
+## Describe your bot idea in 1-3 paragraphs
+We also encourage you to check out our research section of the resource page to see what people have already done along with reading plans of other participants. Avoid redoing the most common current-season bot designs in order to help maximize the research strength of the tournament (i.e. consider explore/exploit tradeoffs)
+
+Separately, we encourage you to add this description to your bot account's bio so site users can know what your bot is about. Make sure to make it not sound like a sales pitch and doesn't include links to avoid our spam filter.
+
+## Can we share the above description on Metaculus?
+We want people to try novel approaches, and sharing what people are doing, can help others not repeat the wheel. If you only want to share a subsection please label part of your description as "For publishing on site". If you are not open sourcing, we highly encourage saying yes to this question. Also please share any links to postmortems you may have from previous tournaments.
+Options: Yes | No | (other)
+
+## What is your estimated LLM credit need (in USD)?
+Please put this as a number with no dollar sign. We usually give a range of $50 min to $750 max, you can ask for more than the max if you think you can utilize it. Consider giving a "ambitious" and "conservative" estimate. In the conservative estimate, also factor in how much you can self-fund if you have the means.
+
+## Explain your estimation
+Bot costs vary a lot due to model choice, complexity, and evaluation sample sizes. Our bot survey analyses can give a good reference point (i.e. $0.1-$10 per question)
+
+## On a scale of 1 to 5, how critical are these LLM credits to your project's success?
+Options: 1 | 2 | 3 | 4 | 5
+
+## If you are willing, please share a URL to a profile page you have (ideally LinkedIn)
+We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly prefered and not having may count against you.
+
+## Please select all that are true
+Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | (other)
+
+## Do you have an idea of something to publish on Metaculus?
+Metaculus is collecting proposals and may give an additional funding for those who write a post on Metaculus helping to shed research insight into bot making. We are passively collecting interest and may reach out at a future date if we get bandwidth to iterate with botmakers. Feel free to publish independently and as we can cross-link with less overhead.
+
+## Do you have any other thoughts, feedback, or comments?
