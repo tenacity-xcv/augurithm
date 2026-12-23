@@ -1,15 +1,18 @@
-LLM Credit Request Form [5e7bb929f7722127]
+LLM Credit Request and Participation Form [38a1080df3ec90b1]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
-## Email
-Please share your email (ideally the one you used to sign up for a Metaculus account)
+## Metaculus Email
+Please share the email you used to sign up for a Metaculus account
 
 ## Bot Username on Metaculus
 Share your primary bot's username. Instructions for making a bot account can be found here
 
+## Which season is this for?
+Options: Fall 2026 | Spring 2027
+
 ## Who are you?
-Options: Non-Student Hobbyist | Academic Researcher | Student Hobbyist | AI Provider Employee (Anthropic, Gemini, Kimi, DeepSeek, or more niche) | Employee of an AI forecasting company (with personal bot) | Academic Research Team | Org exploring potential of AI forecasting/decision-making | AI forecasting/decision company | Non Profit Org | For Profit Org | (other)
+Options: Non-Student Hobbyist | Academic Researcher | Student Hobbyist | AI Provider Employee (Anthropic, Gemini, Kimi, DeepSeek, or more niche) | Employee of an AI forecasting company (with personal bot) | Academic Research Team | Org exploring potential of AI forecasting/decision-making | AI forecasting/decision company | Non Profit Org | For Profit Org (3 or more people) | For Profit Org (2 or fewer people) | (other)
 
 ## How did you hear about us? Why are you participating?
 
@@ -21,6 +24,9 @@ Consider:
 - Your home page if you are a AI forecasting startup or a company in a related field
 - A project page if your company is running this as a public project
 - A blog page or research paper where you have written about AI forecasting or your bot
+
+## What should other bot makers learn from your experience?
+Answer this only if you've competed in a past FutureEval tournament or MiniBench. Answers may be shared anonymously in our research posts (like this one)
 
 ## Do you want to apply for free LLM credits?
 UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.
