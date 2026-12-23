@@ -117,6 +117,16 @@ tournament = "bot-testing-area"
 form_url = "https://forms.gle/aQdYMq9Pisrf1v7d8"
 page_marker = "FutureEval Participation and Credits Form"
 closed_notice = "Credit requests are now closed"
+# What Metaculus writes about the next season and about credits, read through the API in
+# every run: the series of notebooks behind the tournament's news page, the notebook with
+# the tournament's resources, and the page of the next tournament. Seasons are named by a
+# pattern, so that page can be entered before it exists; once the season has started, the
+# tournament goes to [[tournament]] and the one after it is entered here. The bot keeps
+# what it reads in news.txt on the state branch and raises an alarm when something new
+# is said about credits.
+news_series = "futureeval-posts"
+resources_notebook = 38928
+next_tournament = "spring-futureeval-2027"
 
 # ---------------------------------------------------------------------------------
 # Models (provider "anthropic"). Prices live in bot/pricing.py.
