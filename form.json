@@ -112,46 +112,13 @@
    "title": "Have we already provided you an OpenRouter key?"
   },
   {
-   "entry": 890350695,
-   "kind": "any of",
-   "options": [
-    "Iterating on the bot throughout the tournament",
-    "Manual review of bot outputs",
-    "Submitting/Testing multiple bots at a time",
-    "Evaluation against the community prediction (on Metaculus or other sites)",
-    "Evaluation on past questions (Collecting dataset, and doing pastcasting)",
-    "Iterating based on performance in MiniBench",
-    "Finetuning"
-   ],
-   "other": true,
-   "page": 2,
-   "required": true,
-   "title": "Do you plan to include any of the below in your development process?"
-  },
-  {
-   "entry": 82323565,
-   "kind": "long text",
+   "entry": 617074577,
+   "kind": "short text",
    "options": [],
    "other": false,
    "page": 2,
    "required": false,
-   "title": "Do you have any other information on your evaluation/development approach?"
-  },
-  {
-   "entry": 1621743568,
-   "kind": "any of",
-   "options": [
-    "I plan to open source my bot (now)",
-    "I plan to open source my bot (at end of credit period)",
-    "Participate in MiniBench",
-    "Participate in the primary AI Forecasting Benchmark Tournament",
-    "Publish a blog article or similar (e.g. portmortem on bot's performance)",
-    "Publish a peer reviewed research paper"
-   ],
-   "other": true,
-   "page": 2,
-   "required": true,
-   "title": "What else do you plan to do?"
+   "title": "Please share a URL to a profile page you have (ideally LinkedIn)"
   },
   {
    "entry": 406324019,
@@ -175,7 +142,7 @@
    "other": false,
    "page": 2,
    "required": true,
-   "title": "How much time do you plan to spend on the project? (in hours or work days)"
+   "title": "How much time do you plan to spend on the project? (in total hours)"
   },
   {
    "entry": 333640682,
@@ -232,15 +199,6 @@
    "title": "On a scale of 1 to 5, how critical are these LLM credits to your project's success?"
   },
   {
-   "entry": 617074577,
-   "kind": "short text",
-   "options": [],
-   "other": false,
-   "page": 2,
-   "required": false,
-   "title": "If you are willing, please share a URL to a profile page you have (ideally LinkedIn)"
-  },
-  {
    "entry": 354835356,
    "kind": "any of",
    "options": [
@@ -253,7 +211,10 @@
     "My bot has a ranking in a past MiniBench",
     "My bot has a ranking in a past FutureEval seasonal bot tournament",
     "I have read or skimmed some of the research shared on the resources page",
-    "I have read or skimmed more than 30% of the research shared on the resources page"
+    "I have read this option's text (just checking if you are skimming!)",
+    "I have read or skimmed more than 30% of the research shared on the resources page",
+    "I plan to publish a blog article or similar (e.g. portmortem on bot's performance)",
+    "I plan to publish a peer reviewed research paper related to FutureEval or my bot"
    ],
    "other": true,
    "page": 2,
@@ -279,6 +240,6 @@
    "title": "Do you have any other thoughts, feedback, or comments?"
   }
  ],
- "recorded": "2026-12-23T20:53:39+00:00",
+ "recorded": "2026-12-23T21:06:11+00:00",
  "url": "https://forms.gle/aQdYMq9Pisrf1v7d8"
 }

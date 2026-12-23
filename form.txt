@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [37913740eec57c6f]
+LLM Credit Request and FutureEval Participation Form [7051cf55c61657ee]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -46,6 +46,9 @@ Please fill out this form to request LLM credits for your bot. Please see more i
 ## Have we already provided you an OpenRouter key?
 Options: No, I will need a new one | Yes, please top off my old one
 
+## Please share a URL to a profile page you have (ideally LinkedIn)
+We significantly limit the amount we give to anonymous individuals. LinkedIn is strongly preferred and not having one will probably mean you won't get support.
+
 ## How many bots do you plan to submit?
 Only your first will be considered for prizes. Others are for testing. See tournament rules for more information.
 Options: 1 | 2 | 3 | 4 | 5
@@ -71,9 +74,6 @@ Bot costs vary a lot due to model choice, complexity, and evaluation rigor. Our 
 
 ## On a scale of 1 to 5, how critical are these LLM credits to your project's success?
 Options: 1 | 2 | 3 | 4 | 5
-
-## If you are willing, please share a URL to a profile page you have (ideally LinkedIn)
-We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly preferred and not having one will probably mean you won't get support. Please don't share a GitHub profile.
 
 ## Please select all that are true
 Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | I have read or skimmed some of the research shared on the resources page | I have read this option's text (just checking if you are skimming!) | I have read or skimmed more than 30% of the research shared on the resources page | I plan to publish a blog article or similar (e.g. portmortem on bot's performance) | I plan to publish a peer reviewed research paper related to FutureEval or my bot | (other)
