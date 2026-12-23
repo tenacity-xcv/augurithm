@@ -98,6 +98,8 @@ well beyond the configured value, that value is out of date and is ignored.
 | *monthly budget used up* | The ledger reached the budget | Wait for the next cycle or raise the budget |
 | *the model API rejects the key* | Invalid or revoked API key | Store a valid key in the secret `ANTHROPIC_API_KEY` |
 | *applications for free LLM credits may be open* | The tournament's participation form no longer says that credit requests are closed (the bot reads the page in every run, about every 20 minutes, see `[credits]` in `config.toml`). The issue quotes what the form says instead and whether its questions are still the ones last recorded with the command `form`. Raised when the notice goes, and again when the form changes while the notice stays away | Open the form and apply; a person has to send it. Applications are served in order of arrival |
+| *the form says something new about free LLM credits* | The form still says that credit requests are closed, but the passages around that sentence read differently: applications may be open for another season. The issue names the new and the missing sentences; the whole text of the form is in `form.txt` on the `state` branch, and the history of that file shows every rewording. Closes after a day | Read what is new; if applications are open, open the form and apply |
+| *the form for free LLM credits cannot be read* | The address in `config.toml` has not shown the form for an hour | Look on the tournament's pages for a new form and set `form_url` under `[credits]` |
 
 An alarm closes itself when the problem no longer occurs.
 

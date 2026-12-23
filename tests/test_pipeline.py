@@ -372,3 +372,75 @@ def test_alarm_about_credit_applications_names_changed_questions_and_comes_again
     pages["now"] = page(more + [[4, "Anything else?", None, 1, [[14, None, 0]]]], "Applications are open.")
     watch_credit_notice(ctx, force=True)
     assert len(raised) == 2 and cleared[-1].startswith("The form has changed again")  # a new issue for the new version
+
+
+def test_alarms_when_the_form_reads_differently_or_cannot_be_found(tmp_path, monkeypatch):
+    import json
+
+    from bot import notice, run
+    from bot.run import watch_credit_notice
+
+    ctx, _questions, _metaculus = make_ctx(tmp_path)
+    clock = {"now": datetime(2026, 12, 23, 9, tzinfo=UTC)}
+    monkeypatch.setattr(run, "utcnow", lambda: clock["now"])
+    monkeypatch.setattr("bot.alarm.utcnow", lambda: clock["now"])
+
+    def page(words):
+        items = [[1, "Apply for credits?", words, 2, [[12, [["Yes"], ["No"]], 1]]]]
+        return (f"<title>FutureEval Participation and Credits Form</title><p>{words}</p>"
+                f"<script>var FB_PUBLIC_LOAD_DATA_ = {json.dumps([None, ['About', items], '/forms', 'Form'])};</script>")
+
+    pages = {"now": page("Credit requests are now closed for the Fall season.")}
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: pages["now"])
+    bodies = []
+    write = ctx.alarms.raise_alarm
+    monkeypatch.setattr(ctx.alarms, "raise_alarm", lambda key, title, body: (bodies.append((key, title, body)), write(key, title, body)))
+
+    def look(**later):
+        clock["now"] += timedelta(**later)
+        watch_credit_notice(ctx, force=True)
+        return set(ctx.alarms.active())
+
+    assert look() == set()
+    pages["now"] = page("Credit requests are now closed for the Fall season. Spring is open.")
+    assert look(minutes=20) == {"credit-notice"}
+    key, title, body = bodies[-1]
+    assert "free LLM credits" in title and 'New: "Spring is open."' in body and "form.txt" in body
+    assert look(minutes=20) == {"credit-notice"} and len(bodies) == 1  # told once
+    assert look(days=1) == set()  # closes by itself after a day
+
+    pages["now"] = "<html>Sorry, the file you have requested does not exist.</html>"
+    assert look(minutes=20) == set()
+    assert look(hours=1) == {"credit-form"}
+    assert "Since 2026-12-24T10:00:00+00:00" in bodies[-1][2]
+    pages["now"] = page("Applications are open.")
+    assert look(minutes=20) == {"credit-applications"}
+
+
+def test_an_alarm_that_reached_nobody_is_raised_again(tmp_path, monkeypatch):
+    from bot import notice
+    from bot.alarm import Alarms
+    from bot.run import watch_credit_notice
+
+    monkeypatch.setenv("GITHUB_REPOSITORY", "owner/repo")
+    monkeypatch.setenv("GITHUB_TOKEN", "x")
+    ctx, _questions, _metaculus = make_ctx(tmp_path)
+    ctx.alarms = Alarms(ctx.state)
+    form = "<title>FutureEval Participation and Credits Form</title>"
+    monkeypatch.setattr(notice, "fetch_page", lambda url, timeout=20.0: form + "Applications are open.")
+    down, posted = {"now": True}, []
+
+    def post(path, payload):
+        if down["now"]:
+            raise OSError("GitHub is down")
+        posted.append(path)
+        return {"number": 7}
+
+    monkeypatch.setattr(ctx.alarms, "_post", post)
+    monkeypatch.setattr(ctx.alarms, "_ensure_label", lambda: None)
+    watch_credit_notice(ctx, force=True)
+    assert posted == [] and "credit-applications" in ctx.alarms.active()
+    down["now"] = False
+    watch_credit_notice(ctx, force=True)
+    watch_credit_notice(ctx, force=True)
+    assert posted == ["/repos/owner/repo/issues"]  # one issue, once GitHub answers again

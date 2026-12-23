@@ -5,6 +5,11 @@ form, and the form says in one sentence whether applications are closed. Applica
 are served in order of arrival, so the bot reads the page in every run and reports when
 that sentence is gone. It reads only; it never fills in or submits anything.
 
+One sentence is a narrow sign: a form can take applications for one season and still say
+that those for another are closed. So the bot also reports when the passages around the
+sentence read differently, or when the form cannot be found for an hour, and it keeps
+everything the form says as plain text (`form.txt`), for whoever wants to judge it.
+
 The page also lists the questions of the form. The command `form` records them, so that
 the report can say whether the questions are still the ones the answers were prepared
 for.
@@ -33,8 +38,12 @@ logger = logging.getLogger("bot.notice")
 # a run that found nothing new should not leave a commit behind.
 CHECK_EVERY = timedelta(minutes=10)
 SAVE_EVERY = timedelta(hours=6)
+# A page that cannot be read for this long is reported: a form that was moved, or closed to
+# everybody, would otherwise look like an outage for ever.
+UNREADABLE_AFTER = timedelta(hours=1)
 KEY = "credit_notice"  # in meta.json
 RECORD = "form.json"  # the questions of the form as the command `form` last recorded them
+TEXT = "form.txt"  # everything the form says, as last read; its history shows what was reworded
 # How the page numbers the kinds of questions. 6 is a block of text, 8 starts a new page.
 KINDS = {0: "short text", 1: "long text", 2: "one of", 3: "one of (list)", 4: "any of", 5: "scale", 7: "grid", 9: "date", 10: "time"}
 NEW_PAGE = 8
@@ -116,6 +125,50 @@ def content_digest(page: str) -> str | None:
     return hashlib.sha256(json.dumps(said, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
 
 
+def form_text(page: str) -> str:
+    """Everything a person reads in the form: its name and description, then every item
+    with its explanation and options, a line for each paragraph. The first line carries the
+    fingerprint of the content. Raises ValueError when the page carries no form data."""
+    data = _form_data(page)
+    name = data[3] if len(data) > 3 and isinstance(data[3], str) else ""
+    lines = [f"{name} [{content_digest(page)}]".strip(), "", *str(data[1][0] or "").splitlines()]
+    options = {f["entry"]: f["options"] + (["(other)"] if f["other"] else []) for f in form_fields(page)}
+    for item in data[1][1]:
+        if not isinstance(item, list) or len(item) < 4:
+            continue
+        lines += ["", ("== next page: " if item[3] == NEW_PAGE else "## ") + " ".join(str(item[1] or "").split())]
+        lines += str(item[2] or "").splitlines()
+        for entry in item[4] if len(item) > 4 and isinstance(item[4], list) else []:
+            if isinstance(entry, list) and entry and options.get(entry[0]):
+                lines.append("Options: " + " | ".join(options[entry[0]]))
+    return "\n".join(line.rstrip() for line in lines) + "\n"
+
+
+def notice_passages(page: str, closed_notice: str) -> list[str]:
+    """The passages of the form that carry the notice, in full. The form says it in more
+    than one place, and the visible text ends with the first page of the form."""
+    try:
+        data = _form_data(page)
+    except ValueError:
+        return []
+    said = [data[1][0]] + [item[2] for item in data[1][1] if isinstance(item, list) and len(item) > 2]
+    passages = [" ".join(text.split()) for text in said if isinstance(text, str)]
+    return [text for text in passages if closed_notice.lower() in text.lower()]
+
+
+def sentence_changes(before: list[str], now: list[str]) -> str:
+    """What was reworded between two lists of passages, sentence by sentence."""
+    def sentences(passages: list[str]) -> list[str]:
+        return [s for text in passages for s in re.split(r"(?<=[.!?:])\s+", text) if s]
+
+    old, new = sentences(before), sentences(now)
+    parts = [f"New: \"{s}\"" for s in dict.fromkeys(new) if s not in old]
+    parts += [f"Gone: \"{s}\"" for s in dict.fromkeys(old) if s not in new]
+    if len(before) != len(now):
+        parts.append(f"The notice stands in {len(now)} place(s) of the form instead of {len(before)}.")
+    return "\n".join(parts) or "The same sentences in another order."
+
+
 def differences(before: list[dict[str, Any]], now: list[dict[str, Any]]) -> list[str]:
     """What changed between two lists of questions, one phrase per question."""
     old, new = {f["entry"]: f for f in before}, {f["entry"]: f for f in now}
@@ -125,7 +178,7 @@ def differences(before: list[dict[str, Any]], now: list[dict[str, Any]]) -> list
         was = old.get(e)
         if was is None:
             continue
-        what = [name for name in ("title", "kind", "options", "other", "page") if was.get(name) != f.get(name)]
+        what = [name for name in ("title", "kind", "required", "options", "other", "page") if was.get(name) != f.get(name)]
         if what:
             out.append(f"question \"{f['title']}\" changed ({', '.join(what)})")
     return out
@@ -198,9 +251,15 @@ def plain_text(page: str) -> str:
 
 def classify(page: str, page_marker: str, closed_notice: str) -> str:
     """"closed": the page is the form and carries the notice. "changed": it is the form and
-    the notice is gone. "unknown": it is something else (an error page, a consent page)."""
+    the notice is gone. "unknown": it is something else (an error page, a consent page).
+    A page that lists the questions of a form is the form whatever its title says, so that
+    a form renamed for a new season does not pass for a page that could not be read."""
     text = plain_text(page)
-    if not page_marker or page_marker.lower() not in text.lower():
+    try:
+        listed = bool(form_fields(page))
+    except ValueError:
+        listed = False
+    if not listed and (not page_marker or page_marker.lower() not in text.lower()):
         return "unknown"
     return "closed" if closed_notice.lower() in text.lower() else "changed"
 
@@ -225,17 +284,21 @@ def check(
     """Read the page if it is due. Returns the stored entry, or None if no page is
     configured. The entry carries "new": True in the check in which the notice is found
     gone after it had been there (or on the first look), and again whenever the form says
-    something different while the notice stays away."""
+    something different while the notice stays away. It carries "reworded": the passages
+    with the notice as they read before, in the check in which they are found to read
+    differently although the notice still stands. "unreadable" is True while the page has
+    not been the form for UNREADABLE_AFTER."""
     if not cfg.credit_form_url:
         return None
     meta = state.load_json("meta.json", {})
     previous = meta.get(KEY) if isinstance(meta.get(KEY), dict) else {}
     last = parse_iso(previous.get("checked"))
     if not force and last is not None and now - last < CHECK_EVERY:
-        return dict(previous, new=False)
+        return dict(previous, new=False, reworded=None, unreadable=False)
 
     found, words = "unknown", None
     content, matches, questions = previous.get("content"), previous.get("as_recorded"), None
+    passages = previous.get("passages") or []
     try:
         page = (fetch or fetch_page)(cfg.credit_form_url)
         found = classify(page, cfg.credit_page_marker, cfg.credit_closed_notice)
@@ -246,6 +309,8 @@ def check(
             content = content_digest(page) or content
             same, questions = compare_with_record(state, page)
             matches = same if same is not None else matches  # a page without its list changes nothing
+            passages = notice_passages(page, cfg.credit_closed_notice) or passages
+            keep_text(state, page)
     except Exception as exc:  # noqa: BLE001 - a courtesy check, never a reason to fail a run
         logger.warning("credit notice: the page could not be read: %s", type(exc).__name__)
 
@@ -268,6 +333,8 @@ def check(
         # are the questions the ones recorded by the command `form`? None: no record, or not readable
         "as_recorded": matches,
         "questions": questions if found == "changed" else None,
+        # the passages that carry the notice, as last read
+        "passages": passages,
     }
     if (
         force
@@ -284,13 +351,31 @@ def check(
     # a version of the form that has not been seen before (a page that alternates between
     # two versions is reported once for each)
     says_something_new = bool(said_before) and bool(content) and content not in seen
-    return dict(entry, new=(found == "changed" and (definite_before != "changed" or says_something_new)))
+    before = previous.get("passages") or []
+    return dict(
+        entry,
+        new=(found == "changed" and (definite_before != "changed" or says_something_new)),
+        reworded=before if found == definite_before == "closed" and before and passages != before and says_something_new else None,
+        unreadable=found == "unknown" and now - (parse_iso(entry["since"]) or now) >= UNREADABLE_AFTER,
+    )
+
+
+def keep_text(state: State, page: str) -> None:
+    """Write down what the form says, if it says something else than the text on file."""
+    try:
+        text = form_text(page)
+    except ValueError:
+        return
+    path = state.root / TEXT
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        state.save_text(TEXT, text)
 
 
 def record_fields(state: State, cfg: Config, now: datetime, page: str) -> dict[str, Any]:
     """Write the questions of the form down as the ones the answers are prepared for."""
     record = {"recorded": iso(now), "url": cfg.credit_form_url, "fields": form_fields(page)}
     state.save_json(RECORD, record)
+    keep_text(state, page)
     meta = state.load_json("meta.json", {})
     if isinstance(meta.get(KEY), dict):
         meta[KEY]["as_recorded"] = True

@@ -260,3 +260,86 @@ def test_command_form_records_the_questions(tmp_path, monkeypatch, capsys):
     assert len(State(tmp_path).load_json("form.json", {})["fields"]) == 5
     assert run_module.main(["form"]) == 0
     assert "the same questions" in capsys.readouterr().out
+
+
+# ----------------------------------------------------------------- more than one sentence
+def with_words(first=None, second=None, about="About the tournament", name="FutureEval Participation and Credits Form"):
+    """The form with the notice in two places, as the real one has it."""
+    questions = json.loads(json.dumps(QUESTIONS))
+    questions[1][2] = first if first is not None else "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen."
+    questions[2][2] = second if second is not None else "Please read this.\n\nUPDATE: Credit requests are now closed for the Fall season. We plan to reopen."
+    data = [None, [about, questions], "/forms", name]
+    shown = f"<title>{name}</title><p>{about}</p><p>{questions[1][2]}</p>"  # the first page only
+    return f"<html><body>{shown}<script>var FB_PUBLIC_LOAD_DATA_ = {json.dumps(data)};</script></body></html>"
+
+
+def test_a_form_with_a_new_name_is_still_the_form():
+    c = cfg()
+    renamed = with_words(first="Apply now.", second="Apply now.", name="Spring 2027 sign-up")
+    assert c.credit_page_marker.lower() not in renamed.lower()
+    assert notice.classify(renamed, c.credit_page_marker, c.credit_closed_notice) == "changed"
+    assert notice.classify(with_words(name="Spring 2027 sign-up"), c.credit_page_marker, c.credit_closed_notice) == "closed"
+
+
+def test_passages_with_the_notice_that_read_differently_are_reported_once(tmp_path):
+    state = State(tmp_path)
+    first = notice.check(state, cfg(), dt(2026, 12, 22, 14), fetch=lambda url: with_words())
+    assert first["state"] == "closed" and first["reworded"] is None and len(first["passages"]) == 2
+    # another part of the form is edited: kept as text, no report
+    other = notice.check(state, cfg(), dt(2026, 12, 22, 15), fetch=lambda url: with_words(about="A required form every season."))
+    assert other["reworded"] is None and other["content_since"] == "2026-12-22T15:00:00+00:00"
+    assert "A required form every season." in (tmp_path / "form.txt").read_text()
+    # the sentence stands, but another season is open
+    spring = "UPDATE: Credit requests are now closed for the Fall season. Applications for the Spring season are open."
+    page = with_words(first=spring, about="A required form every season.")
+    told = notice.check(state, cfg(), dt(2026, 12, 22, 16), fetch=lambda url: page)
+    assert told["state"] == "closed" and told["new"] is False and told["reworded"] == other["passages"]
+    assert notice.sentence_changes(told["reworded"], told["passages"]) == 'New: "Applications for the Spring season are open."'
+    again = notice.check(state, cfg(), dt(2026, 12, 22, 17), fetch=lambda url: page)
+    assert again["reworded"] is None
+    # the notice goes from one of the two places
+    one = notice.check(state, cfg(), dt(2026, 12, 22, 18), fetch=lambda url: with_words(first=spring, second="Please apply here."))
+    assert one["state"] == "closed" and len(one["reworded"]) == 2
+    assert "The notice stands in 1 place(s) of the form instead of 2." in notice.sentence_changes(one["reworded"], one["passages"])
+
+
+def test_closing_again_is_not_a_rewording(tmp_path):
+    state = State(tmp_path)
+    notice.check(state, cfg(), dt(2026, 12, 22, 14), fetch=lambda url: with_words())
+    assert notice.check(state, cfg(), dt(2026, 12, 23), fetch=lambda url: with_words(first="Open.", second="Open."))["new"] is True
+    spring = "Credit requests are now closed for the Spring season."
+    back = notice.check(state, cfg(), dt(2027, 2, 1), fetch=lambda url: with_words(first=spring, second=spring))
+    assert back["state"] == "closed" and back["new"] is False and back["reworded"] is None
+
+
+def test_a_page_that_is_not_the_form_for_an_hour_is_reported(tmp_path):
+    state, gone = State(tmp_path), "<html>Sorry, the file you have requested does not exist.</html>"
+    notice.check(state, cfg(), dt(2026, 12, 22, 14), fetch=lambda url: with_words())
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 14, 20), fetch=lambda url: gone)["unreadable"] is False
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 15), fetch=lambda url: gone)["unreadable"] is False
+    late = notice.check(state, cfg(), dt(2026, 12, 22, 15, 20), fetch=lambda url: 1 / 0)
+    assert late["unreadable"] is True and late["since"] == "2026-12-22T14:20:00+00:00"
+    assert notice.check(state, cfg(), dt(2026, 12, 22, 15, 40), fetch=lambda url: with_words())["unreadable"] is False
+
+
+def test_text_of_the_form(tmp_path):
+    text = notice.form_text(with_words())
+    assert text.startswith(f"FutureEval Participation and Credits Form [{notice.content_digest(with_words())}]\n\nAbout the tournament\n\n## Bot name\n")
+    assert "## Do you want to apply for free LLM credits?\nUPDATE: Credit requests are now closed for the Fall season. We plan to reopen.\nOptions: Yes | No\n" in text
+    assert "== next page: Credits\nPlease read this.\n\nUPDATE:" in text  # not visible on the first page of the form
+    assert "Options: Iterating | Manual review | (other)" in text and "## Just text\nno field\n" in text
+    with pytest.raises(ValueError):
+        notice.form_text(CLOSED)
+    # written when it changes, not in every run
+    state = State(tmp_path)
+    notice.check(state, cfg(), dt(2026, 12, 22, 14), fetch=lambda url: with_words())
+    (tmp_path / "form.txt").touch()
+    before = (tmp_path / "form.txt").stat().st_mtime_ns
+    notice.check(state, cfg(), dt(2026, 12, 22, 15), fetch=lambda url: with_words())
+    assert (tmp_path / "form.txt").stat().st_mtime_ns == before
+
+
+def test_a_question_that_becomes_required_is_a_difference():
+    now = notice.form_fields(form_page())
+    was = [dict(f, required=False) if f["entry"] == 1003 else f for f in now]
+    assert notice.differences(was, now) == ['question "Describe your bot idea" changed (required)']
