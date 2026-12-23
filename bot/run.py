@@ -21,7 +21,7 @@ import sys
 import time
 from typing import Any
 
-from . import housekeeping, notice, standing
+from . import housekeeping, news, notice, standing
 from .alarm import Alarms
 from .budget import Brake
 from .config import Config, Tournament, load_config
@@ -459,6 +459,36 @@ def watch_credit_notice(ctx: Context, force: bool = False) -> None:
         ctx.alarms.clear("credit-form", "Resolved: the form can be read again.")
 
 
+def watch_news(ctx: Context, force: bool = False) -> None:
+    """Read what Metaculus writes about the next season and raise an alarm when something is
+    new about free LLM credits. Never a reason for a run to fail."""
+    try:
+        record = news.check(ctx.state, ctx.cfg, ctx.metaculus, utcnow(), force=force)
+        if not record:
+            return
+        active = ctx.alarms.active()
+        if record["unheard"]:
+            if "credit-news" in active:
+                ctx.alarms.clear("credit-news", "There is something newer; a new issue follows.")
+            ctx.alarms.raise_alarm(
+                "credit-news",
+                "Metaculus has news about free LLM credits",
+                "Metaculus has published something new about free LLM credits. Applications are served in order of "
+                f"arrival, and the form has to be sent by a person: {ctx.cfg.credit_form_url} (if the text below "
+                f"names another form, that one counts).\n\n{news.report(record['unheard'])}\n\n"
+                "Everything the bot reads there is in `news.txt` on the state branch. This alarm closes after a day.",
+            )
+            # an alarm whose issue could not be written has reached nobody: it is raised again
+            if not ctx.alarms.enabled or ctx.alarms.active().get("credit-news", {}).get("issue"):
+                news.heard(ctx.state)
+        elif "credit-news" in active:
+            raised = parse_iso(active["credit-news"].get("last_seen"))
+            if raised is None or utcnow() - raised >= timedelta(days=1):
+                ctx.alarms.clear("credit-news", "Closed after a day; what the bot read is in `news.txt` on the state branch.")
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("news check failed: %s", type(exc).__name__)
+
+
 def cmd_forecast(args: argparse.Namespace) -> int:
     cfg = load_config()
     if not cfg.live:
@@ -471,6 +501,7 @@ def cmd_forecast(args: argparse.Namespace) -> int:
         return 0
     ctx = build_context(args, cfg, publish=not args.dry_run)
     watch_credit_notice(ctx)
+    watch_news(ctx)
     targets = [(t.id, t.key) for t in cfg.tournaments if t.enabled]
     from .metaculus import MetaculusAuthError
 
@@ -605,6 +636,7 @@ def cmd_housekeeping(args: argparse.Namespace) -> int:
     opened = housekeeping.unseal_closed(ctx.state, now)
     scored, _unseen = housekeeping.periodic_checks(ctx.state, ctx.metaculus, cfg, now, force=True)
     watch_credit_notice(ctx, force=True)
+    watch_news(ctx, force=True)
     status = housekeeping.build_status(
         ctx.state, ctx.brake, ctx.alarms, cfg, now,
         ctx.state.load_json("status.json", {}).get("last_run", {"mode": "housekeeping"}),
@@ -696,15 +728,29 @@ def cmd_form(args: argparse.Namespace) -> int:
 
 
 def cmd_news(args: argparse.Namespace) -> int:
-    """What the API says about the next season's tournament, next to the current one."""
-    import json
-
-    from .metaculus import Metaculus
-
-    m = Metaculus(_env("METACULUS_TOKEN") or "")
-    for slug in ("spring-futureeval-2027", "fall-futureeval-2026"):
-        print(f"project {slug}: " + json.dumps(m._get(f"projects/tournaments/{slug}/"), ensure_ascii=False))
-    return 0
+    """Read what Metaculus writes about the next season and about free LLM credits (see
+    bot/news.py). --read prints one notebook in full, e.g. an announcement."""
+    cfg = load_config()
+    ctx = build_context(args, cfg, publish=False)
+    if args.read:
+        post = ctx.metaculus.get_post(args.read)
+        if not post.get("notebook"):
+            print(f"{args.read} is not a notebook, and questions are not read here.")
+            return 1
+        page = news.notebook_page(post)
+        text = f"{page['name']}\n{page['facts']}, {page['url']}\n\n{news.plain(post['notebook'].get('markdown'))}"
+        code = 0
+    else:
+        watch_news(ctx, force=True)
+        record = ctx.state.load_json(news.RECORD, {})
+        print(f"news: {record.get('state')}, checked {record.get('checked')}")
+        path = ctx.state.root / news.TEXT
+        text = path.read_text(encoding="utf-8") if path.exists() else ""
+        ctx.state.sync("news")
+        code = 0 if record.get("state") == "read" else 1
+    # the bar keeps the runner from taking a line of somebody else's text for a command
+    print("\n".join(f"| {line}" for line in text.splitlines()))
+    return code
 
 
 def cmd_check(args: argparse.Namespace) -> int:
@@ -905,7 +951,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_form)
 
     p = sub.add_parser("news")
-    p.add_argument("--raw", action="store_true")
+    p.add_argument("--read", type=int, default=None, metavar="ID", help="print this notebook in full instead")
     p.set_defaults(func=cmd_news)
 
     p = sub.add_parser("selftest")

@@ -7,6 +7,7 @@ import logging
 from datetime import datetime, timedelta
 from typing import Any
 
+from . import news
 from .alarm import Alarms
 from .budget import Brake
 from .config import Config
@@ -475,6 +476,7 @@ def build_status(state: State, brake: Brake, alarms: Alarms, cfg: Config, now: d
         "tournaments": per_tournament,
         "alarms": {k: {"title": v.get("title"), "since": v.get("first_seen"), "issue": v.get("issue")} for k, v in alarms.active().items()},
         "credit_notice": state.load_json("meta.json", {}).get("credit_notice"),
+        "news": news.status_line(state.load_json(news.RECORD, None)),
         "standing": state.load_json("standing.json", None),
         "config": {
             "tiers": [t.name for t in cfg.tiers],
@@ -547,9 +549,9 @@ def status_markdown(status: dict[str, Any]) -> str:
     if standing_lines:
         lines += ["", f"## Standing (leaderboards read {(status.get('standing') or {}).get('updated')})", ""]
         lines += standing_lines
-    notice_line = status_line(status.get("credit_notice"))
-    if notice_line:
-        lines += ["", "## Notices", "", notice_line]
+    notices = [line for line in (status_line(status.get("credit_notice")), status.get("news")) if line]
+    if notices:
+        lines += ["", "## Notices", "", *notices]
     run = status.get("last_run") or {}
     lines += ["", "## Last run", ""]
     if run.get("mode") in ("not live", "paused"):

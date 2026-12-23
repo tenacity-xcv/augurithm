@@ -29,6 +29,10 @@ class MetaculusAuthError(MetaculusError):
     pass
 
 
+class MetaculusNotFound(MetaculusError):
+    pass
+
+
 class Metaculus:
     def __init__(self, token: str, base_url: str = BASE_URL):
         from forecasting_tools import MetaculusClient
@@ -61,7 +65,7 @@ class Metaculus:
                 if response.status_code in (401, 403):
                     raise MetaculusAuthError(f"Metaculus rejected the token ({response.status_code}) on {path}")
                 if response.status_code == 404:
-                    raise MetaculusError(f"not found: {path}")
+                    raise MetaculusNotFound(f"not found: {path}")
                 if response.ok:
                     return response.json()
                 last = f"HTTP {response.status_code}"
@@ -103,6 +107,15 @@ class Metaculus:
 
     def get_post(self, post_id: int) -> dict[str, Any]:
         return self._get(f"posts/{int(post_id)}/")
+
+    def notebooks(self, series: str, limit: int) -> list[dict[str, Any]]:
+        """The newest notebooks of a series, newest first, each with its text; no questions."""
+        params = {"tournaments": [series], "forecast_type": ["notebook"], "order_by": "-published_at", "limit": limit}
+        return [post for post in self._get("posts/", params).get("results", []) if post.get("notebook")]
+
+    def project(self, slug: str) -> dict[str, Any]:
+        """The page of a tournament: its name, dates and description, none of its questions."""
+        return self._get(f"projects/tournaments/{slug}/")
 
     def questions_from_post(self, post: dict[str, Any], tournament: str) -> tuple[list[Q], str | None]:
         """Parse a post into questions. Returns (questions, error). An error means the
