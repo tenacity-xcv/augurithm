@@ -732,6 +732,14 @@ def cmd_news(args: argparse.Namespace) -> int:
     bot/news.py). --read prints one notebook in full, e.g. an announcement."""
     cfg = load_config()
     ctx = build_context(args, cfg, publish=False)
+    if args.read == 1:  # temporary: which of the entries so far would have raised the alarm
+        seen = set()
+        for post in reversed(ctx.metaculus.notebooks(cfg.news_series, 40)):
+            says = news.passages(post["notebook"].get("markdown"))
+            fresh = [s for s in notice.sentences(says) if news._mark(s) not in seen]
+            seen.update(news._mark(s) for s in fresh)
+            print(f"BACKTEST {str(post['published_at'])[:10]} {post['id']} {len(says)} passages, {len(fresh)} new sentences | {post['title']} | {' / '.join(fresh)[:330]}")
+        return 0
     if args.read:
         post = ctx.metaculus.get_post(args.read)
         if not post.get("notebook"):
