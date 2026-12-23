@@ -695,6 +695,37 @@ def cmd_form(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_news(args: argparse.Namespace) -> int:
+    """First look at the tournament's news page: how it is served and what it carries."""
+    import json
+    import re
+
+    import requests
+
+    url = "https://www.metaculus.com/futureeval/news/"
+    agent = "augurithm-bot (+https://github.com/tenacity-xcv/augurithm)"
+    response = requests.get(url, timeout=30, headers={"User-Agent": agent, "Accept-Language": "en"})
+    page = response.text
+    shown = {k: v for k, v in response.headers.items() if k.lower() in ("content-type", "age", "date", "cf-cache-status", "x-nextjs-cache", "cache-control", "last-modified")}
+    print(f"status {response.status_code}, address {response.url}, {len(page)} characters, headers {json.dumps(shown)}")
+    print(f"__NEXT_DATA__: {'__NEXT_DATA__' in page}, __next_f: {page.count('self.__next_f.push')}, published_at: {page.count('published_at')}")
+    for found in list(re.finditer(r'(?is)<a\b[^>]*href="([^"]*(?:notebooks|posts|questions|lesswrong|forum)[^"]*)"[^>]*>(.*?)</a>', page))[:60]:
+        print("link: " + found.group(1)[:200] + " | " + notice.plain_text(found.group(2))[:300])
+    text = notice.plain_text(page)
+    print(f"text ({len(text)} characters): {text[:9000]}")
+    for found in list(re.finditer(r"published_at", page))[:6]:
+        print("around published_at: " + json.dumps(page[max(0, found.start() - 700): found.start() + 300]))
+    from .metaculus import Metaculus
+
+    token = _env("METACULUS_TOKEN")
+    if token:
+        data = Metaculus(token)._get("posts/", {"forecast_type": ["notebook"], "order_by": "-published_at", "limit": 15})
+        for post in data.get("results", []):
+            projects = {k: [p.get("slug") or p.get("name") for p in v] if isinstance(v, list) else (v or {}).get("slug") or (v or {}).get("name") for k, v in (post.get("projects") or {}).items()}
+            print(f"notebook {post.get('id')} {post.get('published_at')} {post.get('title')!r} {post.get('author_username')} {json.dumps(projects)[:400]}")
+    return 0
+
+
 def cmd_check(args: argparse.Namespace) -> int:
     """Online smoke test: do the secrets work, does every model answer, do the web tools work?
     Costs a few cents. Submits nothing."""
@@ -891,6 +922,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--echo", action="store_true", help="test a pre-filled link with made-up answers")
     p.add_argument("--long", type=int, default=0, help="with --echo: length of the made-up long answers")
     p.set_defaults(func=cmd_form)
+
+    p = sub.add_parser("news")
+    p.add_argument("--raw", action="store_true")
+    p.set_defaults(func=cmd_news)
 
     p = sub.add_parser("selftest")
     p.set_defaults(func=cmd_selftest)
