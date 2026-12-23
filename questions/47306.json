@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.37919,
  "duration_s": 48.0,
+ "final": 0.06,
+ "final_raw": 0.06,
  "first_seen": "2026-12-23T03:04:05+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-23T03:04:53+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.09223,
+   "value": 0.06
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "6.0% Yes",
  "tier": "T2-single",
+ "title": "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47055"
