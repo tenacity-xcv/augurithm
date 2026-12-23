@@ -129,6 +129,17 @@ def test_only_what_is_new_on_a_known_page_is_reported(tmp_path):
         (f"https://www.metaculus.com/tournament/{cfg().news_next}/", ["Credits are given out from January 8."])]
 
 
+def test_other_formatting_is_not_new_but_another_address_is(tmp_path):
+    state, api = State(tmp_path), Api()
+    api.resources = notebook(38928, "Resources", "2025-07-30", f"Apply for credits with this [form]({FORM}), see limit_left.")
+    news.check(state, cfg(), api, START)
+    api.resources = notebook(38928, "Resources", "2025-07-30", f"* **Apply** for credits  with this [<u>form</u>]({FORM}), see \"limit\\_left\"!")
+    assert news.check(state, cfg(), api, START + timedelta(hours=1))["unheard"] == []
+    api.resources = notebook(38928, "Resources", "2025-07-30", "Apply for credits with this [form](https://forms.gle/new), see limit_left.")
+    assert [p["says"] for p in news.check(state, cfg(), api, START + timedelta(hours=2))["unheard"]] == [
+        ["Apply for credits with this form (https://forms.gle/new), see limit_left."]]
+
+
 def test_an_old_entry_that_moves_back_into_the_list_is_not_new(tmp_path):
     state, api = State(tmp_path), Api()
     old = notebook(5, "Announcing the Summer season", "2026-05-01", "Apply for summer credits.")
