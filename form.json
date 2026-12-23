@@ -7,7 +7,7 @@
    "other": false,
    "page": 1,
    "required": true,
-   "title": "Email"
+   "title": "Metaculus Email"
   },
   {
    "entry": 999800555,
@@ -17,6 +17,18 @@
    "page": 1,
    "required": true,
    "title": "Bot Username on Metaculus"
+  },
+  {
+   "entry": 489403071,
+   "kind": "one of",
+   "options": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "other": false,
+   "page": 1,
+   "required": true,
+   "title": "Which season is this for?"
   },
   {
    "entry": 1077557301,
@@ -31,7 +43,8 @@
     "Org exploring potential of AI forecasting/decision-making",
     "AI forecasting/decision company",
     "Non Profit Org",
-    "For Profit Org"
+    "For Profit Org (3 or more people)",
+    "For Profit Org (2 or fewer people)"
    ],
    "other": true,
    "page": 1,
@@ -66,6 +79,15 @@
    "title": "Do you have any links we should consider adding to our resources page?"
   },
   {
+   "entry": 142101168,
+   "kind": "long text",
+   "options": [],
+   "other": false,
+   "page": 1,
+   "required": false,
+   "title": "What should other bot makers learn from your experience?"
+  },
+  {
    "entry": 88007976,
    "kind": "one of",
    "options": [
@@ -78,33 +100,16 @@
    "title": "Do you want to apply for free LLM credits?"
   },
   {
-   "entry": 2003638302,
+   "entry": 145115255,
    "kind": "one of",
    "options": [
-    "Initial funding",
-    "Top off for existing bot (already requested during this season)",
-    "Top off for existing bot (renewal for a new season)"
-   ],
-   "other": true,
-   "page": 2,
-   "required": true,
-   "title": "What type of request is this?"
-  },
-  {
-   "entry": 1952234564,
-   "kind": "scale",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6"
+    "No, I will need a new one",
+    "Yes, please top off my old one"
    ],
    "other": false,
    "page": 2,
-   "required": true,
-   "title": "How many months are these credits for?"
+   "required": false,
+   "title": "Have we already provided you an OpenRouter key?"
   },
   {
    "entry": 2115559038,
@@ -253,7 +258,9 @@
     "I have not yet started forecasting on Metaculus meaningfully",
     "A human is directly filling out this form with no AI written content",
     "An AI is filling out this form autonomously",
-    "A human is directly filling out this form using AI written content"
+    "A human is directly filling out this form using AI written content",
+    "My bot has a ranking in a past MiniBench",
+    "My bot has a ranking in a past FutureEval seasonal bot tournament"
    ],
    "other": true,
    "page": 2,
@@ -279,6 +286,6 @@
    "title": "Do you have any other thoughts, feedback, or comments?"
   }
  ],
- "recorded": "2026-12-23T10:06:58+00:00",
+ "recorded": "2026-12-23T20:41:10+00:00",
  "url": "https://forms.gle/aQdYMq9Pisrf1v7d8"
 }

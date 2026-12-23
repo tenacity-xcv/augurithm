@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [2c2002ca509cbf15]
+LLM Credit Request and FutureEval Participation Form [f77dcfce28f01d32]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -82,7 +82,7 @@ Bot costs vary a lot due to model choice, complexity, and evaluation sample size
 Options: 1 | 2 | 3 | 4 | 5
 
 ## If you are willing, please share a URL to a profile page you have (ideally LinkedIn)
-We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly prefered and not having may count against you.
+We significantly limit the amount we give to anonymous individuals and may not give a key at all. LinkedIn is strongly preferred and not having one will probably mean you won't get funding. Github profiles do not count.
 
 ## Please select all that are true
 Options: I have already forecasted at least 3 questions with my bot on Metaculus | I have meaningfully forecasted as a human on the site on at least 3 questions | I have not yet started forecasting on Metaculus meaningfully | A human is directly filling out this form with no AI written content | An AI is filling out this form autonomously | A human is directly filling out this form using AI written content | My bot has a ranking in a past MiniBench | My bot has a ranking in a past FutureEval seasonal bot tournament | (other)
