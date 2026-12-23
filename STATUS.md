@@ -1,28 +1,28 @@
 # Bot status
 
-Updated: 2026-12-23T20:38:36+00:00
-Last forecast submitted: 2026-12-23T18:10:21+00:00
+Updated: 2026-12-23T21:04:41+00:00
+Last forecast submitted: 2026-12-23T21:04:38+00:00
 
 ## Budget (current billing cycle)
 
 - Cycle: 2026-12-09 to 2027-01-09 (16.1 days left)
-- Spent: $52.85 of $100.00 (remaining $47.15)
-- Calendar month 2026-12: spent $108.18 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 14.3
-- Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.44, T3-deep $1.65
+- Spent: $53.24 of $100.00 (remaining $46.76)
+- Calendar month 2026-12: spent $108.58 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 14.4
+- Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.43, T3-deep $1.65
 
 ## Questions
 
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
-| fall-futureeval-2026 | 93 | 0 | 0 | 22 | 273.4 | 12.4 | $46.80 |
+| fall-futureeval-2026 | 94 | 0 | 0 | 22 | 273.4 | 12.4 | $47.20 |
 | minibench | 120 | 0 | 0 | 59 | 647.1 | 11.0 | $77.70 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
 ## Alarms
 
-- the form says something new about free LLM credits (issue #6), since 2026-12-23T20:39:04+00:00
 - Metaculus has news about free LLM credits (issue #7), since 2026-12-23T20:39:09+00:00
+- the form says something new about free LLM credits (issue #6), since 2026-12-23T20:39:04+00:00
 
 ## Standing (leaderboards read 2026-12-23T20:38:36+00:00)
 
@@ -33,9 +33,9 @@ Last forecast submitted: 2026-12-23T18:10:21+00:00
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2026-12-23T20:39:03+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-23T20:39:03+00:00)
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-23T20:39:05+00:00
+- Applications for free LLM credits (participation form): closed, read 2026-12-23T21:03:42+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-23T21:03:42+00:00)
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-23T20:46:54+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.43, duration: 51s
+- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.40, duration: 54s

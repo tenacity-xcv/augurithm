@@ -17,20 +17,20 @@
   "cycle_start": "2026-12-09",
   "days_left": 16.1,
   "expected_questions": {
-   "fall-futureeval-2026": 14.3,
+   "fall-futureeval-2026": 14.4,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 108.18,
-  "remaining_usd": 47.15,
-  "spent_usd": 52.85,
+  "month_spent_usd": 108.58,
+  "remaining_usd": 46.76,
+  "spent_usd": 53.24,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.437,
+   "T2-single": 0.434,
    "T3-deep": 1.65
   }
  },
@@ -50,11 +50,11 @@
  },
  "credit_notice": {
   "as_recorded": false,
-  "checked": "2026-12-23T20:39:03+00:00",
-  "content": "2c2002ca509cbf15",
-  "content_since": "2026-12-23T20:39:03+00:00",
+  "checked": "2026-12-23T21:03:42+00:00",
+  "content": "37913740eec57c6f",
+  "content_since": "2026-12-23T21:03:42+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-23T20:39:03+00:00",
+  "definite_at": "2026-12-23T21:03:42+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -64,27 +64,28 @@
    "ea1bc94354f8fed1",
    "5e7bb929f7722127",
    "38a1080df3ec90b1",
-   "2c2002ca509cbf15"
+   "2c2002ca509cbf15",
+   "37913740eec57c6f"
   ],
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-23T18:10:21+00:00",
+ "last_forecast_ts": "2026-12-23T21:04:38+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
   "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 51.4,
+  "seconds": 53.8,
   "seen": 1,
   "to_forecast": 1,
-  "ts": "2026-12-23T18:09:34+00:00",
+  "ts": "2026-12-23T21:03:47+00:00",
   "unsealed": 1,
-  "usd": 0.4297
+  "usd": 0.3962
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-23T20:39:05+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-23T20:46:54+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -1528,9 +1529,9 @@
  },
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 46.8,
+   "cost_usd": 47.2,
    "failed": 0,
-   "forecasted": 93,
+   "forecasted": 94,
    "missed": 0,
    "open": 0,
    "resolved": 22,
@@ -1564,5 +1565,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-23T20:38:36+00:00"
+ "updated": "2026-12-23T21:04:41+00:00"
 }
