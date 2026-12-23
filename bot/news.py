@@ -94,7 +94,9 @@ def tournament_page(slug: str, found: dict[str, Any] | None) -> dict[str, Any]:
 
 
 def _mark(sentence: str) -> str:
-    return hashlib.sha256(sentence.lower().encode("utf-8")).hexdigest()[:12]
+    """A fingerprint of the letters and digits of a sentence (and so of the addresses in it):
+    other punctuation, formatting or spacing does not make it new."""
+    return hashlib.sha256(re.sub(r"[\W_]+", "", sentence.lower()).encode("utf-8")).hexdigest()[:12]
 
 
 def check(state: State, cfg: Config, api: Any, now: datetime, *, force: bool = False) -> dict[str, Any] | None:
