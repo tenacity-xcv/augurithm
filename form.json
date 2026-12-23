@@ -112,15 +112,6 @@
    "title": "Have we already provided you an OpenRouter key?"
   },
   {
-   "entry": 2115559038,
-   "kind": "short text",
-   "options": [],
-   "other": false,
-   "page": 2,
-   "required": false,
-   "title": "What models or providers do you think you will use?"
-  },
-  {
    "entry": 890350695,
    "kind": "any of",
    "options": [
@@ -286,6 +277,6 @@
    "title": "Do you have any other thoughts, feedback, or comments?"
   }
  ],
- "recorded": "2026-12-23T20:41:10+00:00",
+ "recorded": "2026-12-23T20:45:35+00:00",
  "url": "https://forms.gle/aQdYMq9Pisrf1v7d8"
 }
