@@ -106,6 +106,13 @@ class Config:
     credit_page_marker: str = ""
     credit_closed_notice: str = ""
 
+    # Where the next season and its free LLM credits are announced (see bot/news.py): the
+    # series behind the news page (None = not watched), the notebook with the resources
+    # and the address of the next tournament.
+    news_series: str | None = None
+    news_resources: int | None = None
+    news_next: str | None = None
+
     def model_id(self, alias: str) -> str:
         return self.models.get(alias, alias)
 
@@ -219,6 +226,9 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
         credit_form_url=(str(credits["form_url"]) if credits.get("form_url") else None),
         credit_page_marker=str(credits.get("page_marker", "")),
         credit_closed_notice=str(credits.get("closed_notice", "")),
+        news_series=(str(credits["news_series"]) if credits.get("news_series") else None),
+        news_resources=(int(credits["resources_notebook"]) if credits.get("resources_notebook") else None),
+        news_next=(str(credits["next_tournament"]) if credits.get("next_tournament") else None),
     )
     validate_config(cfg)
     return cfg

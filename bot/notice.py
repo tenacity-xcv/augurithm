@@ -156,11 +156,12 @@ def notice_passages(page: str, closed_notice: str) -> list[str]:
     return [text for text in passages if closed_notice.lower() in text.lower()]
 
 
+def sentences(passages: list[str]) -> list[str]:
+    return [s for text in passages for s in re.split(r"(?<=[.!?:])\s+", text) if s]
+
+
 def sentence_changes(before: list[str], now: list[str]) -> str:
     """What was reworded between two lists of passages, sentence by sentence."""
-    def sentences(passages: list[str]) -> list[str]:
-        return [s for text in passages for s in re.split(r"(?<=[.!?:])\s+", text) if s]
-
     old, new = sentences(before), sentences(now)
     parts = [f"New: \"{s}\"" for s in dict.fromkeys(new) if s not in old]
     parts += [f"Gone: \"{s}\"" for s in dict.fromkeys(old) if s not in new]
