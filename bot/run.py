@@ -696,33 +696,40 @@ def cmd_form(args: argparse.Namespace) -> int:
 
 
 def cmd_news(args: argparse.Namespace) -> int:
-    """First look at the tournament's news page: how it is served and what it carries."""
+    """First look at the list behind the tournament's news page: how the API carries it."""
     import json
     import re
 
-    import requests
-
-    url = "https://www.metaculus.com/futureeval/news/"
-    agent = "augurithm-bot (+https://github.com/tenacity-xcv/augurithm)"
-    response = requests.get(url, timeout=30, headers={"User-Agent": agent, "Accept-Language": "en"})
-    page = response.text
-    shown = {k: v for k, v in response.headers.items() if k.lower() in ("content-type", "age", "date", "cf-cache-status", "x-nextjs-cache", "cache-control", "last-modified")}
-    print(f"status {response.status_code}, address {response.url}, {len(page)} characters, headers {json.dumps(shown)}")
-    print(f"__NEXT_DATA__: {'__NEXT_DATA__' in page}, __next_f: {page.count('self.__next_f.push')}, published_at: {page.count('published_at')}")
-    for found in list(re.finditer(r'(?is)<a\b[^>]*href="([^"]*(?:notebooks|posts|questions|lesswrong|forum)[^"]*)"[^>]*>(.*?)</a>', page))[:60]:
-        print("link: " + found.group(1)[:200] + " | " + notice.plain_text(found.group(2))[:300])
-    text = notice.plain_text(page)
-    print(f"text ({len(text)} characters): {text[:9000]}")
-    for found in list(re.finditer(r"published_at", page))[:6]:
-        print("around published_at: " + json.dumps(page[max(0, found.start() - 700): found.start() + 300]))
     from .metaculus import Metaculus
 
-    token = _env("METACULUS_TOKEN")
-    if token:
-        data = Metaculus(token)._get("posts/", {"forecast_type": ["notebook"], "order_by": "-published_at", "limit": 15})
-        for post in data.get("results", []):
-            projects = {k: [p.get("slug") or p.get("name") for p in v] if isinstance(v, list) else (v or {}).get("slug") or (v or {}).get("name") for k, v in (post.get("projects") or {}).items()}
-            print(f"notebook {post.get('id')} {post.get('published_at')} {post.get('title')!r} {post.get('author_username')} {json.dumps(projects)[:400]}")
+    m = Metaculus(_env("METACULUS_TOKEN") or "")
+    data = m._get("posts/", {"tournaments": ["futureeval-posts"], "order_by": "-published_at", "limit": 40})
+    posts = data.get("results", [])
+    print(f"{len(posts)} posts, {len(json.dumps(data))} characters, next {data.get('next')}")
+    print("keys of a post: " + ", ".join(sorted(posts[0])))
+    print("keys of its notebook: " + ", ".join(sorted(posts[0].get("notebook") or {})))
+    for p in posts:
+        nb = p.get("notebook") or {}
+        print(f"post {p['id']} published {p.get('published_at')} edited {p.get('edited_at')} / {nb.get('edited_at')} status {p.get('status')} "
+              f"comments {p.get('comment_count')} text {len(nb.get('markdown') or '')} slug {p.get('slug')} title {p.get('title')!r}")
+    for p in posts:
+        if p["id"] in (45615, 43340, 41189, 38928):
+            text = (p.get("notebook") or {}).get("markdown") or ""
+            print(f"--- {p['id']} {p.get('title')}: beginning {json.dumps(text[:700])}")
+            for line in text.splitlines():
+                if re.search(r"credit|forms\.gle|docs\.google\.com/forms", line, re.I):
+                    print(f"  {p['id']} line: {json.dumps(line[:900])}")
+    comments = m._get("comments/", {"post": 38928, "limit": 4, "sort": "-created_at"})
+    print("comments: " + json.dumps({k: v for k, v in comments.items() if k != "results"}) if isinstance(comments, dict) else type(comments).__name__)
+    for c in (comments.get("results", []) if isinstance(comments, dict) else comments)[:4]:
+        print("comment keys: " + ", ".join(sorted(c)) if c is comments.get("results", [None])[0] else "", c.get("id"), c.get("created_at"), (c.get("author") or {}).get("username"), json.dumps(str(c.get("text"))[:500]))
+    for path in ("projects/tournaments/",):
+        found = m._get(path)
+        rows = found.get("results", []) if isinstance(found, dict) else found
+        print(f"{path}: {len(rows)} rows, {len(json.dumps(found))} characters, keys {sorted(rows[0]) if rows else None}")
+        for t in rows:
+            if re.search(r"futureeval|benchmark|aib|bench|bot", f"{t.get('name')} {t.get('slug')}", re.I):
+                print("  tournament " + json.dumps({k: t.get(k) for k in ("id", "slug", "name", "type", "start_date", "close_date", "forecasting_end_date", "is_ongoing", "created_at")}))
     return 0
 
 
