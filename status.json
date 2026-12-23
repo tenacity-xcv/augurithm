@@ -4,9 +4,9 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 16.4,
+  "days_left": 16.3,
   "expected_questions": {
-   "fall-futureeval-2026": 14.9,
+   "fall-futureeval-2026": 14.5,
    "minibench": 60.0
   },
   "month": "2026-12",
@@ -39,12 +39,16 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-23T09:24:58+00:00",
+  "checked": "2026-12-23T17:57:49+00:00",
   "content": "5e7bb929f7722127",
   "content_since": "2026-12-22T21:14:40+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-23T09:24:58+00:00",
+  "definite_at": "2026-12-23T17:57:49+00:00",
   "excerpt": null,
+  "passages": [
+   "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts.",
+   "NOTE: Given our response emails are short, mention a monetary value, and have random digits in the API key, our response to you may go to spam. Please check your spam folder if you don't hear back, and move the email to your inbox from your spam folder (to help signal to your email provider that this type of email from us is not spam). We aren't sure how often this happens, so please reply and let us know if it went to spam. Please fill out this form to request LLM credits for your bot. Please see more information at https://www.metaculus.com/futureeval/participate/. - This form is human-only and should not be filled out by your bot if its fully autonomous. - Please read our documentation about free credits and search here - Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email ben [at] metaculus [.com] if you don't get a response in this time. - For context (as of Summer 2026), each FutureEval season Metaculus sets a LLM credit support budget, and give this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season. UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
+  ],
   "questions": null,
   "seen": [
    "ea1bc94354f8fed1",
@@ -1507,7 +1511,7 @@
     "usd_per_squared_point": 4.972499494479219e-05
    }
   },
-  "updated": "2026-12-23T10:04:13+00:00"
+  "updated": "2026-12-23T17:57:20+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -1547,5 +1551,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-23T15:17:36+00:00"
+ "updated": "2026-12-23T17:57:20+00:00"
 }
