@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.39614,
  "duration_s": 69.5,
+ "final": 0.6,
+ "final_raw": 0.6,
  "first_seen": "2026-12-24T03:12:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-24T03:13:56+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14996,
+   "value": 0.6
+  }
+ ],
  "scheduled_resolve_time": "2026-12-28T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "60.0% Yes",
  "tier": "T2-single",
+ "title": "Will the Bank of Japan’s December 2026 Summary of Opinions use the word “neutral” at least five times?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47248"
