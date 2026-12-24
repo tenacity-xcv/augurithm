@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.33354,
  "duration_s": 53.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-24T15:11:25+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-24T15:12:18+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1045,
+   "value": {
+    "1": 271.4025559502904,
+    "25": 326.18110236220474,
+    "5": 303.5841583950299,
+    "50": 340.07070707070704,
+    "75": 354.76988292060594,
+    "95": 381.38461538461536,
+    "99": 455.60820054424784
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-29T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 340.1, 50% interval 326.2 to 354.8, 90% interval 303.6 to 381.4",
  "tier": "T2-single",
+ "title": "What will be the closing price of Praxis Precision Medicines (NASDAQ: PRAX) stock on December 29, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47252"
