@@ -37,6 +37,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 3,
+ "resolution": "Science data resumed",
+ "resolution_seen": "2026-12-24T21:19:40+00:00",
+ "resolve_time": "2026-12-24T18:41:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -75,6 +79,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-27T00:00:00+00:00",
+ "scores": {
+  "baseline_score": -93.55330469328355,
+  "coverage": 0.9527056890726091,
+  "peer_score": -49.04045019093249,
+  "relative_legacy_score": -0.8588267427372382,
+  "spot_baseline_score": -98.19748718447458,
+  "spot_peer_score": -52.38837272428576,
+  "weighted_coverage": 0.9527056890726091
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Usable engineering data restored: 83.3%; Science data resumed: 11.3%; No usable engineering or science data: 5.3%",
