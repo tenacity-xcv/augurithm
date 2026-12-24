@@ -1,21 +1,21 @@
 # Bot status
 
-Updated: 2026-12-24T09:05:24+00:00
-Last forecast submitted: 2026-12-24T09:04:56+00:00
+Updated: 2026-12-24T12:17:44+00:00
+Last forecast submitted: 2026-12-24T12:17:40+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (15.6 days left)
-- Spent: $55.96 of $100.00 (remaining $44.04)
-- Calendar month 2026-12: spent $111.30 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 13.0
+- Cycle: 2026-12-09 to 2027-01-09 (15.5 days left)
+- Spent: $56.36 of $100.00 (remaining $43.64)
+- Calendar month 2026-12: spent $111.70 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 12.4
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.48, T3-deep $1.65
 
 ## Questions
 
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
-| fall-futureeval-2026 | 98 | 0 | 0 | 22 | 273.4 | 12.4 | $49.92 |
+| fall-futureeval-2026 | 99 | 0 | 0 | 22 | 273.4 | 12.4 | $50.32 |
 | minibench | 120 | 0 | 0 | 59 | 647.1 | 11.0 | $77.70 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
@@ -33,9 +33,9 @@ Last forecast submitted: 2026-12-24T09:04:56+00:00
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2026-12-24T03:32:16+00:00
+- Applications for free LLM credits (participation form): closed, read 2026-12-24T09:41:12+00:00
 - News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-24T09:02:11+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.75, duration: 190s
+- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.40, duration: 73s

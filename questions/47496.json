@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.74816,
  "duration_s": 158.5,
+ "final": 0.46,
+ "final_raw": 0.46,
  "first_seen": "2026-12-24T09:02:17+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-24T09:04:56+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.48275,
+   "value": 0.46
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "46.0% Yes",
  "tier": "T2-single",
+ "title": "Will Arbor Realty Trust declare dividends on all of its Series D, E and F preferred stock between December 20, 2026 and January 7, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47250"
