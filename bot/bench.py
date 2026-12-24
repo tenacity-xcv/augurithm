@@ -13,6 +13,19 @@ writes one folder per question with `question.txt` (the question block of the bo
 prompts, dated now) and `task.txt` (the answer format the bot asks for), and `index.json`
 with one entry per question (id, tournament, type, closing and resolution time). The
 forecast the bot submitted, its research and its reasoning are not exported.
+
+Changes that concern only the forecast (prompts, the forecasting model, how runs are
+combined) need no waiting: questions that have resolved are forecast again from the
+research report the bot stored at the time, without web access, and scored at once.
+
+    python -m bot.bench replay --out DIR [--model fable] [--sample N --seed S] [--tournament KEY]
+    python -m bot.bench score --dir DIR [--answer answer.txt] [--model fable]
+
+`replay` writes `prompt.txt` per resolved question: the bot's forecasting prompt with the
+question and the stored research report, dated as on the day of the forecast. Only
+questions with a usable run of the named model are taken, so that there is a run to
+compare with. `score` reads one answer file per question, in the format the prompt asks
+for, and prints what it would have scored next to the stored run of that model.
 """
 
 from __future__ import annotations
@@ -26,7 +39,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from .forecast import question_block, task_block
+from . import analyze, prompts
+from .forecast import finalise_value, forecast_user_prompt, interpret, question_block, task_block
 from .questions import Q, from_stored
 from .state import State, iso, parse_iso, utcnow
 
@@ -83,9 +97,100 @@ def export(pairs: list[tuple[dict[str, Any], Q]], out: Path, now: datetime) -> l
     return index
 
 
+def _stored_run(detail: dict[str, Any], model: str) -> dict[str, Any] | None:
+    """The first usable run of a model whose name contains `model`."""
+    return next((r for r in detail.get("runs") or [] if r.get("ok") and model in str(r.get("model"))), None)
+
+
+def resolved(state: State, model: str, tournament: str | None = None) -> list[tuple[dict[str, Any], dict[str, Any], Q]]:
+    """Resolved questions whose details carry the question's text, a research report and
+    a usable run of the model."""
+    found = []
+    for rec in state.all_questions():
+        if rec.get("tournament") == "test" or rec.get("resolution") in (None, "") or rec.get("sealed"):
+            continue
+        if tournament and rec.get("tournament") != tournament:
+            continue
+        detail = state.load_json(f"details/{int(rec['question_id'])}.json", None)
+        text = detail.get("question") if isinstance(detail, dict) else None
+        if not isinstance(text, dict) or not (text.get("resolution_criteria") or text.get("background")):
+            continue
+        if not (detail.get("research") or {}).get("report") or _stored_run(detail, model) is None:
+            continue
+        found.append((rec, detail, from_stored(text)))
+    found.sort(key=lambda item: int(item[0]["question_id"]))
+    return found
+
+
+def replay(items: list[tuple[dict[str, Any], dict[str, Any], Q]], out: Path) -> list[dict[str, Any]]:
+    index = []
+    for rec, detail, q in items:
+        then = parse_iso(rec.get("forecast_ts")) or parse_iso(rec.get("close_time"))
+        folder = out / str(q.question_id)
+        folder.mkdir(parents=True, exist_ok=True)
+        text = prompts.FORECAST_SYSTEM + "\n" + forecast_user_prompt(q, detail["research"]["report"], then)
+        (folder / "prompt.txt").write_text(text + "\n", encoding="utf-8")
+        index.append({"question_id": q.question_id, "tournament": rec.get("tournament"), "type": q.qtype, "dated": iso(then)})
+    (out / "index.json").write_text(json.dumps(index, indent=1) + "\n", encoding="utf-8")
+    return index
+
+
+def score(state: State, folder: Path, answer: str, model: str) -> tuple[list[dict[str, Any]], list[str]]:
+    """Points of each answer relative to the stored run of the model on the same question."""
+    rows: list[dict[str, Any]] = []
+    problems: list[str] = []
+    for entry in json.loads((folder / "index.json").read_text(encoding="utf-8")):
+        qid = int(entry["question_id"])
+        rec = state.load_question(qid) or {}
+        detail = state.load_json(f"details/{qid}.json", None) or {}
+        path = folder / str(qid) / answer
+        if not path.exists():
+            problems.append(f"{qid}: no answer")
+            continue
+        stored = _stored_run(detail, model)
+        resolution = analyze._clean(rec.get("resolution"))
+        if stored is None or not resolution or not isinstance(detail.get("question"), dict):
+            problems.append(f"{qid}: nothing to compare with")
+            continue
+        q = from_stored(detail["question"])
+        try:
+            parsed = interpret(q, path.read_text(encoding="utf-8"))
+            if parsed is None:
+                raise ValueError("no final answer in the requested format")
+            value, _declared = finalise_value(q, parsed[0])
+        except Exception as exc:  # noqa: BLE001 - one unreadable answer must not hide the others
+            problems.append(f"{qid}: {type(exc).__name__}: {str(exc)[:80]}")
+            continue
+        p_answer = analyze.outcome_probability(q.qtype, value, resolution, detail)
+        p_stored = analyze.outcome_probability(q.qtype, analyze.run_value(q.qtype, stored), resolution, detail)
+        difference = analyze.points(p_answer, p_stored, q.qtype)
+        if difference is None:
+            problems.append(f"{qid}: not scorable (resolution {resolution[:20]!r})")
+            continue
+        rows.append({"question_id": qid, "type": q.qtype, "p_stored": p_stored, "p_answer": p_answer, "points": difference})
+    return rows, problems
+
+
+def _sample(items: list[Any], size: int | None, seed: int) -> list[Any]:
+    if size is None or size >= len(items):
+        return items
+    chosen = random.Random(seed).sample(range(len(items)), size)
+    return [items[i] for i in sorted(chosen)]
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="bot.bench")
     sub = parser.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("replay")
+    p.add_argument("--out", required=True)
+    p.add_argument("--model", default="fable", help="part of the name of the model whose stored run is the comparison")
+    p.add_argument("--tournament", default=None)
+    p.add_argument("--sample", type=int, default=None)
+    p.add_argument("--seed", type=int, default=0)
+    p = sub.add_parser("score")
+    p.add_argument("--dir", required=True)
+    p.add_argument("--answer", default="answer.txt", help="name of the answer file in each question's folder")
+    p.add_argument("--model", default="fable")
     p = sub.add_parser("export")
     p.add_argument("--out", required=True)
     p.add_argument("--resolves-after", default=None, help="only questions scheduled to resolve on or after this day")
@@ -97,6 +202,21 @@ def main(argv: list[str] | None = None) -> int:
 
     now = utcnow()
     state = State(os.getenv("BOT_STATE_DIR") or "state", seal_secret=None)
+    if args.command == "replay":
+        items = _sample(resolved(state, args.model, args.tournament), args.sample, args.seed)
+        index = replay(items, Path(args.out))
+        print(f"wrote {len(index)} forecasting prompts to {args.out}")
+        return 0
+    if args.command == "score":
+        rows, problems = score(state, Path(args.dir), args.answer, args.model)
+        for row in rows:
+            print(f"{row['question_id']:>8} {row['type']:16} stored {row['p_stored']:.3f}  answer {row['p_answer']:.3f}  {row['points']:+7.1f}")
+        values = [row["points"] for row in rows]
+        if values:
+            print(f"{len(values)} questions: answers minus stored runs {analyze.summary(values)} points per question")
+        for line in problems:
+            print("not scored: " + line)
+        return 0
     pairs = candidates(
         state, now,
         resolves_after=parse_iso(args.resolves_after),

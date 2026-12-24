@@ -59,3 +59,46 @@ def test_export_writes_the_question_as_the_models_see_it_and_nothing_of_the_fore
     assert (out / str(q.question_id) / "task.txt").read_text().strip()
     everything = "".join(p.read_text() for p in out.rglob("*") if p.is_file())
     assert "secret until compared" not in everything and '"final"' not in everything
+
+
+def test_replay_and_score_compare_new_answers_with_the_stored_run_on_resolved_questions(tmp_path, monkeypatch, capsys):
+    import math
+
+    state_dir, out = tmp_path / "state", tmp_path / "replay"
+    state = State(state_dir)
+    qs = sample_questions(NOW)
+    binary = next(q for q in qs if q.qtype == "binary")
+    choice = next(q for q in qs if q.qtype == "multiple_choice")
+    forecast_day = NOW - timedelta(days=9)
+
+    def resolved(q, resolution, stored_value, runs_model="claude-fable-5-2"):
+        state.save_question({"question_id": q.question_id, "post_id": q.post_id, "tournament": "minibench", "status": "forecasted",
+                             "close_time": iso(forecast_day + timedelta(hours=3)), "forecast_ts": iso(forecast_day),
+                             "sealed": False, "resolution": resolution})
+        state.save_json(f"details/{q.question_id}.json", {
+            "title": q.title, "type": q.qtype, "options": q.options, "question": as_stored(q),
+            "research": {"report": "CURRENT STATE: the stored report"},
+            "runs": [{"model": "claude-sonnet-5-5", "ok": True, "value": 0.2},
+                     {"model": runs_model, "ok": True, "value": stored_value}],
+        })
+
+    resolved(binary, "yes", 0.7)
+    resolved(choice, choice.options[0], {o: 1 / len(choice.options) for o in choice.options})
+    other = next(q for q in qs if q.qtype == "numeric")
+    resolved(other, "12", None, runs_model="claude-opus-5-5")  # no run of the model to compare with: left out
+    monkeypatch.setenv("BOT_STATE_DIR", str(state_dir))
+    assert bench.main(["replay", "--out", str(out)]) == 0
+    assert "wrote 2 forecasting prompts" in capsys.readouterr().out
+    prompt = (out / str(binary.question_id) / "prompt.txt").read_text()
+    assert prompt.startswith("You are a professional forecaster") and "CURRENT STATE: the stored report" in prompt
+    assert f"Today is {forecast_day:%Y-%m-%d}" in prompt and "Probability: ZZ%" in prompt  # dated as on the day of the forecast
+    assert "0.7" not in prompt  # nothing of the stored forecast
+
+    (out / str(binary.question_id) / "answer.txt").write_text("(a) ...\nProbability: 80%\n")
+    assert bench.main(["score", "--dir", str(out)]) == 0
+    printed = capsys.readouterr().out
+    assert f"{100 * math.log(0.8 / 0.7):+7.1f}" in printed and "1 questions: answers minus stored runs" in printed
+    assert f"not scored: {choice.question_id}: no answer" in printed
+    (out / str(choice.question_id) / "answer.txt").write_text("no final lines here")
+    rows, problems = bench.score(State(state_dir), out, "answer.txt", "fable")
+    assert len(rows) == 1 and any("no final answer" in line for line in problems)

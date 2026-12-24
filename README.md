@@ -112,6 +112,8 @@ uv run python -m pytest -q            # unit tests, no network
 uv run python -m bot.run selftest     # the whole pipeline on synthetic questions, no network
 uv run python -m bot.analyze state    # report on resolved questions (needs a checkout of the state branch in ./state)
 BOT_STATE_DIR=state uv run python -m bot.bench export --out bench   # closed questions without an outcome, as the models are shown them
+BOT_STATE_DIR=state uv run python -m bot.bench replay --out replay  # resolved questions with the stored research, to forecast again
+BOT_STATE_DIR=state uv run python -m bot.bench score --dir replay   # what such answers would have scored next to the stored runs
 ```
 
 Rules that matter when changing the bot (tournament rules):

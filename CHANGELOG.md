@@ -2,6 +2,20 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-24: forecasts can be replayed on resolved questions (no effect on forecasts)
+
+- Analysis: `python -m bot.bench replay` writes, for resolved questions, the bot's
+  forecasting prompt with the question and the research report stored at the time,
+  dated as on the day of the forecast. `python -m bot.bench score` reads one answer per
+  question in the bot's answer format and prints what it would have scored next to the
+  stored run of the same model. A change that concerns only the forecast (prompt,
+  forecasting model, combination of runs) can so be judged at once on questions whose
+  outcome is known, without web access and without tournament budget. First use: 22
+  resolved questions forecast again by the strongest model from the stored reports
+  scored +0.2 ± 3.1 points per question against its stored runs, so a replay stands in
+  for a tournament run on average, and a difference of a few points needs on the order
+  of a hundred questions or several runs per question.
+
 ## 2026-12-23: the bot reads what Metaculus writes about the next season
 
 - Operation (no effect on forecasts): the participation form says whether applications
