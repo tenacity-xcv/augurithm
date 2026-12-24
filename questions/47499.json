@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.59685,
  "duration_s": 94.3,
+ "final": 0.24,
+ "final_raw": 0.24,
  "first_seen": "2026-12-24T18:06:10+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-24T18:07:44+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.2209,
+   "value": 0.24
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "24.0% Yes",
  "tier": "T2-single",
+ "title": "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47253"

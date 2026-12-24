@@ -1,28 +1,27 @@
 # Bot status
 
-Updated: 2026-12-24T18:07:48+00:00
-Last forecast submitted: 2026-12-24T18:07:44+00:00
+Updated: 2026-12-24T21:01:29+00:00
+Last forecast submitted: 2026-12-24T21:01:25+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (15.2 days left)
-- Spent: $57.29 of $100.00 (remaining $42.71)
-- Calendar month 2026-12: spent $112.63 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 11.6
-- Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.48, T3-deep $1.65
+- Cycle: 2026-12-09 to 2027-01-09 (15.1 days left)
+- Spent: $57.74 of $100.00 (remaining $42.26)
+- Calendar month 2026-12: spent $113.08 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 60.0, fall-futureeval-2026: 11.2
+- Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.47, T3-deep $1.65
 
 ## Questions
 
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
-| fall-futureeval-2026 | 101 | 0 | 0 | 22 | 273.4 | 12.4 | $51.25 |
+| fall-futureeval-2026 | 102 | 0 | 0 | 22 | 273.4 | 12.4 | $51.70 |
 | minibench | 120 | 0 | 0 | 59 | 647.1 | 11.0 | $77.70 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
 ## Alarms
 
 - Metaculus has news about free LLM credits (issue #8), since 2026-12-23T20:39:09+00:00
-- the form says something new about free LLM credits (issue #6), since 2026-12-23T20:39:04+00:00
 
 ## Standing (leaderboards read 2026-12-24T15:12:22+00:00)
 
@@ -38,4 +37,4 @@ Last forecast submitted: 2026-12-24T18:07:44+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.60, duration: 101s
+- Mode: forecast, open questions seen: 1, forecast now: 1, failed: 0, spend: $0.45, duration: 74s
