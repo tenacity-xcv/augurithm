@@ -52,11 +52,15 @@ def test_export_writes_the_question_as_the_models_see_it_and_nothing_of_the_fore
     assert bench.main(["export", "--out", str(out), "--sample", "3", "--seed", "1"]) == 0
     assert "exported 3 questions" in capsys.readouterr().out
     index = json.loads((out / "index.json").read_text())
-    assert len(index) == 3 and {"question_id", "tournament", "type", "close_time", "scheduled_resolve_time", "exported"} == set(index[0])
+    assert len(index) == 3 and {"question_id", "url", "tournament", "type", "close_time", "scheduled_resolve_time", "exported"} == set(index[0])
     q = next(q for q in qs if q.question_id == index[0]["question_id"])
     text = (out / str(q.question_id) / "question.txt").read_text()
     assert text.startswith("Today is 2026-12-21") and f"QUESTION: {q.title}" in text and "RESOLUTION CRITERIA:" in text
     assert (out / str(q.question_id) / "task.txt").read_text().strip()
+    research = (out / str(q.question_id) / "research_prompt.txt").read_text()
+    assert research.startswith("You are the research assistant") and f"QUESTION: {q.title}" in research
+    assert research.rstrip().endswith("SEARCH BUDGET: up to 8 web searches and 3 page fetches.")
+    assert (out / str(q.question_id) / "forecast_head.txt").read_text().startswith("You are a professional forecaster")
     everything = "".join(p.read_text() for p in out.rglob("*") if p.is_file())
     assert "secret until compared" not in everything and '"final"' not in everything
 

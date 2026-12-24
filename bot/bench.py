@@ -10,8 +10,10 @@ Metaculus and never touches a question that is still open.
                                [--tournament KEY] [--sample N --seed S]
 
 writes one folder per question with `question.txt` (the question block of the bot's
-prompts, dated now) and `task.txt` (the answer format the bot asks for), and `index.json`
-with one entry per question (id, tournament, type, closing and resolution time). The
+prompts, dated now), `task.txt` (the answer format the bot asks for), `research_prompt.txt`
+(the bot's instruction to its research model with the question and a search budget) and
+`forecast_head.txt` (the bot's instruction to its forecaster), and `index.json` with one
+entry per question (id, address, tournament, type, closing and resolution time). The
 forecast the bot submitted, its research and its reasoning are not exported.
 
 Changes that concern only the forecast (prompts, the forecasting model, how runs are
@@ -81,15 +83,24 @@ def candidates(
     return found
 
 
-def export(pairs: list[tuple[dict[str, Any], Q]], out: Path, now: datetime) -> list[dict[str, Any]]:
+def export(
+    pairs: list[tuple[dict[str, Any], Q]], out: Path, now: datetime, searches: int = 8, fetches: int = 3
+) -> list[dict[str, Any]]:
     index = []
     for rec, q in pairs:
         folder = out / str(q.question_id)
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "question.txt").write_text(question_block(q, now) + "\n", encoding="utf-8")
+        block = question_block(q, now)
+        (folder / "question.txt").write_text(block + "\n", encoding="utf-8")
         (folder / "task.txt").write_text(task_block(q) + "\n", encoding="utf-8")
+        # the two instructions of the bot, for whoever plays its research and its forecaster
+        (folder / "research_prompt.txt").write_text(
+            prompts.RESEARCH_SYSTEM + "\n" + block
+            + f"\n\nSEARCH BUDGET: up to {searches} web searches and {fetches} page fetches.\n", encoding="utf-8")
+        (folder / "forecast_head.txt").write_text(prompts.FORECAST_SYSTEM, encoding="utf-8")
         index.append({
             "question_id": q.question_id,
+            "url": rec.get("url") or q.url,
             "tournament": rec.get("tournament"),
             "type": q.qtype,
             "close_time": rec.get("close_time"),
