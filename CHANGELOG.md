@@ -8,7 +8,8 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   forecasting prompt with the question and the research report stored at the time,
   dated as on the day of the forecast. `python -m bot.bench score` reads one answer per
   question in the bot's answer format and prints what it would have scored next to the
-  stored run of the same model. A change that concerns only the forecast (prompt,
+  stored run of the same model, or next to a second answer file (two methods that
+  forecast the same closed questions at the same time, judged after resolution). A change that concerns only the forecast (prompt,
   forecasting model, combination of runs) can so be judged at once on questions whose
   outcome is known, without web access and without tournament budget. First use: 22
   resolved questions forecast again by the strongest model from the stored reports
