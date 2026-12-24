@@ -25,7 +25,10 @@ research report the bot stored at the time, without web access, and scored at on
 question and the stored research report, dated as on the day of the forecast. Only
 questions with a usable run of the named model are taken, so that there is a run to
 compare with. `score` reads one answer file per question, in the format the prompt asks
-for, and prints what it would have scored next to the stored run of that model.
+for, and prints what it would have scored next to the stored run of that model. With
+`--against OTHER.txt` it compares two answer files instead, which is how two methods
+that forecast the same closed questions at the same time are judged once the
+questions have resolved (the folder written by `export` serves for this).
 """
 
 from __future__ import annotations
@@ -135,8 +138,18 @@ def replay(items: list[tuple[dict[str, Any], dict[str, Any], Q]], out: Path) -> 
     return index
 
 
-def score(state: State, folder: Path, answer: str, model: str) -> tuple[list[dict[str, Any]], list[str]]:
-    """Points of each answer relative to the stored run of the model on the same question."""
+def _read_answer(q: Q, path: Path) -> Any:
+    parsed = interpret(q, path.read_text(encoding="utf-8"))
+    if parsed is None:
+        raise ValueError("no final answer in the requested format")
+    return finalise_value(q, parsed[0])[0]
+
+
+def score(
+    state: State, folder: Path, answer: str, model: str, against: str | None = None
+) -> tuple[list[dict[str, Any]], list[str]]:
+    """Points of each answer relative to the stored run of the model on the same question,
+    or, with `against`, relative to a second answer file in the same folder."""
     rows: list[dict[str, Any]] = []
     problems: list[str] = []
     for entry in json.loads((folder / "index.json").read_text(encoding="utf-8")):
@@ -147,22 +160,26 @@ def score(state: State, folder: Path, answer: str, model: str) -> tuple[list[dic
         if not path.exists():
             problems.append(f"{qid}: no answer")
             continue
-        stored = _stored_run(detail, model)
+        stored = _stored_run(detail, model) if against is None else None
         resolution = analyze._clean(rec.get("resolution"))
-        if stored is None or not resolution or not isinstance(detail.get("question"), dict):
+        if not resolution:
+            problems.append(f"{qid}: not resolved yet")
+            continue
+        if not isinstance(detail.get("question"), dict) or (against is None and stored is None):
             problems.append(f"{qid}: nothing to compare with")
+            continue
+        if against is not None and not (folder / str(qid) / against).exists():
+            problems.append(f"{qid}: no answer to compare with")
             continue
         q = from_stored(detail["question"])
         try:
-            parsed = interpret(q, path.read_text(encoding="utf-8"))
-            if parsed is None:
-                raise ValueError("no final answer in the requested format")
-            value, _declared = finalise_value(q, parsed[0])
+            value = _read_answer(q, path)
+            reference = analyze.run_value(q.qtype, stored) if against is None else _read_answer(q, folder / str(qid) / against)
         except Exception as exc:  # noqa: BLE001 - one unreadable answer must not hide the others
             problems.append(f"{qid}: {type(exc).__name__}: {str(exc)[:80]}")
             continue
         p_answer = analyze.outcome_probability(q.qtype, value, resolution, detail)
-        p_stored = analyze.outcome_probability(q.qtype, analyze.run_value(q.qtype, stored), resolution, detail)
+        p_stored = analyze.outcome_probability(q.qtype, reference, resolution, detail)
         difference = analyze.points(p_answer, p_stored, q.qtype)
         if difference is None:
             problems.append(f"{qid}: not scorable (resolution {resolution[:20]!r})")
@@ -191,6 +208,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--dir", required=True)
     p.add_argument("--answer", default="answer.txt", help="name of the answer file in each question's folder")
     p.add_argument("--model", default="fable")
+    p.add_argument("--against", default=None,
+                   help="compare with this second answer file instead of the stored run (two methods on closed questions)")
     p = sub.add_parser("export")
     p.add_argument("--out", required=True)
     p.add_argument("--resolves-after", default=None, help="only questions scheduled to resolve on or after this day")
@@ -208,12 +227,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"wrote {len(index)} forecasting prompts to {args.out}")
         return 0
     if args.command == "score":
-        rows, problems = score(state, Path(args.dir), args.answer, args.model)
+        rows, problems = score(state, Path(args.dir), args.answer, args.model, args.against)
+        other = args.against or "stored"
         for row in rows:
-            print(f"{row['question_id']:>8} {row['type']:16} stored {row['p_stored']:.3f}  answer {row['p_answer']:.3f}  {row['points']:+7.1f}")
+            print(f"{row['question_id']:>8} {row['type']:16} {other} {row['p_stored']:.3f}  {args.answer} {row['p_answer']:.3f}  {row['points']:+7.1f}")
         values = [row["points"] for row in rows]
         if values:
-            print(f"{len(values)} questions: answers minus stored runs {analyze.summary(values)} points per question")
+            what = f"{args.answer} minus {args.against}" if args.against else "answers minus stored runs"
+            print(f"{len(values)} questions: {what} {analyze.summary(values)} points per question")
         for line in problems:
             print("not scored: " + line)
         return 0

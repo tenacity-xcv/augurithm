@@ -102,3 +102,9 @@ def test_replay_and_score_compare_new_answers_with_the_stored_run_on_resolved_qu
     (out / str(choice.question_id) / "answer.txt").write_text("no final lines here")
     rows, problems = bench.score(State(state_dir), out, "answer.txt", "fable")
     assert len(rows) == 1 and any("no final answer" in line for line in problems)
+    # two methods on the same question: one answer file against the other
+    (out / str(binary.question_id) / "other.txt").write_text("Probability: 40%\n")
+    assert bench.main(["score", "--dir", str(out), "--answer", "answer.txt", "--against", "other.txt"]) == 0
+    printed = capsys.readouterr().out
+    assert f"{100 * math.log(0.8 / 0.4):+7.1f}" in printed and "answer.txt minus other.txt" in printed
+    assert f"not scored: {choice.question_id}: no answer to compare with" in printed
