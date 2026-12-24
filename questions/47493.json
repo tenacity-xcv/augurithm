@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.84225,
  "duration_s": 193.3,
+ "final": 0.3,
+ "final_raw": 0.3,
  "first_seen": "2026-12-24T00:18:12+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-24T00:21:26+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.55635,
+   "value": 0.3
+  }
+ ],
  "scheduled_resolve_time": "2026-12-29T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "30.0% Yes",
  "tier": "T2-single",
+ "title": "Will the Case-Shiller home price index for Tampa rise year over year in October 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47247"
