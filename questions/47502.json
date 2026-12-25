@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.54263,
  "duration_s": 90.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-25T12:12:21+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-25T12:13:51+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.21742,
+   "value": {
+    "1": 27.198555960393072,
+    "25": 37.09322033898305,
+    "5": 31.821428571428573,
+    "50": 40.22177337907135,
+    "75": 43.52390558735645,
+    "95": 49.69101678183612,
+    "99": 65.67177245553003
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 40.2, 50% interval 37.1 to 43.5, 90% interval 31.8 to 49.7",
  "tier": "T2-single",
+ "title": "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47256"
