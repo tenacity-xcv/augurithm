@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.63463,
  "duration_s": 98.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-25T15:06:58+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-25T15:08:36+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.24673,
+   "value": {
+    "1": null,
+    "25": 27.314918792142826,
+    "5": 27.01446464274786,
+    "50": 27.50140500181131,
+    "75": 27.709395857552774,
+    "95": 28.097983369746593,
+    "99": 28.62988197027911
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-04T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 27.5, 50% interval 27.3 to 27.7, 90% interval 27.0 to 28.1",
  "tier": "T2-single",
+ "title": "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47257"

@@ -4,18 +4,18 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 14.4,
+  "days_left": 14.2,
   "expected_questions": {
-   "fall-futureeval-2026": 8.6,
+   "fall-futureeval-2026": 8.2,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 114.69,
-  "remaining_usd": 40.65,
-  "spent_usd": 59.35,
+  "month_spent_usd": 115.18,
+  "remaining_usd": 40.16,
+  "spent_usd": 59.84,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-25T10:15:48+00:00",
+  "checked": "2026-12-25T16:24:44+00:00",
   "content": "7051cf55c61657ee",
   "content_since": "2026-12-23T21:23:08+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-25T10:15:48+00:00",
+  "definite_at": "2026-12-25T16:24:44+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -60,22 +60,22 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-25T15:08:36+00:00",
+ "last_forecast_ts": "2026-12-25T18:03:02+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
   "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 104.8,
+  "seconds": 72.6,
   "seen": 1,
   "to_forecast": 1,
-  "ts": "2026-12-25T15:06:55+00:00",
+  "ts": "2026-12-25T18:01:53+00:00",
   "unsealed": 1,
-  "usd": 0.6346
+  "usd": 0.4868
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-25T09:36:53+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-25T15:45:44+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -1515,13 +1515,13 @@
     "usd_per_squared_point": 4.972499494479219e-05
    }
   },
-  "updated": "2026-12-25T09:37:01+00:00"
+  "updated": "2026-12-25T15:45:51+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 53.31,
+   "cost_usd": 53.79,
    "failed": 0,
-   "forecasted": 105,
+   "forecasted": 106,
    "missed": 0,
    "open": 0,
    "resolved": 27,
@@ -1555,5 +1555,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-25T15:08:40+00:00"
+ "updated": "2026-12-25T18:03:06+00:00"
 }
