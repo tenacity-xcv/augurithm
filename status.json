@@ -10,22 +10,22 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 15.1,
+  "days_left": 15.0,
   "expected_questions": {
-   "fall-futureeval-2026": 11.1,
+   "fall-futureeval-2026": 10.8,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 113.08,
-  "remaining_usd": 42.26,
-  "spent_usd": 57.74,
+  "month_spent_usd": 113.51,
+  "remaining_usd": 41.82,
+  "spent_usd": 58.18,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.475,
+   "T2-single": 0.474,
    "T3-deep": 1.65
   }
  },
@@ -45,11 +45,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-24T15:49:55+00:00",
+  "checked": "2026-12-24T21:58:26+00:00",
   "content": "7051cf55c61657ee",
   "content_since": "2026-12-23T21:23:08+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-24T15:49:55+00:00",
+  "definite_at": "2026-12-24T21:58:26+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -66,19 +66,19 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-24T21:01:25+00:00",
+ "last_forecast_ts": "2026-12-25T00:10:57+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 0,
+  "forecasted": 1,
   "mode": "forecast",
-  "scores_updated": 5,
-  "seconds": 40.9,
+  "scores_updated": 0,
+  "seconds": 80.6,
   "seen": 1,
-  "to_forecast": 0,
-  "ts": "2026-12-24T21:19:37+00:00",
-  "unsealed": 0,
-  "usd": 0
+  "to_forecast": 1,
+  "ts": "2026-12-25T00:09:40+00:00",
+  "unsealed": 1,
+  "usd": 0.435
  },
  "live": true,
  "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-24T21:19:33+00:00",
@@ -1525,9 +1525,9 @@
  },
  "tournaments": {
   "fall-futureeval-2026": {
-   "cost_usd": 51.7,
+   "cost_usd": 52.13,
    "failed": 0,
-   "forecasted": 102,
+   "forecasted": 103,
    "missed": 0,
    "open": 0,
    "resolved": 27,
@@ -1561,5 +1561,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-24T21:20:18+00:00"
+ "updated": "2026-12-25T00:11:01+00:00"
 }
