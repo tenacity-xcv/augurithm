@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.4868,
  "duration_s": 65.4,
+ "final": 0.06,
+ "final_raw": 0.06,
  "first_seen": "2026-12-25T18:01:57+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-25T18:03:02+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.13278,
+   "value": 0.06
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "6.0% Yes",
  "tier": "T2-single",
+ "title": "Will South Korea’s National Assembly pass at least 20 bills in the last six days of 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47258"
