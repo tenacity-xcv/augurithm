@@ -4,9 +4,9 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 14.9,
+  "days_left": 14.6,
   "expected_questions": {
-   "fall-futureeval-2026": 10.4,
+   "fall-futureeval-2026": 9.3,
    "minibench": 60.0
   },
   "month": "2026-12",
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-24T21:58:26+00:00",
+  "checked": "2026-12-25T04:07:16+00:00",
   "content": "7051cf55c61657ee",
   "content_since": "2026-12-23T21:23:08+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-24T21:58:26+00:00",
+  "definite_at": "2026-12-25T04:07:16+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -67,15 +67,15 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 2.0,
+  "seconds": 3.2,
   "seen": 0,
   "to_forecast": 0,
-  "ts": "2026-12-25T03:08:49+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-25T09:17:42+00:00",
+  "unsealed": 0,
   "usd": 0
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-24T21:19:33+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-25T03:28:13+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -1515,7 +1515,7 @@
     "usd_per_squared_point": 4.972499494479219e-05
    }
   },
-  "updated": "2026-12-24T21:19:40+00:00"
+  "updated": "2026-12-25T03:28:21+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -1555,5 +1555,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-25T03:08:51+00:00"
+ "updated": "2026-12-25T09:17:45+00:00"
 }
