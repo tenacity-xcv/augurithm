@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.43502,
  "duration_s": 74.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-25T00:09:43+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-25T00:10:57+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.17989,
+   "value": {
+    "1": 3516.4116917368997,
+    "25": 6522.0327868852455,
+    "5": 5378.5958068892205,
+    "50": 7009.401194000941,
+    "75": 7524.871406929674,
+    "95": 8681.179912754264,
+    "99": 10011.263975548745
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-30T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 7,009, 50% interval 6,522 to 7,525, 90% interval 5,379 to 8,681",
  "tier": "T2-single",
+ "title": "How many entries into Romania by Ukrainian citizens will the Romanian Border Police record on December 29, 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47255"
