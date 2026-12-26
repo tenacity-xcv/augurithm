@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35053,
  "duration_s": 52.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-26T09:14:01+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-26T09:14:53+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.13102,
+   "value": {
+    "1": 46.0275229292057,
+    "25": 48.29568729115856,
+    "5": 47.5363581893073,
+    "50": 48.60049920131784,
+    "75": 48.954639676723744,
+    "95": 49.68076132895417,
+    "99": 51.71047783322094
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-02T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 48.6, 50% interval 48.3 to 49.0, 90% interval 47.5 to 49.7",
  "tier": "T2-single",
+ "title": "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47260"
