@@ -39,6 +39,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 6,
+ "resolution": "Liu Chien-kuo (劉建國)",
+ "resolution_seen": "2026-12-26T16:20:53+00:00",
+ "resolve_time": "2026-12-25T04:00:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -80,6 +84,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+ "scores": {
+  "baseline_score": 93.0712493396919,
+  "coverage": 0.9690236026931696,
+  "peer_score": 10.639756548253336,
+  "relative_legacy_score": 0.012218602378035692,
+  "spot_baseline_score": 96.04642145044005,
+  "spot_peer_score": 10.946738698450215,
+  "weighted_coverage": 0.9690236026931696
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Liu Chien-kuo (劉建國): 94.7%; No one is sworn in as Yunlin County magistrate on December 25, 2026: 3.3%; Chang Chia-chun (張嘉郡): 1.0%; Someone other than Liu Chien-kuo or Chang Chia-chun (e.g. an acting magistrate): 1.0%",

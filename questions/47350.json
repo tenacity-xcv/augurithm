@@ -29,6 +29,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 7,
+ "resolution": "1.87",
+ "resolution_seen": "2026-12-26T16:20:53+00:00",
+ "resolve_time": "2026-12-25T12:30:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -79,6 +83,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-25T12:30:00+00:00",
+ "scores": {
+  "baseline_score": 51.34072973317372,
+  "coverage": 0.9867800832457008,
+  "peer_score": 17.281003908020693,
+  "relative_legacy_score": 0.32949006298883265,
+  "spot_baseline_score": 52.02854273700439,
+  "spot_peer_score": 17.82442152466749,
+  "weighted_coverage": 0.9867800832457008
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "median 1.48, 50% interval 1.12 to 1.92, 90% interval 0.687 to 3.01",

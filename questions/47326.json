@@ -47,6 +47,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 7,
+ "resolution": "Any OpenAI (GPT) model",
+ "resolution_seen": "2026-12-26T16:20:53+00:00",
+ "resolve_time": "2026-12-24T00:00:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -100,6 +104,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-26T00:00:00+00:00",
+ "scores": {
+  "baseline_score": -104.16402024959342,
+  "coverage": 0.9678216422266431,
+  "peer_score": -38.64568960539687,
+  "relative_legacy_score": -0.6087763809464543,
+  "spot_baseline_score": -107.62728968319604,
+  "spot_peer_score": -39.950778105857594,
+  "weighted_coverage": 0.9678216422266431
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Gemini 4 Carbon (Google, any reasoning level): 78.7%; Gemini 4 Argon (Google, any reasoning level): 9.7%; Any other Google model: 3.0%; Any Anthropic (Claude) model: 3.0%; Gemini 4 Neon (Google, any reasoning level): 2.0%; Any Meta (Muse) model: 1.3%; Any OpenAI (GPT) model: 1.3%; Any other model not listed above: 1.0%",

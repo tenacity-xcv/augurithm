@@ -39,6 +39,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 5,
+ "resolution": "The KMT holds both the speakership and the deputy speakership",
+ "resolution_seen": "2026-12-26T16:20:53+00:00",
+ "resolve_time": "2026-12-25T05:37:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -80,6 +84,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-25T12:00:00+00:00",
+ "scores": {
+  "baseline_score": 29.48294401836687,
+  "coverage": 0.9761411562893124,
+  "peer_score": -12.315631268092801,
+  "relative_legacy_score": -0.22657841277846966,
+  "spot_baseline_score": 30.20356618344304,
+  "spot_peer_score": -11.702503856953205,
+  "weighted_coverage": 0.9761411562893124
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "The KMT holds both the speakership and the deputy speakership: 38.0%; The KMT holds the speakership but not the deputy speakership: 32.7%; The DPP holds the speakership: 25.7%; Any other outcome not covered above: 3.7%",
