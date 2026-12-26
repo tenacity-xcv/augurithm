@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.53745,
  "duration_s": 84.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-26T03:04:55+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-26T03:06:19+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.21542,
+   "value": {
+    "1": 68.08208989436703,
+    "25": 73.48372873702512,
+    "5": 71.16194708100599,
+    "50": 74.59849499589126,
+    "75": 75.71176190575729,
+    "95": 77.61182397453838,
+    "99": 80.19558695370179
+   }
+  }
+ ],
  "scheduled_resolve_time": "2026-12-31T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 74.6, 50% interval 73.5 to 75.7, 90% interval 71.2 to 77.6",
  "tier": "T2-single",
+ "title": "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
  "tournament": "fall-futureeval-2026",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47259"
