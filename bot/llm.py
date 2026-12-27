@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 
 WEB_SEARCH_TOOL = "web_search_20250305"
 # A page fetch answers from the provider's cache unless told otherwise, and that copy can be
-# weeks old: up to 2026-12-27 more than one research report in five said that a page it had
+# weeks old: up to 2026-12-27 about one research report in five said that a page it had
 # opened was an old copy (weather pages of late October in mid-December, price histories that
 # ended weeks earlier). `use_cache` exists from this tool version on. The first version stays
 # as the fallback, should the API not take the newer one.
