@@ -771,7 +771,7 @@ def cmd_check(args: argparse.Namespace) -> int:
         for label, fresh in (("cached", False), ("fresh", True)):
             try:
                 r = await ctx.llm.call(
-                    model=cfg.model_id("haiku"),
+                    model=cfg.model_id(args.model),
                     system="Open every page the user lists with web_fetch, one call per page. Then write one line per "
                            "page: its address, and the most recent date or time that the page's own content shows "
                            "(or that you could not tell). Do not search.",
@@ -993,6 +993,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("check")
     p.add_argument("--pages", nargs="+", default=None,
                    help="only open these pages, with and without the provider's cache, and report what came back")
+    p.add_argument("--model", default="haiku", help="with --pages: the model that opens them (a name from [models])")
     p.set_defaults(func=cmd_check)
 
     p = sub.add_parser("alarm-test")
