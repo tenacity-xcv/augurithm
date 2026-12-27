@@ -4,18 +4,18 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 12.8,
+  "days_left": 12.6,
   "expected_questions": {
-   "fall-futureeval-2026": 2.9,
+   "fall-futureeval-2026": 2.0,
    "minibench": 60.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 116.07,
-  "remaining_usd": 39.27,
-  "spent_usd": 60.73,
+  "month_spent_usd": 116.18,
+  "remaining_usd": 39.15,
+  "spent_usd": 60.85,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-26T23:08:00+00:00",
+  "checked": "2026-12-27T10:29:51+00:00",
   "content": "7051cf55c61657ee",
   "content_since": "2026-12-23T21:23:08+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-26T23:08:00+00:00",
+  "definite_at": "2026-12-27T10:29:51+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -75,12 +75,13 @@
   "usd": 0
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-27T04:37:56+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-27T10:29:52+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
     "best_score": 3806.307122693779,
     "finalized": false,
+    "house_bot_count": 107,
     "house_bots": [
      {
       "position": 9,
@@ -467,6 +468,20 @@
     "project_id": 33121,
     "questions_scored_so_far": 145,
     "score_type": "spot_peer_tournament",
+    "season": {
+     "close_date": "2027-03-05T00:00:00Z",
+     "forecasting_end_date": "2027-01-06T00:00:00Z",
+     "is_ongoing": true,
+     "questions_count": 306,
+     "start_date": "2026-09-28T00:00:00Z",
+     "timeline": {
+      "all_questions_closed": false,
+      "all_questions_resolved": false,
+      "last_spot_scoring_time": "2026-12-30T12:00:00Z",
+      "latest_actual_resolve_time": "2026-12-25T19:12:00Z",
+      "latest_scheduled_resolve_time": "2027-01-08T00:00:00Z"
+     }
+    },
     "slug": "fall-futureeval-2026",
     "tenth_score": 3263.3070637757546,
     "third_score": 3609.810310982811,
@@ -557,6 +572,7 @@
    "minibench": {
     "best_score": null,
     "finalized": false,
+    "house_bot_count": 0,
     "house_bots": [],
     "lowest_paid_score": null,
     "median_score": null,
@@ -569,6 +585,19 @@
     "project_id": 33234,
     "questions_scored_so_far": 0,
     "score_type": "spot_peer_tournament",
+    "season": {
+     "close_date": "2027-01-15T00:00:00Z",
+     "forecasting_end_date": "2026-12-29T20:20:53Z",
+     "is_ongoing": true,
+     "questions_count": 60,
+     "start_date": "2026-12-28T00:00:00Z",
+     "timeline": {
+      "all_questions_closed": false,
+      "all_questions_resolved": false,
+      "last_spot_scoring_time": "2026-12-29T20:20:53Z",
+      "latest_scheduled_resolve_time": "2027-01-09T18:00:00Z"
+     }
+    },
     "slug": "minibench",
     "tenth_score": null,
     "third_score": null,
@@ -578,6 +607,7 @@
    "minibench-2026-11-16": {
     "best_score": 972.2063236064731,
     "finalized": true,
+    "house_bot_count": 75,
     "house_bots": [
      {
       "position": 9,
@@ -951,6 +981,20 @@
     "project_id": 33169,
     "questions_scored_so_far": 57,
     "score_type": "spot_peer_tournament",
+    "season": {
+     "close_date": "2026-12-04T00:00:00Z",
+     "forecasting_end_date": "2026-11-18T21:43:57Z",
+     "is_ongoing": false,
+     "questions_count": 58,
+     "start_date": "2026-11-16T00:00:00Z",
+     "timeline": {
+      "all_questions_closed": true,
+      "all_questions_resolved": "2026-11-27T20:03:00Z",
+      "last_spot_scoring_time": "2026-11-18T21:43:57Z",
+      "latest_actual_resolve_time": "2026-11-29T00:00:00Z",
+      "latest_scheduled_resolve_time": "2026-11-29T00:00:00Z"
+     }
+    },
     "slug": "minibench-2026-11-16",
     "tenth_score": 795.4799115966913,
     "third_score": 962.4293964052557,
@@ -1041,6 +1085,7 @@
    "minibench-2026-11-30": {
     "best_score": 1525.5028555312217,
     "finalized": true,
+    "house_bot_count": 84,
     "house_bots": [
      {
       "position": 9,
@@ -1427,6 +1472,20 @@
     "project_id": 33204,
     "questions_scored_so_far": 59,
     "score_type": "spot_peer_tournament",
+    "season": {
+     "close_date": "2026-12-18T17:45:00Z",
+     "forecasting_end_date": "2026-12-02T13:08:08Z",
+     "is_ongoing": false,
+     "questions_count": 59,
+     "start_date": "2026-11-30T17:45:00Z",
+     "timeline": {
+      "all_questions_closed": true,
+      "all_questions_resolved": "2026-12-11T12:00:00Z",
+      "last_spot_scoring_time": "2026-12-02T13:08:08Z",
+      "latest_actual_resolve_time": "2026-12-13T00:00:00Z",
+      "latest_scheduled_resolve_time": "2026-12-13T00:00:00Z"
+     }
+    },
     "slug": "minibench-2026-11-30",
     "tenth_score": 1094.8614001438684,
     "third_score": 1313.503111430826,
@@ -1517,6 +1576,7 @@
    "minibench-2026-12-14": {
     "best_score": 926.7277272895677,
     "finalized": false,
+    "house_bot_count": 85,
     "house_bots": [
      {
       "position": 5,
@@ -1903,6 +1963,20 @@
     "project_id": 33228,
     "questions_scored_so_far": 41,
     "score_type": "spot_peer_tournament",
+    "season": {
+     "close_date": "2027-01-01T00:00:00Z",
+     "forecasting_end_date": "2026-12-16T23:11:45Z",
+     "is_ongoing": true,
+     "questions_count": 60,
+     "start_date": "2026-12-14T00:00:00Z",
+     "timeline": {
+      "all_questions_closed": true,
+      "all_questions_resolved": false,
+      "last_spot_scoring_time": "2026-12-16T23:11:45Z",
+      "latest_actual_resolve_time": "2026-12-26T06:00:00Z",
+      "latest_scheduled_resolve_time": "2026-12-26T23:59:00Z"
+     }
+    },
     "slug": "minibench-2026-12-14",
     "tenth_score": 703.485791146468,
     "third_score": 819.9381539187746,
@@ -1991,7 +2065,7 @@
     "usd_per_squared_point": 0.00012157521235741492
    }
   },
-  "updated": "2026-12-27T04:38:03+00:00"
+  "updated": "2026-12-27T10:29:18+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -2031,5 +2105,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-27T04:38:33+00:00"
+ "updated": "2026-12-27T10:29:18+00:00"
 }
