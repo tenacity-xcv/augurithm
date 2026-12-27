@@ -14,7 +14,14 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   called by the model directly as before. Searches, the limit of text per page, the
   number of fetches, models, prompts and costs per token are unchanged. Should the API
   reject the request, the research is repeated at once with the first version of the
-  tool instead of failing.
+  tool instead of failing. Tried on the day of the change with ten pages of the kind
+  the questions resolve on, each opened first with the cached fetch and then with the
+  fresh one: the cached fetch returned stored copies for eight of them, between three
+  hours and thirteen months old (two price histories whose newest rows were one and
+  four trading days behind the fresh page, a Telegram feed of early October, a
+  standings page stored in October); the fresh fetch returned the page of that minute
+  for nine and one old copy. One further address was refused either way. The command
+  `check --pages URL ...` (manual run) repeats this comparison for any pages.
 - Records (no effect on forecasts): the details of a forecast now say what each page
   fetch returned: the address, success or the error code, the size of the text and when
   the copy was retrieved, and whether the pages were read fresh. `python -m bot.analyze`
