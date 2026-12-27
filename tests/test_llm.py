@@ -117,3 +117,54 @@ def test_what_each_page_fetch_returned_is_recorded_without_its_content():
     ]
     assert result.tool_errors == ["web_fetch:url_not_in_prior_context"]
     assert page not in str(result.fetches)
+
+
+def test_a_fetch_result_of_unknown_shape_does_not_count_as_a_page_that_was_read():
+    from bot.llm import fetch_outcome
+
+    calls = {"f1": "https://example.org/a"}
+    odd = {"type": "web_fetch_tool_result", "tool_use_id": "f1", "content": {"type": "something_new"}}
+    assert fetch_outcome(odd, calls) == {"url": "https://example.org/a", "ok": False, "error": "unknown_shape"}
+    empty = {"type": "web_fetch_tool_result", "tool_use_id": "f1", "content": []}
+    assert fetch_outcome(empty, calls) == {"url": "https://example.org/a", "ok": False, "error": "empty_result"}
+    # the documented result without a text source (e.g. a file) is still a page that came back
+    bare = {"type": "web_fetch_tool_result", "tool_use_id": "f1",
+            "content": {"type": "web_fetch_result", "url": "https://example.org/a", "retrieved_at": "2026-12-27T10:00:00Z"}}
+    assert fetch_outcome(bare, calls) == {"url": "https://example.org/a", "ok": True, "retrieved_at": "2026-12-27T10:00:00Z"}
+
+
+def test_only_a_request_rejected_before_its_first_step_counts_as_rejected():
+    import pytest
+
+    from bot.llm import LLMError, LLMRequestRejected
+
+    # the first request is turned down: nothing was spent, the caller may change the request
+    llm = AnthropicLLM("test-key", max_parallel=2)
+    spent = []
+    llm._on_spend = spent.append
+
+    async def rejected(params, messages, timeout):
+        raise LLMRequestRejected("bad request: tools.1: unknown tool type")
+
+    llm._request_with_retries = rejected
+    with pytest.raises(LLMRequestRejected):
+        asyncio.run(llm.call(model="claude-sonnet-5-5", system="s", user="u", tools=[{"type": "x"}]))
+    assert spent == []
+
+    # the turn was paused and its continuation is turned down: the first step was paid for,
+    # so this is a failed call like any other, not a request the API does not take
+    llm = AnthropicLLM("test-key", max_parallel=2)
+    llm._on_spend = spent.append
+    steps = []
+
+    async def breaks_on_the_way(params, messages, timeout):
+        steps.append(len(messages))
+        if len(steps) == 1:
+            return _message([{"type": "text", "text": "searching"}], "pause_turn")
+        raise LLMRequestRejected("bad request: messages.1: unexpected block")
+
+    llm._request_with_retries = breaks_on_the_way
+    with pytest.raises(LLMError) as caught:
+        asyncio.run(llm.call(model="claude-sonnet-5-5", system="s", user="u", tools=[{"type": "x"}]))
+    assert type(caught.value) is LLMError and str(caught.value).startswith("bad request")
+    assert len(steps) == 2 and len(spent) == 1

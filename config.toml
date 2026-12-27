@@ -105,11 +105,12 @@ questions_per_round = 60
 # A round that is due is expected for this many days after its usual start, and a running
 # round is expected to bring its remaining questions for as long.
 arrival_window_days = 6
-# When a round is split between two budget periods (a round that opens the day before the
-# credit renews), its questions are counted as arriving evenly over this many days from
-# 00:00 UTC of its first day. Of the rounds of 2026-11-30 and 2026-12-14, 33% and 52% of the
-# questions had opened after 24 hours, 95% and 93% after 48 hours; the round of 2026-12-28
-# lists its last question for the 42nd hour.
+# The pace of a round: its questions are counted as arriving evenly over this many days from
+# 00:00 UTC of its first day. Before a budget period ends, no more of a round is expected than
+# can still come at that pace (this matters for a round that opens within two days of the day
+# the credit renews or of the end of a calendar month). Of the rounds of 2026-11-30 and
+# 2026-12-14, 33% and 52% of the questions had opened after 24 hours, 95% and 93% after 48
+# hours; the round of 2026-12-28 lists its last question for the 42nd hour.
 arrival_spread_days = 2.0
 
 [test]

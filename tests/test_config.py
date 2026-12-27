@@ -46,6 +46,23 @@ def test_unknown_floor_tier_is_rejected():
         validate_config(replace(load_config(), floor_tier="no-such-tier"))
 
 
+def test_round_settings_that_would_divide_by_zero_or_never_end_are_rejected():
+    from dataclasses import replace
+
+    import pytest
+
+    from bot.config import validate_config
+
+    for bad in (
+        {"minibench_arrival_spread_days": 0.0},
+        {"minibench_arrival_spread_days": -1.0},
+        {"minibench_arrival_window_days": 0},
+        {"minibench_round_days": 0},
+    ):
+        with pytest.raises(ValueError):
+            validate_config(replace(load_config(), **bad))
+
+
 def test_repository_variables_that_are_not_numbers_are_ignored(monkeypatch, capsys):
     base = load_config()
     for raw in ("100 USD", "100,5", "-1", "nan", "inf"):

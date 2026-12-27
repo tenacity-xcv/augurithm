@@ -245,6 +245,10 @@ def validate_config(cfg: Config) -> None:
         raise ValueError("config: need 0 < p_min < p_max < 1")
     if not (1 <= cfg.cycle_day <= 28):
         raise ValueError("config: cycle_day must be between 1 and 28")
+    if cfg.minibench_arrival_window_days <= 0 or cfg.minibench_arrival_spread_days <= 0:
+        raise ValueError("config: [minibench] arrival_window_days and arrival_spread_days must be positive")
+    if cfg.minibench_round_days <= 0:
+        raise ValueError("config: [minibench] round_days must be positive")
     if cfg.monthly_budget_usd < 0:
         raise ValueError("config: monthly_budget_usd must not be negative")
     if cfg.calendar_month_limit_usd < 0:

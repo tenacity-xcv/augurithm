@@ -13,8 +13,9 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   fetch now bypasses the cache (`use_cache: false`, tool version `web_fetch_20260309`),
   called by the model directly as before. Searches, the limit of text per page, the
   number of fetches, models, prompts and costs per token are unchanged. Should the API
-  reject the request, the research is repeated at once with the first version of the
-  tool instead of failing. Tried on the day of the change with ten pages of the kind
+  turn the request down before running it, the research is repeated at once with the
+  first version of the tool instead of failing (a call that breaks after its first step
+  has been paid for and is not repeated). Tried on the day of the change with ten pages of the kind
   the questions resolve on, each opened first with the cached fetch and then with the
   fresh one: the cached fetch returned stored copies for eight of them, between three
   hours and thirteen months old (two price histories whose newest rows were one and
@@ -27,21 +28,40 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   the copy was retrieved, and whether the pages were read fresh. `python -m bot.analyze`
   has a new section on this (8): what the reports say about pages they could not use,
   how often the research asked for the page that the resolution criteria name and got
-  it, the error codes, how many pages were cut at the limit of text per page, and how
-  old the copies were. Up to this day the research asked for exactly the named page on
-  115 of the 193 questions that name one; 21 reports (9%) say that a page was cut off
-  and 21 (9%) that an address was refused. These are left as they are until measured.
+  it, the error codes, the sizes of the pages with a lower and an upper bound for the
+  number cut at the limit of text per page (the limit counts tokens: a page of figures
+  reaches it at about 8,500 characters, a page of prose at about 24,000), and how old
+  the copies were. Up to this day the research asked for exactly the named page on 115
+  of the 193 questions that name one; 17 reports (7%) say that a page was cut off and
+  14 (6%) that an address was refused, counting only sentences that speak of a page or
+  of the fetch (the same words are also said of the news). These are left as they are
+  until measured.
 - Leaderboards (no effect on forecasts): the record of a tournament now carries what the
   tournament says about its own course (start, last close of a question, number of
-  questions). The fall season lists 306 questions, and its last question closes on
-  2026-12-30.
-- Budget brake (planning): a MiniBench round that opens the day before the credit renews
-  is now counted by half in the old budget period (`arrival_spread_days = 2`, from 00:00
-  UTC of the round's first day). Until now the brake spread a round evenly over six days
-  from the hour at which the round before had begun, and so expected 10 of the 60
-  questions or fewer on the first day; in the rounds so far 20 and 31 questions opened
-  within the first 24 hours. This matters for the rounds of 2027-02-08, 2027-03-08 and
-  2027-05-31; nothing changes for a round that lies within one budget period.
+  questions), and the status page shows the close of the last question listed next to
+  the end of forecasting that the tournament names. The fall season lists 306 questions,
+  and its last question closes on 2026-12-30.
+- Budget brake (planning): of a MiniBench round the brake now expects, before a budget
+  period ends, only what can arrive by then at the pace of a round: a round opens at
+  00:00 UTC of its first day and its 60 questions come within about two days
+  (`arrival_spread_days = 2`; in the two rounds on record 20 and 31 questions had opened
+  after 24 hours, 57 and 56 after 48). One rule covers a round that has not opened yet,
+  one that is due and one that is running. Until now a round that had not begun was
+  spread evenly over six days from the hour at which the round before had begun (ten
+  questions or fewer expected on its first day), and from its first question on the
+  whole rest of the round was expected before the period ended. With the credit
+  renewing one day into a round, that put the questions of the first day on the
+  cheapest configuration while the money kept for the rest of the round expired.
+  Replayed with the arrival times of both rounds, three season questions a day and
+  20 USD left a week before the renewal: before, 20 and 18 questions on the standard
+  configuration, 21 and 31 on the cheapest, about 8 USD unused; now 23 and 19 on the
+  standard one, the others on the lean one, none on the cheapest, 4 and 2 USD unused.
+  The estimate changes when a period ends within six days of a round's opening: within
+  two days the round is counted in part (first on 2027-02-08, then 2027-03-08 and
+  2027-05-31); otherwise it is now counted in full where it was counted in part (the
+  round of 2026-12-28: 60 questions expected before the calendar month ends instead of
+  39; the configurations chosen for that round are the same either way). The settings
+  of the round calendar are checked when the configuration is read.
 
 ## 2026-12-24: forecasts can be replayed on resolved questions (no effect on forecasts)
 

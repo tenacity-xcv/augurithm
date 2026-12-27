@@ -78,6 +78,12 @@ def test_the_course_of_the_season_is_kept_and_shown():
                                         "latest_scheduled_resolve_time": "2027-01-08T00:00:00Z"}}
     text = standing.lines({"boards": {"season": s}})[0]
     assert "340 questions listed, forecasting ends 2027-01-04; the bot is number 4" in text
+    # the close of the last question listed is a day of its own, shown first; one day is said once
+    s["season"]["timeline"]["last_spot_scoring_time"] = "2026-12-30T12:00:00Z"
+    text = standing.lines({"boards": {"season": s}})[0]
+    assert "340 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-04; the bot" in text
+    s["season"]["timeline"]["last_spot_scoring_time"] = "2027-01-04T09:00:00Z"
+    assert "340 questions listed, the last one listed closes 2027-01-04; the bot" in standing.lines({"boards": {"season": s}})[0]
     # a project that says nothing about its course changes nothing
     assert standing.summarize({"id": 5}, BOARD, 7, None)["season"] == {}
     assert "questions listed" not in standing.lines({"boards": {"round": standing.summarize({"id": 5}, BOARD, 7, None)}})[0]

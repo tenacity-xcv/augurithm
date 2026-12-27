@@ -381,6 +381,81 @@ def test_a_round_that_opens_the_day_before_the_budget_renews_is_counted_by_half(
     assert brake.expected_rounds(mb, records, now, dt(2027, 2, 8)) == pytest.approx(0.0)
 
 
+def test_on_the_first_day_of_a_split_round_only_what_can_still_come_is_expected(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    until = dt(2027, 2, 9)  # the credit renews one day into the round of Monday 2027-02-08
+    for hour, minute in ((1, 30), (17, 45)):  # the hour at which the round before began
+        records = _round(mb.key, dt(2027, 1, 25, hour, minute))
+        # before the first question: what fits between now and the end of the cycle at the
+        # pace of a round (60 questions in two days), whatever the hour of the round before
+        assert brake.expected_rounds(mb, records, dt(2027, 2, 8, 0, 0), until) == pytest.approx(30.0)
+        assert brake.expected_rounds(mb, records, dt(2027, 2, 8, 12, 0), until) == pytest.approx(15.0)
+        assert brake.expected_rounds(mb, records, dt(2027, 2, 8, 18, 0), until) == pytest.approx(7.5)
+        # the same rule once questions of the round have been seen: no jump to the whole round
+        seen = records + [
+            {"tournament": mb.key, "first_seen": iso(dt(2027, 2, 8, 18, 0) + timedelta(minutes=10 * i))}
+            for i in range(3)
+        ]
+        assert brake.expected_rounds(mb, seen, dt(2027, 2, 8, 18, 30), until) == pytest.approx(60 * 5.5 / 48)
+        # in the new cycle the rest of the round is expected in full, then the round of
+        # 02-22 and half of the round of 03-08 (the cycle ends one day into it again)
+        assert brake.expected_rounds(mb, seen, dt(2027, 2, 9, 0, 30), dt(2027, 3, 9)) == pytest.approx(57 + 60 + 30)
+
+
+def test_a_running_round_is_expected_in_full_while_the_period_is_long_enough(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    start = dt(2026, 12, 28, 3, 0)
+    records = [{"tournament": mb.key, "first_seen": iso(start + timedelta(minutes=30 * i))} for i in range(10)]
+    now = start + timedelta(hours=6)
+    # two days or more to the end of the period: the 50 that are missing
+    assert brake.expected_rounds(mb, records, now, now + timedelta(days=2)) == pytest.approx(50.0)
+    assert brake.expected_rounds(mb, records, now, dt(2027, 1, 1)) == pytest.approx(50.0)
+    # less than that: what can still come, and never more than is missing
+    assert brake.expected_rounds(mb, records, now, now + timedelta(hours=12)) == pytest.approx(15.0)
+    almost_done = records + [{"tournament": mb.key, "first_seen": iso(start + timedelta(hours=5, minutes=i))} for i in range(47)]
+    assert brake.expected_rounds(mb, almost_done, now, now + timedelta(hours=12)) == pytest.approx(3.0)
+    # a period that has ended expects nothing
+    assert brake.expected_rounds(mb, records, now, now - timedelta(hours=1)) == pytest.approx(0.0)
+
+
+def test_calendar_round_is_limited_by_the_end_of_the_period_too(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    # nothing on record: 2027-02-08 is a round start by the configured calendar
+    assert brake.expected_rounds(mb, [], dt(2027, 2, 8, 12), dt(2027, 2, 9)) == pytest.approx(15.0)
+    # a long period: the running round by the calendar, the next one and half of the third
+    assert brake.expected_rounds(mb, [], dt(2027, 2, 8, 12), dt(2027, 3, 9)) == pytest.approx(60 * (1 - 12 / 144) + 60 + 30)
+
+
+def test_first_day_of_a_split_round_gets_the_standard_configuration(tmp_path):
+    """The credit renews one day into a round. The questions of that first day get the floor
+    tier when the money pays it for what can still come before midnight, and the money
+    is not kept for questions that arrive in the new cycle."""
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    for i, rec in enumerate(_round(mb.key, dt(2027, 1, 25, 17, 45))):
+        state.save_question({"question_id": 7000 + i, "status": "forecasted", **rec})
+    spend(state, dt(2027, 1, 20), 88.0)  # 12 USD left for the first day of the round
+    first = dt(2027, 2, 8, 17, 45)
+    tiers = []
+    for i in range(20):  # 20 questions before midnight, as on 2026-11-30
+        when = first + timedelta(minutes=18 * i)
+        state.save_question({"question_id": 8000 + i, "tournament": mb.key, "first_seen": iso(when), "status": "new"})
+        plan = brake.plan(mb.key, when + timedelta(minutes=5))
+        assert not plan.stop
+        cost = brake.expected_tier_costs()[plan.tier.name]
+        spend(state, when + timedelta(minutes=5), cost)
+        state.save_question(
+            {"question_id": 8000 + i, "tournament": mb.key, "first_seen": iso(when), "status": "forecasted",
+             "tier": plan.tier.name, "cost_usd": cost}
+        )
+        tiers.append(plan.tier.name)
+    assert tiers == [cfg.floor_tier] * 20
+    assert brake.remaining(dt(2027, 2, 8, 23, 59)) >= 0.0
+
+
 def test_first_question_of_a_late_round_is_counted_like_any_new_round(tmp_path):
     cfg, state, brake = make(tmp_path, cycle_day=9)
     mb = cfg.tournament("minibench")

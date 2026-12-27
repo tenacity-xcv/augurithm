@@ -229,15 +229,22 @@ class Brake:
         The current round is detected from the data (a burst after a quiet gap). Only
         if nothing has been seen yet does the configured calendar decide. The next
         rounds are expected every `round_days` after the start of the latest one.
+
+        A round opens at 00:00 UTC of its first day and its questions come over the
+        `arrival_spread_days` after that. Of every round, whether it has not opened yet,
+        is due or is running, no more is expected before `until` than can come in the
+        time that is left at that pace.
         """
         cfg = self.cfg
         per_round = float(cfg.minibench_questions_per_round)
         window = timedelta(days=cfg.minibench_arrival_window_days)
-        # how fast a round's questions come once it has opened (for a round that is split
-        # between two budget periods)
         spread = timedelta(days=cfg.minibench_arrival_spread_days)
         round_len = timedelta(days=cfg.minibench_round_days)
         arrivals = self._arrivals(records, tournament)
+
+        def can_still_come(start: datetime) -> float:
+            """Share of a round that can arrive between `start` and `until`."""
+            return min(1.0, max(0.0, (until - start) / spread))
 
         expected = 0.0
         if arrivals:
@@ -250,7 +257,8 @@ class Brake:
                 cluster_start = earlier
                 count += 1
             if now - cluster_start < window:
-                expected += max(0.0, per_round - count)
+                # the rest of the running round
+                expected += max(0.0, min(per_round - count, per_round * can_still_come(now)))
             next_start = cluster_start + round_len
             while next_start <= now:
                 # A round that is due and has not shown a question yet is most likely
@@ -258,23 +266,22 @@ class Brake:
                 # stays away, and give it up once its arrival window has passed.
                 overdue = now - next_start
                 if overdue < window:
-                    still_possible = min(1.0, max(0.0, (until - now) / spread))
-                    expected += per_round * min(1.0 - overdue / window, still_possible)
+                    expected += per_round * min(1.0 - overdue / window, can_still_come(now))
                 next_start += round_len
         else:
             start_day = self._config_round_start(now.date())
             current_start = datetime(start_day.year, start_day.month, start_day.day, tzinfo=UTC)
             if now - current_start < window:
                 share_left = 1.0 - (now - current_start) / window
-                expected += per_round * share_left
+                expected += per_round * min(share_left, can_still_come(now))
             next_start = current_start + round_len
 
         while next_start < until:
-            # A round opens at 00:00 UTC of its first day; its first question has come at any
-            # hour of that day, whatever the hour was in the round before.
+            # The first question of a round has come at any hour of its first day, whatever
+            # the hour was in the round before: the day counts from 00:00 UTC, and from now
+            # once it has begun.
             opens = next_start.replace(hour=0, minute=0, second=0, microsecond=0)
-            share = min(1.0, (until - opens) / spread)
-            expected += per_round * share
+            expected += per_round * can_still_come(max(opens, now))
             next_start += round_len
         return expected
 

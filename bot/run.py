@@ -767,6 +767,7 @@ def cmd_check(args: argparse.Namespace) -> int:
 
         meta = {"qid": None, "tournament": "test", "tier": "check", "stage": "check"}
         listing = "\n".join(args.pages)
+        failed = 0
         # the cached fetch first: once a page has been read fresh, the cache holds that copy
         for label, fresh in (("cached", False), ("fresh", True)):
             try:
@@ -776,15 +777,16 @@ def cmd_check(args: argparse.Namespace) -> int:
                            "page: its address, and the most recent date or time that the page's own content shows "
                            "(or that you could not tell). Do not search.",
                     user=f"The time now is {iso(utcnow())}. Pages:\n{listing}",
-                    effort="low", tools=web_tools(0, len(args.pages), fresh_pages=fresh), max_tokens=3000,
+                    effort="low", tools=web_tools(0, len(args.pages), fresh_pages=fresh), max_tokens=8000,
                     timeout=240, meta=meta,
                 )
                 print(f"pages {label}: fetches={r.fetches}")
                 print(f"pages {label}: usage={r.usage.as_dict()}, cost=${r.usd:.4f}, answer={' / '.join(r.text.split(chr(10)))[:1500]!r}")
             except Exception as exc:  # noqa: BLE001
+                failed += 1
                 print(f"pages {label}: FAILED {type(exc).__name__}: {str(exc)[:300]}")
         ctx.state.sync("page check")
-        return 0
+        return 1 if failed else 0
 
     if getattr(args, "pages", None):
         return asyncio.run(pages())

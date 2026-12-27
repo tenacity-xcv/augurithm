@@ -268,6 +268,15 @@ def _show_text(q: Q, final: Final, runs: list[Run], research: Research) -> str:
         lines.append(f"      search: {query[:120]}")
     for url in research.fetched[:6]:
         lines.append(f"      fetch: {url[:160]}")
+    # what came back for each page, and whether the provider's cache was bypassed
+    how = {True: "read fresh", False: "from the provider's cache (the API did not take the fresh fetch)"}
+    lines.append("      pages: " + how.get(research.fresh_pages, "no research"))
+    for fetch in research.fetches[:8]:
+        outcome = "ok" if fetch.get("ok") else f"error {fetch.get('error')}"
+        lines.append(
+            f"      page {outcome}, {fetch.get('chars', 0)} chars, retrieved {fetch.get('retrieved_at') or '-'}: "
+            f"{str(fetch.get('url'))[:140]}"
+        )
     lines.append("    report excerpt: " + " ".join(research.report.split())[:1200])
     main = next((r for r in runs if r.ok), None)
     if main:

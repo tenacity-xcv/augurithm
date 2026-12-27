@@ -30,6 +30,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
+from .llm import MAX_FETCH_TOKENS
+
 UNRESOLVED = {"", "annulled", "ambiguous", "none", "null"}
 CONTINUOUS = ("numeric", "discrete", "date")
 # Tournament points per unit of log score. Metaculus halves the log score of continuous
@@ -48,27 +50,42 @@ CALIBRATION_EDGES = [0.0, 0.05, 0.15, 0.30, 0.50, 0.70, 0.85, 0.95, 1.0000001]
 EPS = 1e-9
 # What a research report says about pages it could not use, as a rough count: the words of a
 # report, not what the page fetch itself returned (that is recorded since 2026-12-27).
+# What a research report says about the pages it tried to read: a pattern, and words of which
+# one must stand in the same sentence. Reports also speak of news ("refused to sign", "output
+# was cut"), prices and polls ("stale"), and search results carry an age of their own.
 REPORT_SAYS = {
-    "a page was an old copy": r"stale|cached|\bcache\b|older (?:copy|version|snapshot)|old(?:er)? snapshot",
-    "a page was cut off": r"truncat|cut off|was cut\b",
-    "an address was refused": r"refus|not allowed|not permitted|only (?:opens|accepts) URLs",
+    "a page was an old copy": (
+        r"stale|cached|\bcache\b|older (?:copy|version|snapshot)|old(?:er)? snapshot",
+        r"fetch|page|copy|returned|version|snapshot",
+    ),
+    "a page was cut off": (
+        r"truncat|cut off",
+        r"fetch|page|output|table|rows?\b|text|loaded|file|pdf|csv|snippet|tool",
+    ),
+    "an address was refused": (
+        r"refus|not allowed|not permitted|only (?:opens|accepts) URLs",
+        r"fetch|page|url|address|tool|link|site",
+    ),
     "a page could not be opened or read": (
         r"could not (?:open|read|load|access|fetch|retrieve)|couldn.t (?:open|read|load|access|fetch)|"
-        r"unable to (?:open|read|load|access|fetch|retrieve)|failed to load|did not load"
+        r"unable to (?:open|read|load|access|fetch|retrieve)|failed to load|did not load",
+        None,
     ),
 }
-# A sentence about age counts only if it speaks of a page that was opened: search results
-# carry an age of their own, and "stale" is also said of prices and polls.
-AGE_LABEL = "a page was an old copy"
-PAGE_WORDS = re.compile(r"fetch|page|copy|returned|version|snapshot", re.IGNORECASE)
 URL_RE = re.compile(r"https?://[^\s\)\]>\"'`]+")
 
 
 def report_says(report: str, label: str) -> bool:
-    """True if one sentence of the report says what the label names."""
-    rx = re.compile(REPORT_SAYS[label], re.IGNORECASE)
-    sentences = re.split(r"(?<=[.!?])\s+|\n", report or "")
-    return any(rx.search(s) and (label != AGE_LABEL or PAGE_WORDS.search(s)) for s in sentences)
+    """True if one sentence of the report says what the label names. Addresses are left out
+    of the sentence first: their words are not the report's."""
+    pattern, context = REPORT_SAYS[label]
+    rx = re.compile(pattern, re.IGNORECASE)
+    near = re.compile(context, re.IGNORECASE) if context else None
+    for sentence in re.split(r"(?<=[.!?])\s+|\n", report or ""):
+        sentence = URL_RE.sub(" ", sentence)
+        if rx.search(sentence) and (near is None or near.search(sentence)):
+            return True
+    return False
 
 
 # ------------------------------------------------------------------------- loading
@@ -469,11 +486,13 @@ def _hours_old(fetch: dict[str, Any], rec: dict[str, Any]) -> float | None:
     try:
         got = datetime.fromisoformat(str(fetch["retrieved_at"]).replace("Z", "+00:00"))
         ran = datetime.fromisoformat(str(rec.get("last_attempt") or rec.get("forecast_ts")).replace("Z", "+00:00"))
+        if got.tzinfo is None:
+            got = got.replace(tzinfo=timezone.utc)
+        if ran.tzinfo is None:
+            ran = ran.replace(tzinfo=timezone.utc)
+        return max(0.0, (ran - got).total_seconds() / 3600)
     except (KeyError, ValueError, TypeError):
         return None
-    if got.tzinfo is None:
-        got = got.replace(tzinfo=timezone.utc)
-    return max(0.0, (ran - got).total_seconds() / 3600)
 
 
 def _research_pages(records: list[dict[str, Any]]) -> list[str]:
@@ -521,7 +540,7 @@ def _research_pages(records: list[dict[str, Any]]) -> list[str]:
         recorded = [(d, urls) for _r, d, urls in named if (d.get("research") or {}).get("fetches")]
         got = sum(
             1 for d, urls in recorded
-            if any(f.get("ok") and f.get("url") in urls for f in d["research"]["fetches"])
+            if any(isinstance(f, dict) and f.get("ok") and f.get("url") in urls for f in d["research"]["fetches"])
         )
         got_text = f"{got} of {len(recorded)} with recorded fetches" if recorded else "not recorded"
         share = f" ({asked / len(named):.0%})" if named else ""
@@ -547,11 +566,15 @@ def _research_pages(records: list[dict[str, Any]]) -> list[str]:
     sizes = sorted(int(f["chars"]) for f, _r in fetches if f.get("ok") and isinstance(f.get("chars"), int)
                    and str(f.get("media_type") or "text").startswith("text"))
     if sizes:
-        largest = sizes[-1]
-        at_limit = sum(1 for c in sizes if c >= 0.97 * largest)
-        add(f"- Text per page returned, in characters: median {statistics.median(sizes):,.0f}, "
-            f"largest {largest:,}; {at_limit} of {len(sizes)} pages are within 3% of the largest. Several pages "
-            "of the same largest size mean that they were cut at the limit for a page (`max_content_tokens`).")
+        # characters per token: about 1.4 for a page of figures, about 4 for prose
+        may_be_cut = sum(1 for c in sizes if c >= 1.3 * MAX_FETCH_TOKENS)
+        surely_cut = sum(1 for c in sizes if c >= 3.8 * MAX_FETCH_TOKENS)
+        add(f"- Text per page returned, in characters: median {statistics.median(sizes):,.0f}, largest {sizes[-1]:,} "
+            f"(n={len(sizes)}). The limit for a page counts tokens ({MAX_FETCH_TOKENS:,}), not characters: a page of "
+            f"figures reaches it at about {1.4 * MAX_FETCH_TOKENS:,.0f} characters, a page of prose at about "
+            f"{4 * MAX_FETCH_TOKENS:,.0f}. Cut at the limit: at least {surely_cut} pages "
+            f"({surely_cut / len(sizes):.0%}, as long as prose at the limit), at most {may_be_cut} "
+            f"({may_be_cut / len(sizes):.0%}, as long as figures at the limit).")
     ages = [a for a in (_hours_old(f, r) for f, r in fetches if f.get("ok")) if a is not None]
     if ages:
         add(f"- Age of the copy when the research ran: {sum(1 for a in ages if a > 1) / len(ages):.0%} older than an hour, "

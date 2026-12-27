@@ -225,10 +225,18 @@ def lines(result: dict[str, Any] | None) -> list[str]:
             + (", final" if b.get("finalized") else ", running")
         )
         course = b.get("season") or {}
+        # Two different days: the close of the last question that is listed now (what the
+        # budget brake's `questions_until` is set from), and the day the tournament names as
+        # the end of forecasting, which can lie later.
+        timeline = course.get("timeline") if isinstance(course.get("timeline"), dict) else {}
+        last_close = str(timeline.get("last_spot_scoring_time") or "")[:10]
+        named_end = str(course.get("forecasting_end_date") or "")[:10]
         if course.get("questions_count") is not None:
             head += f", {course['questions_count']} questions listed"
-        if course.get("forecasting_end_date"):
-            head += f", forecasting ends {str(course['forecasting_end_date'])[:10]}"
+        if last_close:
+            head += f", the last one listed closes {last_close}"
+        if named_end and named_end != last_close:
+            head += f", forecasting ends {named_end}"
         mine = b.get("mine")
         if not mine:
             out.append(head + "; the bot is not on the leaderboard")

@@ -260,7 +260,33 @@ def test_research_pages_section_counts_reports_and_recorded_fetches():
     assert "| pages from the provider's cache | 2 | 2 | 1 (50%) | not recorded |" in text
     assert "| pages read fresh | 2 | 2 | 1 (50%) | 1 of 2 with recorded fetches |" in text
     assert "| page returned | 2 | 67% |" in text and "| error: url_not_in_prior_context | 1 | 33% |" in text
-    assert "2 of 2 pages are within 3% of the largest" in text
+    # 6,000 tokens are about 24,000 characters of prose and about 8,400 of figures
+    assert "median 23,950, largest 24,000 (n=2)" in text
+    assert "at least 2 pages (100%, as long as prose at the limit), at most 2 (100%, as long as figures at the limit)" in text
     assert "50% older than an hour, 50% older than a day (n=2)" in text
     assert analyze.named_sources({"question": {"resolution_criteria": "per [NASA](https://nasa.gov/blog/). See https://www.metaculus.com/faq/"}}) == ["https://nasa.gov/blog/"]
     assert "No published research reports yet." in "\n".join(analyze._research_pages([]))
+
+
+def test_report_sentences_count_only_when_they_speak_of_a_page():
+    says = analyze.report_says
+    cut, refused, old = "a page was cut off", "an address was refused", "a page was an old copy"
+    # what the research says about its own reading
+    assert says("The fetch was truncated, so I could not count the rows.", cut)
+    assert says("The remainder of the official roster page was cut off.", cut)
+    assert says("The fetch tool refused the URL.", refused)
+    assert says("I could not load it (fetch not permitted).", refused)
+    assert says("The fetch tool only opens URLs that have already appeared in results.", refused)
+    assert says("The page returned was a cached copy of October.", old)
+    # the same words about the world, not about a page
+    assert not says("The size was cut from 1,000 to 800 by reducing the offer.", cut)
+    assert not says("Boston is built to cut off the paint.", cut)
+    assert not says("A meeting in October was cut short.", cut)
+    assert not says("Both members refused to sign the letter.", refused)
+    assert not says("Refusals do not count.", refused)
+    assert not says("The poll is stale by now.", old)
+    # words inside an address are not the report's words
+    assert not says("One source: https://example.org/the-market-refused-to-pay-page.", refused)
+    assert not says("Argentina refusing to join (https://example.org/news/page).", refused)
+    # the fourth label needs no second word
+    assert says("I could not open the archive.", "a page could not be opened or read")

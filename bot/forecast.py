@@ -13,7 +13,16 @@ from typing import Any
 
 from . import parsing, prompts
 from .config import Config, ForecasterSpec, ResearchSpec
-from .llm import LLMError, LLMRefusal, LLMResult, LLMTransientError, LLMTruncated, ProviderBlockedError, web_tools
+from .llm import (
+    LLMError,
+    LLMRefusal,
+    LLMRequestRejected,
+    LLMResult,
+    LLMTransientError,
+    LLMTruncated,
+    ProviderBlockedError,
+    web_tools,
+)
 from .numeric import NumericError, percentiles_to_cdf
 from .questions import Q
 from .state import trace_without_message
@@ -189,10 +198,11 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
     total_usd = 0.0
     started = time.monotonic()
     retried_without_search = False
-    fresh_pages = True
-    queue = list(attempts)
+    # each attempt reads pages fresh (past the provider's cache) unless the API has turned
+    # down exactly that request
+    queue = [(attempt, True) for attempt in attempts]
     while queue:
-        attempt = queue.pop(0)
+        attempt, fresh_pages = queue.pop(0)
         model = cfg.model_id(attempt.model)
         try:
             result: LLMResult = await llm.call(
@@ -213,12 +223,12 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
         except (LLMTransientError, LLMRefusal, LLMTruncated, LLMError) as exc:
             last_error = f"{type(exc).__name__}: {str(exc)[:160]}"
             logger.warning("research with %s failed: %s: %s", attempt.model, type(exc).__name__, str(exc)[:300])
-            if fresh_pages and type(exc) is LLMError and str(exc).startswith("bad request"):
-                # The API turned the request down as it stands. The one part of it that is not
-                # as old as the bot is the page fetch that bypasses the cache: go on with the
-                # first version of that tool rather than without research.
-                fresh_pages = False
-                queue.insert(0, attempt)
+            if fresh_pages and isinstance(exc, LLMRequestRejected):
+                # The API turned the request down as it stands, before anything was spent. The
+                # one part of it that is not as old as the bot is the page fetch that bypasses
+                # the cache: go on with the first version of that tool rather than without
+                # research.
+                queue.insert(0, (attempt, False))
                 logger.warning("research: the request was rejected; trying again with the cached page fetch")
             continue
         total_usd += result.usd
@@ -234,7 +244,7 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
             if not result.search_queries and not retried_without_search:
                 # the model answered without searching (cheap failure): give the same model one more try
                 retried_without_search = True
-                queue.insert(0, attempt)
+                queue.insert(0, (attempt, fresh_pages))
             continue
         return Research(
             ok=True,

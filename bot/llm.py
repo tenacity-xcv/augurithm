@@ -21,12 +21,19 @@ WEB_SEARCH_TOOL = "web_search_20250305"
 # as the fallback, should the API not take the newer one.
 WEB_FETCH_TOOL = "web_fetch_20260309"
 WEB_FETCH_TOOL_CACHED = "web_fetch_20250910"
+# The most text of one page that a fetch hands to the model, in tokens. Measured 2026-12-27:
+# a page of prose reaches the limit at about 24,000 characters, a page of figures at about 8,500.
+MAX_FETCH_TOKENS = 6000
 MAX_PAUSE_CONTINUATIONS = 4
 MAX_TRANSIENT_RETRIES = 3
 
 
 class LLMError(Exception):
     """A call failed in a way that retrying the same call will not fix."""
+
+
+class LLMRequestRejected(LLMError):
+    """The API turned the request down as it stands (400), before any step of it ran."""
 
 
 class LLMTransientError(LLMError):
@@ -160,8 +167,12 @@ def fetch_outcome(block: Any, calls: dict[str, str]) -> dict[str, Any]:
     if code:
         out["error"] = str(code)
         return out
-    out["ok"] = True
     document = _block_get(inner, "content")
+    if document is None and _block_get(inner, "type") != "web_fetch_result":
+        # neither a page nor an error code: not counted as a page that was read
+        out["error"] = "unknown_shape"
+        return out
+    out["ok"] = True
     source = _block_get(document, "source") if document is not None else None
     if source is not None:
         data = _block_get(source, "data")
@@ -188,7 +199,7 @@ def wrong_tool_reply(name: str) -> str:
 
 
 def web_tools(
-    max_searches: int, max_fetches: int, max_fetch_tokens: int = 6000, *, fresh_pages: bool = True
+    max_searches: int, max_fetches: int, max_fetch_tokens: int = MAX_FETCH_TOKENS, *, fresh_pages: bool = True
 ) -> list[dict[str, Any]]:
     """The search and the page fetch as the API runs them. With `fresh_pages` a page is read as
     it is now instead of from the provider's cache; without it the first version of the tool is
@@ -264,8 +275,15 @@ class AnthropicLLM:
 
         result = LLMResult(text="", stop_reason="", model=model, usage=Usage(), usd=0.0)
         texts: list[str] = []
-        for _ in range(MAX_PAUSE_CONTINUATIONS + 1):
-            message = await self._request_with_retries(params, messages, timeout)
+        for step in range(MAX_PAUSE_CONTINUATIONS + 1):
+            try:
+                message = await self._request_with_retries(params, messages, timeout)
+            except LLMRequestRejected as exc:
+                if step:
+                    # an earlier step of this call went through (and was paid for): the
+                    # request as such is fine, the turn broke on the way
+                    raise LLMError(str(exc)) from exc
+                raise
             usage = usage_from_message(message)
             usd = cost_usd(model, usage)
             result.usage.add(usage)
@@ -346,7 +364,7 @@ class AnthropicLLM:
                         "credit",
                         usage_limit="usage limit" in text,
                     ) from exc
-                raise LLMError(f"bad request: {_error_text(exc)[:300]}") from exc
+                raise LLMRequestRejected(f"bad request: {_error_text(exc)[:300]}") from exc
             except anthropic.APIStatusError as exc:
                 if exc.status_code == 402:
                     raise ProviderBlockedError(
