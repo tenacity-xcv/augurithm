@@ -159,6 +159,8 @@ def detail_record(
             "seconds": round(research.seconds, 1),
             "queries": research.queries,
             "fetched": research.fetched,
+            "fetches": research.fetches,
+            "fresh_pages": research.fresh_pages,
             "n_sources": research.n_sources,
             "report": research.report,
             "error": research.error,

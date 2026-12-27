@@ -2,6 +2,33 @@
 
 Significant changes to how the bot forecasts, newest first. Dates are UTC.
 
+## 2026-12-27: research reads pages as they are now, not the provider's stored copy
+
+- Research (repair): the API's page fetch answers from a cache unless told otherwise, and
+  that copy can be weeks old. In 43 of the 228 research reports written up to this day
+  (19%), the research model itself said that a page it had opened was an old copy: weather
+  outlooks of late October fetched in mid-December, price histories that ended two or
+  three weeks earlier, a blog index without its newest posts. Where it noticed, it fell
+  back on search snippets; where it did not, it reported old figures as current. The
+  fetch now bypasses the cache (`use_cache: false`, tool version `web_fetch_20260309`),
+  called by the model directly as before. Searches, the limit of text per page, the
+  number of fetches, models, prompts and costs per token are unchanged. Should the API
+  reject the request, the research is repeated at once with the first version of the
+  tool instead of failing.
+- Records (no effect on forecasts): the details of a forecast now say what each page
+  fetch returned: the address, success or the error code, the size of the text and when
+  the copy was retrieved, and whether the pages were read fresh. `python -m bot.analyze`
+  has a new section on this (8): what the reports say about pages they could not use,
+  how often the research asked for the page that the resolution criteria name and got
+  it, the error codes, how many pages were cut at the limit of text per page, and how
+  old the copies were. Up to this day the research asked for exactly the named page on
+  115 of the 193 questions that name one; 21 reports (9%) say that a page was cut off
+  and 21 (9%) that an address was refused. These are left as they are until measured.
+- Leaderboards (no effect on forecasts): the record of a tournament now carries what the
+  tournament says about its own course (start, last close of a question, number of
+  questions). The fall season lists 306 questions, and its last question closes on
+  2026-12-30.
+
 ## 2026-12-24: forecasts can be replayed on resolved questions (no effect on forecasts)
 
 - Analysis: `python -m bot.bench replay` writes, for resolved questions, the bot's

@@ -35,6 +35,10 @@ class Research:
     fetched: list[str] = field(default_factory=list)
     n_sources: int = 0
     error: str | None = None
+    # what each page fetch returned (address, ok or error code, size, time of retrieval)
+    fetches: list[dict[str, Any]] = field(default_factory=list)
+    # False if the API did not take the fetch that bypasses the cache and the first version ran
+    fresh_pages: bool | None = None
 
 
 @dataclass
@@ -185,6 +189,7 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
     total_usd = 0.0
     started = time.monotonic()
     retried_without_search = False
+    fresh_pages = True
     queue = list(attempts)
     while queue:
         attempt = queue.pop(0)
@@ -195,7 +200,7 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
                 system=prompts.RESEARCH_SYSTEM,
                 user=question_block(q, now) + "\n\n" + search_budget_line(attempt),
                 effort=attempt.effort,
-                tools=web_tools(attempt.max_searches, attempt.max_fetches),
+                tools=web_tools(attempt.max_searches, attempt.max_fetches, fresh_pages=fresh_pages),
                 # With caching switched on, the API caches the search results between the
                 # steps of one research turn instead of charging them in full at every step.
                 cache_user_prompt=True,
@@ -208,6 +213,13 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
         except (LLMTransientError, LLMRefusal, LLMTruncated, LLMError) as exc:
             last_error = f"{type(exc).__name__}: {str(exc)[:160]}"
             logger.warning("research with %s failed: %s: %s", attempt.model, type(exc).__name__, str(exc)[:300])
+            if fresh_pages and type(exc) is LLMError and str(exc).startswith("bad request"):
+                # The API turned the request down as it stands. The one part of it that is not
+                # as old as the bot is the page fetch that bypasses the cache: go on with the
+                # first version of that tool rather than without research.
+                fresh_pages = False
+                queue.insert(0, attempt)
+                logger.warning("research: the request was rejected; trying again with the cached page fetch")
             continue
         total_usd += result.usd
         report = extract_report(result.text)
@@ -233,6 +245,8 @@ async def run_research(llm: Any, cfg: Config, q: Q, spec: ResearchSpec, now: dat
             queries=result.search_queries,
             fetched=result.fetched_urls,
             n_sources=len(result.sources),
+            fetches=result.fetches,
+            fresh_pages=fresh_pages,
         )
     return Research(ok=False, usd=total_usd, seconds=time.monotonic() - started, error=last_error)
 

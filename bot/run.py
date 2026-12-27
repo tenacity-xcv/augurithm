@@ -828,12 +828,16 @@ def cmd_check(args: argparse.Namespace) -> int:
         try:
             r = await ctx.llm.call(
                 model=cfg.model_id("haiku"),
-                system="Use the web search tool once, then answer in one sentence with the source URL.",
-                user="Which day of the week is it today in UTC, according to a web page showing the current date?",
-                effort="low", tools=web_tools(1, 1), max_tokens=3000, timeout=180, meta=meta,
+                system="Use the web search tool once, then open one page with web_fetch, then answer in one "
+                       "sentence with the source URL.",
+                user="Which day of the week is it today in UTC, according to https://www.timeanddate.com/worldclock/timezone/utc "
+                     "or another web page showing the current date?",
+                effort="low", tools=web_tools(1, 2), max_tokens=3000, timeout=180, meta=meta,
             )
             print(f"web tools: ok, searches={r.search_queries}, fetched={r.fetched_urls}, tool_errors={r.tool_errors}, "
                   f"usage={r.usage.as_dict()}, cost=${r.usd:.4f}")
+            # each page fetch: did it work, how much text, and when was the copy retrieved (now, if the cache is bypassed)
+            print(f"web tools page fetches (time now {iso(utcnow())}): {r.fetches}")
             print(f"web tools answer: {r.text.strip()[:200]!r}")
         except Exception as exc:  # noqa: BLE001
             failures += 1

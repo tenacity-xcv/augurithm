@@ -228,3 +228,39 @@ def test_calibration_section_without_continuous_questions(tmp_path):
     report = analyze.build_report(analyze.load_state(tmp_path))
     assert "No resolved numeric, discrete or date questions yet." in report
     assert "No question was forecast by more than one model." in report
+
+
+def test_research_pages_section_counts_reports_and_recorded_fetches():
+    def rec(qid, report, fetched, fetches=None, fresh=None, criteria="See https://data.example.org/latest."):
+        research = {"report": report, "fetched": fetched}
+        if fetches is not None:
+            research["fetches"] = fetches
+        if fresh is not None:
+            research["fresh_pages"] = fresh
+        return {"question_id": qid, "tournament": "minibench", "status": "forecasted", "tier": "T2-single",
+                "last_attempt": "2026-12-28T12:00:00+00:00",
+                "_detail": {"question": {"resolution_criteria": criteria, "fine_print": ""}, "research": research}}
+
+    records = [
+        rec(1, "The fetch returned a stale October copy.", ["https://data.example.org/latest"]),
+        rec(2, "All good.", ["https://other.example.org/"]),
+        rec(3, "I could not open the archive.", ["https://data.example.org/latest", "https://data.example.org/made-up"],
+            fetches=[{"url": "https://data.example.org/latest", "ok": True, "chars": 24000, "media_type": "text/plain",
+                      "retrieved_at": "2026-12-28T12:00:30Z"},
+                     {"url": "https://data.example.org/made-up", "ok": False, "error": "url_not_in_prior_context"}],
+            fresh=True),
+        rec(4, "Fine.", ["https://news.example.org/a"],
+            fetches=[{"url": "https://news.example.org/a", "ok": True, "chars": 23900, "media_type": "text/plain",
+                      "retrieved_at": "2026-12-25T12:00:00Z"}], fresh=True),
+        {"question_id": 5, "tournament": "test", "_detail": {"research": {"report": "stale", "fetched": []}}},
+    ]
+    text = "\n".join(analyze._research_pages(records))
+    assert "| a page was an old copy | 1 (50%) | 0 (0%) |" in text
+    assert "| a page could not be opened or read | 0 (0%) | 1 (50%) |" in text
+    assert "| pages from the provider's cache | 2 | 2 | 1 (50%) | not recorded |" in text
+    assert "| pages read fresh | 2 | 2 | 1 (50%) | 1 of 2 with recorded fetches |" in text
+    assert "| page returned | 2 | 67% |" in text and "| error: url_not_in_prior_context | 1 | 33% |" in text
+    assert "2 of 2 pages are within 3% of the largest" in text
+    assert "50% older than an hour, 50% older than a day (n=2)" in text
+    assert analyze.named_sources({"question": {"resolution_criteria": "per [NASA](https://nasa.gov/blog/). See https://www.metaculus.com/faq/"}}) == ["https://nasa.gov/blog/"]
+    assert "No published research reports yet." in "\n".join(analyze._research_pages([]))

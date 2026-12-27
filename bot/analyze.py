@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import statistics
 import sys
 from collections import defaultdict
@@ -45,6 +46,29 @@ ALT_CLAMPS = [(0.001, 0.999), (0.005, 0.995), (0.01, 0.99), (0.02, 0.98), (0.03,
 LOGIT_FACTORS = [0.7, 0.8, 0.9, 1.1, 1.25, 1.5]
 CALIBRATION_EDGES = [0.0, 0.05, 0.15, 0.30, 0.50, 0.70, 0.85, 0.95, 1.0000001]
 EPS = 1e-9
+# What a research report says about pages it could not use, as a rough count: the words of a
+# report, not what the page fetch itself returned (that is recorded since 2026-12-27).
+REPORT_SAYS = {
+    "a page was an old copy": r"stale|cached|\bcache\b|older (?:copy|version|snapshot)|old(?:er)? snapshot",
+    "a page was cut off": r"truncat|cut off|was cut\b",
+    "an address was refused": r"refus|not allowed|not permitted|only (?:opens|accepts) URLs",
+    "a page could not be opened or read": (
+        r"could not (?:open|read|load|access|fetch|retrieve)|couldn.t (?:open|read|load|access|fetch)|"
+        r"unable to (?:open|read|load|access|fetch|retrieve)|failed to load|did not load"
+    ),
+}
+# A sentence about age counts only if it speaks of a page that was opened: search results
+# carry an age of their own, and "stale" is also said of prices and polls.
+AGE_LABEL = "a page was an old copy"
+PAGE_WORDS = re.compile(r"fetch|page|copy|returned|version|snapshot", re.IGNORECASE)
+URL_RE = re.compile(r"https?://[^\s\)\]>\"'`]+")
+
+
+def report_says(report: str, label: str) -> bool:
+    """True if one sentence of the report says what the label names."""
+    rx = re.compile(REPORT_SAYS[label], re.IGNORECASE)
+    sentences = re.split(r"(?<=[.!?])\s+|\n", report or "")
+    return any(rx.search(s) and (label != AGE_LABEL or PAGE_WORDS.search(s)) for s in sentences)
 
 
 # ------------------------------------------------------------------------- loading
@@ -433,6 +457,109 @@ def _continuous_calibration(resolved: list[tuple[dict[str, Any], dict[str, Any],
 
 
 # -------------------------------------------------------------------------- report
+def named_sources(detail: dict[str, Any]) -> list[str]:
+    """The addresses that a question's resolution criteria and fine print name."""
+    q = detail.get("question") or {}
+    text = f"{q.get('resolution_criteria') or ''} {q.get('fine_print') or ''}"
+    return [u.rstrip(".,;:") for u in URL_RE.findall(text) if "metaculus.com" not in u]
+
+
+def _hours_old(fetch: dict[str, Any], rec: dict[str, Any]) -> float | None:
+    """How old the copy of a page was when the research ran (0 for a page read on the spot)."""
+    try:
+        got = datetime.fromisoformat(str(fetch["retrieved_at"]).replace("Z", "+00:00"))
+        ran = datetime.fromisoformat(str(rec.get("last_attempt") or rec.get("forecast_ts")).replace("Z", "+00:00"))
+    except (KeyError, ValueError, TypeError):
+        return None
+    if got.tzinfo is None:
+        got = got.replace(tzinfo=timezone.utc)
+    return max(0.0, (ran - got).total_seconds() / 3600)
+
+
+def _research_pages(records: list[dict[str, Any]]) -> list[str]:
+    """Did the research read the pages it needed? Questions of all states that have published
+    details, split by how pages were fetched: from the provider's cache (all research up to
+    2026-12-27) or fresh."""
+    lines: list[str] = []
+    add = lines.append
+    add("## 8. Research: the pages it opened")
+    add("")
+    with_report = [
+        (r, r["_detail"]) for r in records
+        if r.get("tournament") != "test" and isinstance(r.get("_detail"), dict)
+        and ((r["_detail"].get("research") or {}).get("report"))
+    ]
+    if not with_report:
+        add("No published research reports yet.")
+        add("")
+        return lines
+    groups = {
+        "pages from the provider's cache": [(r, d) for r, d in with_report if not (d.get("research") or {}).get("fresh_pages")],
+        "pages read fresh": [(r, d) for r, d in with_report if (d.get("research") or {}).get("fresh_pages")],
+    }
+    groups = {name: rows for name, rows in groups.items() if rows}
+    add("What the reports themselves say (share of reports with such a sentence; a rough count by words):")
+    add("")
+    add("| A report says that ... | " + " | ".join(f"{name} (n={len(rows)})" for name, rows in groups.items()) + " |")
+    add("|---|" + "---|" * len(groups))
+    for label in REPORT_SAYS:
+        cells = []
+        for rows in groups.values():
+            hits = sum(1 for _r, d in rows if report_says(d["research"]["report"], label))
+            cells.append(f"{hits} ({hits / len(rows):.0%})")
+        add(f"| {label} | " + " | ".join(cells) + " |")
+    add("")
+
+    add("The page that decides the question (an address named in the resolution criteria or the fine print):")
+    add("")
+    add("| Page fetch | Questions | Criteria name an address | Research asked for exactly that address | ... and got it |")
+    add("|---|---|---|---|---|")
+    for name, rows in groups.items():
+        named = [(r, d, set(named_sources(d))) for r, d in rows]
+        named = [(r, d, urls) for r, d, urls in named if urls]
+        asked = sum(1 for _r, d, urls in named if urls & set((d.get("research") or {}).get("fetched") or []))
+        recorded = [(d, urls) for _r, d, urls in named if (d.get("research") or {}).get("fetches")]
+        got = sum(
+            1 for d, urls in recorded
+            if any(f.get("ok") and f.get("url") in urls for f in d["research"]["fetches"])
+        )
+        got_text = f"{got} of {len(recorded)} with recorded fetches" if recorded else "not recorded"
+        share = f" ({asked / len(named):.0%})" if named else ""
+        add(f"| {name} | {len(rows)} | {len(named)} | {asked}{share} | {got_text} |")
+    add("")
+
+    fetches = [(f, r) for r, d in with_report for f in ((d.get("research") or {}).get("fetches") or []) if isinstance(f, dict)]
+    if not fetches:
+        add("What each page fetch returned is recorded from 2026-12-27 on; none of these questions has such records yet.")
+        add("")
+        return lines
+    add(f"What the page fetches returned ({len(fetches)} fetches on "
+        f"{sum(1 for _r, d in with_report if (d.get('research') or {}).get('fetches'))} questions):")
+    add("")
+    add("| Outcome | Fetches | Share |")
+    add("|---|---|---|")
+    outcomes: dict[str, int] = defaultdict(int)
+    for f, _r in fetches:
+        outcomes["page returned" if f.get("ok") else f"error: {f.get('error') or 'unknown'}"] += 1
+    for label, n in sorted(outcomes.items(), key=lambda kv: (-kv[1], kv[0])):
+        add(f"| {label} | {n} | {n / len(fetches):.0%} |")
+    add("")
+    sizes = sorted(int(f["chars"]) for f, _r in fetches if f.get("ok") and isinstance(f.get("chars"), int)
+                   and str(f.get("media_type") or "text").startswith("text"))
+    if sizes:
+        largest = sizes[-1]
+        at_limit = sum(1 for c in sizes if c >= 0.97 * largest)
+        add(f"- Text per page returned, in characters: median {statistics.median(sizes):,.0f}, "
+            f"largest {largest:,}; {at_limit} of {len(sizes)} pages are within 3% of the largest. Several pages "
+            "of the same largest size mean that they were cut at the limit for a page (`max_content_tokens`).")
+    ages = [a for a in (_hours_old(f, r) for f, r in fetches if f.get("ok")) if a is not None]
+    if ages:
+        add(f"- Age of the copy when the research ran: {sum(1 for a in ages if a > 1) / len(ages):.0%} older than an hour, "
+            f"{sum(1 for a in ages if a > 24) / len(ages):.0%} older than a day (n={len(ages)}).")
+    add("")
+    return lines
+
+
 def build_report(records: list[dict[str, Any]], tournament: str | None = None, worst: int = 10) -> str:
     if tournament:
         records = [r for r in records if r.get("tournament") == tournament]
@@ -654,6 +781,9 @@ def build_report(records: list[dict[str, Any]], tournament: str | None = None, w
     else:
         add("No scored questions yet.")
     add("")
+
+    # ---- 8. research: pages
+    lines.extend(_research_pages(records))
     return "\n".join(lines)
 
 

@@ -12,7 +12,8 @@ kept current; significant changes are dated in [CHANGELOG.md](CHANGELOG.md).
    scheduled events before resolution, history and base rates, forecasts of others
    (prediction markets, odds, official forecasts), and details of the resolution
    criteria that are easy to misread. It reports dated facts with sources and does
-   not forecast.
+   not forecast. Pages are fetched as they are at that moment, not from the API's
+   cache (since 2026-12-27; before that a fetched page could be weeks old).
 3. **Forecast.** The strongest model (`claude-fable-5-2`) receives the question and the
    research report. It writes a short analysis (time left, status quo, base rate, cases
    for each outcome) and a final answer: a probability (binary), a probability per

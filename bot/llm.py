@@ -14,7 +14,13 @@ from .pricing import Usage, cost_usd
 logger = logging.getLogger(__name__)
 
 WEB_SEARCH_TOOL = "web_search_20250305"
-WEB_FETCH_TOOL = "web_fetch_20250910"
+# A page fetch answers from the provider's cache unless told otherwise, and that copy can be
+# weeks old: up to 2026-12-27 more than one research report in five said that a page it had
+# opened was an old copy (weather pages of late October in mid-December, price histories that
+# ended weeks earlier). `use_cache` exists from this tool version on. The first version stays
+# as the fallback, should the API not take the newer one.
+WEB_FETCH_TOOL = "web_fetch_20260309"
+WEB_FETCH_TOOL_CACHED = "web_fetch_20250910"
 MAX_PAUSE_CONTINUATIONS = 4
 MAX_TRANSIENT_RETRIES = 3
 
@@ -56,6 +62,9 @@ class LLMResult:
     fetched_urls: list[str] = field(default_factory=list)
     sources: list[dict[str, str]] = field(default_factory=list)
     tool_errors: list[str] = field(default_factory=list)
+    # one entry per page fetch that came back: address, whether it worked, size, age of the copy
+    fetches: list[dict[str, Any]] = field(default_factory=list)
+    fetch_calls: dict[str, str] = field(default_factory=dict)  # id of a fetch call -> its address
 
 
 SpendCallback = Callable[[dict[str, Any]], None]
@@ -108,6 +117,9 @@ def digest_blocks(content: list[Any], result: LLMResult) -> str:
                 result.search_queries.append(str(tool_input["query"]))
             elif name == "web_fetch" and tool_input.get("url"):
                 result.fetched_urls.append(str(tool_input["url"]))
+                call_id = _block_get(block, "id")
+                if call_id:
+                    result.fetch_calls[str(call_id)] = str(tool_input["url"])
         elif btype == "web_search_tool_result":
             inner = _block_get(block, "content")
             if isinstance(inner, list):
@@ -126,11 +138,42 @@ def digest_blocks(content: list[Any], result: LLMResult) -> str:
                 if code:
                     result.tool_errors.append(f"web_search:{code}")
         elif btype == "web_fetch_tool_result":
-            inner = _block_get(block, "content")
-            code = _block_get(inner, "error_code") if inner is not None else None
-            if code:
-                result.tool_errors.append(f"web_fetch:{code}")
+            outcome = fetch_outcome(block, result.fetch_calls)
+            if outcome.get("error"):
+                result.tool_errors.append(f"web_fetch:{outcome['error']}")
+            result.fetches.append(outcome)
     return "".join(texts)
+
+
+def fetch_outcome(block: Any, calls: dict[str, str]) -> dict[str, Any]:
+    """What one page fetch returned: the address, whether it worked, how much text came back
+    and when the copy was retrieved. Nothing of the page itself is kept."""
+    inner = _block_get(block, "content")
+    if isinstance(inner, list):  # not the documented shape: keep the fact that something came
+        inner = inner[0] if inner else None
+    url = calls.get(str(_block_get(block, "tool_use_id") or "")) or (_block_get(inner, "url") if inner is not None else None)
+    out: dict[str, Any] = {"url": str(url) if url else None, "ok": False}
+    if inner is None:
+        out["error"] = "empty_result"
+        return out
+    code = _block_get(inner, "error_code")
+    if code:
+        out["error"] = str(code)
+        return out
+    out["ok"] = True
+    document = _block_get(inner, "content")
+    source = _block_get(document, "source") if document is not None else None
+    if source is not None:
+        data = _block_get(source, "data")
+        if isinstance(data, str):
+            out["chars"] = len(data)
+        media = _block_get(source, "media_type")
+        if media:
+            out["media_type"] = str(media)
+    retrieved = _block_get(inner, "retrieved_at")
+    if retrieved:
+        out["retrieved_at"] = str(retrieved)
+    return out
 
 
 def wrong_tool_reply(name: str) -> str:
@@ -144,19 +187,28 @@ def wrong_tool_reply(name: str) -> str:
     )
 
 
-def web_tools(max_searches: int, max_fetches: int, max_fetch_tokens: int = 6000) -> list[dict[str, Any]]:
+def web_tools(
+    max_searches: int, max_fetches: int, max_fetch_tokens: int = 6000, *, fresh_pages: bool = True
+) -> list[dict[str, Any]]:
+    """The search and the page fetch as the API runs them. With `fresh_pages` a page is read as
+    it is now instead of from the provider's cache; without it the first version of the tool is
+    used, which every model and every API version takes."""
     tools: list[dict[str, Any]] = []
     if max_searches > 0:
         tools.append({"type": WEB_SEARCH_TOOL, "name": "web_search", "max_uses": int(max_searches)})
     if max_fetches > 0:
-        tools.append(
-            {
-                "type": WEB_FETCH_TOOL,
-                "name": "web_fetch",
-                "max_uses": int(max_fetches),
-                "max_content_tokens": int(max_fetch_tokens),
-            }
-        )
+        fetch: dict[str, Any] = {
+            "type": WEB_FETCH_TOOL if fresh_pages else WEB_FETCH_TOOL_CACHED,
+            "name": "web_fetch",
+            "max_uses": int(max_fetches),
+            "max_content_tokens": int(max_fetch_tokens),
+        }
+        if fresh_pages:
+            fetch["use_cache"] = False
+            # The model calls the tool itself, as before. Left to its default, this version of
+            # the tool is called from code that the model writes, which is another way of working.
+            fetch["allowed_callers"] = ["direct"]
+        tools.append(fetch)
     return tools
 
 
