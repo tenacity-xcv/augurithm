@@ -1028,3 +1028,5 @@
 {"model":"claude-haiku-5-5","qid":null,"stage":"check","tier":"check","tournament":"test","ts":"2026-12-27T09:55:16+00:00","usage":{"cr":0,"cw":0,"fetch":6,"in":25905,"out":1759,"search":0,"think":701},"usd":0.00347}
 {"model":"claude-haiku-5-5","qid":null,"stage":"check","tier":"check","tournament":"test","ts":"2026-12-27T09:57:29+00:00","usage":{"cr":0,"cw":0,"fetch":8,"in":59255,"out":1995,"search":0,"think":810},"usd":0.006923}
 {"model":"claude-haiku-5-5","qid":null,"stage":"check","tier":"check","tournament":"test","ts":"2026-12-27T09:57:42+00:00","usage":{"cr":0,"cw":0,"fetch":8,"in":59128,"out":2503,"search":0,"think":1313},"usd":0.007164}
+{"model":"claude-sonnet-5-5","qid":null,"stage":"check","tier":"check","tournament":"test","ts":"2026-12-27T10:00:37+00:00","usage":{"cr":0,"cw":0,"fetch":3,"in":17983,"out":559,"search":0,"think":0},"usd":0.041556}
+{"model":"claude-sonnet-5-5","qid":null,"stage":"check","tier":"check","tournament":"test","ts":"2026-12-27T10:00:43+00:00","usage":{"cr":0,"cw":0,"fetch":3,"in":18349,"out":456,"search":0,"think":0},"usd":0.041258}
