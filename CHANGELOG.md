@@ -35,6 +35,13 @@ Significant changes to how the bot forecasts, newest first. Dates are UTC.
   tournament says about its own course (start, last close of a question, number of
   questions). The fall season lists 306 questions, and its last question closes on
   2026-12-30.
+- Budget brake (planning): a MiniBench round that opens the day before the credit renews
+  is now counted by half in the old budget period (`arrival_spread_days = 2`, from 00:00
+  UTC of the round's first day). Until now the brake spread a round evenly over six days
+  from the hour at which the round before had begun, and so expected 10 of the 60
+  questions or fewer on the first day; in the rounds so far 20 and 31 questions opened
+  within the first 24 hours. This matters for the rounds of 2027-02-08, 2027-03-08 and
+  2027-05-31; nothing changes for a round that lies within one budget period.
 
 ## 2026-12-24: forecasts can be replayed on resolved questions (no effect on forecasts)
 

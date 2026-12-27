@@ -85,11 +85,16 @@ enabled = true
 weight = 0.5
 model = "poisson"
 prior_per_day = 3.0
-# Last day (UTC) on which the brake expects new questions. The season's announcement
-# says that questions stop opening "a few weeks before January 1, 2027"; the day itself
-# is not published, so this is an estimate that is checked every week against the
-# arrivals (questions still opened on 2026-12-19 and 2026-12-20). Questions that still
-# arrive later are forecast as usual.
+# Last day (UTC) for which the brake sets money aside for new questions of this season;
+# questions that arrive later are forecast as usual, from what is left. The tournament's
+# own record (standing.json on the state branch, "season") lists 306 questions, the last
+# of which closes on 2026-12-30 12:00 UTC; two opened on 2026-12-26 and none on the
+# morning of 2026-12-27. The day is left as it is for the three days that remain: worked
+# through with the brake's own rules, a later day leaves every question answered just
+# the same, but in tight cases gives the cheaper configuration to questions of the
+# MiniBench round that opens on 2026-12-28 instead of to the last questions of this
+# season. The bot joined the season after two thirds of its questions, and its total
+# is unlikely to reach the smallest prize that is paid out.
 questions_until = "2026-12-27"
 
 [minibench]
@@ -97,8 +102,15 @@ questions_until = "2026-12-27"
 round_anchor = "2026-06-01"
 round_days = 14
 questions_per_round = 60
-# Questions of a round arrive within this many days after the round starts.
+# A round that is due is expected for this many days after its usual start, and a running
+# round is expected to bring its remaining questions for as long.
 arrival_window_days = 6
+# When a round is split between two budget periods (a round that opens the day before the
+# credit renews), its questions are counted as arriving evenly over this many days from
+# 00:00 UTC of its first day. Of the rounds of 2026-11-30 and 2026-12-14, 33% and 52% of the
+# questions had opened after 24 hours, 95% and 93% after 48 hours; the round of 2026-12-28
+# lists its last question for the 42nd hour.
+arrival_spread_days = 2.0
 
 [test]
 tournament = "bot-testing-area"

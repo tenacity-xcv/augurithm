@@ -96,6 +96,9 @@ class Config:
     minibench_round_days: int
     minibench_questions_per_round: int
     minibench_arrival_window_days: int
+    # A round's questions are counted as arriving evenly over this many days from 00:00 UTC of
+    # its first day, when a round is split between two budget periods.
+    minibench_arrival_spread_days: float
     test_tournament: str
 
     models: dict[str, str] = field(default_factory=dict)
@@ -220,6 +223,7 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
         minibench_round_days=int(mb["round_days"]),
         minibench_questions_per_round=int(mb["questions_per_round"]),
         minibench_arrival_window_days=int(mb["arrival_window_days"]),
+        minibench_arrival_spread_days=float(mb.get("arrival_spread_days", mb["arrival_window_days"])),
         test_tournament=str(raw["test"]["tournament"]),
         models=dict(raw["models"]),
         tiers=tuple(tiers),

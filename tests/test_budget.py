@@ -322,9 +322,11 @@ def test_rounds_calendar_before_anything_was_seen(tmp_path):
     assert 50 < expected <= 60  # almost the whole round is still to come, the next round starts at the cycle end
     # between rounds nothing is expected until the next round starts
     assert brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 14)) == pytest.approx(0.0)
-    # a round that starts two days before the cycle ends counts partly
-    partly = brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 16))
-    assert partly == pytest.approx(60 * 2 / 6)
+    # a round that opens one day before the cycle ends counts by half: its questions come
+    # within about two days (arrival_spread_days)
+    partly = brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 15))
+    assert partly == pytest.approx(60 * 1 / 2)
+    assert brake.expected_rounds(mb, [], dt(2026, 12, 8), dt(2026, 12, 16)) == pytest.approx(60.0)
 
 
 def test_rounds_follow_the_data_not_the_calendar(tmp_path):
@@ -362,7 +364,21 @@ def test_a_round_that_is_due_but_not_seen_yet_is_still_expected(tmp_path):
     # ... and after that the round is given up
     assert brake.expected_rounds(mb, records, due + timedelta(days=6, hours=1), until) == pytest.approx(0.0)
     # a late round cannot bring more questions than fit before the budget renews
-    assert brake.expected_rounds(mb, records, due + timedelta(hours=16), due + timedelta(hours=16 + 36)) == pytest.approx(60 * 36 / 144)
+    assert brake.expected_rounds(mb, records, due + timedelta(hours=16), due + timedelta(hours=16 + 36)) == pytest.approx(60 * 36 / 48)
+    assert brake.expected_rounds(mb, records, due + timedelta(hours=16), due + timedelta(hours=16 + 12)) == pytest.approx(60 * 12 / 48)
+
+
+def test_a_round_that_opens_the_day_before_the_budget_renews_is_counted_by_half(tmp_path):
+    cfg, state, brake = make(tmp_path, cycle_day=9)
+    mb = cfg.tournament("minibench")
+    # the round before began in the evening; the next one is due on Monday 2027-02-08
+    records = _round(mb.key, dt(2027, 1, 25, 17, 45))
+    now = dt(2027, 2, 1)
+    # the credit renews on 2027-02-09 00:00: one day of the round falls into this cycle,
+    # whatever the hour at which the round before began
+    assert brake.expected_rounds(mb, records, now, dt(2027, 2, 9)) == pytest.approx(30.0)
+    assert brake.expected_rounds(mb, records, now, dt(2027, 2, 10)) == pytest.approx(60.0)
+    assert brake.expected_rounds(mb, records, now, dt(2027, 2, 8)) == pytest.approx(0.0)
 
 
 def test_first_question_of_a_late_round_is_counted_like_any_new_round(tmp_path):

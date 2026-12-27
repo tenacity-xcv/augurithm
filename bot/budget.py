@@ -233,6 +233,9 @@ class Brake:
         cfg = self.cfg
         per_round = float(cfg.minibench_questions_per_round)
         window = timedelta(days=cfg.minibench_arrival_window_days)
+        # how fast a round's questions come once it has opened (for a round that is split
+        # between two budget periods)
+        spread = timedelta(days=cfg.minibench_arrival_spread_days)
         round_len = timedelta(days=cfg.minibench_round_days)
         arrivals = self._arrivals(records, tournament)
 
@@ -255,7 +258,7 @@ class Brake:
                 # stays away, and give it up once its arrival window has passed.
                 overdue = now - next_start
                 if overdue < window:
-                    still_possible = min(1.0, max(0.0, (until - now) / window))
+                    still_possible = min(1.0, max(0.0, (until - now) / spread))
                     expected += per_round * min(1.0 - overdue / window, still_possible)
                 next_start += round_len
         else:
@@ -267,7 +270,10 @@ class Brake:
             next_start = current_start + round_len
 
         while next_start < until:
-            share = min(1.0, (until - next_start) / window)
+            # A round opens at 00:00 UTC of its first day; its first question has come at any
+            # hour of that day, whatever the hour was in the round before.
+            opens = next_start.replace(hour=0, minute=0, second=0, microsecond=0)
+            share = min(1.0, (until - opens) / spread)
             expected += per_round * share
             next_start += round_len
         return expected
