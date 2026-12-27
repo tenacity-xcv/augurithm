@@ -761,13 +761,14 @@ def cmd_check(args: argparse.Namespace) -> int:
     failures = 0
 
     async def pages() -> int:
-        """Open the given pages once with the fetch that bypasses the cache and once with the
-        cached one, and say for each what came back and how current the page looks."""
+        """Open the given pages once with the cached fetch and once with the one that bypasses
+        the cache, and say for each what came back and how current the page looks."""
         from .llm import web_tools
 
         meta = {"qid": None, "tournament": "test", "tier": "check", "stage": "check"}
         listing = "\n".join(args.pages)
-        for label, fresh in (("fresh", True), ("cached", False)):
+        # the cached fetch first: once a page has been read fresh, the cache holds that copy
+        for label, fresh in (("cached", False), ("fresh", True)):
             try:
                 r = await ctx.llm.call(
                     model=cfg.model_id("haiku"),
