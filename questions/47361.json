@@ -39,6 +39,10 @@
  "question_weight": 1.0,
  "research_model": "claude-sonnet-5-5",
  "research_searches": 7,
+ "resolution": "Jumanji: Open World",
+ "resolution_seen": "2026-12-27T16:30:53+00:00",
+ "resolve_time": "2026-12-26T18:00:00Z",
+ "resolved": true,
  "run_models": [
   "claude-sonnet-5-5",
   "claude-opus-5-5",
@@ -80,6 +84,15 @@
   }
  ],
  "scheduled_resolve_time": "2026-12-26T15:00:00+00:00",
+ "scores": {
+  "baseline_score": 41.73349219525005,
+  "coverage": 0.9488056983329629,
+  "peer_score": 0.5383256898313821,
+  "relative_legacy_score": -0.11114875570192029,
+  "spot_baseline_score": 43.98528831411441,
+  "spot_peer_score": 0.6651480050763865,
+  "weighted_coverage": 0.9488056983329629
+ },
  "sealed": false,
  "status": "forecasted",
  "summary": "Dune: Part Three: 48.7%; Jumanji: Open World: 46.0%; Any other film: 4.0%; The Angry Birds Movie 3: 1.3%",
