@@ -3,6 +3,7 @@
   "fall-futureeval-2026": {
    "best_score": 3806.307122693779,
    "finalized": false,
+   "house_bot_count": 107,
    "house_bots": [
     {
      "position": 9,
@@ -493,6 +494,7 @@
   "minibench": {
    "best_score": null,
    "finalized": false,
+   "house_bot_count": 0,
    "house_bots": [],
    "lowest_paid_score": null,
    "median_score": null,
@@ -527,6 +529,7 @@
   "minibench-2026-11-16": {
    "best_score": 972.2063236064731,
    "finalized": true,
+   "house_bot_count": 75,
    "house_bots": [
     {
      "position": 9,
@@ -1004,6 +1007,7 @@
   "minibench-2026-11-30": {
    "best_score": 1525.5028555312217,
    "finalized": true,
+   "house_bot_count": 84,
    "house_bots": [
     {
      "position": 9,
@@ -1494,6 +1498,7 @@
   "minibench-2026-12-14": {
    "best_score": 926.7277272895677,
    "finalized": false,
+   "house_bot_count": 85,
    "house_bots": [
     {
      "position": 5,
@@ -1982,5 +1987,5 @@
    "usd_per_squared_point": 0.00012157521235741492
   }
  },
- "updated": "2026-12-27T09:41:05+00:00"
+ "updated": "2026-12-27T10:23:39+00:00"
 }
