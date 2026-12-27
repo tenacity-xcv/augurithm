@@ -122,6 +122,9 @@ def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, user
         "usd_per_squared_point": per_squared_point,
         "questions_scored_so_far": season_questions,
         "season": season(project),
+        # the tournament's own bots stand in the same list and take no prize; a rule such as
+        # "the best 5%" is about the others
+        "house_bot_count": sum(1 for r in rows if str(r["username"] or "").startswith("metac-")),
         # the tournament's own bots: the same models in known set-ups, a yardstick for free
         "house_bots": [
             {"position": i + 1, "username": r["username"], "score": round(r["score"], 1), "questions": r["questions"]}

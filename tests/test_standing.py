@@ -29,7 +29,7 @@ def test_summary_says_where_the_bot_stands_and_what_scores_are_paid():
     assert s["participants"] == 5 and s["participants_with_positive_score"] == 4
     assert s["best_score"] == 1500.0 and s["median_score"] == 1000.0
     assert s["paid_participants"] == 2 and s["lowest_paid_score"] == 1000.0
-    assert [h["username"] for h in s["house_bots"]] == ["metac-agent"]
+    assert [h["username"] for h in s["house_bots"]] == ["metac-agent"] and s["house_bot_count"] == 1
     mine = s["mine"]
     assert mine["position"] == 4 and mine["score"] == 600.0 and mine["points_per_question"] == 10.2
     # share by the squared scores of all with a positive score
