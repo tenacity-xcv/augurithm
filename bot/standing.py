@@ -48,6 +48,23 @@ def _number(value: Any) -> float | None:
         return None
 
 
+SEASON_KEYS = ("start_date", "forecasting_end_date", "close_date", "is_ongoing", "questions_count")
+
+
+def season(project: dict[str, Any]) -> dict[str, Any]:
+    """What the tournament says about its own course: when it started, until when its
+    questions take forecasts, when it closes and how many questions it lists. The day on
+    which a season stops opening questions is announced nowhere else; the budget brake's
+    `questions_until` is set by hand from this."""
+    out: dict[str, Any] = {key: project[key] for key in SEASON_KEYS if project.get(key) is not None}
+    timeline = project.get("timeline")
+    if isinstance(timeline, dict):
+        plain = {k: v for k, v in timeline.items() if isinstance(v, (str, int, float, bool))}
+        if plain:
+            out["timeline"] = plain
+    return out
+
+
 def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, username: str | None) -> dict[str, Any]:
     """The few numbers that say where one participant stands on a leaderboard."""
     entries = [e for e in (board.get("entries") or []) if isinstance(e, dict)]
@@ -104,6 +121,7 @@ def summarize(project: dict[str, Any], board: dict[str, Any], user_id: Any, user
         "lowest_paid_score": round(min(r["score"] for r in paid), 1) if paid else None,
         "usd_per_squared_point": per_squared_point,
         "questions_scored_so_far": season_questions,
+        "season": season(project),
         # the tournament's own bots: the same models in known set-ups, a yardstick for free
         "house_bots": [
             {"position": i + 1, "username": r["username"], "score": round(r["score"], 1), "questions": r["questions"]}
@@ -203,6 +221,11 @@ def lines(result: dict[str, Any] | None) -> list[str]:
             + (f", prize pool ${pool:,.0f}" if pool else "")
             + (", final" if b.get("finalized") else ", running")
         )
+        course = b.get("season") or {}
+        if course.get("questions_count") is not None:
+            head += f", {course['questions_count']} questions listed"
+        if course.get("forecasting_end_date"):
+            head += f", forecasting ends {str(course['forecasting_end_date'])[:10]}"
         mine = b.get("mine")
         if not mine:
             out.append(head + "; the bot is not on the leaderboard")

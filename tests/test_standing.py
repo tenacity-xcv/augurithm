@@ -64,3 +64,20 @@ def test_round_slugs_follow_the_calendar_of_rounds():
     cfg = load_config()
     slugs = standing.round_slugs(cfg, datetime(2026, 12, 20, 15, tzinfo=timezone.utc))
     assert slugs == ["minibench-2026-12-14", "minibench-2026-11-30", "minibench-2026-11-16"]
+
+
+def test_the_course_of_the_season_is_kept_and_shown():
+    project = {"id": 5, "name": "Season", "start_date": "2026-09-28T16:00:00Z", "close_date": "2027-01-06T17:00:00Z",
+               "forecasting_end_date": "2027-01-04T12:00:00Z", "questions_count": 340, "is_ongoing": True,
+               "timeline": {"all_questions_closed": False, "latest_scheduled_resolve_time": "2027-01-08T00:00:00Z",
+                            "nested": {"dropped": 1}}, "description": "long text that is not kept"}
+    s = standing.summarize(project, BOARD, 7, "augurithm-bot")
+    assert s["season"] == {"start_date": "2026-09-28T16:00:00Z", "forecasting_end_date": "2027-01-04T12:00:00Z",
+                           "close_date": "2027-01-06T17:00:00Z", "is_ongoing": True, "questions_count": 340,
+                           "timeline": {"all_questions_closed": False,
+                                        "latest_scheduled_resolve_time": "2027-01-08T00:00:00Z"}}
+    text = standing.lines({"boards": {"season": s}})[0]
+    assert "340 questions listed, forecasting ends 2027-01-04; the bot is number 4" in text
+    # a project that says nothing about its course changes nothing
+    assert standing.summarize({"id": 5}, BOARD, 7, None)["season"] == {}
+    assert "questions listed" not in standing.lines({"boards": {"round": standing.summarize({"id": 5}, BOARD, 7, None)}})[0]
