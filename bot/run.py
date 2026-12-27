@@ -760,6 +760,34 @@ def cmd_check(args: argparse.Namespace) -> int:
     ctx = build_context(args, cfg, publish=False, need_metaculus=False)
     failures = 0
 
+    async def pages() -> int:
+        """Open the given pages once with the fetch that bypasses the cache and once with the
+        cached one, and say for each what came back and how current the page looks."""
+        from .llm import web_tools
+
+        meta = {"qid": None, "tournament": "test", "tier": "check", "stage": "check"}
+        listing = "\n".join(args.pages)
+        for label, fresh in (("fresh", True), ("cached", False)):
+            try:
+                r = await ctx.llm.call(
+                    model=cfg.model_id("haiku"),
+                    system="Open every page the user lists with web_fetch, one call per page. Then write one line per "
+                           "page: its address, and the most recent date or time that the page's own content shows "
+                           "(or that you could not tell). Do not search.",
+                    user=f"The time now is {iso(utcnow())}. Pages:\n{listing}",
+                    effort="low", tools=web_tools(0, len(args.pages), fresh_pages=fresh), max_tokens=3000,
+                    timeout=240, meta=meta,
+                )
+                print(f"pages {label}: fetches={r.fetches}")
+                print(f"pages {label}: usage={r.usage.as_dict()}, cost=${r.usd:.4f}, answer={' / '.join(r.text.split(chr(10)))[:1500]!r}")
+            except Exception as exc:  # noqa: BLE001
+                print(f"pages {label}: FAILED {type(exc).__name__}: {str(exc)[:300]}")
+        ctx.state.sync("page check")
+        return 0
+
+    if getattr(args, "pages", None):
+        return asyncio.run(pages())
+
     async def run() -> int:
         nonlocal failures
         from .llm import web_tools
@@ -962,6 +990,8 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_selftest)
 
     p = sub.add_parser("check")
+    p.add_argument("--pages", nargs="+", default=None,
+                   help="only open these pages, with and without the provider's cache, and report what came back")
     p.set_defaults(func=cmd_check)
 
     p = sub.add_parser("alarm-test")
