@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.30103,
  "duration_s": 62.2,
+ "final": 0.95,
+ "final_raw": 0.95,
  "first_seen": "2026-12-28T11:23:05+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T11:24:07+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.10754,
+   "value": 0.95
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T15:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "95.0% Yes",
  "tier": "T2-single",
+ "title": "Will Los Bronces be under an SMA total-stoppage order authorised by Chile's Second Environmental Tribunal on 8 January 2027?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47367"
