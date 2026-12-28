@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.08622,
  "duration_s": 208.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T05:33:17+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T05:36:46+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.581,
+   "value": {
+    "1": -2.0019567824988638,
+    "25": -0.6023221171444375,
+    "5": -1.4364698769369153,
+    "50": -0.18206575793787305,
+    "75": 0.35839380958810185,
+    "95": 1.2568774098150293,
+    "99": 2.1346085390774405
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median -0.182, 50% interval -0.602 to 0.358, 90% interval -1.44 to 1.26",
  "tier": "T2-single",
+ "title": "What will Japan's November 2026 preliminary real wage growth be, year-on-year?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47350"

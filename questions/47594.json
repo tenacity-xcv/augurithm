@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.5904,
  "duration_s": 84.2,
+ "final": 0.45,
+ "final_raw": 0.45,
  "first_seen": "2026-12-28T05:33:17+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T05:34:39+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.23046,
+   "value": 0.45
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T09:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "45.0% Yes",
  "tier": "T2-single",
+ "title": "Will Germany's November 2026 real retail turnover be higher than in October 2026 (month-on-month, calendar and seasonally adjusted)?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47349"
