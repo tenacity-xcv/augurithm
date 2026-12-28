@@ -1,11 +1,11 @@
 # Bot status
 
-Updated: 2026-12-28T02:40:08+00:00
+Updated: 2026-12-28T03:37:09+00:00
 Last forecast submitted: 2026-12-28T02:40:04+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (11.9 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (11.8 days left)
 - Spent: $64.14 of $100.00 (remaining $35.86)
 - Calendar month 2026-12: spent $119.48 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
 - Expected further questions this cycle: minibench: 55.0, fall-futureeval-2026: 0.0
@@ -38,4 +38,4 @@ None.
 
 ## Last run
 
-- Mode: forecast, open questions seen: 5, forecast now: 1, failed: 0, spend: $0.42, duration: 75s
+- Mode: forecast, open questions seen: 4, forecast now: 0, failed: 0, spend: $0.00, duration: 4s
