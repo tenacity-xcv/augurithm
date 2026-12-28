@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.58706,
  "duration_s": 102.2,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T02:19:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T02:21:12+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.25672,
+   "value": {
+    "1": 153.47698411168366,
+    "25": 179.47464328789144,
+    "5": 169.48849321542025,
+    "50": 185.1428239744358,
+    "75": 193.71028839708006,
+    "95": 213.2245015805668,
+    "99": 255.89650775797912
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T14:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 185.1, 50% interval 179.5 to 193.7, 90% interval 169.5 to 213.2",
  "tier": "T2-single",
+ "title": "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47345"

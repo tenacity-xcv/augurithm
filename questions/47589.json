@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.78705,
  "duration_s": 149.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T02:19:28+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T02:21:57+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.38075,
+   "value": {
+    "1": 11.552850040172675,
+    "25": 12.647832939286697,
+    "5": 12.358791571415056,
+    "50": 12.80860894502514,
+    "75": 12.992444072137166,
+    "95": 13.348682707182178,
+    "99": 14.38423891048695
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T10:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 12.8, 50% interval 12.6 to 13.0, 90% interval 12.4 to 13.3",
  "tier": "T2-single",
+ "title": "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47344"
