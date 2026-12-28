@@ -1,0 +1,158 @@
+{
+ "comment": "**Forecast: median 2.89, 50% interval 1.51 to 4.74, 90% interval 0.000956 to 8.4**\n\nMethod: web research (sonnet-5-5, 6 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 2.89 (90%: 0.000956 to 8.4)\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The counting window (datelines of 7–8 January, roughly 21:00 UTC on 6 January to 21:00 UTC on 8 January) starts in about 9 days, and the question resolves on 9 January.\n\n**(b) Current value / status quo:** The count is zero today because the window has not opened. At the recent pace of about 1 to 2 items per dateline day (22–28 December totalled about 13 items, with 20–21 December at zero), a two-day window gives about 2 to 4 items.\n\n**(c) Trend:** Tempo rose in mid-to-late December, with multi-item days on 9, 17, 22, 23 and 28 December, but the last four or five days were mostly one item a day. Rolling two-day sums since 20 December were 0, 3, 7, 5, 2, 2, 2, and 2–3, so the median is about 2 and the mean about 3. If attacks keep intensifying, 4 to 6 is plausible.\n\n**(d) Experts and markets:** No market was found. Analysts expect the conflict to roll into 2027 with Oman talks stalled, and the \"near-final deal\" in the background appears to be a 2023 story, so a truce before the window looks unlikely (perhaps 5%).\n\n**(e) Typical movement:** Daily counts are overdispersed, ranging from 0 to 4 or more, with clustered barrages and quiet stretches. Two-day sums have ranged from 0 to 7 within a single week, so the distribution needs to be wide.\n\n**(f) Surprise scenarios:**\n- **Low:** A sudden truce via Oman, a Houthi lull, or SPA merging several statements into one item (as on 28 December) could give 0 or 1.\n- **High:** A mass barrage after the coalition's \"firm response\" pledge, with each interception announced separately, could give 8 to 10 or more.\n\nMy rough probabilities are: 0 at 10%, 1 at 14%, 2 at 20%, 3 at 17%, 4 at 13%, 5 at 9%, 6 at 6%, 7 at 4%, 8 at 3%, and 9 or more at 4%.\n\nPercentile 1: 0\nPercentile 5: 0.25\nPercentile 10: 0.5\nPercentile 20: 1.2\nPercentile 30: 1.8\nPercentile 40: 2.3\nPercentile 50: 2.85\nPercentile 60: 3.45\nPercentile 70: 4.2\nPercentile 80: 5.15\nPercentile 90: 6.7\nPercentile 95: 8.2\nPercentile 99: 10.5\n\n**Research report**\n\n**CURRENT STATE** (as of 28 Dec 2026, ~17:50 UTC)\n- I could not read the SPA listings. Fetches of https://www.spa.gov.sa/en/news/hashtags/414 and https://www.spa.gov.sa/en/news/local-news returned only page metadata and no article list. All counts below come from individual SPA article pages and secondary outlets found by search.\n- The Houthi–Saudi exchange is ongoing and shows no sign of easing as of 28 Dec. Al Jazeera on 28 Dec: there are currently no active, direct peace talks between the warring parties and all sides remain in an impasse over preconditions while continuing to exchange military attacks. https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest\n- **Warning on the background text.** The \"near-final deal / truce extension and two-year transition\" story is not a 24 Dec 2026 report. The Arab News \"near-final\" article carries a \"1358 days ago\" age stamp and a 9 April 2023 photo caption, so it dates from April 2023. https://www.arabnews.com/node/2283796/middle-east. I found no 2026 report of such a deal. Analysts on 24 Dec said contacts have not gone much beyond an exchange of messages, and the Houthis' demands are seen as hard for Riyadh to accept.\n- Houthi ceasefire proposal: submitted via Oman on 29 Nov 2026, with no public Saudi acceptance. The coalition insists on the UN roadmap and direct talks with the Yemeni government.\n- SPA interception items by dateline date, from SPA pages and defconlevel.com quoting SPA. Counts marked \"≥\" may be incomplete.\n  - 1 Dec: ≥1 (two cruise missiles toward Riyadh, plus six UAVs in the Eastern Region, in one item). https://www.spa.gov.sa/en/N2740196\n  - 8 Dec: ≥1 (ballistic missile toward Riyadh, N2745809).\n  - 9 Dec: ≥4. The items are two ballistic missiles toward Riyadh (N2746852), a UAV toward the south (N2746810), two cruise missiles toward Riyadh (N2746805), and at least one more.\n  - 13 Dec: ≥1 (N2750038).\n  - 17 Dec: ≥2 (two ballistic missiles toward the east; two UAVs toward Riyadh).\n  - 19 Dec: ≥1 (cruise missile plus a UAV, N2759618).\n  - 20–21 Dec: 0 interception items, per the question background (not independently verified).\n  - 22 Dec: 3 (per background; one item confirmed, a ballistic missile toward the east, datelined 22 Dec).\n  - 23 Dec: 4 (per background).\n  - 24 Dec: 1. 25 Dec: 1 (UAV toward Riyadh).\n  - 26 Dec: ≥1. Arab News reports a cruise missile toward Riyadh announced on 26 Dec; debris killed two women. I did not see the SPA item itself.\n  - 27 Dec: ≥1 (two UAVs toward the west, datelined 27 Dec).\n  - 28 Dec: 2. Two coalition statements were posted on X early on 28 Dec: two UAVs toward the west and one toward Riyadh. SPA item N2766297 reads \"Two UAVs… Western Saudi Arabia and One toward Riyadh Region\". It is datelined 28 Dec and stamped 02:26 local / 23:26 GMT. https://www.spa.gov.sa/en/N2766297. SANA reports two statements; I saw only one SPA page covering all three UAVs, so the exact SPA item count for 28 Dec is uncertain.\n- Not counted: the 27 Dec statement about a Houthi attack on a Jeddah transformer. It is an attack-only item.\n\n**SCHEDULED / UPCOMING**\n- No scheduled event found for 7–8 Jan 2027 (no vote, truce start or deadline). Unscheduled risks are a Saudi–Houthi deal via Oman, or a further escalation after the coalition's \"firm response\" pledge.\n- Context: the US approved a possible $12 bn missile-warning sale on 21 Dec. A Houthi–US truce (May 2025) is still honoured by Trump, per The Gateway Pundit.\n\n**HISTORY AND BASE RATES**\n- From December data, SPA interception items per dateline day run from 0 to 4, occasionally more. Examples: 0 on 20–21 Dec; 1 on 24, 25, 26 and 27 Dec; 2 on 28 Dec; 3 on 22 Dec; 4 on 23 Dec; ≥4 on 9 Dec.\n- Over 22–28 Dec, the seven days sum to about 13 items (3+4+1+1+1+1+2), or about 1.9 per day. A two-day window (7–8 Jan) at that rate gives about 3–4 items. Over the period I sampled, individual days have ranged from 0 to ≥4.\n- The tempo has been continuous since at leas […]",
+ "final": [
+  0.0,
+  0.0998090909,
+  0.2490681818,
+  0.4342909091,
+  0.603629697,
+  0.7280770335,
+  0.8189868035,
+  0.883702346,
+  0.9237460606,
+  0.9528918182,
+  0.9710009091,
+  0.98911
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.7107,
+  "expected_cost_usd": 0.5401,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 19.1883,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 13.0
+ },
+ "question": {
+  "background": "Yemen's civil war reignited in July 2026 amid the wider US–Israel–Iran conflict, and the Houthis have since waged a sustained campaign of drone, cruise-missile and ballistic-missile attacks on Saudi Arabia — hitting airports, oil and gas facilities, power stations and urban areas in Riyadh, the Eastern Province, Yanbu and Jazan. The Saudi-led Coalition to Restore Legitimacy in Yemen is simultaneously backing the internationally recognised Yemeni government's ground offensive with an air campaign, with strikes reported in Sanaa, Taiz, Saada, al-Jawf, Ibb, Dhale and Lahj.\n\nThe coalition announces each interception individually through its spokesperson, Major General Turki Al-Malki, typically in a post on X; the Saudi Press Agency (SPA) republishes each such statement as a separate English-language news item with a numbered URL and a dateline. In the past week these items have appeared at roughly one to four per day: three on 22 December (a ballistic missile toward eastern Saudi Arabia, two UAVs toward the Riyadh region, and a UAV toward western Saudi Arabia), four on 23 December (a cruise missile and a UAV toward western Saudi Arabia, plus a UAV and four UAVs toward the Riyadh region), one on 24 December (a ballistic missile toward the east) and one on 25 December (a UAV toward the Riyadh region); on 20–21 December SPA carried only attack announcements, with no interception statements. Some items carry a dateline date that reflects Saudi local time rather than UTC — for example, an item datelined 23 December was timestamped 02:03 local time (23:03 GMT on 22 December).\n\nDiplomacy has not halted the exchange: the Houthis have offered a ceasefire through Oman, and reports on 24 December described Saudi and Omani delegates negotiating a \"near-final\" deal in Sanaa covering a truce extension and a two-year transitional period, but no agreement has been announced. Reporting sometimes differs on whether Riyadh-bound weapons were drones or cruise missiles, which is why the countable unit here is the coalition announcement rather than the munition type.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 12,
+  "close_time": "2026-12-28T20:48:35+00:00",
+  "fine_print": "SPA items are the only thing counted: re-reporting of the same coalition statement by other outlets (including Al Arabiya, Reuters or Al Jazeera) does not add to the count. If spa.gov.sa/en is inaccessible at resolution time, the resolver should use archived copies of the relevant SPA pages (e.g., web.archive.org); if no record of the relevant dates exists anywhere, the question is annulled.",
+  "group_label": null,
+  "lower_bound": -0.5,
+  "nominal_lower_bound": 0.0,
+  "nominal_upper_bound": 10.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-28T17:48:35+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47375,
+  "qtype": "discrete",
+  "question_id": 47620,
+  "resolution_criteria": "This question resolves to the number of qualifying news items published on the Saudi Press Agency's English-language website (spa.gov.sa/en). A qualifying item is one whose printed dateline shows 7 or 8 January 2027 (e.g., \"Riyadh, January 7, 2027, SPA\"), regardless of the dateline city and even where the item's local-time stamp falls on a different calendar day, and whose text reports a statement attributed to the Saudi-led Coalition to Restore Legitimacy in Yemen or its spokesperson that air defences intercepted and destroyed one or more missiles or unmanned aerial vehicles (UAVs/drones) launched by the Houthis toward Saudi Arabia. Items reporting an interception together with a Houthi attack or impact on Saudi territory count; items reporting only attacks, impacts or coalition air strikes in Yemen do not count, and neither do statements about munitions not launched toward Saudi Arabia. The count is of items: an item covering several munitions counts once, and items reporting the same coalition statement about the same munitions count once. The answer is the resulting integer count (for example, a count of 3 resolves as 3); the range runs from 0 to 10, and counts of 10 or more are captured by the top bin of the range (10+). SPA's coalition tag page (https://www.spa.gov.sa/en/news/hashtags/414) and its English local-news feed (https://www.spa.gov.sa/en/news/local-news) are the listings for locating items, and an item meeting the definition above counts even if it is missing from one of them.",
+  "scheduled_resolve_time": "2027-01-09T00:00:00+00:00",
+  "title": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
+  "tournament": "minibench",
+  "unit": "statements",
+  "upper_bound": 10.5,
+  "url": "https://www.metaculus.com/questions/47375",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.spa.gov.sa/en/news/hashtags/414",
+   "https://www.spa.gov.sa/en/news/local-news"
+  ],
+  "fetches": [
+   {
+    "chars": 1501,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T17:51:09+00:00",
+    "url": "https://www.spa.gov.sa/en/news/hashtags/414"
+   },
+   {
+    "chars": 1501,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T17:51:14+00:00",
+    "url": "https://www.spa.gov.sa/en/news/local-news"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 56,
+  "ok": true,
+  "queries": [
+   "Coalition Al-Malki intercepted destroyed Houthi December 2026",
+   "Saudi Houthi ceasefire Oman deal Sanaa December 28 2026",
+   "Saudi Omani delegation Sanaa truce transitional period deal Houthis",
+   "Coalition air defenses intercept destroy Houthi December 26 2026 SPA",
+   "Houthis Saudi Arabia truce talks news this week December 2026",
+   "Saudi Press Agency Coalition air defenses intercept December 20 21 2026 Houthi attack Jeddah power station"
+  ],
+  "report": "**CURRENT STATE** (as of 28 Dec 2026, ~17:50 UTC)\n- I could not read the SPA listings. Fetches of https://www.spa.gov.sa/en/news/hashtags/414 and https://www.spa.gov.sa/en/news/local-news returned only page metadata and no article list. All counts below come from individual SPA article pages and secondary outlets found by search.\n- The Houthi–Saudi exchange is ongoing and shows no sign of easing as of 28 Dec. Al Jazeera on 28 Dec: there are currently no active, direct peace talks between the warring parties and all sides remain in an impasse over preconditions while continuing to exchange military attacks. https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest\n- **Warning on the background text.** The \"near-final deal / truce extension and two-year transition\" story is not a 24 Dec 2026 report. The Arab News \"near-final\" article carries a \"1358 days ago\" age stamp and a 9 April 2023 photo caption, so it dates from April 2023. https://www.arabnews.com/node/2283796/middle-east. I found no 2026 report of such a deal. Analysts on 24 Dec said contacts have not gone much beyond an exchange of messages, and the Houthis' demands are seen as hard for Riyadh to accept.\n- Houthi ceasefire proposal: submitted via Oman on 29 Nov 2026, with no public Saudi acceptance. The coalition insists on the UN roadmap and direct talks with the Yemeni government.\n- SPA interception items by dateline date, from SPA pages and defconlevel.com quoting SPA. Counts marked \"≥\" may be incomplete.\n  - 1 Dec: ≥1 (two cruise missiles toward Riyadh, plus six UAVs in the Eastern Region, in one item). https://www.spa.gov.sa/en/N2740196\n  - 8 Dec: ≥1 (ballistic missile toward Riyadh, N2745809).\n  - 9 Dec: ≥4. The items are two ballistic missiles toward Riyadh (N2746852), a UAV toward the south (N2746810), two cruise missiles toward Riyadh (N2746805), and at least one more.\n  - 13 Dec: ≥1 (N2750038).\n  - 17 Dec: ≥2 (two ballistic missiles toward the east; two UAVs toward Riyadh).\n  - 19 Dec: ≥1 (cruise missile plus a UAV, N2759618).\n  - 20–21 Dec: 0 interception items, per the question background (not independently verified).\n  - 22 Dec: 3 (per background; one item confirmed, a ballistic missile toward the east, datelined 22 Dec).\n  - 23 Dec: 4 (per background).\n  - 24 Dec: 1. 25 Dec: 1 (UAV toward Riyadh).\n  - 26 Dec: ≥1. Arab News reports a cruise missile toward Riyadh announced on 26 Dec; debris killed two women. I did not see the SPA item itself.\n  - 27 Dec: ≥1 (two UAVs toward the west, datelined 27 Dec).\n  - 28 Dec: 2. Two coalition statements were posted on X early on 28 Dec: two UAVs toward the west and one toward Riyadh. SPA item N2766297 reads \"Two UAVs… Western Saudi Arabia and One toward Riyadh Region\". It is datelined 28 Dec and stamped 02:26 local / 23:26 GMT. https://www.spa.gov.sa/en/N2766297. SANA reports two statements; I saw only one SPA page covering all three UAVs, so the exact SPA item count for 28 Dec is uncertain.\n- Not counted: the 27 Dec statement about a Houthi attack on a Jeddah transformer. It is an attack-only item.\n\n**SCHEDULED / UPCOMING**\n- No scheduled event found for 7–8 Jan 2027 (no vote, truce start or deadline). Unscheduled risks are a Saudi–Houthi deal via Oman, or a further escalation after the coalition's \"firm response\" pledge.\n- Context: the US approved a possible $12 bn missile-warning sale on 21 Dec. A Houthi–US truce (May 2025) is still honoured by Trump, per The Gateway Pundit.\n\n**HISTORY AND BASE RATES**\n- From December data, SPA interception items per dateline day run from 0 to 4, occasionally more. Examples: 0 on 20–21 Dec; 1 on 24, 25, 26 and 27 Dec; 2 on 28 Dec; 3 on 22 Dec; 4 on 23 Dec; ≥4 on 9 Dec.\n- Over 22–28 Dec, the seven days sum to about 13 items (3+4+1+1+1+1+2), or about 1.9 per day. A two-day window (7–8 Jan) at that rate gives about 3–4 items. Over the period I sampled, individual days have ranged from 0 to ≥4.\n- The tempo has been continuous since at least late Nov and rose in mid-to-late December. The war began in earnest in July 2026.\n- **Dateline convention.** The dateline appears to follow Saudi local (UTC+3) date. Examples: N2746810, datelined 9 Dec, was stamped 00:54 local / 21:54 GMT on 8 Dec. The item datelined 28 Dec was stamped 23:26 GMT on 27 Dec. Statements made after about 21:00 UTC on 6 Jan, and up to about 21:00 UTC on 8 Jan, would therefore carry 7–8 Jan datelines.\n- The window therefore spans roughly 48 hours. The early-morning (00:00–03:00 local) posting pattern is common.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting numbers on this question. Analyst commentary (24 Dec, NationPress/IANS) says the conflict looks set to roll into 2027 with Oman talks stalled. https://www.nationpress.com/international/houthi-saudi-strikes-cloud-2027-peace-hopes\n\n**EVIDENCE EACH WAY**\n- Toward higher counts:\n  - Houthi attacks are intensifying and widening: Kingdom Tower on 9 Dec, power sites on 16–18 Dec, Riyadh debris deaths on 26 Dec, a Jeddah transformer on 27 Dec, and threats to Red Sea ports.\n  - Saudi air raids are heavy (the Houthis claim 197 raids on 27 Dec).\n  - SPA publishes each interception separately, and multi-item days occurred on 9, 17, 22, 23 and 28 Dec.\n- Toward lower counts:\n  - Quiet days occurred (20–21 Dec: none).\n  - A sudden truce deal could zero the count, though none is in sight.\n  - Attack-only statements do not count.\n  - Statements combining several munitions count as one item.\n  - Interception statements on one day are sometimes combined into a single item.\n\n**RESOLUTION DETAILS TO WATCH**\n- The count is of SPA English items whose printed dateline is 7 or 8 Jan 2027. This is the dateline, not the local-time stamp. An item stamped e.g. 02:00 local on 9 Jan would carry a 9 Jan dateline and not count. One stamped 23:30 GMT on 6 Jan would carry a 7 Jan dateline and count.\n- The item must report a coalition statement of an interception of Houthi-launched missiles or UAVs toward Saudi Arabia. Attack-only items, impacts only, and strikes in Yemen do not count. Items combining an interception with an attack do count.\n- An item covering several munitions counts once. Duplicate SPA items for the same statement count once.\n- Top bin is 10+.\n- Possible edge case: a 28 Dec-style day where one X post becomes one SPA item and another post becomes a second item. Each distinct statement is a separate item.\n- If spa.gov.sa is inaccessible, the resolver uses web.archive.org. The SPA site is dynamically rendered, so my fetch returned no listing content. Third-party trackers (defconlevel.com, Arab News, Asharq Al-Awsat) quote the SPA text and datelines.\n\n**NOT FOUND**\n- The SPA listings pages (the tag page and local-news feed) could not be read, so I have no complete item-by-item list for any day.\n- No prediction-market odds.\n- No confirmation of any 2026 Saudi–Houthi \"near-final\" deal; the report cited in the background appears to be from 2023.\n- No information yet on 29 Dec onward.\n- Exact SPA item counts for 26 and 27 Dec, and for the early December days other than those listed, were not verified.",
+  "seconds": 34.5,
+  "usd": 0.25756
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.0,
+    0.0998090909,
+    0.2490681818,
+    0.4342909091,
+    0.603629697,
+    0.7280770335,
+    0.8189868035,
+    0.883702346,
+    0.9237460606,
+    0.9528918182,
+    0.9710009091,
+    0.98911
+   ],
+   "declared": {
+    "1": 0.0,
+    "10": 0.5,
+    "20": 1.2,
+    "30": 1.8,
+    "40": 2.3,
+    "5": 0.25,
+    "50": 2.85,
+    "60": 3.45,
+    "70": 4.2,
+    "80": 5.15,
+    "90": 6.7,
+    "95": 8.2,
+    "99": 10.5
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The counting window (datelines of 7–8 January, roughly 21:00 UTC on 6 January to 21:00 UTC on 8 January) starts in about 9 days, and the question resolves on 9 January.\n\n**(b) Current value / status quo:** The count is zero today because the window has not opened. At the recent pace of about 1 to 2 items per dateline day (22–28 December totalled about 13 items, with 20–21 December at zero), a two-day window gives about 2 to 4 items.\n\n**(c) Trend:** Tempo rose in mid-to-late December, with multi-item days on 9, 17, 22, 23 and 28 December, but the last four or five days were mostly one item a day. Rolling two-day sums since 20 December were 0, 3, 7, 5, 2, 2, 2, and 2–3, so the median is about 2 and the mean about 3. If attacks keep intensifying, 4 to 6 is plausible.\n\n**(d) Experts and markets:** No market was found. Analysts expect the conflict to roll into 2027 with Oman talks stalled, and the \"near-final deal\" in the background appears to be a 2023 story, so a truce before the window looks unlikely (perhaps 5%).\n\n**(e) Typical movement:** Daily counts are overdispersed, ranging from 0 to 4 or more, with clustered barrages and quiet stretches. Two-day sums have ranged from 0 to 7 within a single week, so the distribution needs to be wide.\n\n**(f) Surprise scenarios:**\n- **Low:** A sudden truce via Oman, a Houthi lull, or SPA merging several statements into one item (as on 28 December) could give 0 or 1.\n- **High:** A mass barrage after the coalition's \"firm response\" pledge, with each interception announced separately, could give 8 to 10 or more.\n\nMy rough probabilities are: 0 at 10%, 1 at 14%, 2 at 20%, 3 at 17%, 4 at 13%, 5 at 9%, 6 at 6%, 7 at 4%, 8 at 3%, and 9 or more at 4%.\n\nPercentile 1: 0\nPercentile 5: 0.25\nPercentile 10: 0.5\nPercentile 20: 1.2\nPercentile 30: 1.8\nPercentile 40: 2.3\nPercentile 50: 2.85\nPercentile 60: 3.45\nPercentile 70: 4.2\nPercentile 80: 5.15\nPercentile 90: 6.7\nPercentile 95: 8.2\nPercentile 99: 10.5",
+   "repaired": false,
+   "seconds": 24.0,
+   "usd": 0.14495,
+   "value": {
+    "1": -0.39980872574003173,
+    "25": 1.50503079839922,
+    "5": 0.0009563712998412743,
+    "50": 2.888033313069439,
+    "75": 4.741150830103299,
+    "95": 8.400780818955276,
+    "99": null
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 12,
+  "lower_bound": -0.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "unit": "statements",
+  "upper_bound": 10.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 2.89, 50% interval 1.51 to 4.74, 90% interval 0.000956 to 8.4",
+ "tier": "T2-single",
+ "title": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
+ "type": "discrete"
+}

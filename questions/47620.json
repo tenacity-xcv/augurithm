@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.40251,
  "duration_s": 62.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T17:51:05+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T17:52:08+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14495,
+   "value": {
+    "1": -0.39980872574003173,
+    "25": 1.50503079839922,
+    "5": 0.0009563712998412743,
+    "50": 2.888033313069439,
+    "75": 4.741150830103299,
+    "95": 8.400780818955276,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 2.89, 50% interval 1.51 to 4.74, 90% interval 0.000956 to 8.4",
  "tier": "T2-single",
+ "title": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47375"
