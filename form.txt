@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [d38deab6174c12bb]
+LLM Credit Request and FutureEval Participation Form [a87c4cffb144c044]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -33,11 +33,10 @@ UPDATE: Credit requests are now closed for the Fall season. We plan to reopen ap
 Options: Yes (move to next section) | No (submit form)
 
 == next page: Credit Request Form
-Please fill out this form to request LLM credits for your bot. Please see more information at https://www.metaculus.com/futureeval/participate/.
+Please fill out this form to request LLM credits for your bot. Please read our documentation about our free LLM credits and search tooling here
 - This form is human-only and should not be filled out by your bot if its fully autonomous.
-- Please read our documentation about our free LLM credits and search tooling here
 - Assuming we are not out of credits for a season, you can generally expect to hear a response back in 0-5 business days. You should email support@metaculus.com if you don't get a response in this time.
-- For context, each FutureEval season Metaculus sets a LLM credit support budget, and gives this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower later in the season.
+- For context, each FutureEval season Metaculus sets a LLM credit support budget, and gives this out in roughly weekly batches over the season. This means funding is first come first serve, and will often be lower or non existent later in the season.
 - As of Spring 2026, due to increase in demand for credits, only bots with existing track records can receive credits. We encourage participants to start in a lower stakes MiniBench. Credits will only be given to those with ranks in the top 5%.
 - Only non-commercial bots can receive credits, and more credits will be given to those who open source their bots (this requires sharing an open source link to your bot in this form)
 - Given our response emails are short, mention a monetary value, and have random digits in the API key, our response to you may go to spam. Please check your spam folder if you don't hear back, and move the email to your inbox from your spam folder (to help signal to your email provider that this type of email from us is not spam). We aren't sure how often this happens, so please reply and let us know if it went to spam.
