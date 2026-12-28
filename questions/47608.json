@@ -4,6 +4,16 @@
  "comment_posted": true,
  "cost_usd": 0.36337,
  "duration_s": 51.7,
+ "final": {
+  "Soliman made a statement on his own behalf that contained at least one such reference": 0.5599999999999999,
+  "Soliman made a statement on his own behalf that contained no reference to Israel, Zionism or Zionists, Gaza, Palestine or Palestinians, Jewish people or Judaism, or the Israel–Hamas war": 0.1,
+  "Soliman made no statement on his own behalf (he declined the invitation, said nothing, or answered only procedural questions)": 0.34
+ },
+ "final_raw": {
+  "Soliman made a statement on his own behalf that contained at least one such reference": 0.56,
+  "Soliman made a statement on his own behalf that contained no reference to Israel, Zionism or Zionists, Gaza, Palestine or Palestinians, Jewish people or Judaism, or the Israel–Hamas war": 0.1,
+  "Soliman made no statement on his own behalf (he declined the invitation, said nothing, or answered only procedural questions)": 0.34
+ },
  "first_seen": "2026-12-28T09:06:50+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T09:07:45+00:00",
@@ -30,10 +40,24 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.13415,
+   "value": {
+    "Soliman made a statement on his own behalf that contained at least one such reference": 0.56,
+    "Soliman made a statement on his own behalf that contained no reference to Israel, Zionism or Zionists, Gaza, Palestine or Palestinians, Jewish people or Judaism, or the Israel–Hamas war": 0.1,
+    "Soliman made no statement on his own behalf (he declined the invitation, said nothing, or answered only procedural questions)": 0.34
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Soliman made a statement on his own behalf that contained at least one such reference: 56.0%; Soliman made no statement on his own behalf (he declined the invitation, said nothing, or answered only procedural questions): 34.0%; Soliman made a statement on his own behalf that contained no reference to Israel, Zionism or Zionists, Gaza, Palestine or Palestinians, Jewish people or Judaism, or the Israel–Hamas war: 10.0%",
  "tier": "T2-single",
+ "title": "What will Mohamed Sabry Soliman say on his own behalf at his January 7, 2027 federal sentencing hearing?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47363"

@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46799,
  "duration_s": 71.4,
+ "final": 0.37,
+ "final_raw": 0.37,
  "first_seen": "2026-12-28T09:06:50+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T09:08:01+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.16853,
+   "value": 0.37
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T16:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "37.0% Yes",
  "tier": "T2-single",
+ "title": "Will Finnish authorities announce before 8 January 2027 that a territorial violation occurred off Porvoo on 25 December 2026?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47361"

@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.75305,
  "duration_s": 139.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T09:06:50+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T09:09:11+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.42011,
+   "value": {
+    "1": 31.24356836383109,
+    "25": 52.9295252227013,
+    "5": 41.52037530006919,
+    "50": 61.00596912062579,
+    "75": 70.59789913660398,
+    "95": 87.73662644917675,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 61.0, 50% interval 52.9 to 70.6, 90% interval 41.5 to 87.7",
  "tier": "T2-single",
+ "title": "How many cumulative influenza-associated pediatric deaths will CDC report for the 2026-27 season in its Week 52 FluView report (data week ending January 2, 2027)?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47362"
