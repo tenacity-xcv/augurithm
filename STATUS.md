@@ -1,14 +1,14 @@
 # Bot status
 
-Updated: 2026-12-28T22:24:22+00:00
-Last forecast submitted: 2026-12-28T22:24:18+00:00
+Updated: 2026-12-28T23:22:36+00:00
+Last forecast submitted: 2026-12-28T23:22:01+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (11.1 days left)
-- Spent: $82.92 of $100.00 (remaining $17.08)
-- Calendar month 2026-12: spent $138.26 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 23.0, fall-futureeval-2026: 0.0
+- Cycle: 2026-12-09 to 2027-01-09 (11.0 days left)
+- Spent: $83.16 of $100.00 (remaining $16.84)
+- Calendar month 2026-12: spent $138.50 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 22.0, fall-futureeval-2026: 0.0
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.54, T3-deep $1.65
 
 ## Questions
@@ -16,14 +16,14 @@ Last forecast submitted: 2026-12-28T22:24:18+00:00
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
 | fall-futureeval-2026 | 108 | 0 | 0 | 31 | 335.7 | 10.8 | $54.68 |
-| minibench | 157 | 0 | 0 | 116 | 771.2 | 6.7 | $99.51 |
+| minibench | 158 | 0 | 0 | 116 | 771.2 | 6.7 | $99.75 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
 ## Alarms
 
 None.
 
-## Standing (leaderboards read 2026-12-28T17:12:22+00:00)
+## Standing (leaderboards read 2026-12-28T23:22:05+00:00)
 
 - Fall 2026 FutureEval Bot Tournament: 1298 participants with a score, prize pool $50,000, running, 306 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-06; the bot is number 287 with 326.7 points on 31 questions; best 3878.2, third 3624.3, tenth 3264.8, median 13.6; 140 participants are paid, from 732.2 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 10.5 points per question on all 150 questions scored so far would pay $233
 - MiniBench: 0 participants with a score, prize pool $1,000, running, 60 questions listed, the last one listed closes 2026-12-29; the bot is not on the leaderboard
@@ -33,8 +33,8 @@ None.
 ## Notices
 
 - Applications for free LLM credits (participation form): closed, read 2026-12-28T17:50:58+00:00
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-28T17:12:15+00:00
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-28T23:21:09+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 2, forecast now: 1, failed: 0, spend: $0.38, duration: 84s
+- Mode: forecast, open questions seen: 3, forecast now: 1, failed: 0, spend: $0.24, duration: 83s
