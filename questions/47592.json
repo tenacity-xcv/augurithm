@@ -4,6 +4,16 @@
  "comment_posted": true,
  "cost_usd": 0.3676,
  "duration_s": 56.8,
+ "final": {
+  "Everton win in 90 minutes": 0.3999999999999999,
+  "Level after 90 minutes — tie goes to extra time": 0.26,
+  "Wolverhampton Wanderers win in 90 minutes": 0.34
+ },
+ "final_raw": {
+  "Everton win in 90 minutes": 0.4,
+  "Level after 90 minutes — tie goes to extra time": 0.26,
+  "Wolverhampton Wanderers win in 90 minutes": 0.34
+ },
  "first_seen": "2026-12-28T04:15:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T04:16:43+00:00",
@@ -30,10 +40,24 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.09768,
+   "value": {
+    "Everton win in 90 minutes": 0.4,
+    "Level after 90 minutes — tie goes to extra time": 0.26,
+    "Wolverhampton Wanderers win in 90 minutes": 0.34
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Everton win in 90 minutes: 40.0%; Wolverhampton Wanderers win in 90 minutes: 34.0%; Level after 90 minutes — tie goes to extra time: 26.0%",
  "tier": "T2-single",
+ "title": "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47347"
