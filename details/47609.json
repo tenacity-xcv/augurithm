@@ -1,0 +1,161 @@
+{
+ "comment": "**Forecast: median 15.8, 50% interval 15.7 to 15.9, 90% interval 15.5 to 16.1**\n\nMethod: web research (sonnet-5-5, 7 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 15.8 (90%: 15.5 to 16.1)\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The November 2026 figure is published on 7 January 2027, about 10 days away. No further Eurostat release intervenes, though the October value may be revised in that same release.\n\n**(b) Current value / no change:** October's first print was 15.7% (September revised to 15.6%). A flat print gives 15.7.\n\n**(c) Trend continued:** First prints rose 14.7, 14.8, 14.9, 15.1, 15.4, 15.7 from May to October, about +0.2 a month and +0.3 in each of the last two. On the latest revised figures the underlying rise is closer to +0.1 a month (about 15.1 in May to 15.7 in October). Trend continuation points to 15.8–16.0.\n\n**(d) Experts and markets:** There is no consensus or market for the youth rate. Headline unemployment consensus is flat at 6.6%. The Trading Economics model figure of about 15.3% is stale and I give it little weight.\n\n**(e) Typical movement:** First-print-to-first-print changes are noisy, roughly 0.2 points standard deviation. Two recent November/December first prints came in 0.2 below the prior first print (November 2025 and December 2024), so a decline is not unusual even in a rising year.\n\n**(f) Surprise scenarios:**\n- **Low:** Italy's 0.8-point October youth jump reverses and Spain and France come in soft, giving 15.4–15.5. Italy is under a tenth of the euro area youth labour force, so its reversal alone is worth only about 0.05 points.\n- **High:** October is revised up to 15.9 or so, as recent months have been, and November adds another tenth or two, giving 16.1–16.2.\n\n**Judgement:** The rising trend and the run of upward revisions tilt the distribution slightly above the status quo. The median is about 15.8, with substantial mass on 15.7 and a somewhat fatter upper tail than lower.\n\nPercentile 1: 15.3\nPercentile 5: 15.47\nPercentile 10: 15.55\nPercentile 20: 15.63\nPercentile 30: 15.69\nPercentile 40: 15.74\nPercentile 50: 15.79\nPercentile 60: 15.83\nPercentile 70: 15.89\nPercentile 80: 15.94\nPercentile 90: 16.04\nPercentile 95: 16.13\nPercentile 99: 16.3\n\n**Research report**\n\n**Tool note:** My web_fetch calls failed (the tool reported no calls remaining), so I could not open the Eurostat page directly. Everything below comes from search results, including the text of Eurostat's own release pages as returned by search.\n\n**CURRENT STATE**\n- Latest published value: euro area youth (under-25) rate was **15.7% in October 2026**, up from 15.6% in September. Eurostat published it on 2 Dec 2026. (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap)\n- The same release gives the EU youth rate as 15.9% (15.8% in September). Euro area young unemployed were 2.542m, up 23k on the month and 125k on the year.\n- Oct-2026 release table, euro area youth rate: Oct-25 15.2, Jul-26 15.4, Aug-26 15.4, Sep-26 15.6, Oct-26 15.7. Persons (thousands): 2,417 / 2,456 / 2,456 / 2,519 / 2,542.\n- Overall euro area unemployment was 6.6% in October, from 6.5% in September. Reuters consensus was 6.5%. It is the highest since Oct 2023 per Trading Economics (https://tradingeconomics.com/euro-area/unemployment-rate/news/606276).\n- **Revisions have been large and almost always upward.** The first print for each month was later revised up, as the table below shows (all from Eurostat release pages returned by search).\n\n| Month | First print | Later value | Source of later value |\n|---|---|---|---|\n| May-26 | 14.7 | 15.1 | Sept release |\n| Jun-26 | 14.8 | 15.0, then 15.2 | Sept release, then Oct 30 release |\n| Jul-26 | 14.9 | 15.1, then 15.4 | Oct 30 release, then Dec 2 release |\n| Aug-26 | 15.1 | 15.4 | Dec 2 release |\n| Sep-26 | 15.4 | 15.6 | Dec 2 release |\n| Oct-25 | 14.8 | 15.2 | Dec 2 release |\n\n- First prints for May–Oct 2026 were 14.7, 14.8, 14.9, 15.1, 15.4, 15.7. They have risen steadily, by 0.1 to 0.3 a month.\n- Earlier first-print sources: 14.7% for May (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02072026-ap), 14.8% for June (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30072026-bp), 15.4% for September (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30102026-bp).\n- Nov-2025 first print was 14.6% (https://ec.europa.eu/eurostat/statistics-explained/index.php/Unemployment%5Fstatistics). Its current revised value was not found.\n\n**Country inputs for November (partly available)**\n- **Italy** (Istat, 2 Dec 2026): October youth rate 21.8%, up 0.8 points on September. Overall rate 6.5% (https://askanews.it/2026/12/02/listat-a-ottobre-la-disoccupazione-sale-al-65-per-giovani-al-218/). Italy's November data are expected around 7 Jan; I did not verify the date.\n- **Spain**, registered (not ILO) data for November: under-25 registered unemployment fell by 2,256 (-1.1%) to 202,717, but is up 7.6% year on year (https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html). This is only a loose proxy for Eurostat's Spanish youth rate.\n- **Germany**, Bundesagentur (BA) data for November: seasonally adjusted unemployment rose 9k, more than the 4k expected. Unadjusted unemployment fell 19k to 2.936m (https://mlq.ai/news/german-unemployment-rises-by-9000-in-november-more-than-forecast/). Germany's youth rate was 7.6% in October.\n- November PMI: euro area composite 51.7, with factory employment growing at its fastest in 3.5 years (https://www.investing.com/analysis/eurusd-outlook-hinges-on-us-payrolls-and-december-fed-guidance-200692792).\n\n**SCHEDULED / UPCOMING**\n- **7 Jan 2027:** Eurostat releases November 2026 unemployment. Trading Economics lists the time as 10:00 GMT. The question background says 11:00 CET. (https://tradingeconomics.com/euro-area/calendar)\n- Consensus for the headline rate is 6.6%, per Trading Economics. No consensus for the youth rate was found.\n- Germany's BA releases December data on 5 Jan (previous value stated as 6.4%).\n- The December 2026 Eurostat release is on 1 Feb 2027, per the question background.\n\n**HISTORY AND BASE RATES**\n- Monthly changes in the first-print euro a […]",
+ "final": [
+  0.00594,
+  0.0079396639,
+  0.0099393277,
+  0.0119389916,
+  0.0248564706,
+  0.0486917647,
+  0.1033294118,
+  0.2356509804,
+  0.4206658824,
+  0.632027451,
+  0.8071623529,
+  0.9021594771,
+  0.9513082353,
+  0.9751435294,
+  0.9880610084,
+  0.9900606723,
+  0.9920603361,
+  0.99406
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.6938,
+  "expected_cost_usd": 0.5167,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 26.3648,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 18.5
+ },
+ "question": {
+  "background": "Eurostat publishes a harmonised, seasonally adjusted monthly unemployment rate for young people aged under 25 as a share of the young labour force, for the EU and for the euro area, alongside the overall unemployment rate. Since Bulgaria adopted the euro on 1 January 2026 the euro area has 21 members (EA21), and Eurostat's 2026 headline euro-area aggregates refer to these 21 countries. The monthly estimates draw on the EU Labour Force Survey and national sources; the most recent month is typically partly estimated and is revised in later releases.\n\nStatus as of the latest release (2 December 2026, covering October 2026, https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap):\n- Euro area youth (under-25) rate: 15.7%, up from 15.6% in September 2026 and from 15.2% in October 2025.\n- EU youth rate: 15.9%, up from 15.8% in September 2026.\n- Young unemployed persons: 2.542 million in the euro area (2.417 million in October 2025), up 23 thousand month on month and 125 thousand year on year; 3.122 million in the EU.\n- Overall euro area unemployment rate: 6.6% in October 2026, from 6.5% in September 2026 and 6.3% in October 2025.\n\nThe youth rate has trended up through 2026. It bottomed at roughly 14.1% in January 2025, moved from about 15.1% in early 2026 to 15.4% in July-August, 15.6% in September and 15.7% in October 2026. Month-to-month changes in this one-decimal series are usually 0.0-0.2 percentage points, so the November 2026 print will most plausibly fall within a few tenths of 15.7%.\n\nCountry dispersion is wide. In October 2026 Germany had the lowest youth rate among the large member states (7.6%), while Finland had the highest (about 25.5-26.0%), with Spain, Greece, Italy and France well above the euro area average. Because the aggregate is dominated by the large economies, the November print will depend on whether youth unemployment keeps rising in southern Europe and France or stabilises as the German and Dutch labour markets hold up.\n\nMacro backdrop: euro area GDP growth was around 1.2% in 2026 and is forecast near 1.2-1.3% in 2027, with inflation elevated (about 3.2% in 2026) following the energy price shock. The ECB's December 2026 staff projections put the overall unemployment rate at 6.4% in both 2026 and 2027, rising slightly to the end of 2026 and flat in the first quarter of 2027; the European Commission's Autumn 2026 Forecast has 6.4% in 2026 and 6.5% in 2027. Late-2026 survey evidence points to a softening but still-expanding labour market, with weak growth over the winter.\n\nThe November 2026 figures will be published on 7 January 2027 at 11:00 CET according to Eurostat's release calendar; the following (December 2026) release is scheduled for 1 February 2027.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 18,
+  "close_time": "2026-12-28T12:36:38+00:00",
+  "fine_print": "If the 7 January 2027 release is postponed, the question resolves on the value first published for November 2026 whenever it appears. If the release text does not state the euro area youth rate, the value recorded in Eurostat dataset une_rt_m for November 2026 under geo code EA21 is used. If Eurostat never publishes a euro area youth unemployment rate for November 2026, the question is annulled.",
+  "group_label": null,
+  "lower_bound": 14.95,
+  "nominal_lower_bound": 15.0,
+  "nominal_upper_bound": 16.6,
+  "open_lower_bound": true,
+  "open_time": "2026-12-28T09:36:38+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47364,
+  "qtype": "discrete",
+  "question_id": 47609,
+  "resolution_criteria": "This question resolves to the euro area (EA21 — the 21 euro-area member states, including Bulgaria since 1 January 2026) youth unemployment rate for the reference month November 2026 — persons aged under 25, total sex, seasonally adjusted, expressed as a percentage of the labour force — as first published by Eurostat in its monthly unemployment news release on 7 January 2027 at 11:00 CET (release \"Unemployment, November 2026\", listed on Eurostat's release calendar at https://ec.europa.eu/eurostat/web/main/news/release-calendar and recorded in Eurostat dataset une_rt_m, geo code EA21). For example, if Eurostat reports a rate of 15.8%, the question resolves to 15.8. Revisions to the November 2026 figure published after 7 January 2027 do not affect resolution.",
+  "scheduled_resolve_time": "2027-01-07T12:00:00+00:00",
+  "title": "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?",
+  "tournament": "minibench",
+  "unit": "%",
+  "upper_bound": 16.650000000000002,
+  "url": "https://www.metaculus.com/questions/47364",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
+  ],
+  "fetches": [
+   {
+    "error": "too_many_requests",
+    "ok": false,
+    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 65,
+  "ok": true,
+  "queries": [
+   "euro area unemployment November 2026 Eurostat youth",
+   "Euro area unemployment at 6.6% October 2026 youth unemployment rate euro area 15.7%",
+   "Germany unemployment December 2026 Bundesagentur November labour market",
+   "Spain paro registrado noviembre 2026 jóvenes",
+   "Istat disoccupazione giovanile ottobre 2026 tasso",
+   "eurozone unemployment rate November forecast consensus January 7 2027 week ahead",
+   "Eurostat euro area youth unemployment rate June 2026 May 2026 under 25 euro area"
+  ],
+  "report": "**Tool note:** My web_fetch calls failed (the tool reported no calls remaining), so I could not open the Eurostat page directly. Everything below comes from search results, including the text of Eurostat's own release pages as returned by search.\n\n**CURRENT STATE**\n- Latest published value: euro area youth (under-25) rate was **15.7% in October 2026**, up from 15.6% in September. Eurostat published it on 2 Dec 2026. (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap)\n- The same release gives the EU youth rate as 15.9% (15.8% in September). Euro area young unemployed were 2.542m, up 23k on the month and 125k on the year.\n- Oct-2026 release table, euro area youth rate: Oct-25 15.2, Jul-26 15.4, Aug-26 15.4, Sep-26 15.6, Oct-26 15.7. Persons (thousands): 2,417 / 2,456 / 2,456 / 2,519 / 2,542.\n- Overall euro area unemployment was 6.6% in October, from 6.5% in September. Reuters consensus was 6.5%. It is the highest since Oct 2023 per Trading Economics (https://tradingeconomics.com/euro-area/unemployment-rate/news/606276).\n- **Revisions have been large and almost always upward.** The first print for each month was later revised up, as the table below shows (all from Eurostat release pages returned by search).\n\n| Month | First print | Later value | Source of later value |\n|---|---|---|---|\n| May-26 | 14.7 | 15.1 | Sept release |\n| Jun-26 | 14.8 | 15.0, then 15.2 | Sept release, then Oct 30 release |\n| Jul-26 | 14.9 | 15.1, then 15.4 | Oct 30 release, then Dec 2 release |\n| Aug-26 | 15.1 | 15.4 | Dec 2 release |\n| Sep-26 | 15.4 | 15.6 | Dec 2 release |\n| Oct-25 | 14.8 | 15.2 | Dec 2 release |\n\n- First prints for May–Oct 2026 were 14.7, 14.8, 14.9, 15.1, 15.4, 15.7. They have risen steadily, by 0.1 to 0.3 a month.\n- Earlier first-print sources: 14.7% for May (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02072026-ap), 14.8% for June (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30072026-bp), 15.4% for September (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30102026-bp).\n- Nov-2025 first print was 14.6% (https://ec.europa.eu/eurostat/statistics-explained/index.php/Unemployment%5Fstatistics). Its current revised value was not found.\n\n**Country inputs for November (partly available)**\n- **Italy** (Istat, 2 Dec 2026): October youth rate 21.8%, up 0.8 points on September. Overall rate 6.5% (https://askanews.it/2026/12/02/listat-a-ottobre-la-disoccupazione-sale-al-65-per-giovani-al-218/). Italy's November data are expected around 7 Jan; I did not verify the date.\n- **Spain**, registered (not ILO) data for November: under-25 registered unemployment fell by 2,256 (-1.1%) to 202,717, but is up 7.6% year on year (https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html). This is only a loose proxy for Eurostat's Spanish youth rate.\n- **Germany**, Bundesagentur (BA) data for November: seasonally adjusted unemployment rose 9k, more than the 4k expected. Unadjusted unemployment fell 19k to 2.936m (https://mlq.ai/news/german-unemployment-rises-by-9000-in-november-more-than-forecast/). Germany's youth rate was 7.6% in October.\n- November PMI: euro area composite 51.7, with factory employment growing at its fastest in 3.5 years (https://www.investing.com/analysis/eurusd-outlook-hinges-on-us-payrolls-and-december-fed-guidance-200692792).\n\n**SCHEDULED / UPCOMING**\n- **7 Jan 2027:** Eurostat releases November 2026 unemployment. Trading Economics lists the time as 10:00 GMT. The question background says 11:00 CET. (https://tradingeconomics.com/euro-area/calendar)\n- Consensus for the headline rate is 6.6%, per Trading Economics. No consensus for the youth rate was found.\n- Germany's BA releases December data on 5 Jan (previous value stated as 6.4%).\n- The December 2026 Eurostat release is on 1 Feb 2027, per the question background.\n\n**HISTORY AND BASE RATES**\n- Monthly changes in the first-print euro area youth rate in 2026 were roughly 0.0 to +0.3 points. Over the past 6 first prints the rise averaged about +0.2 per month.\n- Earlier first prints: Nov 2024 was 15.0 (Dec 2024 release reported it revised to 14.9), Dec 2024 was 14.8, Nov 2025 was 14.6 (down from 14.8 revised for Oct 2025). The series is noisy at ±0.1 to 0.3.\n- Inference: the Oct 15.7 print may itself be revised up (Sep went 15.4 to 15.6 on revision). If Oct is revised to about 15.8–15.9, a November first print near 15.7–16.0 is plausible. A level print below 15.5 would require a notable reversal.\n- Trading Economics' own model projects about 15.3% by the end of Q4 (a stale model based on September data; low reliability).\n\n**MARKETS AND OTHER FORECASTS**\n- No Polymarket, Kalshi, Manifold or Metaculus market for the youth rate was found.\n- Headline euro area unemployment consensus for November: 6.6% (Trading Economics, forecast and previous both 6.6%).\n- The ECB December 2026 projections have unemployment at 6.4% for both 2026 and 2027, per the question background. I did not verify this.\n- Trading Economics expects youth unemployment around 15.4% in 2027 (a model, not a consensus).\n\n**EVIDENCE EACH WAY**\n- **Up or stable:** Euro area unemployment is rising (6.3% to 6.6% over the year). Italy's youth rate jumped in October. Spanish youth registered unemployment is up 7.6% year on year. German seasonally adjusted unemployment is still rising. The first-print series has risen for 5 months.\n- **Down or stable:** Spanish registered youth unemployment fell in November. The PMI is above 50, with factory employment growing. The October jump was partly a catch-up (Sep revised up), so some mean reversion is possible. Italy's 0.8-point jump may reverse, since Istat's data are volatile and often revised.\n\n**RESOLUTION DETAILS TO WATCH**\n- The question resolves on the first-published November value (EA21, under 25, seasonally adjusted) on 7 Jan 2027. Later revisions are ignored.\n- The first prints have been biased low relative to later-revised values. The relevant comparison is first print against the previous first print or the revised previous month. The October release shows Oct 15.7 against a revised Sep 15.6.\n- EA21 includes Bulgaria since Jan 2026. Older series (e.g. Nov 2025 at 14.6%) were on EA20 or a different composition and are not directly comparable.\n- Eurostat's youth rate covers ages 15–24 as a share of the labour force. Some country data (NL, others) are provisional or trend-estimated.\n\n**NOT FOUND**\n- A direct fetch of the Eurostat page or the une_rt_m dataset.\n- Any consensus forecast or market for the November youth rate.\n- Italy's and France's November youth data (not yet released as of 28 Dec).\n- Revised values for Nov-2025 and Dec-2025 youth rates, and the early-2026 first prints.\n- Some pieces conflict in the news sources: Germany's stated \"6.4% (November)\" seasonally adjusted rate against BA's 6.2% unadjusted. I did not resolve this, and it does not bear on the youth rate.",
+  "seconds": 35.6,
+  "usd": 0.28611
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.0079396639,
+    0.0099393277,
+    0.0119389916,
+    0.0248564706,
+    0.0486917647,
+    0.1033294118,
+    0.2356509804,
+    0.4206658824,
+    0.632027451,
+    0.8071623529,
+    0.9021594771,
+    0.9513082353,
+    0.9751435294,
+    0.9880610084,
+    0.9900606723,
+    0.9920603361,
+    0.99406
+   ],
+   "declared": {
+    "1": 15.3,
+    "10": 15.55,
+    "20": 15.63,
+    "30": 15.69,
+    "40": 15.74,
+    "5": 15.47,
+    "50": 15.79,
+    "60": 15.83,
+    "70": 15.89,
+    "80": 15.94,
+    "90": 16.04,
+    "95": 16.13,
+    "99": 16.3
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The November 2026 figure is published on 7 January 2027, about 10 days away. No further Eurostat release intervenes, though the October value may be revised in that same release.\n\n**(b) Current value / no change:** October's first print was 15.7% (September revised to 15.6%). A flat print gives 15.7.\n\n**(c) Trend continued:** First prints rose 14.7, 14.8, 14.9, 15.1, 15.4, 15.7 from May to October, about +0.2 a month and +0.3 in each of the last two. On the latest revised figures the underlying rise is closer to +0.1 a month (about 15.1 in May to 15.7 in October). Trend continuation points to 15.8–16.0.\n\n**(d) Experts and markets:** There is no consensus or market for the youth rate. Headline unemployment consensus is flat at 6.6%. The Trading Economics model figure of about 15.3% is stale and I give it little weight.\n\n**(e) Typical movement:** First-print-to-first-print changes are noisy, roughly 0.2 points standard deviation. Two recent November/December first prints came in 0.2 below the prior first print (November 2025 and December 2024), so a decline is not unusual even in a rising year.\n\n**(f) Surprise scenarios:**\n- **Low:** Italy's 0.8-point October youth jump reverses and Spain and France come in soft, giving 15.4–15.5. Italy is under a tenth of the euro area youth labour force, so its reversal alone is worth only about 0.05 points.\n- **High:** October is revised up to 15.9 or so, as recent months have been, and November adds another tenth or two, giving 16.1–16.2.\n\n**Judgement:** The rising trend and the run of upward revisions tilt the distribution slightly above the status quo. The median is about 15.8, with substantial mass on 15.7 and a somewhat fatter upper tail than lower.\n\nPercentile 1: 15.3\nPercentile 5: 15.47\nPercentile 10: 15.55\nPercentile 20: 15.63\nPercentile 30: 15.69\nPercentile 40: 15.74\nPercentile 50: 15.79\nPercentile 60: 15.83\nPercentile 70: 15.89\nPercentile 80: 15.94\nPercentile 90: 16.04\nPercentile 95: 16.13\nPercentile 99: 16.3",
+   "repaired": false,
+   "seconds": 66.3,
+   "usd": 0.31277,
+   "value": {
+    "1": 15.153034124884687,
+    "25": 15.657755602086583,
+    "5": 15.452394384402398,
+    "50": 15.787534788431733,
+    "75": 15.917360958735319,
+    "95": 16.14733821291135,
+    "99": 16.446965875115314
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 18,
+  "lower_bound": 14.95,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "%",
+  "upper_bound": 16.650000000000002,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 15.8, 50% interval 15.7 to 15.9, 90% interval 15.5 to 16.1",
+ "tier": "T2-single",
+ "title": "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?",
+ "type": "discrete"
+}

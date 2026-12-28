@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.59888,
  "duration_s": 106.0,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T09:45:39+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T09:47:25+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.31277,
+   "value": {
+    "1": 15.153034124884687,
+    "25": 15.657755602086583,
+    "5": 15.452394384402398,
+    "50": 15.787534788431733,
+    "75": 15.917360958735319,
+    "95": 16.14733821291135,
+    "99": 16.446965875115314
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 15.8, 50% interval 15.7 to 15.9, 90% interval 15.5 to 16.1",
  "tier": "T2-single",
+ "title": "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47364"
