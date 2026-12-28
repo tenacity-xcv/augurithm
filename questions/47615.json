@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.77196,
  "duration_s": 156.4,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T12:40:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T12:43:25+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.48683,
+   "value": {
+    "1": -0.4509157757832932,
+    "25": 1.4847667486072698,
+    "5": -0.25457887891646613,
+    "50": 9.771376207317513,
+    "75": 19.82457739364365,
+    "95": 27.54730852435978,
+    "99": 29.311987763152857
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 9.77, 50% interval 1.48 to 19.8, 90% interval -0.255 to 27.5",
  "tier": "T2-single",
+ "title": "How many South Tyrol avalanche micro-regions will be rated danger level 3 or higher for 9 January 2027?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47370"
