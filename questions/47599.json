@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35357,
  "duration_s": 65.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T06:12:04+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:13:10+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19874,
+   "value": {
+    "1": 0.4680061019440695,
+    "25": 0.5166076439442134,
+    "5": 0.49338801711000285,
+    "50": 0.5241381167048325,
+    "75": 0.5348819472086507,
+    "95": 0.5646655290533483,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.524, 50% interval 0.517 to 0.535, 90% interval 0.493 to 0.565",
  "tier": "T2-single",
+ "title": "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47354"

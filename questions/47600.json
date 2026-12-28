@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.49061,
  "duration_s": 58.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T06:31:21+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:32:20+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12757,
+   "value": {
+    "1": 5.322020032522968,
+    "25": 16.98627540038233,
+    "5": 10.642246276524709,
+    "50": 21.18349624603534,
+    "75": 26.06151385362998,
+    "95": 35.59670141480805,
+    "99": 45.286866657298866
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 21.2, 50% interval 17.0 to 26.1, 90% interval 10.6 to 35.6",
  "tier": "T2-single",
+ "title": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47355"

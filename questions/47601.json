@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.91632,
  "duration_s": 176.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T06:31:21+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:34:19+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.5971,
+   "value": {
+    "1": null,
+    "25": -7.6447992174355175,
+    "5": null,
+    "50": -6.091655366319723,
+    "75": -4.567918311540203,
+    "95": -1.690158725328976,
+    "99": 0.9597035843897492
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T23:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median -6.09, 50% interval -7.64 to -4.57, 90% interval outside range to -1.69",
  "tier": "T2-single",
+ "title": "What will be the year-on-year real change in Japan's household consumption expenditure (two-or-more-person households) in November 2026?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47356"

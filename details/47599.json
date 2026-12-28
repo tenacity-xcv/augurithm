@@ -1,0 +1,159 @@
+{
+ "comment": "**Forecast: median 0.524, 50% interval 0.517 to 0.535, 90% interval 0.493 to 0.565**\n\nMethod: web research (sonnet-5-5, 3 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 0.524 (90%: 0.493 to 0.565)\n\n**Reasoning** (fable-5-2)\n\n**Analysis**\n\n(a) Time left: about 10 days. The Q4 FY2026 release is confirmed for January 7, 2027, before the open, and the dividend is declared in that release.\n\n(b) Current value: $0.48, declared in each of the last four quarterly releases. If nothing changed (a hold, or no declaration on Jan 7–8), the question resolves at 0.48.\n\n(c) Trend: the last four January raises were +$0.05, +$0.05, +$0.04, +$0.04 (17%, 14%, 10%, 9.1%). Another $0.04 step gives $0.52 (+8.3%). A roughly 10% raise gives $0.528, which rounds to $0.53. Both rules fit the last two raises equally well, so they split the mass, with $0.52 slightly favoured on step consistency and the cash-consumption backdrop.\n\n(d) Experts and markets: the report found no analyst or market forecast of the amount. Stocknear's $0.48 is a mechanical carry-forward and carries no information.\n\n(e) Typical movement: the rate changes once a year, at exactly this release, and every January in this record has brought a raise of $0.04–$0.05. A hold would break a five-year pattern at a time when non-GAAP EPS is up roughly 50% and the dividend costs only about $150M a year.\n\n(f) Surprises:\n- **Low:** the board holds at $0.48 or makes a token raise to $0.50 (a round $2.00 annualised), citing negative free cash flow through three quarters, 1.9x net leverage and a preference for buybacks. A slipped earnings date past Jan 8 would also resolve at 0.48. I put about 4% on 0.48 and about 9% on 0.50.\n- **High:** the board resets the payout upward to reflect the step-change in earnings, to $0.55 or even $0.60. I put about 13% on 0.55 or above, including a small tail beyond the stated range.\n\nApproximate probabilities: 0.52 about 37%, 0.53 about 24%, 0.54 about 8%, 0.55 about 7%, 0.50 about 9%, 0.51 about 3%, 0.48 about 4%, 0.56 and above about 7%.\n\nPercentile 1: 0.476\nPercentile 5: 0.495\nPercentile 10: 0.501\nPercentile 20: 0.516\nPercentile 30: 0.5185\nPercentile 40: 0.521\nPercentile 50: 0.524\nPercentile 60: 0.5275\nPercentile 70: 0.532\nPercentile 80: 0.5375\nPercentile 90: 0.551\nPercentile 95: 0.562\nPercentile 99: 0.6\n\n**Research report**\n\n**CURRENT STATE**\n- The current quarterly dividend is $0.48 per share. The Q3 FY2026 release declared it, payable Oct 30, 2026 to holders of record Oct 16, 2026 (https://www.sec.gov/Archives/edgar/data/0001177394/000162828026063314/ex991-fy26q3pressrelease.htm).\n- The same $0.48 was declared in the Q4 FY2025 release (Jan 8, 2026, https://www.sec.gov/Archives/edgar/data/1177394/000162828026001271/ex991-fy25q4pressrelease.htm). It was then repeated in the Q1 and Q2 FY2026 releases (https://www.sec.gov/Archives/edgar/data/1177394/000162828026022204/ex991-fy26q1pressrelease.htm and https://www.sec.gov/Archives/edgar/data/0001177394/000162828026045349/ex991-fy26q2pressrelease.htm).\n- As of Dec 28, 2026, no new declaration has been made. Koyfin says the next payment has not been announced (https://www.koyfin.com/company/snx/dividends/).\n- The IR news page and dividend-history page loaded only as empty shells, with no data. I could not read news items from them.\n- Q3 FY2026 call, Sept 24, 2026:\n  - The CFO said the company returned $100M through buybacks and $38M through dividends in the quarter.\n  - Free cash flow was about -$1B, driven by Hyve inventory and working capital. Cash was $749M and net leverage 1.9x.\n  - Management said a significant portion of the working-capital investment is now in place, and that it expects to generate cash in Q4 as working capital begins to normalize.\n  - Q4 guidance was non-GAAP EPS of about $5.90 ±$0.25, on about 79.2M diluted shares.\n  - Sources: https://stockanalysis.com/stocks/snx/transcripts/700417-q3-2026/, https://uk.investing.com/news/stock-market-news/earnings-call-transcript-td-synnex-tops-q3-2026-forecasts-but-shares-fall-93CH-4881749.\n- I found no management statement on the dividend increase or on a dividend policy. The calls cover repurchases and dividends only as dollars returned.\n\n**SCHEDULED / UPCOMING**\n- The company will report Q4 and full-year FY2026 results on Thursday, Jan 7, 2027, before the open (per the question background). Kalkine and Dividendmax also show Jan 7, 2027. Zacks (Jan 14) and TipRanks (Jan 12) show estimated dates, which are likely just algorithmic guesses.\n- Dividendmax projects a Jan 7 declaration, ex-dividend Jan 15 and payment Jan 29, 2027. This is a projection, and it also lists the amount as unknown.\n- Consensus for Q4 is about $5.93–5.95 EPS on about $22.2B revenue (Kalkine, Zacks). FY2027 guidance will come with the release.\n\n**HISTORY AND BASE RATES**\nEach January raise was declared in the fiscal Q4 release:\n\n| Release | Old → new quarterly rate | Change |\n|---|---|---|\n| Jan 2023 | $0.30 → $0.35 | +17% (press release says 17%) |\n| Jan 2024 | $0.35 → $0.40 | +14% |\n| Jan 2025 | $0.40 → $0.44 | +10% |\n| Jan 2026 | $0.44 → $0.48 | +9.1% |\n\n- Sources: https://www.sec.gov/Archives/edgar/data/1177394/000117739423000003/formex991xfy22q4pressrelea.htm, https://www.sec.gov/Archives/edgar/data/1177394/000117739424000006/ex991-fy23q4pressrelease.htm, https://stocknear.com/stocks/SNX/dividends.\n- Stocknear says the dividend has been raised five years in a row, with the last raise on Jan 2026. It reports a 5-year average growth of about 19%/yr, which includes earlier larger raises.\n- The step sizes were $0.05, $0.05, $0.04 and $0.04, and the percentage increases have been shrinking. A continued $0.04 step gives $0.52. A $0.05 step gives $0.53. A 9% raise gives about $0.52.\n- I found no instance in this record of a hold. I did not check pre-2022 history.\n- Payout is low. The dividend is about $150M/yr against roughly $20 of annual non-GAAP EPS. Stockanalysis shows a payout ratio of 13.76% (https://stockanalysis.com/stocks/snx/dividend/).\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or analyst forecast of the January 2027 dividend amount.\n- Stocknear's automated estimate for the next dividend is $0.48. That is a mechanical carry-forward, not a real forecast.\n- Dividendmax lists the amount as sign-up only.\n\n**EVIDENCE EACH WAY**\n- Toward a raise ( […]",
+ "final": [
+  0.00594,
+  0.0090616117,
+  0.0121832234,
+  0.0319076923,
+  0.0534769231,
+  0.1299928205,
+  0.1966287179,
+  0.5286131868,
+  0.7526447552,
+  0.8532119658,
+  0.9158559441,
+  0.9511815385,
+  0.9623507692,
+  0.97352
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.6612,
+  "expected_cost_usd": 0.5116,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 31.7362,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 23.5
+ },
+ "question": {
+  "background": "TD SYNNEX Corporation (NYSE: SNX) is a Fortune 500 IT distribution and solutions company — Advanced Solutions, Endpoint Solutions, and its Hyve Solutions hyperscale business — headquartered in Clearwater, Florida, with a fiscal year ending November 30. It has paid a quarterly cash dividend since 2014 and has raised the quarterly rate every January in recent years: $0.30 → $0.35 in January 2023 (+16.7%), $0.35 → $0.40 in January 2024 (+14.3%), $0.40 → $0.44 in January 2025 (+10.0%), and $0.44 → $0.48 in January 2026 (+9.1%). Total dividends declared were $1.40 in FY2023, $1.60 in FY2024 (+14.3%) and $1.76 in FY2025 (+10.0%); payments during calendar 2026 total $1.92 per share.\n\nThe current quarterly rate is $0.48 per share, declared September 24, 2026 and payable October 30, 2026 to holders of record October 16, 2026 (https://www.sec.gov/Archives/edgar/data/1177394/000162828026064256/snx-20260831.htm). No declaration for the January 2027 payment has been made. TD SYNNEX announces each quarter's dividend together with that quarter's earnings, and its annual increase has come with the fiscal fourth-quarter/full-year release in early January: the $0.48 rate was announced in the January 8, 2026 Q4 FY2025 release, described as \"up 9% year over year\" (https://www.sec.gov/Archives/edgar/data/1177394/000162828026001271/ex991-fy25q4pressrelease.htm).\n\nThe company has confirmed it will report fiscal 2026 fourth-quarter and full-year results (fiscal year ended November 30, 2026) before the NYSE open on Thursday, January 7, 2027, with materials expected at about 7:00 a.m. ET and a conference call at 9:00 a.m. ET (https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-to-Announce-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-on-January-7-2027).\n\nRecent operating context: Q3 FY2026 (ended August 31, 2026) revenue was a record $21.56 billion, up 37.7% year over year, with non-GAAP diluted EPS of $5.68 and GAAP diluted EPS of $5.18, driven largely by AI/hyperscale demand at Hyve Solutions. Q4 FY2026 guidance is revenue of $21.8–22.6 billion and non-GAAP diluted EPS of $5.65–6.15 (GAAP $4.58–5.08); consensus sits near $22.2 billion revenue and roughly $6.00 EPS. Free cash flow has been negative through the first three quarters of FY2026 (−$929M, −$332M, −$976M) as inventory and working capital expanded for new Hyve programs, even though FY2025 free cash flow was strongly positive (+$1.42B in Q4 FY2025 alone). The dividend costs roughly $150 million a year against annual non-GAAP EPS of about $20, so affordability is not in question; the open issue is the size of the annual increase. Shares closed at $241.83 on December 24, 2026 (market cap near $19.3 billion, dividend yield under 1%), and buybacks have reduced the diluted share count to about 79.2 million.\n\nThe forecasting question is therefore whether the recent pattern of high-single-digit to low-double-digit annual increases continues (implying roughly $0.52–$0.53), whether the pace slows to about $0.50, or whether the board holds the rate at $0.48 amid the working-capital-driven cash consumption — with FY2027 guidance issued the same morning providing relevant context.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 14,
+  "close_time": "2026-12-28T09:10:53+00:00",
+  "fine_print": "Only a regular quarterly cash dividend declaration counts toward resolution; a special or one-time distribution announced alongside the quarterly dividend does not change the resolved value.",
+  "group_label": null,
+  "lower_bound": 0.455,
+  "nominal_lower_bound": 0.46,
+  "nominal_upper_bound": 0.58,
+  "open_lower_bound": true,
+  "open_time": "2026-12-28T06:10:53+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47354,
+  "qtype": "discrete",
+  "question_id": 47599,
+  "resolution_criteria": "This question resolves to the per-share amount of the regular quarterly cash dividend declared by TD SYNNEX Corporation's Board of Directors and publicly announced by the company on January 7 or January 8, 2027 (US Eastern time), whether inside its fiscal 2026 fourth-quarter earnings release (materials expected at approximately 7:00 a.m. ET on January 7, 2027) or in a separate company press release. The value is the rate as declared by the company; for example, a declaration of 52 cents per share resolves as 0.52. If TD SYNNEX publicly announces no new quarterly dividend declaration on either of those dates, the question resolves as 0.48, the rate declared on September 24, 2026. Resolution sources: the TD SYNNEX investor news page (https://ir.tdsynnex.com/news/default.aspx) and the company's SEC 8-K filing list (https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001177394&type=8-K&dateb=&owner=include&count=40); if neither is accessible, [credible sources](https://www.metaculus.com/faq/#definitions).",
+  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
+  "title": "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?",
+  "tournament": "minibench",
+  "unit": "$/share",
+  "upper_bound": 0.585,
+  "url": "https://www.metaculus.com/questions/47354",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://ir.tdsynnex.com/news/default.aspx",
+   "https://ir.tdsynnex.com/stock-info/dividend-history/default.aspx"
+  ],
+  "fetches": [
+   {
+    "chars": 4021,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T06:12:08+00:00",
+    "url": "https://ir.tdsynnex.com/news/default.aspx"
+   },
+   {
+    "chars": 4231,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T06:12:11+00:00",
+    "url": "https://ir.tdsynnex.com/stock-info/dividend-history/default.aspx"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 28,
+  "ok": true,
+  "queries": [
+   "TD SYNNEX dividend December 2026",
+   "TD SYNNEX SNX dividend increase expected January 2027 earnings preview",
+   "TD SYNNEX Q3 2026 earnings call capital allocation dividend share repurchase free cash flow"
+  ],
+  "report": "**CURRENT STATE**\n- The current quarterly dividend is $0.48 per share. The Q3 FY2026 release declared it, payable Oct 30, 2026 to holders of record Oct 16, 2026 (https://www.sec.gov/Archives/edgar/data/0001177394/000162828026063314/ex991-fy26q3pressrelease.htm).\n- The same $0.48 was declared in the Q4 FY2025 release (Jan 8, 2026, https://www.sec.gov/Archives/edgar/data/1177394/000162828026001271/ex991-fy25q4pressrelease.htm). It was then repeated in the Q1 and Q2 FY2026 releases (https://www.sec.gov/Archives/edgar/data/1177394/000162828026022204/ex991-fy26q1pressrelease.htm and https://www.sec.gov/Archives/edgar/data/0001177394/000162828026045349/ex991-fy26q2pressrelease.htm).\n- As of Dec 28, 2026, no new declaration has been made. Koyfin says the next payment has not been announced (https://www.koyfin.com/company/snx/dividends/).\n- The IR news page and dividend-history page loaded only as empty shells, with no data. I could not read news items from them.\n- Q3 FY2026 call, Sept 24, 2026:\n  - The CFO said the company returned $100M through buybacks and $38M through dividends in the quarter.\n  - Free cash flow was about -$1B, driven by Hyve inventory and working capital. Cash was $749M and net leverage 1.9x.\n  - Management said a significant portion of the working-capital investment is now in place, and that it expects to generate cash in Q4 as working capital begins to normalize.\n  - Q4 guidance was non-GAAP EPS of about $5.90 ±$0.25, on about 79.2M diluted shares.\n  - Sources: https://stockanalysis.com/stocks/snx/transcripts/700417-q3-2026/, https://uk.investing.com/news/stock-market-news/earnings-call-transcript-td-synnex-tops-q3-2026-forecasts-but-shares-fall-93CH-4881749.\n- I found no management statement on the dividend increase or on a dividend policy. The calls cover repurchases and dividends only as dollars returned.\n\n**SCHEDULED / UPCOMING**\n- The company will report Q4 and full-year FY2026 results on Thursday, Jan 7, 2027, before the open (per the question background). Kalkine and Dividendmax also show Jan 7, 2027. Zacks (Jan 14) and TipRanks (Jan 12) show estimated dates, which are likely just algorithmic guesses.\n- Dividendmax projects a Jan 7 declaration, ex-dividend Jan 15 and payment Jan 29, 2027. This is a projection, and it also lists the amount as unknown.\n- Consensus for Q4 is about $5.93–5.95 EPS on about $22.2B revenue (Kalkine, Zacks). FY2027 guidance will come with the release.\n\n**HISTORY AND BASE RATES**\nEach January raise was declared in the fiscal Q4 release:\n\n| Release | Old → new quarterly rate | Change |\n|---|---|---|\n| Jan 2023 | $0.30 → $0.35 | +17% (press release says 17%) |\n| Jan 2024 | $0.35 → $0.40 | +14% |\n| Jan 2025 | $0.40 → $0.44 | +10% |\n| Jan 2026 | $0.44 → $0.48 | +9.1% |\n\n- Sources: https://www.sec.gov/Archives/edgar/data/1177394/000117739423000003/formex991xfy22q4pressrelea.htm, https://www.sec.gov/Archives/edgar/data/1177394/000117739424000006/ex991-fy23q4pressrelease.htm, https://stocknear.com/stocks/SNX/dividends.\n- Stocknear says the dividend has been raised five years in a row, with the last raise on Jan 2026. It reports a 5-year average growth of about 19%/yr, which includes earlier larger raises.\n- The step sizes were $0.05, $0.05, $0.04 and $0.04, and the percentage increases have been shrinking. A continued $0.04 step gives $0.52. A $0.05 step gives $0.53. A 9% raise gives about $0.52.\n- I found no instance in this record of a hold. I did not check pre-2022 history.\n- Payout is low. The dividend is about $150M/yr against roughly $20 of annual non-GAAP EPS. Stockanalysis shows a payout ratio of 13.76% (https://stockanalysis.com/stocks/snx/dividend/).\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or analyst forecast of the January 2027 dividend amount.\n- Stocknear's automated estimate for the next dividend is $0.48. That is a mechanical carry-forward, not a real forecast.\n- Dividendmax lists the amount as sign-up only.\n\n**EVIDENCE EACH WAY**\n- Toward a raise (probably $0.52–0.53):\n  - Five consecutive annual raises, all announced with the Q4 release.\n  - Non-GAAP EPS is up roughly 50–59% year over year, and the payout ratio is low.\n  - Management says working capital is largely in place and cash generation should improve.\n  - The stock was $241.83 on Dec 24, 2026 and the yield is about 0.8%.\n- Toward a smaller raise or a hold:\n  - Free cash flow was about -$1B in Q3 and negative through the first three quarters of FY2026.\n  - Percentage raises have decreased every year.\n  - The company is also doing buybacks.\n  - Net leverage is 1.9x.\n- Smaller-step scenario: a raise to $0.50, which is consistent with a lower-percentage trend.\n- I found nothing suggesting the question is already decided.\n\n**RESOLUTION DETAILS TO WATCH**\n- The value is the regular quarterly dividend declared and announced on Jan 7 or 8, 2027 (ET). If no declaration is announced on either date, it resolves to 0.48.\n- A special dividend does not count.\n- The press release wording is \"declared a quarterly cash dividend of $X per common share\". Past releases sometimes also stated the percentage increase (2023 and 2024). The Jan 2026 release described it as \"up 9% year over year\", so rounding matters. Use the dollar amount.\n- If the earnings date moved to Jan 8 or later, Jan 8 still counts. After Jan 8 would resolve to 0.48. The company has confirmed Jan 7 per the background, but I could not re-open the IR press release page.\n\n**NOT FOUND**\n- Any prediction market or analyst expectation for the dividend amount.\n- Any management commentary on a dividend policy, payout target or raise.\n- Readable content from the IR news and dividend-history pages (JavaScript-loaded).\n- A direct check of the confirmed Jan 7 announcement page. It was given in the question background, and Kalkine and Dividendmax are consistent with it.",
+  "seconds": 22.3,
+  "usd": 0.15484
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.0090616117,
+    0.0121832234,
+    0.0319076923,
+    0.0534769231,
+    0.1299928205,
+    0.1966287179,
+    0.5286131868,
+    0.7526447552,
+    0.8532119658,
+    0.9158559441,
+    0.9511815385,
+    0.9623507692,
+    0.97352
+   ],
+   "declared": {
+    "1": 0.476,
+    "10": 0.501,
+    "20": 0.516,
+    "30": 0.5185,
+    "40": 0.521,
+    "5": 0.495,
+    "50": 0.524,
+    "60": 0.5275,
+    "70": 0.532,
+    "80": 0.5375,
+    "90": 0.551,
+    "95": 0.562,
+    "99": 0.6
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**Analysis**\n\n(a) Time left: about 10 days. The Q4 FY2026 release is confirmed for January 7, 2027, before the open, and the dividend is declared in that release.\n\n(b) Current value: $0.48, declared in each of the last four quarterly releases. If nothing changed (a hold, or no declaration on Jan 7–8), the question resolves at 0.48.\n\n(c) Trend: the last four January raises were +$0.05, +$0.05, +$0.04, +$0.04 (17%, 14%, 10%, 9.1%). Another $0.04 step gives $0.52 (+8.3%). A roughly 10% raise gives $0.528, which rounds to $0.53. Both rules fit the last two raises equally well, so they split the mass, with $0.52 slightly favoured on step consistency and the cash-consumption backdrop.\n\n(d) Experts and markets: the report found no analyst or market forecast of the amount. Stocknear's $0.48 is a mechanical carry-forward and carries no information.\n\n(e) Typical movement: the rate changes once a year, at exactly this release, and every January in this record has brought a raise of $0.04–$0.05. A hold would break a five-year pattern at a time when non-GAAP EPS is up roughly 50% and the dividend costs only about $150M a year.\n\n(f) Surprises:\n- **Low:** the board holds at $0.48 or makes a token raise to $0.50 (a round $2.00 annualised), citing negative free cash flow through three quarters, 1.9x net leverage and a preference for buybacks. A slipped earnings date past Jan 8 would also resolve at 0.48. I put about 4% on 0.48 and about 9% on 0.50.\n- **High:** the board resets the payout upward to reflect the step-change in earnings, to $0.55 or even $0.60. I put about 13% on 0.55 or above, including a small tail beyond the stated range.\n\nApproximate probabilities: 0.52 about 37%, 0.53 about 24%, 0.54 about 8%, 0.55 about 7%, 0.50 about 9%, 0.51 about 3%, 0.48 about 4%, 0.56 and above about 7%.\n\nPercentile 1: 0.476\nPercentile 5: 0.495\nPercentile 10: 0.501\nPercentile 20: 0.516\nPercentile 30: 0.5185\nPercentile 40: 0.521\nPercentile 50: 0.524\nPercentile 60: 0.5275\nPercentile 70: 0.532\nPercentile 80: 0.5375\nPercentile 90: 0.551\nPercentile 95: 0.562\nPercentile 99: 0.6",
+   "repaired": false,
+   "seconds": 38.2,
+   "usd": 0.19874,
+   "value": {
+    "1": 0.4680061019440695,
+    "25": 0.5166076439442134,
+    "5": 0.49338801711000285,
+    "50": 0.5241381167048325,
+    "75": 0.5348819472086507,
+    "95": 0.5646655290533483,
+    "99": null
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 14,
+  "lower_bound": 0.455,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "$/share",
+  "upper_bound": 0.585,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 0.524, 50% interval 0.517 to 0.535, 90% interval 0.493 to 0.565",
+ "tier": "T2-single",
+ "title": "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?",
+ "type": "discrete"
+}
