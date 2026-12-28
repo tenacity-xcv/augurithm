@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32944,
  "duration_s": 50.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T11:03:35+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T11:04:26+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.12738,
+   "value": {
+    "1": 103.69389405580266,
+    "25": 130.20197154565466,
+    "5": 117.23836389280677,
+    "50": 138.02197309438577,
+    "75": 146.27440403010152,
+    "95": 161.88221348156674,
+    "99": 181.2494013478892
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 138.0, 50% interval 130.2 to 146.3, 90% interval 117.2 to 161.9",
  "tier": "T2-single",
+ "title": "What will NVIDIA's (NVDA) closing share price be on January 8, 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47365"

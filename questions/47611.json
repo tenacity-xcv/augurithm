@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.50821,
  "duration_s": 87.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T11:03:35+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T11:05:05+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.26072,
+   "value": {
+    "1": 235.7864829961257,
+    "25": 249.9731303179579,
+    "5": 243.08319844002912,
+    "50": 254.01098654719289,
+    "75": 258.05821764442453,
+    "95": 265.0189811239667,
+    "99": 274.3313682904126
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 254.0, 50% interval 250.0 to 258.1, 90% interval 243.1 to 265.0",
  "tier": "T2-single",
+ "title": "What will India's maximum all-India power demand met be on 7 January 2027, in GW?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47366"
