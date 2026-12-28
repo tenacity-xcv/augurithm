@@ -7,19 +7,19 @@
   "days_left": 11.9,
   "expected_questions": {
    "fall-futureeval-2026": 0.0,
-   "minibench": 56.0
+   "minibench": 55.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 119.05,
-  "remaining_usd": 36.28,
-  "spent_usd": 63.72,
+  "month_spent_usd": 119.48,
+  "remaining_usd": 35.86,
+  "spent_usd": 64.14,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.499,
+   "T2-single": 0.497,
    "T3-deep": 1.65
   }
  },
@@ -60,19 +60,19 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-28T02:21:57+00:00",
+ "last_forecast_ts": "2026-12-28T02:40:04+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
-  "forecasted": 2,
+  "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 155.9,
-  "seen": 4,
-  "to_forecast": 2,
-  "ts": "2026-12-28T02:19:25+00:00",
+  "seconds": 74.8,
+  "seen": 5,
+  "to_forecast": 1,
+  "ts": "2026-12-28T02:38:53+00:00",
   "unsealed": 0,
-  "usd": 1.3741
+  "usd": 0.422
  },
  "live": true,
  "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-27T22:45:30+00:00",
@@ -2081,9 +2081,9 @@
    "unsupported": 0
   },
   "minibench": {
-   "cost_usd": 80.3,
+   "cost_usd": 80.72,
    "failed": 0,
-   "forecasted": 124,
+   "forecasted": 125,
    "missed": 0,
    "open": 0,
    "resolved": 116,
@@ -2105,5 +2105,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-28T02:22:00+00:00"
+ "updated": "2026-12-28T02:40:08+00:00"
 }
