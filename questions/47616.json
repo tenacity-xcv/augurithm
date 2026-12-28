@@ -4,6 +4,20 @@
  "comment_posted": true,
  "cost_usd": 0.66809,
  "duration_s": 115.9,
+ "final": {
+  "No lift-off, and no specific target launch date announced": 0.24,
+  "No lift-off, and the target launch date in force is between 16 and 31 January 2027 (inclusive)": 0.12,
+  "No lift-off, and the target launch date in force is on or after 1 February 2027": 0.03,
+  "No lift-off, and the target launch date in force is on or before 15 January 2027": 0.35,
+  "VA272 has lifted off": 0.26
+ },
+ "final_raw": {
+  "No lift-off, and no specific target launch date announced": 0.24,
+  "No lift-off, and the target launch date in force is between 16 and 31 January 2027 (inclusive)": 0.12,
+  "No lift-off, and the target launch date in force is on or after 1 February 2027": 0.03,
+  "No lift-off, and the target launch date in force is on or before 15 January 2027": 0.35,
+  "VA272 has lifted off": 0.26
+ },
  "first_seen": "2026-12-28T13:39:03+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T13:40:59+00:00",
@@ -30,10 +44,26 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.36519,
+   "value": {
+    "No lift-off, and no specific target launch date announced": 0.24,
+    "No lift-off, and the target launch date in force is between 16 and 31 January 2027 (inclusive)": 0.12,
+    "No lift-off, and the target launch date in force is on or after 1 February 2027": 0.03,
+    "No lift-off, and the target launch date in force is on or before 15 January 2027": 0.35,
+    "VA272 has lifted off": 0.26
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:59:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "No lift-off, and the target launch date in force is on or before 15 January 2027: 35.0%; VA272 has lifted off: 26.0%; No lift-off, and no specific target launch date announced: 24.0%; No lift-off, and the target launch date in force is between 16 and 31 January 2027 (inclusive): 12.0%; No lift-off, and the target launch date in force is on or after 1 February 2027: 3.0%",
  "tier": "T2-single",
+ "title": "What will be the status of Ariane 6 flight VA272 (Metop-SGB1) as of 23:59 UTC on 8 January 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47371"
