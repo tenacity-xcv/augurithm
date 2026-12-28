@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.42196,
  "duration_s": 68.5,
+ "final": {
+  "25 years to less than 30 years": 0.11,
+  "30 years to less than 40 years": 0.13,
+  "40 years or more, but less than life": 0.12,
+  "A prison term of less than 25 years, or a non-prison sentence": 0.01,
+  "Life imprisonment": 0.44999999999999996,
+  "No sentence pronounced on January 8, 2027 (for any reason)": 0.18
+ },
+ "final_raw": {
+  "25 years to less than 30 years": 0.11,
+  "30 years to less than 40 years": 0.13,
+  "40 years or more, but less than life": 0.12,
+  "A prison term of less than 25 years, or a non-prison sentence": 0.01,
+  "Life imprisonment": 0.45,
+  "No sentence pronounced on January 8, 2027 (for any reason)": 0.18
+ },
  "first_seen": "2026-12-28T02:38:56+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T02:40:04+00:00",
@@ -30,10 +46,27 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19109,
+   "value": {
+    "25 years to less than 30 years": 0.11,
+    "30 years to less than 40 years": 0.13,
+    "40 years or more, but less than life": 0.12,
+    "A prison term of less than 25 years, or a non-prison sentence": 0.01,
+    "Life imprisonment": 0.45,
+    "No sentence pronounced on January 8, 2027 (for any reason)": 0.18
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Life imprisonment: 45.0%; No sentence pronounced on January 8, 2027 (for any reason): 18.0%; 30 years to less than 40 years: 13.0%; 40 years or more, but less than life: 12.0%; 25 years to less than 30 years: 11.0%; A prison term of less than 25 years, or a non-prison sentence: 1.0%",
  "tier": "T2-single",
+ "title": "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47346"
