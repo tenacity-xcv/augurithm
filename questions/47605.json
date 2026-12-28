@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.44534,
  "duration_s": 60.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T08:27:58+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T08:28:59+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1366,
+   "value": {
+    "1": null,
+    "25": -8.829191208614803,
+    "5": -24.664739874759153,
+    "50": 0.2999945777874088,
+    "75": 10.078954923916163,
+    "95": 27.625255422643715,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T23:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 0.3, 50% interval -8.83 to 10.1, 90% interval -24.7 to 27.6",
  "tier": "T2-single",
+ "title": "What will be the percent change in Applied Digital's (APLD) closing stock price from January 7, 2027 to January 8, 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47360"
