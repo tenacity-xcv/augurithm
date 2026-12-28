@@ -1,0 +1,165 @@
+{
+ "comment": "**Forecast: Region 3: 29.0%; Region 6: 14.0%; Region 4: 12.0%; Region 2: 10.0%; Region 5: 10.0%; Region 7: 9.0%; Region 1: 8.0%; Region 8: 4.0%; Region 9: 2.0%; Region 10: 2.0%**\n\nMethod: web research (sonnet-5-5, 8 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): Region 3 29%, Region 6 14%, Region 4 12%, Region 2 10%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The resolving report is expected Friday, January 8, 2027, about 11 days away. It will most likely cover Week 52 (ending January 2), possibly Week 51. That is two to three data weeks beyond the latest known Week 49, with the Week 50 report (due December 29) still unseen.\n\n**(b) Status quo:** Region 3 led in Week 49 at 7.4 and in Week 47 at 7.3, driven largely by Pennsylvania at about 10.5 per 100,000. The FluSight forecast for Pennsylvania is roughly flat through December 26 (about 1,411 admissions, 57% chance of a rise), which supports Region 3 staying near its current level. If nothing changed, Region 3 resolves.\n\n**(c) Outside view:** The lead has changed every one to two weeks this season (Region 2 in Week 44, Region 3 in Week 47, Region 6 in Week 48, Region 3 in Week 49). The spread is narrow: by my rough arithmetic from the national rate of 6.0, several regions (1, 2, 4, 5, 6) probably sit around 6 to 7, within about one point of Region 3. Over a two-to-three-week gap that includes Christmas and New Year reporting distortions, persistence of the current leader is probably only around 30%.\n\n- Region 6 is the main alternative: it led Week 48 at 8.0, has very high outpatient flu-like illness in Texas, Louisiana and New Mexico, and its lab positivity rose in Week 49.\n- Region 4 has very high flu-like illness in Tennessee and South Carolina and \"high\" hospitalizations in Kentucky and Mississippi, though it has not led any report I could check.\n- Regions 5, 2 and 1 each have some supporting signal (Indiana \"high\"; New York very high on flu-like illness; Northeast regions led last season's turn-of-year reports).\n- Region 7 was the only region rising in Week 49 and has climbed from 0.7 to above 4.0 since Week 44, so it could overtake if others keep declining.\n- Regions 8, 9 and 10 look unlikely; Region 10 was lowest in Week 49.\n\n**(d) Unexpected-outcome scenario:** The national wave has already peaked, the earlier-peaking regions decline about 10% a week, and Region 7 keeps adding roughly one point a week, putting it on top by Week 52. Alternatively, uneven holiday reporting depresses the larger regions and a small, volatile region such as Region 1 or Region 8 tops the range by a tenth of a point.\n\nRegion 1: 8%\nRegion 2: 10%\nRegion 3: 29%\nRegion 4: 12%\nRegion 5: 10%\nRegion 6: 14%\nRegion 7: 9%\nRegion 8: 4%\nRegion 9: 2%\nRegion 10: 2%\n\n**Research report**\n\n**CURRENT STATE**\n- The latest FluView report is Week 49 (ending Dec 12, 2026), published Dec 18, 2026. Source: https://www.cdc.gov/fluview/surveillance/2026-week-49.html. I opened this page and confirmed the following:\n  - It says \"Regional admission rates during Week 49 ranged from 4.0 (Region 10) to 7.4 (Region 3).\"\n  - Admission rates rose only in Region 7. They fell in Regions 1, 2, 3, 4, 5, 6, 8, 9 and 10.\n  - Nationally, 20,340 admissions were reported (6.0 per 100,000). That is down 10% from 22,607 (6.7) in Week 48, the first weekly decline this season.\n  - The page's metadata shows it was published Dec 18, 2026 at about 11:45 ET.\n- The regional leader in each report so far, with the lowest region and each date:\n  - Week 47 (Nov 28): Region 3 at 7.3, lowest Region 7 at 2.5. Source: https://www.cdc.gov/fluview/surveillance/2026-week-47.html\n  - Week 48 (Dec 5): Region 6 at 8.0, lowest Region 7 at 3.6. Source: https://www.cdc.gov/fluview/surveillance/2026-week-48.html\n  - Week 49 (Dec 12): Region 3 at 7.4, lowest Region 10 at 4.0.\n  - The question background says Week 44 had Region 2 on top at 4.0. I did not verify that.\n- Rates for the other regions in Week 49 are not given in the text I could read. I could not find Region 6's Week 49 value. It must be below 7.4, having fallen from 8.0 in Week 48.\n- Week 50 (ending Dec 19) is scheduled for Dec 29 and was not published at the time of my searches. I found no leaked Week 50 data.\n- State-level hints from teledirectmd.com, which reprints CDC data for the week ending Dec 12 (page updated Dec 22):\n  - Pennsylvania (Region 3) had 10.53 admissions per 100,000, classed \"High\", against 6.08 nationally. https://teledirectmd.com/flu-hub/state/pennsylvania.html\n  - Maryland (Region 3) was much lower at 3.43. https://teledirectmd.com/flu-hub/state/maryland.html\n  - Force of Infection said on Dec 6 that Pennsylvania had the highest admission rate in the Northeast, at 11.0. https://www.forceofinfection.com/outbreak-outlook-northeast-dec-6/\n  - Pennsylvania's rate of 10.53 and Delaware are the likely drivers of Region 3's lead.\n- A Dec 27 report (inquisitr) says CDC rates flu hospitalizations as \"high\" in Pennsylvania, Delaware, Indiana, Kentucky, Mississippi and New Mexico. These fall in Regions 3, 5, 4 and 6. https://inquisitr.com/cdc-estimates-flu-killed-least-7-800-us\n- Very high ILI states for the week to Dec 12 were Texas, Louisiana, New Mexico (all Region 6), Tennessee and South Carolina (Region 4), and New York (Region 2). Source: https://www.newsbreak.com/daily-mail-560402/5083459276935-where-flu-cases-are-rising-fastest-as-120million-expected-to-travel-for-christmas-holidays\n- Region 6 (Texas, Louisiana, New Mexico) was the earliest and most intense hotspot and led in Week 48.\n- Region 2 (New York) was very high on ILI per the CDC data. Other press coverage rated New Jersey, Connecticut, Massachusetts, Maryland and Virginia \"high\" on flu-like illness. Source: https://tldrdailynews.com/news/health/health/cdc-reports-7800-flu-deaths-six-times-last-seasons-total-hqz3cllbmj\n- National picture for Week 49: clinical lab positivity fell to 15.0% from 16.1%. Positivity rose in Regions 1, 3, 6 and 7 and fell in Regions 2, 4, 8, 9 and 10. Region 5 was stable. CDC said some of these changes may reflect holiday effects. The virus is almost entirely A(H1N1)pdm09.\n\n**SCHEDULED / UPCOMING**\n- The Week 50 FluView (week ending Dec 19) is due Tue Dec 29, 2026, per the CDC Week 49 page. It falls before the question window and does not count unless CDC changes its schedule.\n- The CDC respiratory data pages did not update on Fri Dec 25 and are due to resume Dec 29. Source: https://www.nacionale.com/en/articles/covid-flu-rsv-rising-before-christmas-2026-tripledemic-cdc-data\n- Dec 29 is a Tuesday, which shows CDC is shifting publication days around holidays. Jan 1 is a Friday and a federal holiday. The first report on or after Jan 7 will most likely be Fri Jan 8. I found no CDC statement on its timi […]",
+ "final": {
+  "Region 1": 0.08,
+  "Region 10": 0.02,
+  "Region 2": 0.1,
+  "Region 3": 0.29000000000000004,
+  "Region 4": 0.12,
+  "Region 5": 0.1,
+  "Region 6": 0.14,
+  "Region 7": 0.09,
+  "Region 8": 0.04,
+  "Region 9": 0.02
+ },
+ "final_raw": {
+  "Region 1": 0.08,
+  "Region 10": 0.02,
+  "Region 2": 0.1,
+  "Region 3": 0.29,
+  "Region 4": 0.12,
+  "Region 5": 0.1,
+  "Region 6": 0.14,
+  "Region 7": 0.09,
+  "Region 8": 0.04,
+  "Region 9": 0.02
+ },
+ "method": "mean",
+ "options": [
+  "Region 1",
+  "Region 2",
+  "Region 3",
+  "Region 4",
+  "Region 5",
+  "Region 6",
+  "Region 7",
+  "Region 8",
+  "Region 9",
+  "Region 10"
+ ],
+ "plan": {
+  "allowance_usd": 0.7243,
+  "expected_cost_usd": 0.511,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 24.6273,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 16.5
+ },
+ "question": {
+  "background": "FluView is the CDC's weekly U.S. influenza surveillance report, published on Fridays after 11:00 a.m. ET. Its National Healthcare Safety Network (NHSN) module reports the weekly number of patients admitted to hospitals with laboratory-confirmed influenza and the corresponding admission rate per 100,000 population, aggregated nationally and by the ten HHS regions. Each report states the full regional range and names the highest region, e.g. \"Regional admission rates during Week 49 ranged from 4.0 (Region 10) to 7.4 (Region 3).\"\n\nStatus quo (as of December 26, 2026): the most recent report is Week 49, ending December 12, 2026, published December 18, 2026. Nationally, 20,340 influenza-associated hospitalizations were reported, an admission rate of 6.0 per 100,000, down from 6.7 per 100,000 (22,607 admissions) in Week 48. Regional admission rates increased only in Region 7 and decreased in the other nine regions, ranging from 4.0 (Region 10) to 7.4 (Region 3). The lead has been volatile: Week 47 ranged from 2.5 (Region 7) to 7.3 (Region 3), Week 48 from 3.6 (Region 7) to 8.0 (Region 6), and Week 44 from 0.7 (Region 7) to 4.0 (Region 2). Because the regional spread is narrow (Week 49: 4.0 to 7.4), the top position can flip on small differences.\n\nSeason context: the 2026-27 season started early and is dominated by influenza A(H1N1)pdm09 (all 744 influenza A viruses subtyped in Week 49; 99%+ in Weeks 46-47). Influenza-like illness was 4.5% of outpatient visits against a 2.9% national baseline, the sixth straight week above baseline, with 6 jurisdictions at very high and 25 at high ILI activity. Clinical lab positivity was 15.0%. CDC estimates at least 10 million illnesses, 140,000 hospitalizations and 7,800 deaths so far this season, with 25 pediatric deaths. Activity flattened in Week 49, but CDC cautions that holiday-related changes in healthcare seeking and reporting can produce artificial dips and that activity is expected to continue for several weeks; its FluSight forecasts put roughly a 40% chance on rising hospital admissions for the week ending January 2, 2027. For comparison, at the turn of the 2025-26 season Region 2 topped the regional range in Week 51 (11.6) and Week 52 (15.0, national rate 9.9), before Region 1 led in Week 53 (18.1, national 11.8) — last season's regional leader need not repeat.\n\nPublication timing: because of the federal holidays, the Week 50 report (week ending December 19, 2026) is scheduled for December 29, 2026, and was not yet available when this question was drafted. New Year's Day, January 1, 2027, falls on a Friday, so the next FluView weekly report is expected on Friday, January 8, 2027, and will cover either MMWR Week 51 (ending December 26, 2026) or Week 52 (ending January 2, 2027), depending on how CDC handles the holiday. FluView figures are preliminary and are frequently revised upward as late reports arrive.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-28T14:39:21+00:00",
+  "fine_print": "HHS region composition as used by FluView: Region 1 — Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, Vermont; Region 2 — New Jersey, New York, Puerto Rico, U.S. Virgin Islands; Region 3 — Delaware, District of Columbia, Maryland, Pennsylvania, Virginia, West Virginia; Region 4 — Alabama, Florida, Georgia, Kentucky, Mississippi, North Carolina, South Carolina, Tennessee; Region 5 — Illinois, Indiana, Michigan, Minnesota, Ohio, Wisconsin; Region 6 — Arkansas, Louisiana, New Mexico, Oklahoma, Texas; Region 7 — Iowa, Kansas, Missouri, Nebraska; Region 8 — Colorado, Montana, North Dakota, South Dakota, Utah, Wyoming; Region 9 — Arizona, California, Hawaii, Nevada, American Samoa, Guam, Northern Mariana Islands; Region 10 — Alaska, Idaho, Oregon, Washington.\n\nResolution uses the regional rates as they appear in the specified report at the time that report is first published; later revisions to FluView data do not change the resolution. If no FluView weekly report is published on or before January 8, 2027, the question resolves using the first FluView weekly report published thereafter.",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-28T11:39:21+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Region 1",
+   "Region 2",
+   "Region 3",
+   "Region 4",
+   "Region 5",
+   "Region 6",
+   "Region 7",
+   "Region 8",
+   "Region 9",
+   "Region 10"
+  ],
+  "post_id": 47368,
+  "qtype": "multiple_choice",
+  "question_id": 47613,
+  "resolution_criteria": "This question resolves to the HHS region with the highest laboratory-confirmed influenza hospital admission rate per 100,000 population for the week covered by the first CDC [FluView](https://www.cdc.gov/fluview/surveillance/) weekly U.S. Influenza Surveillance Report published on or after January 7, 2027. The resolving region is the one named at the top of that report's stated regional range in its NHSN hospitalization section — for example, the Week 49, 2026 report's sentence \"Regional admission rates during Week 49 ranged from 4.0 (Region 10) to 7.4 (Region 3)\" resolves to Region 3. If the report states regional ranges for more than one MMWR week, the most recent week governs. If the report does not state which region had the highest rate, the highest-rate region is determined from the NHSN regional admission rates displayed in that same report. If two or more regions share the highest rate, the question resolves to the option of the tied region with the lowest HHS region number. The report is available on the FluView landing page and, once superseded, in the [FluView past-reports archive](https://www.cdc.gov/fluview/surveillance/past-reports.html).",
+  "scheduled_resolve_time": "2027-01-08T21:00:00+00:00",
+  "title": "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47368",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.cdc.gov/fluview/surveillance/index.html",
+   "https://www.cdc.gov/fluview/surveillance/",
+   "https://www.cdc.gov/fluview/surveillance/2026-week-49.html"
+  ],
+  "fetches": [
+   {
+    "error": "url_not_in_prior_context",
+    "ok": false,
+    "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+   },
+   {
+    "chars": 38,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T11:42:36+00:00",
+    "url": "https://www.cdc.gov/fluview/surveillance/"
+   },
+   {
+    "chars": 22279,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T11:42:39+00:00",
+    "url": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 75,
+  "ok": true,
+  "queries": [
+   "FluView week 50 December 2026 influenza hospital admission rates region",
+   "CDC flu hospital admissions by HHS region Region 6 Region 3 Region 2 December 2026",
+   "flu hospitalizations New York New England Northeast surge week ending December 20 2026",
+   "\"Week 50, ending December 19, 2026\" influenza surveillance report",
+   "flu activity very high states Texas Pennsylvania Region 3 Region 6 hospitalizations Christmas 2026",
+   "CDC FluView December 29 2026 flu hospital admissions week 50 regions",
+   "Region 3 flu admission rate highest Pennsylvania Maryland Virginia hospitals flu December 2026",
+   "Outbreak Outlook forceofinfection hospital admissions per 100,000 region Dec 20"
+  ],
+  "report": "**CURRENT STATE**\n- The latest FluView report is Week 49 (ending Dec 12, 2026), published Dec 18, 2026. Source: https://www.cdc.gov/fluview/surveillance/2026-week-49.html. I opened this page and confirmed the following:\n  - It says \"Regional admission rates during Week 49 ranged from 4.0 (Region 10) to 7.4 (Region 3).\"\n  - Admission rates rose only in Region 7. They fell in Regions 1, 2, 3, 4, 5, 6, 8, 9 and 10.\n  - Nationally, 20,340 admissions were reported (6.0 per 100,000). That is down 10% from 22,607 (6.7) in Week 48, the first weekly decline this season.\n  - The page's metadata shows it was published Dec 18, 2026 at about 11:45 ET.\n- The regional leader in each report so far, with the lowest region and each date:\n  - Week 47 (Nov 28): Region 3 at 7.3, lowest Region 7 at 2.5. Source: https://www.cdc.gov/fluview/surveillance/2026-week-47.html\n  - Week 48 (Dec 5): Region 6 at 8.0, lowest Region 7 at 3.6. Source: https://www.cdc.gov/fluview/surveillance/2026-week-48.html\n  - Week 49 (Dec 12): Region 3 at 7.4, lowest Region 10 at 4.0.\n  - The question background says Week 44 had Region 2 on top at 4.0. I did not verify that.\n- Rates for the other regions in Week 49 are not given in the text I could read. I could not find Region 6's Week 49 value. It must be below 7.4, having fallen from 8.0 in Week 48.\n- Week 50 (ending Dec 19) is scheduled for Dec 29 and was not published at the time of my searches. I found no leaked Week 50 data.\n- State-level hints from teledirectmd.com, which reprints CDC data for the week ending Dec 12 (page updated Dec 22):\n  - Pennsylvania (Region 3) had 10.53 admissions per 100,000, classed \"High\", against 6.08 nationally. https://teledirectmd.com/flu-hub/state/pennsylvania.html\n  - Maryland (Region 3) was much lower at 3.43. https://teledirectmd.com/flu-hub/state/maryland.html\n  - Force of Infection said on Dec 6 that Pennsylvania had the highest admission rate in the Northeast, at 11.0. https://www.forceofinfection.com/outbreak-outlook-northeast-dec-6/\n  - Pennsylvania's rate of 10.53 and Delaware are the likely drivers of Region 3's lead.\n- A Dec 27 report (inquisitr) says CDC rates flu hospitalizations as \"high\" in Pennsylvania, Delaware, Indiana, Kentucky, Mississippi and New Mexico. These fall in Regions 3, 5, 4 and 6. https://inquisitr.com/cdc-estimates-flu-killed-least-7-800-us\n- Very high ILI states for the week to Dec 12 were Texas, Louisiana, New Mexico (all Region 6), Tennessee and South Carolina (Region 4), and New York (Region 2). Source: https://www.newsbreak.com/daily-mail-560402/5083459276935-where-flu-cases-are-rising-fastest-as-120million-expected-to-travel-for-christmas-holidays\n- Region 6 (Texas, Louisiana, New Mexico) was the earliest and most intense hotspot and led in Week 48.\n- Region 2 (New York) was very high on ILI per the CDC data. Other press coverage rated New Jersey, Connecticut, Massachusetts, Maryland and Virginia \"high\" on flu-like illness. Source: https://tldrdailynews.com/news/health/health/cdc-reports-7800-flu-deaths-six-times-last-seasons-total-hqz3cllbmj\n- National picture for Week 49: clinical lab positivity fell to 15.0% from 16.1%. Positivity rose in Regions 1, 3, 6 and 7 and fell in Regions 2, 4, 8, 9 and 10. Region 5 was stable. CDC said some of these changes may reflect holiday effects. The virus is almost entirely A(H1N1)pdm09.\n\n**SCHEDULED / UPCOMING**\n- The Week 50 FluView (week ending Dec 19) is due Tue Dec 29, 2026, per the CDC Week 49 page. It falls before the question window and does not count unless CDC changes its schedule.\n- The CDC respiratory data pages did not update on Fri Dec 25 and are due to resume Dec 29. Source: https://www.nacionale.com/en/articles/covid-flu-rsv-rising-before-christmas-2026-tripledemic-cdc-data\n- Dec 29 is a Tuesday, which shows CDC is shifting publication days around holidays. Jan 1 is a Friday and a federal holiday. The first report on or after Jan 7 will most likely be Fri Jan 8. I found no CDC statement on its timing. It could also come out on another day, such as Jan 6, 7 or 9. A report on Jan 6 would not count. Any report on Jan 7 or later would.\n- That report would cover Week 51 (ending Dec 26) or Week 52 (ending Jan 2). I found no CDC statement saying which. If Week 50 comes out Dec 29, the next regular report would logically be Week 51 or Week 52. It would be Week 52 if CDC skips a week or releases two together.\n- Holiday-week admissions data (Christmas, New Year) tend to be affected by reduced reporting. CDC itself warned of artificial dips.\n- CDC FluSight (Dec 18) gave a 40% chance of a national admissions increase for the week ending Jan 2, with a forecast range of 8,600 to 42,900. Source: https://www.cdc.gov/fluview/surveillance/2026-week-49.html\n\n**HISTORY AND BASE RATES**\n- This season's leader has been Region 3 (Weeks 47 and 49) and Region 6 (Week 48). Week 44 was Region 2, per the question background. I did not check Weeks 45 and 46. From the Week 45 report, Regions 3, 4 and 6 had rising admissions. The Week 47 report said all regions except 9 rose.\n- Last season, per the question background (not verified by me), Region 2 led in Weeks 51 and 52, then Region 1 led in Week 53. That season was dominated by H3N2 subclade K in the Northeast. This season is H1N1-dominated and began in the South and West.\n- Spread between regions is narrow (4.0 to 7.4 in Week 49). Regional leaders have changed roughly every one to two weeks, so lead changes are common.\n- Seasonal logic, which is my inference and not sourced: early-season southern regions (6, 4) peak first and decline. Northeast and Mid-Atlantic regions (1, 2, 3) often peak later. Region 3 is currently the highest and has high admissions in Pennsylvania.\n- Region 5 (Midwest) was low or minimal on activity in late November (per NBC), but Indiana was \"high\" on hospitalizations by late December. The Midwest could be a later riser.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction-market or betting quotes (Polymarket, Kalshi, Manifold or Metaculus) on regional leader. I did not specifically search those platforms.\n- The only forecast found is CDC FluSight at the national level: 40% chance of an increase for the week ending Jan 2, with a range of 8,600 to 42,900 admissions. The FluSight state forecasts on teledirectmd.com give Pennsylvania 1,411 expected admissions for the week ending Dec 26 (95% range 697 to 2,766), with a 57% chance the rate rises. Maryland was forecast at 290, with a 67% chance of a rise.\n\n**EVIDENCE EACH WAY**\n- For Region 3: it led in Weeks 47 and 49 at 7.3 and 7.4. Pennsylvania's rate was 10.5 and \"High\". Pennsylvania and Delaware were rated \"high\" on hospitalizations on Dec 27. Region 3 lab positivity rose in Week 49 even as the national figure fell.\n- For Region 6: it led in Week 48 at 8.0 and was the earliest hotspot. Texas, Louisiana and New Mexico had very high ILI, and positivity rose in Week 49. New Mexico was \"high\" on hospitalizations at Dec 27. Its rate fell in Week 49, perhaps with the early peak passing.\n- For Region 2: New York was very high on ILI. The region led in Week 44 and led last year's late-December reports. Its positivity fell in Week 49.\n- For Region 1: New England states (Massachusetts, Connecticut) were rated \"high\" on ILI. It led last year in Week 53. I have no current admission figures.\n- For Region 4 (Tennessee, South Carolina very high ILI; Kentucky and Mississippi \"high\" on hospitalizations on Dec 27) and Region 5 (Indiana \"high\" on hospitalizations): these are less likely on current data, since neither has led any report I could check.\n- Regions 7, 8, 9 and 10 are unlikely. Region 7 and Region 10 were lowest in recent weeks.\n- Nothing suggests the question is effectively decided. The report is 10+ days away and the Week 50 data is not yet out.\n\n**RESOLUTION DETAILS TO WATCH**\n- The resolving report is the first one published on or after Jan 7, 2027. The Dec 29 Week 50 report will not count. Check the publication date and which MMWR week is covered, since the data week is not fixed.\n- If the report states ranges for more than one week, the most recent week governs.\n- Ties resolve to the lowest region number. Rates are rounded to one decimal, so exact ties are plausible given the narrow spread.\n- Rates are preliminary and can be revised. Resolution uses the figures as first published. Holiday reporting gaps can distort individual regions, including incomplete reporting. CDC has flagged this in earlier reports.\n- The key sentence format is \"Regional admission rates during Week XX ranged from … to …\". The leading region is the one named for the higher value.\n\n**NOT FOUND**\n- The full regional table of admission rates for Weeks 47 to 49 (only the highest and lowest values were in text I could read).\n- The Week 50 report (not published at the time of searching).\n- CDC's timing statement for the Jan 8 report and which MMWR week it will cover.\n- Any prediction-market or odds pricing for this question.\n- Week 44 to 46 regional leaders (Week 44 is only from the question background).\n- A direct fetch of the FluView landing page, which returned only a metadata stub (no body text).\n- Current state-level admission data other than Pennsylvania (10.53) and Maryland (3.43) for the week ending Dec 12.",
+  "seconds": 39.1,
+  "usd": 0.35212
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The resolving report is expected Friday, January 8, 2027, about 11 days away. It will most likely cover Week 52 (ending January 2), possibly Week 51. That is two to three data weeks beyond the latest known Week 49, with the Week 50 report (due December 29) still unseen.\n\n**(b) Status quo:** Region 3 led in Week 49 at 7.4 and in Week 47 at 7.3, driven largely by Pennsylvania at about 10.5 per 100,000. The FluSight forecast for Pennsylvania is roughly flat through December 26 (about 1,411 admissions, 57% chance of a rise), which supports Region 3 staying near its current level. If nothing changed, Region 3 resolves.\n\n**(c) Outside view:** The lead has changed every one to two weeks this season (Region 2 in Week 44, Region 3 in Week 47, Region 6 in Week 48, Region 3 in Week 49). The spread is narrow: by my rough arithmetic from the national rate of 6.0, several regions (1, 2, 4, 5, 6) probably sit around 6 to 7, within about one point of Region 3. Over a two-to-three-week gap that includes Christmas and New Year reporting distortions, persistence of the current leader is probably only around 30%.\n\n- Region 6 is the main alternative: it led Week 48 at 8.0, has very high outpatient flu-like illness in Texas, Louisiana and New Mexico, and its lab positivity rose in Week 49.\n- Region 4 has very high flu-like illness in Tennessee and South Carolina and \"high\" hospitalizations in Kentucky and Mississippi, though it has not led any report I could check.\n- Regions 5, 2 and 1 each have some supporting signal (Indiana \"high\"; New York very high on flu-like illness; Northeast regions led last season's turn-of-year reports).\n- Region 7 was the only region rising in Week 49 and has climbed from 0.7 to above 4.0 since Week 44, so it could overtake if others keep declining.\n- Regions 8, 9 and 10 look unlikely; Region 10 was lowest in Week 49.\n\n**(d) Unexpected-outcome scenario:** The national wave has already peaked, the earlier-peaking regions decline about 10% a week, and Region 7 keeps adding roughly one point a week, putting it on top by Week 52. Alternatively, uneven holiday reporting depresses the larger regions and a small, volatile region such as Region 1 or Region 8 tops the range by a tenth of a point.\n\nRegion 1: 8%\nRegion 2: 10%\nRegion 3: 29%\nRegion 4: 12%\nRegion 5: 10%\nRegion 6: 14%\nRegion 7: 9%\nRegion 8: 4%\nRegion 9: 2%\nRegion 10: 2%",
+   "repaired": false,
+   "seconds": 67.1,
+   "usd": 0.31428,
+   "value": {
+    "Region 1": 0.08,
+    "Region 10": 0.02,
+    "Region 2": 0.1,
+    "Region 3": 0.29,
+    "Region 4": 0.12,
+    "Region 5": 0.1,
+    "Region 6": 0.14,
+    "Region 7": 0.09,
+    "Region 8": 0.04,
+    "Region 9": 0.02
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "Region 3: 29.0%; Region 6: 14.0%; Region 4: 12.0%; Region 2: 10.0%; Region 5: 10.0%; Region 7: 9.0%; Region 1: 8.0%; Region 8: 4.0%; Region 9: 2.0%; Region 10: 2.0%",
+ "tier": "T2-single",
+ "title": "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?",
+ "type": "multiple_choice"
+}

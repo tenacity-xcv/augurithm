@@ -4,6 +4,30 @@
  "comment_posted": true,
  "cost_usd": 0.6664,
  "duration_s": 110.7,
+ "final": {
+  "Region 1": 0.08,
+  "Region 10": 0.02,
+  "Region 2": 0.1,
+  "Region 3": 0.29000000000000004,
+  "Region 4": 0.12,
+  "Region 5": 0.1,
+  "Region 6": 0.14,
+  "Region 7": 0.09,
+  "Region 8": 0.04,
+  "Region 9": 0.02
+ },
+ "final_raw": {
+  "Region 1": 0.08,
+  "Region 10": 0.02,
+  "Region 2": 0.1,
+  "Region 3": 0.29,
+  "Region 4": 0.12,
+  "Region 5": 0.1,
+  "Region 6": 0.14,
+  "Region 7": 0.09,
+  "Region 8": 0.04,
+  "Region 9": 0.02
+ },
  "first_seen": "2026-12-28T11:42:31+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T11:44:21+00:00",
@@ -30,10 +54,31 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.31428,
+   "value": {
+    "Region 1": 0.08,
+    "Region 10": 0.02,
+    "Region 2": 0.1,
+    "Region 3": 0.29,
+    "Region 4": 0.12,
+    "Region 5": 0.1,
+    "Region 6": 0.14,
+    "Region 7": 0.09,
+    "Region 8": 0.04,
+    "Region 9": 0.02
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T21:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Region 3: 29.0%; Region 6: 14.0%; Region 4: 12.0%; Region 2: 10.0%; Region 5: 10.0%; Region 7: 9.0%; Region 1: 8.0%; Region 8: 4.0%; Region 9: 2.0%; Region 10: 2.0%",
  "tier": "T2-single",
+ "title": "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47368"

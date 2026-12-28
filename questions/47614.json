@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.20937,
  "duration_s": 250.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T12:02:00+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T12:06:11+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.81449,
+   "value": {
+    "1": 457.3790151163974,
+    "25": 589.5628782784129,
+    "5": 552.6666666666666,
+    "50": 609.858633456939,
+    "75": 631.0302622730329,
+    "95": 664.0910440382772,
+    "99": 692.3008849557522
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T06:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 609.9, 50% interval 589.6 to 631.0, 90% interval 552.7 to 664.1",
  "tier": "T2-single",
+ "title": "What will TSMC's consolidated net revenue for December 2026 be, in NT$ billions?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47369"
