@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.81503,
  "duration_s": 154.6,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T13:58:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T14:01:20+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.43876,
+   "value": {
+    "1": null,
+    "25": 12.746736847773702,
+    "5": 10.152218412743624,
+    "50": 14.610515247262219,
+    "75": 16.837661915963235,
+    "95": 20.981447251408863,
+    "99": 24.6272126462157
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 14.6, 50% interval 12.7 to 16.8, 90% interval 10.2 to 21.0",
  "tier": "T2-single",
+ "title": "What will national clinical-laboratory influenza test positivity be for the week ending January 2, 2027 (CDC FluView Week 52)?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47372"

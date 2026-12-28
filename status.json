@@ -67,10 +67,10 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 3.3,
-  "seen": 3,
+  "seconds": 3.6,
+  "seen": 2,
   "to_forecast": 0,
-  "ts": "2026-12-28T16:33:27+00:00",
+  "ts": "2026-12-28T16:53:02+00:00",
   "unsealed": 1,
   "usd": 0
  },
@@ -1627,5 +1627,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-28T16:33:30+00:00"
+ "updated": "2026-12-28T16:53:06+00:00"
 }
