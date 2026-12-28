@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.43808,
  "duration_s": 76.0,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T05:52:46+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T05:54:03+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.22326,
+   "value": {
+    "1": 2.862393653682028,
+    "25": 3.6338069704899536,
+    "5": 3.37585361428991,
+    "50": 3.7813320585225014,
+    "75": 3.9357737321346256,
+    "95": 4.204809619516683,
+    "99": 4.47425046624196
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.78, 50% interval 3.63 to 3.94, 90% interval 3.38 to 4.2",
  "tier": "T2-single",
+ "title": "What percentage of the UK population aged 16 and over will the ONS estimate identified as lesbian, gay or bisexual in 2025?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47352"
