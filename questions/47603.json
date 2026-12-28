@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.6915,
  "duration_s": 131.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T06:50:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:53:02+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.4451,
+   "value": {
+    "1": 112.15326899224705,
+    "25": 162.89590623076293,
+    "5": 130.37496956550532,
+    "50": 198.10409376923707,
+    "75": 238.4013261210958,
+    "95": 306.9513257945975,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 198.1, 50% interval 162.9 to 238.4, 90% interval 130.4 to 307.0",
  "tier": "T2-single",
+ "title": "What HPC Hosting revenue will Applied Digital report for fiscal Q2 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47358"

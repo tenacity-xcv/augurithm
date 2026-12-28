@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.5968,
  "duration_s": 107.6,
+ "final": 0.7,
+ "final_raw": 0.7,
  "first_seen": "2026-12-28T06:50:49+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:52:36+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.31102,
+   "value": 0.7
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "70.0% Yes",
  "tier": "T2-single",
+ "title": "Will total UK retail footfall in December 2026 fall by at least 4.0% year-on-year?",
  "tournament": "minibench",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47357"
