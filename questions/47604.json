@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.46081,
  "duration_s": 71.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T07:27:24+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T07:28:34+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.17894,
+   "value": {
+    "1": 18.600531491698458,
+    "25": 34.513622603430875,
+    "5": 25.758956954364994,
+    "50": 41.10327732517571,
+    "75": 50.521490934241754,
+    "95": 76.64482594879273,
+    "99": 125.50835514394981
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-07T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 41.1, 50% interval 34.5 to 50.5, 90% interval 25.8 to 76.6",
  "tier": "T2-single",
+ "title": "How many job cuts will Challenger report for December 2026 (in thousands)?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47359"
