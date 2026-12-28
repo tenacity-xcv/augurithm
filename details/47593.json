@@ -1,0 +1,181 @@
+{
+ "comment": "**Forecast: median 0.5, 50% interval 0.335 to 0.675, 90% interval 0.00211 to 1.06**\n\nMethod: web research (sonnet-5-5, 5 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 0.5 (90%: 0.00211 to 1.06)\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The release is on 7 January 2027, about 10 days away. Forecasts close today, and no new information on the revision is expected before the release.\n\n**(b) Current value and status quo:** The preliminary October 2026 real month-on-month rate is +0.5%. If Destatis leaves it unrevised, the answer is 0.5.\n\n**(c) Trend:** The 2026 first revisions listed in the question (0.0, +0.1, −0.1, 0.0, 0.0, +0.1, +0.2) average about +0.04 pp, with the latest two upward. Continuing that would give 0.5 to 0.7.\n\n**(d) Experts and markets:** Nobody forecasts the revision itself, and no prediction market was found. Consensus for the first October print was +1.5% to +1.6%, so the +0.5% was a large miss, which weakly hints at room for an upward revision.\n\n**(e) Typical movement:** In 2026 the first revision has been within ±0.2 pp, and zero in three of seven months. In 2025 the four months cited were revised by −0.3 to +1.0 pp. Two things argue for more spread than the calm 2026 record suggests:\n- The reporting sample was replaced from September 2026 and back-cast to January, and Destatis says 2026 results remain open to revision.\n- The question says the 15 December GENESIS overhaul moved September to −1.5% from −1.8%. If the press release adopts a higher September level and October's level is not raised equally, October's rate falls mechanically (toward about +0.2).\n\nThese pull in opposite directions (late reporters usually push up, a higher September base pushes down), so I centre on 0.5 with a modest right skew and fat tails.\n\n**(f) Surprise scenarios:**\n- Low: the release adopts the overhauled series with a higher September level and re-estimated seasonal factors, and October drops to around 0.0 or below.\n- High: late reports and the new sample lift October sharply, as in the 2025 pattern of +0.5 to +1.0 pp revisions, giving +1.0 to +1.5.\n\nPercentile 1: -0.3\nPercentile 5: 0.04\nPercentile 10: 0.17\nPercentile 20: 0.3\nPercentile 30: 0.38\nPercentile 40: 0.45\nPercentile 50: 0.5\nPercentile 60: 0.55\nPercentile 70: 0.62\nPercentile 80: 0.72\nPercentile 90: 0.87\nPercentile 95: 1.03\nPercentile 99: 1.4\n\n**Research report**\n\n**CURRENT STATE**\n- Destatis press release No. 415 (30 Nov 2026, 08:00 CET) gives the preliminary October 2026 figures, calendar and seasonally adjusted:\n  - Real: +0.5% m/m. Nominal: +0.2% m/m.\n  - Year on year: real −2.1%, nominal +0.9%.\n  - Source: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html\n- The same release revised September 2026 to −1.8% real (preliminary −2.0%) and −1.2% nominal (preliminary −1.5%). Same source.\n- Components of the October real m/m rate:\n  - Food: −0.4%. Non-food: +1.2%. Online and mail order: +2.6%. Petrol stations: +1.3% real.\n  - A fuel tax rebate (\"Tankrabatt\", 14.04 ct/l) runs from 1 Oct to 31 Dec 2026, which affects the petrol station figures. The release explains this.\n  - Source: the same press release and https://www.presseportal.de/pm/32102/6400120\n- Market consensus for the October print was +1.5% to +1.6% m/m real, so the +0.5% was a large miss.\n  - Dow Jones: +1.5%, https://www.finanzen.at/nachrichten/aktien/deutscher-einzelhandelsumsatz-im-oktober-schwacher-als-erwartet-1036807722\n  - FXStreet: +1.6%, https://www.fxstreet.com/news/euro-remains-on-its-back-foot-as-german-retail-sales-fail-to-meet-expectations-202611300728\n- The release says Destatis replaced its reporting-retailer sample from reporting month September 2026, with retroactive effect from January 2026. It states that revisions \"can occur\" in results since January 2026.\n  - Existing index series are continued with paired change rates from the new sample (https://www.etailment.de/magazin/2026-12-01-online-handel-im-oktober-sechs-prozent-im-plus).\n  - The release also says Destatis updates its first results monthly to account for late reports.\n- I could not open the revision table page. The fetch tool refused the call (budget or tool error), so I could not check its current content.\n  - Page: https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html\n  - The revision history in the question background (2026 monthly revisions of 0.0 to +0.2 pp) is taken from the question text, not verified by me.\n- I also could not verify the GENESIS −1.5% value for September mentioned in the background. A GENESIS search snippet showed only placeholder dots.\n\n**SCHEDULED / UPCOMING**\n- The question states that release No. 004 on 7 Jan 2027, 08:00 CET, will publish the preliminary November 2026 data and revise October. I did not find an official Destatis weekly preview confirming this. The question's own link is https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html.\n- No consensus forecast for November 2026 German retail sales was found yet. Dow Jones usually publishes a \"PROGNOSE\" and \"Tagesvorschau\" only a few days before release.\n- Context for November:\n  - The HDE (retail association) forecasts November and December 2026 sales at €129.2bn, nominal +2.0% and real +1.0% year on year (forecast of 3 Nov, reaffirmed in December). Source: https://aov.ai/de/blog/weihnachtsgeschaeft-umsatz/\n  - An HDE survey on 4–6 Dec found about 59% of retailers dissatisfied and 72–76% reporting fewer customers. Sources: https://www.memesita.com/german-retailers-forecast-e129-2-billion-holiday-sales-as-59-report-dissatisfaction/ and https://aktiencheck.de/artikel/weihnachtsgeschaeft-2026-1292-milliarden-euro-erwartet-haendler-enttaeuscht\n  - These are not direct evidence on the October revision.\n\n**HISTORY AND BASE RATES**\n- All of the following comes from the question background and is not independently verified.\n  - First-release real m/m versus the next release:\n    - Apr 2025: −1.1% → −0.6% (+0.5 pp)\n    - May 2025: −1.6% → −0.6% (+1.0 pp)\n    - Jul 2025: −1.5% → −0.5% (+1.0 pp)\n    - Aug 2025: −0.2% → −0.5% (−0.3 pp)\n  - For 2026 the table reportedly shows March 0.0, April +0.1, May −0.1, June 0.0, July 0.0, August +0.1 and September +0.2 pp. That is 4 of 7 months revised, 3 of them upward.\n  - Across 11 months, 8 were revised.\n- Confirmed in my search: Sept […]",
+ "final": [
+  0.00594,
+  0.0083921905,
+  0.010844381,
+  0.0181203361,
+  0.030220056,
+  0.0423197759,
+  0.0570571429,
+  0.0955333333,
+  0.1644095238,
+  0.2646357143,
+  0.4009619048,
+  0.5990380952,
+  0.7279542857,
+  0.8173504762,
+  0.8836933333,
+  0.9220428571,
+  0.9493552638,
+  0.9605125354,
+  0.9716698069,
+  0.9828270785,
+  0.9902904762,
+  0.99406
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.6573,
+  "expected_cost_usd": 0.4935,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 35.4943,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 26.5
+ },
+ "question": {
+  "background": "Destatis (the German Federal Statistical Office) publishes a monthly press release on turnover in the retail trade, reporting calendar- and seasonally adjusted (X13 JDemetra+) real and nominal month-on-month changes. First (\"vorläufige\") results appear about 30 days after the end of the reporting month, are updated in the GENESIS database about 45 days after month-end, and are revised again in the following month's press release. Each release is accompanied by a revision table that, for the reporting month and the previous month, shows the newly published rate, the rate from the previous press release, and the difference between them.\n\nOn 30 November 2026 (press release No. 415/2026, https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html) Destatis reported that German retail turnover rose 0.5% in real terms and 0.2% in nominal terms in October 2026 compared with September 2026, calendar and seasonally adjusted; year on year, real turnover was down 2.1% while nominal turnover was up 0.9%. The same release revised September 2026 to −1.8% m/m real (preliminary −2.0%) and −1.2% m/m nominal (preliminary −1.5%).\n\nRevisions to the first estimate are routine and sometimes large. Comparing consecutive Destatis releases: April 2025 was first reported at −1.1% m/m real and revised to −0.6% (+0.5 pp); May 2025 from −1.6% to −0.6% (+1.0 pp); July 2025 from −1.5% to −0.5% (+1.0 pp); August 2025 from −0.2% to −0.5% (−0.3 pp) — all four checked 2025 months were revised, three of them upward by 0.5 pp or more. In 2026 the revisions have been smaller: according to the current revision table, March 0.0, April +0.1, May −0.1, June 0.0, July 0.0, August +0.1 and September +0.2 percentage points — four of seven months revised, three of them upward. Across these eleven months, eight were revised.\n\nTwo recent developments bear on the October 2026 figure. First, from the September 2026 reporting month Destatis replaced its sample of reporting retailers and applied the new sample retroactively from January 2026, so 2026 months remain open to revision. Second, a GENESIS database overhaul on 15 December 2026 (made without a press release) moved September 2026's real month-on-month rate in the database to −1.5%, diverging from the −1.8% carried in the press release and revision table — which is why this question resolves from the revision table rather than GENESIS.\n\nDestatis release No. 004, scheduled for 7 January 2027 at 08:00 CET (https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html), will publish the November 2026 preliminary results and revise October 2026. The revision table will then show the revised October 2026 real rate alongside the previously published +0.5%.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 22,
+  "close_time": "2026-12-28T07:36:58+00:00",
+  "fine_print": "Nominal month-on-month rates and year-on-year rates are irrelevant. If the revision table page is unavailable or has not been updated for the November 2026 reporting month, resolution is based on the November 2026 retail turnover press release, in which Destatis states the revised October 2026 real month-on-month rate alongside the preliminary value; if neither becomes available, resolution waits.",
+  "group_label": null,
+  "lower_bound": -0.55,
+  "nominal_lower_bound": -0.5,
+  "nominal_upper_bound": 1.5,
+  "open_lower_bound": true,
+  "open_time": "2026-12-28T04:36:58+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47348,
+  "qtype": "discrete",
+  "question_id": 47593,
+  "resolution_criteria": "This question resolves based on the revised October 2026 calendar- and seasonally adjusted real month-on-month change in German retail turnover published by Destatis in its November 2026 retail turnover release (press release No. 004 of 7 January 2027). The answer is the revised real rate for October 2026 as shown in the Destatis revision table at https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html once that page has been updated for the November 2026 reporting month — i.e. the newly published October 2026 real rate, not the previously published +0.5%. For example, if Destatis reports October 2026 as +0.4% month on month in real terms, the answer is 0.4; if it reports −0.1%, the answer is -0.1. Values in the GENESIS database are not used for resolution.",
+  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
+  "title": "What will Destatis report as the revised October 2026 real retail turnover month-on-month change in its 7 January 2027 release?",
+  "tournament": "minibench",
+  "unit": "%",
+  "upper_bound": 1.55,
+  "url": "https://www.metaculus.com/questions/47348",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html",
+   "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html",
+   "https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html"
+  ],
+  "fetches": [
+   {
+    "error": "too_many_requests",
+    "ok": false,
+    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html"
+   },
+   {
+    "chars": 14885,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T04:54:38+00:00",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html"
+   },
+   {
+    "error": "too_many_requests",
+    "ok": false,
+    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 48,
+  "ok": true,
+  "queries": [
+   "Einzelhandelsumsatz Oktober 2026 Destatis",
+   "Einzelhandelsumsatz November 2026 Prognose 7. Januar Wochenvorschau",
+   "German retail sales November 2026 forecast consensus",
+   "Destatis Einzelhandel Revision Oktober GENESIS Dezember 2026 Stichprobe",
+   "Destatis Revisionstabelle Einzelhandel kalender- und saisonbereinigt Oktober 2026 Differenz"
+  ],
+  "report": "**CURRENT STATE**\n- Destatis press release No. 415 (30 Nov 2026, 08:00 CET) gives the preliminary October 2026 figures, calendar and seasonally adjusted:\n  - Real: +0.5% m/m. Nominal: +0.2% m/m.\n  - Year on year: real −2.1%, nominal +0.9%.\n  - Source: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html\n- The same release revised September 2026 to −1.8% real (preliminary −2.0%) and −1.2% nominal (preliminary −1.5%). Same source.\n- Components of the October real m/m rate:\n  - Food: −0.4%. Non-food: +1.2%. Online and mail order: +2.6%. Petrol stations: +1.3% real.\n  - A fuel tax rebate (\"Tankrabatt\", 14.04 ct/l) runs from 1 Oct to 31 Dec 2026, which affects the petrol station figures. The release explains this.\n  - Source: the same press release and https://www.presseportal.de/pm/32102/6400120\n- Market consensus for the October print was +1.5% to +1.6% m/m real, so the +0.5% was a large miss.\n  - Dow Jones: +1.5%, https://www.finanzen.at/nachrichten/aktien/deutscher-einzelhandelsumsatz-im-oktober-schwacher-als-erwartet-1036807722\n  - FXStreet: +1.6%, https://www.fxstreet.com/news/euro-remains-on-its-back-foot-as-german-retail-sales-fail-to-meet-expectations-202611300728\n- The release says Destatis replaced its reporting-retailer sample from reporting month September 2026, with retroactive effect from January 2026. It states that revisions \"can occur\" in results since January 2026.\n  - Existing index series are continued with paired change rates from the new sample (https://www.etailment.de/magazin/2026-12-01-online-handel-im-oktober-sechs-prozent-im-plus).\n  - The release also says Destatis updates its first results monthly to account for late reports.\n- I could not open the revision table page. The fetch tool refused the call (budget or tool error), so I could not check its current content.\n  - Page: https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/Methoden/Revisionstabellen/einzelhandel-ksb.html\n  - The revision history in the question background (2026 monthly revisions of 0.0 to +0.2 pp) is taken from the question text, not verified by me.\n- I also could not verify the GENESIS −1.5% value for September mentioned in the background. A GENESIS search snippet showed only placeholder dots.\n\n**SCHEDULED / UPCOMING**\n- The question states that release No. 004 on 7 Jan 2027, 08:00 CET, will publish the preliminary November 2026 data and revise October. I did not find an official Destatis weekly preview confirming this. The question's own link is https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html.\n- No consensus forecast for November 2026 German retail sales was found yet. Dow Jones usually publishes a \"PROGNOSE\" and \"Tagesvorschau\" only a few days before release.\n- Context for November:\n  - The HDE (retail association) forecasts November and December 2026 sales at €129.2bn, nominal +2.0% and real +1.0% year on year (forecast of 3 Nov, reaffirmed in December). Source: https://aov.ai/de/blog/weihnachtsgeschaeft-umsatz/\n  - An HDE survey on 4–6 Dec found about 59% of retailers dissatisfied and 72–76% reporting fewer customers. Sources: https://www.memesita.com/german-retailers-forecast-e129-2-billion-holiday-sales-as-59-report-dissatisfaction/ and https://aktiencheck.de/artikel/weihnachtsgeschaeft-2026-1292-milliarden-euro-erwartet-haendler-enttaeuscht\n  - These are not direct evidence on the October revision.\n\n**HISTORY AND BASE RATES**\n- All of the following comes from the question background and is not independently verified.\n  - First-release real m/m versus the next release:\n    - Apr 2025: −1.1% → −0.6% (+0.5 pp)\n    - May 2025: −1.6% → −0.6% (+1.0 pp)\n    - Jul 2025: −1.5% → −0.5% (+1.0 pp)\n    - Aug 2025: −0.2% → −0.5% (−0.3 pp)\n  - For 2026 the table reportedly shows March 0.0, April +0.1, May −0.1, June 0.0, July 0.0, August +0.1 and September +0.2 pp. That is 4 of 7 months revised, 3 of them upward.\n  - Across 11 months, 8 were revised.\n- Confirmed in my search: September 2026 was revised from −2.0% to −1.8% (+0.2 pp) in the 30 Nov release.\n- A rough range for the first revision of the \"previous month\" is 0 to +0.3 pp in 2026, with larger swings (±0.3 to +1.0 pp) in 2025. This is my inference from the background figures, not a Destatis statement.\n- Direction: upward revisions dominate in the available data, consistent with late reporters adding turnover. This is an inference.\n- Larger-than-usual revisions are plausible because of the new sample and the back-casting to January 2026. That is a risk, not a measured effect.\n- For comparison, a Dow Jones forecast table dated 7 Jan 2026 shows a different vintage of 2025 data (October 2025 at +0.1% m/m). That is an older series version, so it does not show the current October 2025 base. Source: https://de.marketscreener.com/boerse-nachrichten/prognose-de-einzelhandelsumsatz-november-ce7e59dfd08cf523\n\n**MARKETS AND OTHER FORECASTS**\n- No prediction market (Polymarket, Kalshi, Manifold, Metaculus) found on the revision of the October figure. I did not search these platforms directly.\n- No analyst forecast for the revised October value exists. Analysts forecast the new month (November), not the revision.\n- Consensus for the first October print was +1.5% to +1.6%, against the +0.5% actual (see above).\n\n**EVIDENCE EACH WAY**\n- Upward revision:\n  - The 2025 revisions were mostly upward and sometimes large.\n  - September 2026 was revised up by 0.2 pp.\n  - Several of the 2026 revisions listed in the background were upward.\n  - The October print was far below the consensus of about +1.5%, which could be partly a late-reporting effect. This is speculation.\n- No change or downward revision:\n  - Many 2026 months saw 0.0 revisions, and one was −0.1.\n  - Aug 2025 was revised down by 0.3 pp.\n  - The new sample is now in place. Its back-cast was already incorporated in the September and October vintages, so 2026 revisions may stay small. This is inference.\n- Base case from the history, not a forecast: the revised value probably lies near +0.5%, with a likely band of about +0.3 to +0.9 and a tail toward higher values.\n- The October decomposition (online +2.6%, non-food +1.2%, food −0.4%) shows no sign of an anomaly.\n\n**RESOLUTION DETAILS TO WATCH**\n- The answer is the revised **real**, calendar- and seasonally adjusted **m/m** rate for October 2026, as shown in the revision table once it is updated for November. It is not the +0.5% shown as \"previously published\".\n- GENESIS values are explicitly not used. The question background says GENESIS carried −1.5% for September after a 15 Dec overhaul, against −1.8% in the press release and table. I could not verify this. Do not use GENESIS as a proxy.\n- If the revision table is unavailable or not updated, the press release from 7 Jan 2027 is used. Its headline block gives the revised October rate. It also gives the preliminary November figure, so do not confuse the two.\n- The press release headline shows the revised month's real m/m rate rounded to 0.1. The table's \"Differenz\" column gives the revision in pp.\n- The question allows 21 discrete values from −0.5 to +1.5 in 0.1 steps, with values outside that range possible.\n- Time zone: release at 08:00 CET (07:00 UTC). The forecast window closes 28 Dec 07:36 UTC, before the release.\n\n**NOT FOUND**\n- The current content of the revision table (fetch refused).\n- Any Dow Jones or other consensus for November 2026 German retail sales, and any prediction-market quote.\n- Confirmation of the 7 Jan 2027 date from a Destatis weekly preview. The only date evidence is the question text.\n- Independent confirmation of the 2025 and 2026 revision history and of the GENESIS −1.5% September value.\n- Any early indicators on the size of the October revision, such as late-reporter information.",
+  "seconds": 30.8,
+  "usd": 0.26754
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.0083921905,
+    0.010844381,
+    0.0181203361,
+    0.030220056,
+    0.0423197759,
+    0.0570571429,
+    0.0955333333,
+    0.1644095238,
+    0.2646357143,
+    0.4009619048,
+    0.5990380952,
+    0.7279542857,
+    0.8173504762,
+    0.8836933333,
+    0.9220428571,
+    0.9493552638,
+    0.9605125354,
+    0.9716698069,
+    0.9828270785,
+    0.9902904762,
+    0.99406
+   ],
+   "declared": {
+    "1": -0.3,
+    "10": 0.17,
+    "20": 0.3,
+    "30": 0.38,
+    "40": 0.45,
+    "5": 0.04,
+    "50": 0.5,
+    "60": 0.55,
+    "70": 0.62,
+    "80": 0.72,
+    "90": 0.87,
+    "95": 1.03,
+    "99": 1.4
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The release is on 7 January 2027, about 10 days away. Forecasts close today, and no new information on the revision is expected before the release.\n\n**(b) Current value and status quo:** The preliminary October 2026 real month-on-month rate is +0.5%. If Destatis leaves it unrevised, the answer is 0.5.\n\n**(c) Trend:** The 2026 first revisions listed in the question (0.0, +0.1, −0.1, 0.0, 0.0, +0.1, +0.2) average about +0.04 pp, with the latest two upward. Continuing that would give 0.5 to 0.7.\n\n**(d) Experts and markets:** Nobody forecasts the revision itself, and no prediction market was found. Consensus for the first October print was +1.5% to +1.6%, so the +0.5% was a large miss, which weakly hints at room for an upward revision.\n\n**(e) Typical movement:** In 2026 the first revision has been within ±0.2 pp, and zero in three of seven months. In 2025 the four months cited were revised by −0.3 to +1.0 pp. Two things argue for more spread than the calm 2026 record suggests:\n- The reporting sample was replaced from September 2026 and back-cast to January, and Destatis says 2026 results remain open to revision.\n- The question says the 15 December GENESIS overhaul moved September to −1.5% from −1.8%. If the press release adopts a higher September level and October's level is not raised equally, October's rate falls mechanically (toward about +0.2).\n\nThese pull in opposite directions (late reporters usually push up, a higher September base pushes down), so I centre on 0.5 with a modest right skew and fat tails.\n\n**(f) Surprise scenarios:**\n- Low: the release adopts the overhauled series with a higher September level and re-estimated seasonal factors, and October drops to around 0.0 or below.\n- High: late reports and the new sample lift October sharply, as in the 2025 pattern of +0.5 to +1.0 pp revisions, giving +1.0 to +1.5.\n\nPercentile 1: -0.3\nPercentile 5: 0.04\nPercentile 10: 0.17\nPercentile 20: 0.3\nPercentile 30: 0.38\nPercentile 40: 0.45\nPercentile 50: 0.5\nPercentile 60: 0.55\nPercentile 70: 0.62\nPercentile 80: 0.72\nPercentile 90: 0.87\nPercentile 95: 1.03\nPercentile 99: 1.4",
+   "repaired": false,
+   "seconds": 36.8,
+   "usd": 0.2036,
+   "value": {
+    "1": -0.38443374403416053,
+    "25": 0.33539731558489194,
+    "5": 0.0021139502056235146,
+    "50": 0.5,
+    "75": 0.6746606865199697,
+    "95": 1.0557786188515832,
+    "99": 1.4461079897966578
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 22,
+  "lower_bound": -0.55,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "%",
+  "upper_bound": 1.55,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 0.5, 50% interval 0.335 to 0.675, 90% interval 0.00211 to 1.06",
+ "tier": "T2-single",
+ "title": "What will Destatis report as the revised October 2026 real retail turnover month-on-month change in its 7 January 2027 release?",
+ "type": "discrete"
+}
