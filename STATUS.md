@@ -1,6 +1,6 @@
 # Bot status
 
-Updated: 2026-12-28T16:53:06+00:00
+Updated: 2026-12-28T17:13:01+00:00
 Last forecast submitted: 2026-12-28T15:38:00+00:00
 
 ## Budget (current billing cycle)
@@ -15,7 +15,7 @@ Last forecast submitted: 2026-12-28T15:38:00+00:00
 
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
-| fall-futureeval-2026 | 108 | 0 | 0 | 28 | 264.8 | 9.5 | $54.68 |
+| fall-futureeval-2026 | 108 | 0 | 0 | 31 | 335.7 | 10.8 | $54.68 |
 | minibench | 153 | 0 | 0 | 116 | 771.2 | 6.7 | $97.40 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
@@ -23,18 +23,18 @@ Last forecast submitted: 2026-12-28T15:38:00+00:00
 
 None.
 
-## Standing (leaderboards read 2026-12-28T11:05:09+00:00)
+## Standing (leaderboards read 2026-12-28T17:12:22+00:00)
 
-- Fall 2026 FutureEval Bot Tournament: 1170 participants with a score, prize pool $50,000, running, 306 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-06; the bot is number 305 with 255.9 points on 28 questions; best 3792.9, third 3533.7, tenth 3186.0, median 9.9; 138 participants are paid, from 712.0 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 9.1 points per question on all 147 questions scored so far would pay $180
+- Fall 2026 FutureEval Bot Tournament: 1298 participants with a score, prize pool $50,000, running, 306 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-06; the bot is number 287 with 326.7 points on 31 questions; best 3878.2, third 3624.3, tenth 3264.8, median 13.6; 140 participants are paid, from 732.2 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 10.5 points per question on all 150 questions scored so far would pay $233
 - MiniBench: 0 participants with a score, prize pool $1,000, running, 60 questions listed, the last one listed closes 2026-12-29; the bot is not on the leaderboard
 - MiniBench - 2026-11-30: 653 participants with a score, prize pool $1,000, final, 59 questions listed, the last one listed closes 2026-12-02; the bot is number 51 with 647.1 points on 59 questions; best 1525.5, third 1313.5, tenth 1094.9, median 5.9; 14 participants are paid, from 1016.3 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid)
 - MiniBench - 2026-12-14: 815 participants with a score, prize pool $1,000, running, 60 questions listed, the last one listed closes 2026-12-16; the bot is number 311 with 124.1 points on 57 questions; best 1194.3, third 1098.4, tenth 976.4, median 24.7; 16 participants are paid, from 919.2 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 2.2 points per question on all 57 questions scored so far would pay $0
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2026-12-28T11:03:27+00:00
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-28T11:03:28+00:00
+- Applications for free LLM credits (participation form): closed, read 2026-12-28T17:12:14+00:00
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-28T17:12:15+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 2, forecast now: 0, failed: 0, spend: $0.00, duration: 4s
+- Mode: forecast, open questions seen: 2, forecast now: 0, failed: 0, spend: $0.00, duration: 42s
