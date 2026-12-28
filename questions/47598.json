@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.36114,
  "duration_s": 48.5,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T06:12:04+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T06:12:52+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.0989,
+   "value": {
+    "1": -181.90568771887453,
+    "25": 17.35371179039301,
+    "5": -68.33172409978415,
+    "50": 74.91174987383938,
+    "75": 132.94206549029306,
+    "95": 219.2422625400213,
+    "99": 303.46069893773523
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T13:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 74.9, 50% interval 17.4 to 132.9, 90% interval -68.3 to 219.2",
  "tier": "T2-single",
+ "title": "What will the December 2026 change in total US nonfarm payrolls be, as first reported by the BLS (scheduled for January 8, 2027)?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47353"
