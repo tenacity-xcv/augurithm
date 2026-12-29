@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.51584,
  "duration_s": 103.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T06:15:27+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T06:17:13+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.30462,
+   "value": {
+    "1": 10775.635509499518,
+    "25": 12207.060143626572,
+    "5": 11861.304203171787,
+    "50": 12424.685675797036,
+    "75": 12662.530282678332,
+    "95": 13094.763948497854,
+    "99": 13913.886341150743
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 12,425, 50% interval 12,207 to 12,663, 90% interval 11,861 to 13,095",
  "tier": "T2-single",
+ "title": "How many deaths will be registered in England and Wales in the week ending 11 December 2026, according to the ONS release of 8 January 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47389"

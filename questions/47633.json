@@ -4,6 +4,18 @@
  "comment_posted": true,
  "cost_usd": 0.34378,
  "duration_s": 56.4,
+ "final": {
+  "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+  "Final": 0.09,
+  "Last Call": 0.87,
+  "Review": 0.02
+ },
+ "final_raw": {
+  "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+  "Final": 0.09,
+  "Last Call": 0.87,
+  "Review": 0.02
+ },
  "first_seen": "2026-12-29T06:15:27+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T06:16:24+00:00",
@@ -30,10 +42,25 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.14695,
+   "value": {
+    "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+    "Final": 0.09,
+    "Last Call": 0.87,
+    "Review": 0.02
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Last Call: 87.0%; Final: 9.0%; Review: 2.0%; Any other status, or EIP-8560 no longer listed on eips.ethereum.org: 2.0%",
  "tier": "T2-single",
+ "title": "What will EIP-8560's status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review, or other?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47388"

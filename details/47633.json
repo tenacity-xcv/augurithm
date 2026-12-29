@@ -1,0 +1,123 @@
+{
+ "comment": "**Forecast: Last Call: 87.0%; Final: 9.0%; Review: 2.0%; Any other status, or EIP-8560 no longer listed on eips.ethereum.org: 2.0%**\n\nMethod: web research (sonnet-5-5, 4 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): Last Call 87%, Final 9%, Review 2%, Any other status, or EIP-8560 no longer listed on eips.ethereum.org 2%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** About 11 days until the cutoff at 12:00 UTC on 9 January 2027. The window in which a move to Final is plausible is much shorter: from the last-call deadline (6 Jan) and the mainnet pause going live (7 Jan, 06:27 UTC) to the cutoff, roughly 2–3 days.\n\n**(b) Status quo:** The page shows Last Call today, and secondary sources report no commits to the file since 23 December. Nothing changes the status automatically when the deadline passes, so if nobody opens a status PR it resolves Last Call.\n\n**(c) Outside view:**\n- **Last Call:** EIPs routinely sit in Last Call past their deadline. Fork EIPs are usually moved to Final around or after mainnet activation, often in a batch. EIP-8560 is now listed in the Glamsterdam meta-EIP (EIP-7773), and the Last Call PR said the move was made for that listing. That points to finalisation alongside the other Glamsterdam EIPs after Gloas on 26 January, well past the cutoff.\n- **Review:** This needs a normative change during Last Call that someone chooses to treat formally. The per-network epoch change on 23 December was merged without a revert, so even an epoch tweak would probably not trigger one.\n- **Other:** Withdrawal or a move back to Draft would need a consensus reversal. Client support has broadened sharply since 24 December (most clients released or merged), so this looks very unlikely.\n\n**(d) Surprise scenario:** The EIP's own activation is 7 January, not Gloas. An active author (nflaig moved it from Draft to Last Call within a week) could treat the pause going live as \"mainnet activation\" and open a status-only Final PR on 7–8 January. An editor approving within a day or so would then get it merged before the cutoff. I put roughly 15% on such a PR being opened in the window and about 60% on it merging in time, so about 9%. A smaller surprise is a rollout problem forcing a delayed epoch and a formal revert to Review, or a withdrawal.\n\nFinal: 9%\nLast Call: 87%\nReview: 2%\nAny other status, or EIP-8560 no longer listed on eips.ethereum.org: 2%\n\n**Research report**\n\n**CURRENT STATE**\n- Today, 2026-12-29, the live page https://eips.ethereum.org/EIPS/eip-8560 (fetched uncached) shows \"Last Call\" with Last Call Deadline 2027-01-06. Its citation line reads \"[LAST CALL]\".\n- I could not open the GitHub commit history. The github.com fetch was refused (\"You don't have permission to access this domain\").\n- Secondary sources say the latest commit to the file is ac34b0a5 (merged 23 Dec, per-network activation epochs):\n  - The EF post-quantum site's sync PRs on 24, 25, 27 and 28 Dec all confirm no later commits and Last Call status. The 28 Dec sync (https://github.com/ethereum/pq-website/pull/170) says EIP-8560 \"remains in Last Call\". The 27 Dec sync (https://github.com/ethereum/pq-website/pull/161) says \"no commits since ac34b0a5\".\n  - These are secondary sources, but they are consistent with the live page.\n- Status history:\n  - It was created as an Informational Draft on 16 Dec. PR #13010 later moved it to Standards Track Core (https://github.com/ethereum/EIPs/pull/13010).\n  - PR #13006 moved it to Last Call on 23 Dec (https://github.com/ethereum/EIPs/pull/13006).\n  - PR #13022 added the per-network epochs the same day.\n- EIP-7773 now lists EIP-8560. The 28 Dec pq-website sync records \"the addition of EIP-8560 to the scheduled list in the Glamsterdam meta-EIP\" (https://github.com/ethereum/pq-website/pull/170). A 28 Dec Vortik PR also says \"EIP-7773 now lists EIP-8560\" (https://github.com/VortikRegistry/vortik-open-schema/pull/200). This is later than the 26 Dec state in the background, where PR #13023 was still open.\n- Client support, as of 28 Dec per pq-website PR #170: Lodestar v2.1.1, Lighthouse v9.0.0, Teku 26.12.1 and Nimbus v26.12.1 are released. Prysm has a tag, and Grandine and Caplin have merged support.\n\n**SCHEDULED / UPCOMING**\n- 2026-12-31: EIP-7773's own Last Call deadline (per the background and https://www.rocklogic.at/blog/glamsterdam-mainnet-date).\n- 2027-01-06: EIP-8560 last-call-deadline.\n- 2027-01-07 06:27:35 UTC: the mainnet pause starts at epoch 501248. Hoodi and Sepolia start at 06:30:48 and 06:32:00 UTC.\n- 2027-01-07 14:00 UTC: ACDC #195.\n- 2027-01-09 12:00 UTC: resolution cutoff.\n- 2027-01-26: Gloas mainnet activation (epoch 505,600). This comes after the resolution date.\n- I found no PR to move EIP-8560 to Final.\n\n**HISTORY AND BASE RATES**\n- I did not find hard statistics.\n- Last Call is the default state until someone opens a status PR. Nothing is automatic at the deadline.\n- Glamsterdam's earlier EIPs were bulk-moved to Last Call after the Sepolia upgrade (https://github.com/ethereum/EIPs/pull/12442).\n- The usual pattern is that fork EIPs go to Final only after mainnet activation. That would be after 26 Jan 2027, well after 9 Jan. This is my inference from the usual pattern and I did not verify past Final timings.\n- A move to Final before 9 Jan would need a status-only PR after 6 Jan. The window is 6–9 Jan, and the EIP-7773 meta and mainnet activation are still pending.\n- The PR #13006 description says Last Call was used so the EIP could be listed in EIP-7773. That suggests Last Call is the intended resting state until after Gloas.\n- A revert to Review would need necessary normative changes during Last Call. The text has been edited several times (18 Dec, 22 Dec, 23 Dec), but all of those were in Draft or at the start of Last Call. A later substantive change could trigger it, but I saw no sign of one.\n- The Stagnant timeline is 6 months, so it is irrelevant here.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction markets on this.\n- The EF post-quantum brief says \"Activation depends on client releases and rollout\" (https://pq.ethereum.org/briefs/eip8560/).\n\n**EVIDENCE EACH WAY**\n- Staying in Last Call:\n  - The page shows Last Call now, and nothing has changed since 23 Dec.\n  - The deadline is 6 Jan, and Final normally follows mainnet activation (26 Jan).\n  - It is now listed in EIP-7773, which is itself in Last Call.\n  - Multiple clients have shipped support.\n- Mo […]",
+ "final": {
+  "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+  "Final": 0.09,
+  "Last Call": 0.87,
+  "Review": 0.02
+ },
+ "final_raw": {
+  "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+  "Final": 0.09,
+  "Last Call": 0.87,
+  "Review": 0.02
+ },
+ "method": "mean",
+ "options": [
+  "Final",
+  "Last Call",
+  "Review",
+  "Any other status, or EIP-8560 no longer listed on eips.ethereum.org"
+ ],
+ "plan": {
+  "allowance_usd": 1.0603,
+  "expected_cost_usd": 0.5328,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 12.7239,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 5.5
+ },
+ "question": {
+  "background": "EIP-8560, \"Temporarily Disable Attester Slashings\", was created on 16 December 2026 by Nico Flaig, Enrico Del Fante and Potuz. From a per-network activation epoch until the Izar upgrade, nodes reject any beacon block that contains an attester slashing and ignore attester slashings received outside a block; the state transition and data structures are unchanged, so the change is a soft fork. The motivation is post-quantum transition risk: an indexed attestation can cover up to 131,072 validators, so a single slashing event during the migration to post-quantum signatures could be catastrophic. The pause covers attesters only, not proposers. Activation epochs are Ethereum mainnet 501248 (7 January 2027, 06:27:35 UTC), Hoodi 148672 (06:30:48 UTC) and Sepolia 373880 (06:32:00 UTC).\n\nProcess history. On 22 December 2026, ACDC #194 scheduled the EIP for inclusion in Glamsterdam (SFI). PR #13006 moved the EIP from Draft to Last Call with a last-call-deadline of 2027-01-06, merged 23 December 2026 at 16:24 UTC; its description says the move was made so the EIP can be listed in EIP-7773 ahead of the Gloas mainnet upgrade. PR #13022, merged the same day at 20:43 UTC, replaced the single Gloas-based start with the per-network ATTESTER_SLASHINGS_DISABLED_EPOCH values above. Gloas (the consensus-layer half of Glamsterdam) activates on mainnet at epoch 505,600 on 26 January 2027, 14:40:23 UTC — roughly 19 days after the EIP-8560 pause begins.\n\nWhere things stand as of 26 December 2026: the EIP-8560 page shows Status \"Last Call\" and Last Call Deadline 2027-01-06. EIP-7773 (Hardfork Meta - Glamsterdam) is itself in Last Call with a deadline of 2026-12-31, its mainnet activation row is still blank, and EIP-8560 is not yet in its list of included EIPs (PR #13023, opened to add it, was still open on 23 December). Client readiness is mixed: Lighthouse shipped v9.0.0 on 25 December as a mandatory release that includes the 7 January pause; Prysm and Lodestar merged epoch-501,248 support and Lodestar cut a pre-release; per a 24 December audit, Teku, Nimbus, Caplin and Grandine had no epoch-501,248 pull requests yet, and the Ethereum Foundation's post-quantum tracker notes that \"activation depends on client releases and rollout\". ACDC #195 is scheduled for 7 January 2027 at 14:00 UTC — after the pause is due to go live — with an agenda of \"Glamsterdam, Hegotá, Misc\".\n\nHow the status field changes. Under EIP-1, Last Call is the final review window before an EIP moves to Final; a move to Final is made by a pull request that should contain nothing but the status change, and the EIP reverts to Review if the review period produces necessary normative changes. Status-change PRs are merged by automation (eth-bot / EIP-Bot) once reviewers approve — PR #13006 was merged about 28 hours after it was opened, and a purely editorial PR (#13008) auto-merged within about two hours. Nothing advances the status automatically when a last-call-deadline passes: an EIP can and often does sit in Last Call well past its deadline until someone opens the status PR, and a Draft/Review/Last Call EIP only becomes Stagnant after six months of inactivity. Authors may also withdraw an EIP.\n\nThe status shown on eips.ethereum.org is rendered from the front matter of EIPS/eip-8560.md on the master branch of the ethereum/EIPs repository, so it updates within minutes of a merge.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-29T08:39:01+00:00",
+  "fine_print": "If the repository history cannot be retrieved, the \"Status\" value displayed on https://eips.ethereum.org/EIPS/eip-8560 governs.",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-29T05:39:01+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Final",
+   "Last Call",
+   "Review",
+   "Any other status, or EIP-8560 no longer listed on eips.ethereum.org"
+  ],
+  "post_id": 47388,
+  "qtype": "multiple_choice",
+  "question_id": 47633,
+  "resolution_criteria": "Resolution is based on the `status:` field in the front matter of EIPS/eip-8560.md in the ethereum/EIPs repository — the same field rendered as the \"Status\" value on https://eips.ethereum.org/EIPS/eip-8560 — with statuses as defined in [EIP-1](https://eips.ethereum.org/EIPS/eip-1). The governing value is the status in the most recent commit to the master branch at or before 12:00 UTC on 9 January 2027, as shown in the file's [commit history](https://github.com/ethereum/EIPs/commits/master/EIPS/eip-8560.md). The question resolves to \"Final\" if that value is Final, to \"Last Call\" if it is Last Call, to \"Review\" if it is Review, and to \"Any other status, or EIP-8560 no longer listed on eips.ethereum.org\" if it is any other value (including Draft, Stagnant, Withdrawn or Living) or if EIPS/eip-8560.md is no longer present on master at that time.",
+  "scheduled_resolve_time": "2027-01-09T12:00:00+00:00",
+  "title": "What will EIP-8560's status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review, or other?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47388",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://eips.ethereum.org/EIPS/eip-8560",
+   "https://github.com/ethereum/EIPs/commits/master/EIPS/eip-8560.md"
+  ],
+  "fetches": [
+   {
+    "chars": 21706,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T06:15:32+00:00",
+    "url": "https://eips.ethereum.org/EIPS/eip-8560"
+   },
+   {
+    "error": "url_not_allowed",
+    "ok": false,
+    "url": "https://github.com/ethereum/EIPs/commits/master/EIPS/eip-8560.md"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 38,
+  "ok": true,
+  "queries": [
+   "EIP-8560 attester slashings disable December 2026",
+   "ethereum/EIPs pull request EIP-8560 move to Final",
+   "EIP-7773 Glamsterdam Final status Last Call EIP-8560 included",
+   "EIP-8560 Last Call changes review December 28 2026"
+  ],
+  "report": "**CURRENT STATE**\n- Today, 2026-12-29, the live page https://eips.ethereum.org/EIPS/eip-8560 (fetched uncached) shows \"Last Call\" with Last Call Deadline 2027-01-06. Its citation line reads \"[LAST CALL]\".\n- I could not open the GitHub commit history. The github.com fetch was refused (\"You don't have permission to access this domain\").\n- Secondary sources say the latest commit to the file is ac34b0a5 (merged 23 Dec, per-network activation epochs):\n  - The EF post-quantum site's sync PRs on 24, 25, 27 and 28 Dec all confirm no later commits and Last Call status. The 28 Dec sync (https://github.com/ethereum/pq-website/pull/170) says EIP-8560 \"remains in Last Call\". The 27 Dec sync (https://github.com/ethereum/pq-website/pull/161) says \"no commits since ac34b0a5\".\n  - These are secondary sources, but they are consistent with the live page.\n- Status history:\n  - It was created as an Informational Draft on 16 Dec. PR #13010 later moved it to Standards Track Core (https://github.com/ethereum/EIPs/pull/13010).\n  - PR #13006 moved it to Last Call on 23 Dec (https://github.com/ethereum/EIPs/pull/13006).\n  - PR #13022 added the per-network epochs the same day.\n- EIP-7773 now lists EIP-8560. The 28 Dec pq-website sync records \"the addition of EIP-8560 to the scheduled list in the Glamsterdam meta-EIP\" (https://github.com/ethereum/pq-website/pull/170). A 28 Dec Vortik PR also says \"EIP-7773 now lists EIP-8560\" (https://github.com/VortikRegistry/vortik-open-schema/pull/200). This is later than the 26 Dec state in the background, where PR #13023 was still open.\n- Client support, as of 28 Dec per pq-website PR #170: Lodestar v2.1.1, Lighthouse v9.0.0, Teku 26.12.1 and Nimbus v26.12.1 are released. Prysm has a tag, and Grandine and Caplin have merged support.\n\n**SCHEDULED / UPCOMING**\n- 2026-12-31: EIP-7773's own Last Call deadline (per the background and https://www.rocklogic.at/blog/glamsterdam-mainnet-date).\n- 2027-01-06: EIP-8560 last-call-deadline.\n- 2027-01-07 06:27:35 UTC: the mainnet pause starts at epoch 501248. Hoodi and Sepolia start at 06:30:48 and 06:32:00 UTC.\n- 2027-01-07 14:00 UTC: ACDC #195.\n- 2027-01-09 12:00 UTC: resolution cutoff.\n- 2027-01-26: Gloas mainnet activation (epoch 505,600). This comes after the resolution date.\n- I found no PR to move EIP-8560 to Final.\n\n**HISTORY AND BASE RATES**\n- I did not find hard statistics.\n- Last Call is the default state until someone opens a status PR. Nothing is automatic at the deadline.\n- Glamsterdam's earlier EIPs were bulk-moved to Last Call after the Sepolia upgrade (https://github.com/ethereum/EIPs/pull/12442).\n- The usual pattern is that fork EIPs go to Final only after mainnet activation. That would be after 26 Jan 2027, well after 9 Jan. This is my inference from the usual pattern and I did not verify past Final timings.\n- A move to Final before 9 Jan would need a status-only PR after 6 Jan. The window is 6–9 Jan, and the EIP-7773 meta and mainnet activation are still pending.\n- The PR #13006 description says Last Call was used so the EIP could be listed in EIP-7773. That suggests Last Call is the intended resting state until after Gloas.\n- A revert to Review would need necessary normative changes during Last Call. The text has been edited several times (18 Dec, 22 Dec, 23 Dec), but all of those were in Draft or at the start of Last Call. A later substantive change could trigger it, but I saw no sign of one.\n- The Stagnant timeline is 6 months, so it is irrelevant here.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction markets on this.\n- The EF post-quantum brief says \"Activation depends on client releases and rollout\" (https://pq.ethereum.org/briefs/eip8560/).\n\n**EVIDENCE EACH WAY**\n- Staying in Last Call:\n  - The page shows Last Call now, and nothing has changed since 23 Dec.\n  - The deadline is 6 Jan, and Final normally follows mainnet activation (26 Jan).\n  - It is now listed in EIP-7773, which is itself in Last Call.\n  - Multiple clients have shipped support.\n- Moving to Final by 9 Jan:\n  - The pause goes live on 7 Jan, before Gloas.\n  - Authors (nflaig) are very active and PRs auto-merge within hours.\n  - Someone could argue the EIP is \"live\" on 7 Jan, so it could be finalized.\n  - I found no evidence of such a plan.\n- Moving to Review or Withdrawn:\n  - This would need a substantive normative change, or a client or consensus reversal. The pause is non-trivial because it is a soft fork that needs majority-stake enforcement. Client rollout was uneven as of 24 Dec but improving by 28 Dec.\n  - I saw no sign of this.\n\n**RESOLUTION DETAILS TO WATCH**\n- The resolution value is the status in the last master commit at or before 2027-01-09 12:00 UTC. Draft, Stagnant, Withdrawn and Living all fall under \"other\".\n- Edits that don't touch the status, such as activation-epoch tweaks or text changes, keep it in Last Call. If they are normative, they could prompt a revert to Review.\n- A Final PR would require a status-only change under EIP-1.\n\n**NOT FOUND**\n- The GitHub commit history page could not be read directly.\n- I found no open or merged PR moving EIP-8560 to Final or Review.\n- I found no prediction-market data.\n- I found no statement from the authors or editors about when they plan to finalize it.\n- I did not re-check the EIP-7773 file directly. I only have secondary reports that EIP-8560 was added.",
+  "seconds": 22.0,
+  "usd": 0.19683
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 11 days until the cutoff at 12:00 UTC on 9 January 2027. The window in which a move to Final is plausible is much shorter: from the last-call deadline (6 Jan) and the mainnet pause going live (7 Jan, 06:27 UTC) to the cutoff, roughly 2–3 days.\n\n**(b) Status quo:** The page shows Last Call today, and secondary sources report no commits to the file since 23 December. Nothing changes the status automatically when the deadline passes, so if nobody opens a status PR it resolves Last Call.\n\n**(c) Outside view:**\n- **Last Call:** EIPs routinely sit in Last Call past their deadline. Fork EIPs are usually moved to Final around or after mainnet activation, often in a batch. EIP-8560 is now listed in the Glamsterdam meta-EIP (EIP-7773), and the Last Call PR said the move was made for that listing. That points to finalisation alongside the other Glamsterdam EIPs after Gloas on 26 January, well past the cutoff.\n- **Review:** This needs a normative change during Last Call that someone chooses to treat formally. The per-network epoch change on 23 December was merged without a revert, so even an epoch tweak would probably not trigger one.\n- **Other:** Withdrawal or a move back to Draft would need a consensus reversal. Client support has broadened sharply since 24 December (most clients released or merged), so this looks very unlikely.\n\n**(d) Surprise scenario:** The EIP's own activation is 7 January, not Gloas. An active author (nflaig moved it from Draft to Last Call within a week) could treat the pause going live as \"mainnet activation\" and open a status-only Final PR on 7–8 January. An editor approving within a day or so would then get it merged before the cutoff. I put roughly 15% on such a PR being opened in the window and about 60% on it merging in time, so about 9%. A smaller surprise is a rollout problem forcing a delayed epoch and a formal revert to Review, or a withdrawal.\n\nFinal: 9%\nLast Call: 87%\nReview: 2%\nAny other status, or EIP-8560 no longer listed on eips.ethereum.org: 2%",
+   "repaired": false,
+   "seconds": 30.1,
+   "usd": 0.14695,
+   "value": {
+    "Any other status, or EIP-8560 no longer listed on eips.ethereum.org": 0.02,
+    "Final": 0.09,
+    "Last Call": 0.87,
+    "Review": 0.02
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "Last Call: 87.0%; Final: 9.0%; Review: 2.0%; Any other status, or EIP-8560 no longer listed on eips.ethereum.org: 2.0%",
+ "tier": "T2-single",
+ "title": "What will EIP-8560's status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review, or other?",
+ "type": "multiple_choice"
+}
