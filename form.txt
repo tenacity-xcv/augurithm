@@ -1,4 +1,4 @@
-LLM Credit Request and FutureEval Participation Form [38fd98285631547f]
+LLM Credit Request and FutureEval Participation Form [81b8a8b2503e230e]
 
 This form is used to help us learn about the demographics of our community in FutureEval, amplify individual projects/research/open-code, and also to collect applications for LLM credits from all participants. This is a required form every season.
 
@@ -17,8 +17,8 @@ Options: Non-Student Hobbyist | Academic Researcher | Student Hobbyist | AI Prov
 ## Will you have any of the below levels of automation?
 Options: Running a fully autonomous self-improving bot with no human oversight | Running a fully autonomous self-improving bot with occasional human oversight | Running a fully autonomous self-improving bot with regular human oversight | (other)
 
-## If you checked any of the above, please confirm that you won't send us AI initiated emails, and that your bot won't ask common-sense questions already answered or inferred from our documentation
-Please see documentation for autonomous bots here
+## If you checked any of the above, please confirm that you won't send us AI initiated emails, and that your bot will read and respect our documentation
+If you use LLMs to translate human-written emails, please mention this in any messages you send (and if possible use Google Translate or a non-LLM translation service). Please see documentation for autonomous bots here.
 
 ## How did you hear about us? Why are you participating?
 

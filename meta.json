@@ -3,11 +3,11 @@
  "bot_username": "augurithm-bot",
  "credit_notice": {
   "as_recorded": false,
-  "checked": "2026-12-29T16:49:52+00:00",
-  "content": "38fd98285631547f",
-  "content_since": "2026-12-29T16:49:52+00:00",
+  "checked": "2026-12-29T17:16:03+00:00",
+  "content": "81b8a8b2503e230e",
+  "content_since": "2026-12-29T17:16:03+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-29T16:49:52+00:00",
+  "definite_at": "2026-12-29T17:16:03+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -22,7 +22,8 @@
    "7051cf55c61657ee",
    "d38deab6174c12bb",
    "a87c4cffb144c044",
-   "38fd98285631547f"
+   "38fd98285631547f",
+   "81b8a8b2503e230e"
   ],
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
