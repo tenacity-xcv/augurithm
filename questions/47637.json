@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.35437,
  "duration_s": 58.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T07:33:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T07:34:47+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.13486,
+   "value": {
+    "1": 58.796126145477146,
+    "25": 77.16953260242354,
+    "5": 70.80509842462769,
+    "50": 80.40730474938046,
+    "75": 83.91068493150684,
+    "95": 91.83937495651351,
+    "99": 109.10431514369888
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T22:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 80.4, 50% interval 77.2 to 83.9, 90% interval 70.8 to 91.8",
  "tier": "T2-single",
+ "title": "What will the front-month WTI crude oil futures settlement price be on January 8, 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47392"

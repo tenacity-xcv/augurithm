@@ -1,14 +1,14 @@
 # Bot status
 
-Updated: 2026-12-29T10:10:05+00:00
-Last forecast submitted: 2026-12-29T10:10:01+00:00
+Updated: 2026-12-29T10:29:47+00:00
+Last forecast submitted: 2026-12-29T10:29:44+00:00
 
 ## Budget (current billing cycle)
 
 - Cycle: 2026-12-09 to 2027-01-09 (10.6 days left)
-- Spent: $90.24 of $100.00 (remaining $9.76)
-- Calendar month 2026-12: spent $145.57 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 8.0, fall-futureeval-2026: 0.0
+- Spent: $90.71 of $100.00 (remaining $9.29)
+- Calendar month 2026-12: spent $146.05 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 7.0, fall-futureeval-2026: 0.0
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.53, T3-deep $1.65
 
 ## Questions
@@ -16,7 +16,7 @@ Last forecast submitted: 2026-12-29T10:10:01+00:00
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
 | fall-futureeval-2026 | 108 | 0 | 0 | 31 | 335.7 | 10.8 | $54.68 |
-| minibench | 172 | 0 | 0 | 116 | 771.2 | 6.7 | $106.82 |
+| minibench | 173 | 0 | 0 | 116 | 771.2 | 6.7 | $107.30 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
 ## Alarms
@@ -33,8 +33,8 @@ None.
 ## Notices
 
 - Applications for free LLM credits (participation form): closed, read 2026-12-29T06:15:19+00:00
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-29T04:12:59+00:00
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-29T10:28:24+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 2, forecast now: 1, failed: 0, spend: $0.35, duration: 73s
+- Mode: forecast, open questions seen: 3, forecast now: 1, failed: 0, spend: $0.48, duration: 80s
