@@ -1,11 +1,11 @@
 # Bot status
 
-Updated: 2026-12-29T14:41:40+00:00
+Updated: 2026-12-29T15:38:46+00:00
 Last forecast submitted: 2026-12-29T14:41:36+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (10.4 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (10.3 days left)
 - Spent: $93.62 of $100.00 (remaining $6.38)
 - Calendar month 2026-12: spent $148.96 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
 - Expected further questions this cycle: minibench: 1.0, fall-futureeval-2026: 0.0
@@ -21,7 +21,7 @@ Last forecast submitted: 2026-12-29T14:41:36+00:00
 
 ## Alarms
 
-None.
+- Metaculus has news about free LLM credits (issue #9), since 2026-12-23T20:39:09+00:00
 
 ## Standing (leaderboards read 2026-12-29T12:24:45+00:00)
 
@@ -33,8 +33,8 @@ None.
 ## Notices
 
 - Applications for free LLM credits (participation form): closed, read 2026-12-29T12:24:38+00:00
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-29T10:28:24+00:00
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-29T15:38:39+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 2, forecast now: 1, failed: 0, spend: $0.43, duration: 61s
+- Mode: forecast, open questions seen: 2, forecast now: 0, failed: 0, spend: $0.00, duration: 2s
