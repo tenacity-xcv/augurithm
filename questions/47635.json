@@ -1,0 +1,14 @@
+{
+ "attempts": 0,
+ "close_time": "2026-12-29T09:07:44+00:00",
+ "first_seen": "2026-12-29T06:15:27+00:00",
+ "open_time": "2026-12-29T06:07:44+00:00",
+ "post_id": 47390,
+ "question_id": 47635,
+ "question_weight": 1.0,
+ "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
+ "status": "new",
+ "tournament": "minibench",
+ "type": "multiple_choice",
+ "url": "https://www.metaculus.com/questions/47390"
+}
