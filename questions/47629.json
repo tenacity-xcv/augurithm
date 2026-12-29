@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.42753,
  "duration_s": 61.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T03:34:25+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T03:35:26+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1647,
+   "value": {
+    "1": 2.5129501935550693,
+    "25": 2.82375483887673,
+    "5": 2.564750967775346,
+    "50": 3.14750967775346,
+    "75": 3.47126451663019,
+    "95": 5.159926249731032,
+    "99": 12.396835905298962
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 3.15, 50% interval 2.82 to 3.47, 90% interval 2.56 to 5.16",
  "tier": "T2-single",
+ "title": "How many sanitary summary proceedings (sumarios sanitarios) will SEREMI de Salud Metropolitana have opened over the Mapocho contingency as of January 8, 2027?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47384"

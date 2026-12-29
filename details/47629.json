@@ -1,0 +1,161 @@
+{
+ "comment": "**Forecast: median 3.15, 50% interval 2.82 to 3.47, 90% interval 2.56 to 5.16**\n\nMethod: web research (sonnet-5-5, 5 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 3.15 (90%: 2.56 to 5.16)\n\n**Reasoning** (fable-5-2)\n\n(a) Time left: about 10 days (29 December to 8 January, 23:59 Chile time), over the New Year holiday period.\n\n(b) Current value: 3, confirmed by MINSAL on 22 December and still shown on Reporte Mapocho, which was live on 28 December. If nothing changes, the answer is 3.\n\n(c) Trend: sumarios came on 26 November, 1 December and 19 December, each tied to a new discharge or sampling episode. A naive rate of about 3 per month would imply roughly one more in the window. But there have been none in the 10 days since 19 December, the mine is paralysed until 15 January, manganese is down and irrigation intakes have reopened. The real hazard is well below the naive rate.\n\n(d) Experts and markets: no market or forecast exists. Undersecretary Pizarro said more sumarios are \"not ruled out\", which is permissive but not a signal that one is imminent. The government's tone has since shifted to reassurance.\n\n(e) Typical movement: over a 10-day horizon the count has moved by 0 or 1. All sumarios so far target Anglo American over discharges; none has been opened against growers or vendors.\n\n(f) Surprises:\n- Low: the count cannot go below 3, so the low outcome is simply no change.\n- High: a new discharge or exceedance from the 48-hourly river sampling prompts a fourth sumario. INTA vegetable results or the María Pinto counter-sample could also lead the Seremi to open, or belatedly disclose, several sumarios against growers or market vendors, pushing the total to 5–7 or more.\n\nMy estimate is about 78% for 3, 15% for 4, 4% for 5, and 3% for 6 or more.\n\nPercentile 1: 3.0\nPercentile 5: 3.03\nPercentile 10: 3.06\nPercentile 20: 3.12\nPercentile 30: 3.18\nPercentile 40: 3.24\nPercentile 50: 3.3\nPercentile 60: 3.36\nPercentile 70: 3.42\nPercentile 80: 3.52\nPercentile 90: 4.15\nPercentile 95: 4.65\nPercentile 99: 6.3\n\n**Research report**\n\n**CURRENT STATE**\n- The official count is still 3 sumarios sanitarios as of 28 December 2026. I found no report of a fourth.\n- The government's Reporte Mapocho page (https://www.gob.cl/reportemapocho/) says in its Fiscalización section: \"Seremi de Salud ha cursado 3 sumarios sanitarios.\" I fetched this only through a search result, not a direct page open. Its mining-status block is sourced to \"Ministerio de Minería · 28 de diciembre\", so the page was live on 28 December. The sumarios line itself is not separately dated.\n- The three sumarios, all against Anglo American / Los Bronces:\n  - 26 November and 1 December. CNN Chile reported these dates on about 16 December: https://www.cnnchile.com/pais/contaminacion-en-el-rio-mapocho-autoridades-descartan-peligro-en-agua-potable-de-la-rm/. On 7 December, Seremi Pía Venegas said there were two open sumarios, one per incident: https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html\n  - 19 December. Venegas and Undersecretary Pizarro confirmed a third was \"cursado\" that Saturday after new water sampling: https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-decreta-emergencia-agricola-y-cursa-tercer-sumario-sanitario-a-los-bronces-por-derrames.shtml and https://www.t13.cl/noticia/nacional/subsecretaria-salud-por-derrame-bronces-las-empresas-deben-asumir-sus-responsab-19-12-2026. Venegas said the three correspond to the discharges since the emergency began: https://www.eldinamo.cl/pais/2026/12/20/minsal-descarta-contaminacion-del-agua-potable-tras-nuevo-derrame-en-el-rio-mapocho/\n- On 22 December, Minister Chomali told the Senate Health Committee that \"ya se han cursado tres sumarios sanitarios\": https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/\n- The MINSAL news page, fetched 29 December, shows these Mapocho items:\n  - 28 December: \"Plan Una Salud Cuenca Mapocho\". The text I read does not mention sumarios.\n  - 26 December: lettuce restriction narrowed to a single predio.\n  - 24 December: lettuce sale ban.\n- Lettuce situation (26–27 December):\n  - One of 12 samples, from a María Pinto predio, showed copper above expected levels. Restriction stays only on that predio while a counter-sample is pending. Sources: https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/ and https://www.redimin.cl/chomali-defiende-acotar-a-un-predio-el-veto-a-lechugas-regadas-con-agua-del-mapocho\n  - Agriculture Undersecretary Venezian said those lettuces \"no iban al mercado\". The María Pinto mayor said the sample grew next to a septic tank and the crop was not for sale: https://t13.cl/noticia/nacional/gobierno-da-detalles-sobre-produccion-del-predio-una-lechuga-contaminada-no-iba-27-12-2026\n  - Achipia estimated the health risk below 1%. All 19 irrigation intakes (bocatomas) were reopened on 26 December.\n  - I found no mention of a sumario against the grower or any vendor.\n\n**SCHEDULED / UPCOMING**\n- The María Pinto counter-sample result is pending. No date found.\n- The Reporte Mapocho page says the Los Bronces shutdown is authorised until 15 January 2027.\n- SMA descargos from Anglo American are due 20 January 2027. This is after the cutoff and is not a sumario.\n- Seremi-required sampling: 11 river points every 48 hours for 30 days, which runs to roughly mid-January. Source: https://www.latercera.com/nacional/noticia/sma-dara-a-conocer-resultados-de-investigacion-y-las-acciones-contra-anglo-american-por-contaminacion-al-mapocho/\n- INTA/Seremi vegetable and soil sampling began 21 December, with first results estimated in 7 business days (about 30 December–early January): https://adprensa.cl/inta-de-la-u-de-chile-y-seremi-de-salud-inician-evaluacion-de-hortal […]",
+ "final": [
+  0.0,
+  0.7721892308,
+  0.9262534615,
+  0.9622370862,
+  0.9822944231,
+  0.9836011538,
+  0.9849078846,
+  0.9862146154,
+  0.9875213462,
+  0.9888280769,
+  0.9901348077,
+  0.9914415385,
+  0.9927482692,
+  0.994055
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.8421,
+  "expected_cost_usd": 0.5287,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 15.1571,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 8.5
+ },
+ "question": {
+  "background": "In late November 2026, discharges of acidic mining solutions from Anglo American's Los Bronces copper mine entered the Estero San Francisco, a tributary of the Río Mapocho upstream of Santiago, triggering an environmental and public-health emergency in the Región Metropolitana. Manganese concentrations in the river reached roughly 30 times the level potable-water plants can treat, peaking near 47.7 mg/L at one intake on 19 December; Aguas Andinas closed multiple intakes, while authorities repeatedly stressed that tap water in Lo Barnechea, Vitacura, Las Condes and the rest of the region met the norm. MINSAL declared an \"alerta sanitaria\" for the Región Metropolitana on 19 December 2026 (published in the Diario Oficial on 22 December), and the government declared an agricultural emergency the same day.\n\nA sumario sanitario is the administrative investigation that a regional health ministry secretariat (SEREMI de Salud) opens under Chile's Código Sanitario to establish sanitary infractions, determine responsibility and impose sanctions. The SEREMI de Salud Metropolitana (regional minister Pía Venegas) has opened three such proceedings over this contingency — on 26 November, 1 December and 19 December 2026 — all of them against Anglo American/Los Bronces. On 23 December 2026, Public Health Undersecretary Alejandra Pizarro confirmed the three and said \"no descartamos que puedan cursarse aún más\" (we do not rule out more being opened); MINSAL's press release of 22 December likewise states that \"ya se han cursado tres sumarios sanitarios relacionados con este hecho\", and the government's Reporte Mapocho platform lists \"Seremi de Salud ha cursado 3 sumarios sanitarios\" in its Fiscalización section (last updated 23 December 2026).\n\nSeparate regulatory tracks exist and are not sumarios sanitarios: on 17 December 2026 the Superintendencia del Medio Ambiente formulated two charges (cargos) against Anglo American — one classified \"gravísimo\" for late and incomplete reporting of the contingency and one \"grave\" for environmental damage — with the company's descargos due on 20 January 2027; the government has also announced criminal complaints.\n\nSeveral open developments could plausibly generate additional sumarios sanitarios before 8 January 2027: the lettuce contamination episode (MINSAL banned on 24 December the sale of lettuce irrigated with Mapocho water, then on 26 December narrowed the restriction to the single predio where a contaminated sample was detected), the Agriculture Ministry's verification of the preventive destruction of the affected María Pinto crop and certification for compensation, and the Agriculture Undersecretary's admission that the origin of lettuce sold at street markets cannot be traced. As of 26 December 2026 the count stands at 3.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 14,
+  "close_time": "2026-12-29T06:22:20+00:00",
+  "fine_print": "Only sumarios sanitarios count, and only those opened by the SEREMI de Salud Metropolitana. Proceedings of other bodies do not count, including the Superintendencia del Medio Ambiente (SMA) sanctioning procedure and the cargos it formulated on 17 December 2026, criminal complaints filed with the Fiscalía, and congressional or Contraloría proceedings; nor do sumarios sanitarios opened by other regions' SEREMIs. The count is cumulative and includes the three proceedings already opened on 26 November, 1 December and 19 December 2026. A sumario sanitario opened against any natural or legal person in connection with this contingency counts — including against produce growers, vendors or market operators over Mapocho-irrigated produce — not only those opened against Anglo American or Los Bronces.",
+  "group_label": null,
+  "lower_bound": 2.5,
+  "nominal_lower_bound": 3.0,
+  "nominal_upper_bound": 15.0,
+  "open_lower_bound": false,
+  "open_time": "2026-12-29T03:22:20+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47384,
+  "qtype": "discrete",
+  "question_id": 47629,
+  "resolution_criteria": "This question resolves to the total number of distinct sumarios sanitarios opened by the SEREMI de Salud Metropolitana in connection with the contamination of the Estero San Francisco and Río Mapocho by discharges from the Los Bronces mine (the \"Mapocho contingency\"). The value is established from reports by the health authority — the SEREMI de Salud Metropolitana or the Ministerio de Salud (MINSAL) — published on or before January 8, 2027, 23:59 Chile summer time (UTC−3), whether in MINSAL's official press releases at https://www.minsal.cl/category/noticias, on the government's Reporte Mapocho page, or in statements by those authorities quoted in [credible sources](https://www.metaculus.com/faq/#definitions). Where such a report gives a cumulative total, the highest cumulative total reported by the cutoff is used; a sumario sanitario reported separately by the health authority that is not already reflected in that cumulative total is added, and each proceeding is counted once. Reports that conflate sumarios sanitarios with other proceedings (for example SMA cargos) are disregarded. For example, if the highest cumulative total reported by the cutoff is four sumarios sanitarios, the question resolves to 4. If no figure is reported through any of those channels on or before the cutoff, the count reported in [credible sources](https://www.metaculus.com/faq/#definitions) is used.",
+  "scheduled_resolve_time": "2027-01-09T12:00:00+00:00",
+  "title": "How many sanitary summary proceedings (sumarios sanitarios) will SEREMI de Salud Metropolitana have opened over the Mapocho contingency as of January 8, 2027?",
+  "tournament": "minibench",
+  "unit": "sumarios",
+  "upper_bound": 15.5,
+  "url": "https://www.metaculus.com/questions/47384",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.minsal.cl/category/noticias",
+   "https://www.minsal.cl/ministra-chomali-anuncia-plan-para-la-cuenca-del-mapocho-con-enfoque-intersectorial-para-proteger-la-salud-la-seguridad-de-los-alimentos-y-el-medio-ambiente/"
+  ],
+  "fetches": [
+   {
+    "chars": 15722,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T03:34:29+00:00",
+    "url": "https://www.minsal.cl/category/noticias"
+   },
+   {
+    "chars": 15740,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T03:34:31+00:00",
+    "url": "https://www.minsal.cl/ministra-chomali-anuncia-plan-para-la-cuenca-del-mapocho-con-enfoque-intersectorial-para-proteger-la-salud-la-seguridad-de-los-alimentos-y-el-medio-ambiente/"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 46,
+  "ok": true,
+  "queries": [
+   "sumarios sanitarios Seremi de Salud Mapocho Anglo American",
+   "cuarto sumario sanitario Seremi Salud Mapocho lechugas",
+   "Seremi de Salud nuevo sumario sanitario Mapocho predio lechugas María Pinto",
+   "Reporte Mapocho sumarios sanitarios fiscalización",
+   "Seremi Salud sumario sanitario Los Bronces \"cuarto sumario\" OR \"nuevo sumario\" diciembre 2026"
+  ],
+  "report": "**CURRENT STATE**\n- The official count is still 3 sumarios sanitarios as of 28 December 2026. I found no report of a fourth.\n- The government's Reporte Mapocho page (https://www.gob.cl/reportemapocho/) says in its Fiscalización section: \"Seremi de Salud ha cursado 3 sumarios sanitarios.\" I fetched this only through a search result, not a direct page open. Its mining-status block is sourced to \"Ministerio de Minería · 28 de diciembre\", so the page was live on 28 December. The sumarios line itself is not separately dated.\n- The three sumarios, all against Anglo American / Los Bronces:\n  - 26 November and 1 December. CNN Chile reported these dates on about 16 December: https://www.cnnchile.com/pais/contaminacion-en-el-rio-mapocho-autoridades-descartan-peligro-en-agua-potable-de-la-rm/. On 7 December, Seremi Pía Venegas said there were two open sumarios, one per incident: https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html\n  - 19 December. Venegas and Undersecretary Pizarro confirmed a third was \"cursado\" that Saturday after new water sampling: https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-decreta-emergencia-agricola-y-cursa-tercer-sumario-sanitario-a-los-bronces-por-derrames.shtml and https://www.t13.cl/noticia/nacional/subsecretaria-salud-por-derrame-bronces-las-empresas-deben-asumir-sus-responsab-19-12-2026. Venegas said the three correspond to the discharges since the emergency began: https://www.eldinamo.cl/pais/2026/12/20/minsal-descarta-contaminacion-del-agua-potable-tras-nuevo-derrame-en-el-rio-mapocho/\n- On 22 December, Minister Chomali told the Senate Health Committee that \"ya se han cursado tres sumarios sanitarios\": https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/\n- The MINSAL news page, fetched 29 December, shows these Mapocho items:\n  - 28 December: \"Plan Una Salud Cuenca Mapocho\". The text I read does not mention sumarios.\n  - 26 December: lettuce restriction narrowed to a single predio.\n  - 24 December: lettuce sale ban.\n- Lettuce situation (26–27 December):\n  - One of 12 samples, from a María Pinto predio, showed copper above expected levels. Restriction stays only on that predio while a counter-sample is pending. Sources: https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/ and https://www.redimin.cl/chomali-defiende-acotar-a-un-predio-el-veto-a-lechugas-regadas-con-agua-del-mapocho\n  - Agriculture Undersecretary Venezian said those lettuces \"no iban al mercado\". The María Pinto mayor said the sample grew next to a septic tank and the crop was not for sale: https://t13.cl/noticia/nacional/gobierno-da-detalles-sobre-produccion-del-predio-una-lechuga-contaminada-no-iba-27-12-2026\n  - Achipia estimated the health risk below 1%. All 19 irrigation intakes (bocatomas) were reopened on 26 December.\n  - I found no mention of a sumario against the grower or any vendor.\n\n**SCHEDULED / UPCOMING**\n- The María Pinto counter-sample result is pending. No date found.\n- The Reporte Mapocho page says the Los Bronces shutdown is authorised until 15 January 2027.\n- SMA descargos from Anglo American are due 20 January 2027. This is after the cutoff and is not a sumario.\n- Seremi-required sampling: 11 river points every 48 hours for 30 days, which runs to roughly mid-January. Source: https://www.latercera.com/nacional/noticia/sma-dara-a-conocer-resultados-de-investigacion-y-las-acciones-contra-anglo-american-por-contaminacion-al-mapocho/\n- INTA/Seremi vegetable and soil sampling began 21 December, with first results estimated in 7 business days (about 30 December–early January): https://adprensa.cl/inta-de-la-u-de-chile-y-seremi-de-salud-inician-evaluacion-de-hortalizas-y-suelo-ante-contaminacion-del-rio-mapocho-con-residuos-mineros/\n- MINSAL and Agriculture announced several months of joint surveillance.\n- I found no scheduled date for any new sumario. The remaining window is 29 December to 8 January, about 10 days.\n\n**HISTORY AND BASE RATES**\n- Sumarios were opened 26 November, 1 December and 19 December. Each followed a new discharge incident or a new sampling episode.\n- That is 3 in about 24 days, with the last one tied to a new spill on 19 December. The gap between sumarios was 5 days, then 18 days. There have been none in the 10 days since 19 December.\n- The Seremi has so far only opened sumarios over discharge incidents, not over downstream produce. I found no precedent in this crisis for sumarios against growers.\n- The Seremi's published count has stayed at 3 since 19 December: 22 December (MINSAL), 23 December (Pizarro, per the question background) and 28 December (Reporte Mapocho).\n- I did not find data on how often a Seremi opens sumarios in comparable Chilean environmental crises.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction market, Metaculus or analyst forecast on the sumario count.\n- Pizarro, 23 December, per the question background: \"no descartamos que puedan cursarse aún más.\" I did not verify this in a fetched source.\n\n**EVIDENCE EACH WAY**\n- Toward more than 3:\n  - Authorities say more are not ruled out.\n  - The crisis is ongoing, with an active alerta sanitaria.\n  - New discharges triggered earlier sumarios. Any new spill or exceedance could trigger another.\n  - There is the María Pinto predio, and lettuce traceability concerns.\n  - Counter-sample and INTA results are still due.\n  - Sumarios have been opened quickly after sampling: the 19 December one was opened the same morning.\n- Toward staying at 3:\n  - There has been no change since 19 December. Reporte Mapocho still says 3 as of 28 December.\n  - Discharges appear to have fallen and the mine is paralysed until 15 January. Manganese levels are down, and all irrigation intakes were reopened 26 December.\n  - The government's tone has shifted to reassurance: lettuce restriction lifted, the predio grower is a small non-commercial case, and the new Una Salud plan is long-term.\n  - The Seremi has only opened sumarios against Anglo American.\n  - The holiday period may slow administrative action.\n  - A fourth sumario would probably need a new discharge or a new official announcement.\n\n**RESOLUTION DETAILS TO WATCH**\n- The count is the highest cumulative figure reported by MINSAL or the Seremi, or in statements by them quoted in credible media, published by 8 January 2027, 23:59 UTC−3. A separately reported sumario is added.\n- SMA cargos and criminal complaints are excluded. Media sometimes conflate them. Mid-December government communiqués said \"dos sumarios\" while the third was not yet announced, so older figures lag.\n- Sumarios against any person or entity over this contingency count, including growers and vendors. They must be opened by the Seremi de Salud RM, not other regions.\n- Wording differences: \"cursado\", \"instruido\" and \"iniciado\" all refer to the same thing. Pizarro said on 20 December that sumarios had been \"initiated since 25 November\". This is consistent with the 26 November sumario, so do not double-count.\n- The Reporte Mapocho line is a simple counter that may lag actual events.\n- The floor is 3, as stated by the question.\n\n**NOT FOUND**\n- Any report of a 4th or later sumario, or any sumario against growers, vendors or markets, as of 29 December.\n- A direct, dated confirmation of the Pizarro 23 December quote. I relied on the question text.\n- Any prediction-market or forecaster estimate.\n- The Reporte Mapocho page was seen only as a search snippet, so the exact \"last updated\" date for the sumarios line is unverified.\n- The text of the 24 and 26 December MINSAL releases beyond their snippets. I did not open them to check for sumario mentions.\n- The result of the María Pinto counter-sample.",
+  "seconds": 27.3,
+  "usd": 0.26283
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.0,
+    0.7721892308,
+    0.9262534615,
+    0.9622370862,
+    0.9822944231,
+    0.9836011538,
+    0.9849078846,
+    0.9862146154,
+    0.9875213462,
+    0.9888280769,
+    0.9901348077,
+    0.9914415385,
+    0.9927482692,
+    0.994055
+   ],
+   "declared": {
+    "1": 3.0,
+    "10": 3.06,
+    "20": 3.12,
+    "30": 3.18,
+    "40": 3.24,
+    "5": 3.03,
+    "50": 3.3,
+    "60": 3.36,
+    "70": 3.42,
+    "80": 3.52,
+    "90": 4.15,
+    "95": 4.65,
+    "99": 6.3
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "(a) Time left: about 10 days (29 December to 8 January, 23:59 Chile time), over the New Year holiday period.\n\n(b) Current value: 3, confirmed by MINSAL on 22 December and still shown on Reporte Mapocho, which was live on 28 December. If nothing changes, the answer is 3.\n\n(c) Trend: sumarios came on 26 November, 1 December and 19 December, each tied to a new discharge or sampling episode. A naive rate of about 3 per month would imply roughly one more in the window. But there have been none in the 10 days since 19 December, the mine is paralysed until 15 January, manganese is down and irrigation intakes have reopened. The real hazard is well below the naive rate.\n\n(d) Experts and markets: no market or forecast exists. Undersecretary Pizarro said more sumarios are \"not ruled out\", which is permissive but not a signal that one is imminent. The government's tone has since shifted to reassurance.\n\n(e) Typical movement: over a 10-day horizon the count has moved by 0 or 1. All sumarios so far target Anglo American over discharges; none has been opened against growers or vendors.\n\n(f) Surprises:\n- Low: the count cannot go below 3, so the low outcome is simply no change.\n- High: a new discharge or exceedance from the 48-hourly river sampling prompts a fourth sumario. INTA vegetable results or the María Pinto counter-sample could also lead the Seremi to open, or belatedly disclose, several sumarios against growers or market vendors, pushing the total to 5–7 or more.\n\nMy estimate is about 78% for 3, 15% for 4, 4% for 5, and 3% for 6 or more.\n\nPercentile 1: 3.0\nPercentile 5: 3.03\nPercentile 10: 3.06\nPercentile 20: 3.12\nPercentile 30: 3.18\nPercentile 40: 3.24\nPercentile 50: 3.3\nPercentile 60: 3.36\nPercentile 70: 3.42\nPercentile 80: 3.52\nPercentile 90: 4.15\nPercentile 95: 4.65\nPercentile 99: 6.3",
+   "repaired": false,
+   "seconds": 28.9,
+   "usd": 0.1647,
+   "value": {
+    "1": 2.5129501935550693,
+    "25": 2.82375483887673,
+    "5": 2.564750967775346,
+    "50": 3.14750967775346,
+    "75": 3.47126451663019,
+    "95": 5.159926249731032,
+    "99": 12.396835905298962
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 14,
+  "lower_bound": 2.5,
+  "open_lower_bound": false,
+  "open_upper_bound": true,
+  "unit": "sumarios",
+  "upper_bound": 15.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 3.15, 50% interval 2.82 to 3.47, 90% interval 2.56 to 5.16",
+ "tier": "T2-single",
+ "title": "How many sanitary summary proceedings (sumarios sanitarios) will SEREMI de Salud Metropolitana have opened over the Mapocho contingency as of January 8, 2027?",
+ "type": "discrete"
+}
