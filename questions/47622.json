@@ -4,6 +4,20 @@
  "comment_posted": true,
  "cost_usd": 0.43114,
  "duration_s": 74.1,
+ "final": {
+  "Net long by 15,000 to under 30,000 contracts (net from +15,000 to under +30,000)": 0.26,
+  "Net long by 30,000 contracts or more (net at or above +30,000)": 0.1,
+  "Net short by 15,000 contracts or less (net from -15,000 to under 0)": 0.21,
+  "Net short by more than 15,000 contracts (net below -15,000)": 0.05,
+  "Zero or net long by under 15,000 contracts (net from 0 to under +15,000)": 0.38
+ },
+ "final_raw": {
+  "Net long by 15,000 to under 30,000 contracts (net from +15,000 to under +30,000)": 0.26,
+  "Net long by 30,000 contracts or more (net at or above +30,000)": 0.1,
+  "Net short by 15,000 contracts or less (net from -15,000 to under 0)": 0.21,
+  "Net short by more than 15,000 contracts (net below -15,000)": 0.05,
+  "Zero or net long by under 15,000 contracts (net from 0 to under +15,000)": 0.38
+ },
  "first_seen": "2026-12-28T22:03:39+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T22:04:53+00:00",
@@ -30,10 +44,26 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.17003,
+   "value": {
+    "Net long by 15,000 to under 30,000 contracts (net from +15,000 to under +30,000)": 0.26,
+    "Net long by 30,000 contracts or more (net at or above +30,000)": 0.1,
+    "Net short by 15,000 contracts or less (net from -15,000 to under 0)": 0.21,
+    "Net short by more than 15,000 contracts (net below -15,000)": 0.05,
+    "Zero or net long by under 15,000 contracts (net from 0 to under +15,000)": 0.38
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T20:30:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Zero or net long by under 15,000 contracts (net from 0 to under +15,000): 38.0%; Net long by 15,000 to under 30,000 contracts (net from +15,000 to under +30,000): 26.0%; Net short by 15,000 contracts or less (net from -15,000 to under 0): 21.0%; Net long by 30,000 contracts or more (net at or above +30,000): 10.0%; Net short by more than 15,000 contracts (net below -15,000): 5.0%",
  "tier": "T2-single",
+ "title": "Which range will managed-money net positioning in NYMEX WTI crude oil futures fall into in the CFTC Commitments of Traders report released January 8, 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47377"

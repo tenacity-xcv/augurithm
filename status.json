@@ -7,19 +7,19 @@
   "days_left": 11.0,
   "expected_questions": {
    "fall-futureeval-2026": 0.0,
-   "minibench": 22.0
+   "minibench": 21.0
   },
   "month": "2026-12",
   "month_limit_refused_at": "2026-12-20T11:37:01+00:00",
   "month_limit_refused_last": "2026-12-20T13:50:21+00:00",
   "month_limit_usd": 200.0,
-  "month_spent_usd": 138.5,
-  "remaining_usd": 16.84,
-  "spent_usd": 83.16,
+  "month_spent_usd": 138.97,
+  "remaining_usd": 16.37,
+  "spent_usd": 83.63,
   "tier_costs_usd": {
    "T0-minimal": 0.09,
    "T1-lean": 0.26,
-   "T2-single": 0.535,
+   "T2-single": 0.534,
    "T3-deep": 1.65
   }
  },
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": true,
-  "checked": "2026-12-28T17:50:58+00:00",
+  "checked": "2026-12-29T00:00:02+00:00",
   "content": "a87c4cffb144c044",
   "content_since": "2026-12-28T17:50:58+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-28T17:50:58+00:00",
+  "definite_at": "2026-12-29T00:00:02+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -62,19 +62,19 @@
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
  },
- "last_forecast_ts": "2026-12-28T23:22:01+00:00",
+ "last_forecast_ts": "2026-12-29T01:00:05+00:00",
  "last_run": {
   "comments_retried": 0,
   "failed": 0,
   "forecasted": 1,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 83.3,
-  "seen": 3,
+  "seconds": 86.7,
+  "seen": 4,
   "to_forecast": 1,
-  "ts": "2026-12-28T23:21:13+00:00",
-  "unsealed": 0,
-  "usd": 0.2383
+  "ts": "2026-12-29T00:58:42+00:00",
+  "unsealed": 1,
+  "usd": 0.4725
  },
  "live": true,
  "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22; read 2026-12-28T23:21:09+00:00",
@@ -1605,9 +1605,9 @@
    "unsupported": 0
   },
   "minibench": {
-   "cost_usd": 99.75,
+   "cost_usd": 100.22,
    "failed": 0,
-   "forecasted": 158,
+   "forecasted": 159,
    "missed": 0,
    "open": 0,
    "resolved": 116,
@@ -1629,5 +1629,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-28T23:22:36+00:00"
+ "updated": "2026-12-29T01:00:09+00:00"
 }
