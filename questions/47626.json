@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.32222,
  "duration_s": 44.1,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T01:18:06+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T01:18:50+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.106,
+   "value": {
+    "1": 460.4022994980865,
+    "25": 475.46118250789016,
+    "5": 469.5176235549309,
+    "50": 477.9989022569816,
+    "75": 481.5322382563129,
+    "95": 487.4560569159712,
+    "99": 495.41589805097294
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 478.0, 50% interval 475.5 to 481.5, 90% interval 469.5 to 487.5",
  "tier": "T2-single",
+ "title": "What will the U.S. oil-directed rig count be in the Baker Hughes weekly rig count release on Friday, January 8, 2027?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47381"
