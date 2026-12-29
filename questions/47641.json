@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.55477,
  "duration_s": 94.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T10:47:43+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T10:49:19+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.27733,
+   "value": {
+    "1": 86.00304414003044,
+    "25": 106.51781895937278,
+    "5": 95.25380516975156,
+    "50": 116.13718209673573,
+    "75": 128.31324157602458,
+    "95": 156.58013338169388,
+    "99": 217.90380932008335
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 116.1, 50% interval 106.5 to 128.3, 90% interval 95.3 to 156.6",
  "tier": "T2-single",
+ "title": "What will the snow depth at Prettau Merbalm (Ahrntal, South Tyrol, 2,002 m) be at 07:00 CET on 8 January 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47396"

@@ -1,0 +1,142 @@
+{
+ "comment": "**Forecast: Level 3 — Considerable: 58.0%; Level 2 — Moderate: 35.0%; Level 4 — High: 4.0%; Level 1 — Low: 1.0%; Level 5 — Very High: 1.0%; No danger rating published for the region for 8 January 2027: 1.0%**\n\nMethod: web research (sonnet-5-5, 7 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): Level 3 — Considerable 58%, Level 2 — Moderate 35%, Level 4 — High 4%, Level 1 — Low 1%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** About 10 days. The deciding bulletin is issued on 7 January at 17:00 CET, with a possible morning update on 8 January, so the rating depends on weather that is only partly forecastable today.\n\n**(b) Status quo:** The region was at Level 3 above 2,200 m and Level 2 below on 27 December, after Level 4 on 26 December. The Euregio top rating was still Level 3 on 28 December. The driving problem is a persistent basal weak layer of faceted crystals under an exceptionally deep snowpack (137 cm at Kasern). If nothing changed, the answer would be Level 3, since the higher elevation band decides.\n\n**(c) Outside view:** Across the last two winters the region sat at Level 2 on 43–66% of days, Level 3 on 28–36%, Level 4 on 1–8% and never at Level 5. This season is running above that: December was mostly at Level 3. Persistent weak-layer problems on the main ridge tend to hold Level 3 for long stretches (a 32-day run in 2025/26). More snow is forecast for 30–31 December (roughly 10–15 cm or more) and possibly 2–3 January with a cold-air outbreak, which adds load and slows consolidation. Against that, the rating was already easing on 27 December, and a calm, settled spell from about 4–7 January could let forecasters drop to Level 2 by the 8th.\n\n**(d) Surprise scenarios:**\n- **Level 4:** a large, windy snowfall arriving around 6–7 January onto the weak base.\n- **Level 2:** the 2–3 January system largely misses the Ahrntal (the US model shows little snow) and a stable high follows, with the deep snowpack bridging the weak layer.\n- **Level 1 or Level 5:** both look implausible given the snow depth and the weak layer.\n- **No rating:** a publication gap in mid-season is very unlikely.\n\nLevel 1 — Low: 1%\nLevel 2 — Moderate: 35%\nLevel 3 — Considerable: 58%\nLevel 4 — High: 4%\nLevel 5 — Very High: 1%\nNo danger rating published for the region for 8 January 2027: 1%\n\n**Research report**\n\n**CURRENT STATE**\n- I could not open avalanche.report pages for the region. `web_fetch` refused the 29 December URL and the \"latest\" URL. I had only 3 fetches in total, and the one allowed fetch of the RSS feed was stale.\n- I found no bulletin for 29 December (valid 29 Dec) and no bulletin for 8 January 2027. The latest region-level facts come from the question text, plus the Euregio-wide figures below.\n- Euregio bulletin valid 28 Dec 2026 (published 27 Dec, 17:00): the top-line rating is \"3 erheblich\" (Considerable). Source: https://lawinen.report/bulletin/latest?lang=de. This is a cached snippet, so it is not region-specific.\n- Euregio bulletin valid 27 Dec (morning update published 26 Dec, 11:00): Level 3 above 2,200 m and Level 2 below (snippet for region IT-32-BZ-19, not the Ahrntal). Source: https://lawinen.report/bulletin/latest?region=IT-32-BZ-19\n- The neighbouring Carinthia/East Tyrol bulletin for 28 Dec is Level 3 above about 2,200 m (https://www.lawinen.report/simple/AT-02_de.html). Its problem is a persistent weak layer (\"Altschnee\") with poor stability and large avalanches. I read this as the same regional picture, not as Ahrntal data.\n- The Ahrntal rating history is from the question text: Level 4 on 26 Dec, Level 3 on 27 Dec, and mostly Level 3 before that.\n- Snowpack: Kasern measured 137 cm on 25 Dec, with new records in the inner Ahrntal. The Alpine main ridge in South Tyrol was at Level 4 on 26 Dec. Source: https://www.suedtirolnews.it/chronik/vorsicht-in-den-bergen-grosse-lawinengefahr-bleibt-bestehen\n- Other reports describe a persistent basal weak layer of faceted crystals on the main ridge. The 18 Dec blog (https://lawinensuedtirol.blogspot.com/feeds/posts/default?alt=rss) describes a connected but unfavourable snowpack with a weak base. A fatal avalanche occurred on 26 Dec at Zufrittspitze (Ultental) at Level 3 (https://www.kurierverlag.de/welt/lawinen-in-oesterreich-und-italien-fordern-ein-todesopfer-zr-94655387.html).\n\n**SCHEDULED / UPCOMING**\n- Weather forecasts from the South Tyrol weather service (https://weather.province.bz.it/en/south-tyrol-weather, read 29 Dec):\n  - Wed 30 Dec: clouds increase and precipitation starts overnight, snow line around 1,000 m.\n  - Thu 31 Dec: overcast with precipitation, snow line 800–1,000 m.\n  - Fri 1 Jan: sunny and colder.\n  - Overnight into Sat 2 Jan: a new front brings precipitation and the snow line drops further.\n- Tyrol on 31 Dec: 10–15 cm of new snow from 800–1,000 m, somewhat more in the mountains (https://nachrichten.jetzt/2026/12/tirol-koennte-zu-silvester-ab-800-metern-10-bis-15-cm-neuschnee-bekommen/).\n- ORF meteorologist Fink (via oe24, 29 Dec): a possible cold-air outbreak with an \"Italientief\" (low over Italy) around 2–3 Jan. The ECMWF model shows a fair amount of new snow down to low levels, while the US (GFS) model shows little. Source: https://www.oe24.at/a/der-ultimative-wetter-guide-so-wird-silvester-bei-dir-900145066\n- An Italy low is the pattern that usually brings southern-stau snow to South Tyrol, but the Ahrntal is more sensitive to northwest flow. I found no amount forecast for the Ahrntal.\n- No forecast beyond about 3 Jan was found. The 7 Jan bulletin will be issued 7 Jan at 17:00 CET. A morning update on 8 Jan, if issued, supersedes it.\n\n**HISTORY AND BASE RATES**\n- All figures are from the question text; I did not verify them.\n  - Winter 2024/25: Level 2 on about 66% of days, Level 3 on 28%, Level 1 on 4%, Level 4 on 2 days.\n  - Winter 2025/26: Level 2 on 43%, Level 3 on 36%, Level 1 on 14%, Level 4 on 12 days.\n  - Level 5 has never been used.\n- The resolution counts the higher elevation-band rating, so the effective distribution is shifted a little higher than the \"daily\" distribution.\n- This season is above average: the Ahrntal was repeatedly at Level 3 in December. Snowfall around 14–15 Dec reached Level 3 (a Monday report said Level 3 above treeline), and the 18–20 Dec event was another snowfall. The 24–26 Dec event reached Level 4.\n- […]",
+ "final": {
+  "Level 1 — Low": 0.010000000000000002,
+  "Level 2 — Moderate": 0.35000000000000003,
+  "Level 3 — Considerable": 0.58,
+  "Level 4 — High": 0.04000000000000001,
+  "Level 5 — Very High": 0.010000000000000002,
+  "No danger rating published for the region for 8 January 2027": 0.010000000000000002
+ },
+ "final_raw": {
+  "Level 1 — Low": 0.010000000000000002,
+  "Level 2 — Moderate": 0.35000000000000003,
+  "Level 3 — Considerable": 0.5800000000000001,
+  "Level 4 — High": 0.04000000000000001,
+  "Level 5 — Very High": 0.010000000000000002,
+  "No danger rating published for the region for 8 January 2027": 0.010000000000000002
+ },
+ "method": "mean",
+ "options": [
+  "Level 1 — Low",
+  "Level 2 — Moderate",
+  "Level 3 — Considerable",
+  "Level 4 — High",
+  "Level 5 — Very High",
+  "No danger rating published for the region for 8 January 2027"
+ ],
+ "plan": {
+  "allowance_usd": 0.8445,
+  "expected_cost_usd": 0.5293,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 9.2898,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 5.0
+ },
+ "question": {
+  "background": "avalanche.report publishes the joint avalanche bulletin of the Euregio Tyrol–South Tyrol–Trentino. It is issued daily at 17:00 CET and is valid until 17:00 CET the following day, with an optional coordinated morning update (around 08:00 CET). Danger is rated on the five-level European avalanche danger scale: 1 Low, 2 Moderate, 3 Considerable, 4 High, 5 Very High. Ratings are frequently given separately for elevation bands (e.g. \"High above 2,000 m, Considerable below\").\n\nThe region \"Upper Ahr Valley\" (German: Hinteres Ahrntal, region ID IT-32-BZ-05-03) is the inner part of the Ahrntal in the South Tyrolean Tauern main ridge. A region-specific bulletin page exists for every date, e.g. https://avalanche.report/bulletin/2026-12-26?region=IT-32-BZ-05-03 , and all bulletins are archived at https://avalanche.report/more/archive .\n\nStatus as of 26 December 2026: a major snowfall of 60–100 cm fell from the morning of Thursday 24 December to the evening of Friday 25 December, accompanied by strong to stormy wind. The bulletin valid for 26 December rated the region Level 4 (High) above 2,000 m and Level 3 (Considerable) below, with fresh snow and wind slabs \"very easily\" triggerable on all aspects above about 2,000 m, remote triggering possible, plus a persistent weak layer and a gliding-snow problem; spontaneous avalanches were reported. For 27 December the rating eased to Level 3 (Considerable) above 2,200 m and Level 2 (Moderate) below, with a persistent weak layer at high altitude and increasing wetting of the snowpack below about 2,000 m. The preceding days were mostly at Level 3.\n\nSnow depths are exceptional for the season: Kasern in the inner Ahrntal measured 137 cm on Christmas Day, Stutzenalm in Pfunders 147 cm and Ladurns 127 cm, and new records were reported for the inner Ahrntal. Level 4 applied along the entire South Tyrolean stretch of the Alpine main ridge on 26 December, and several side valleys in Tyrol were cut off by avalanches.\n\nHistorical base rates for this region, from avalanche.report's season reports: in winter 2024/25 the region stood at Level 2 on about 66% of days, Level 3 on 28%, Level 1 on 4% and Level 4 on only two consecutive days in late January; Level 5 was never used. In winter 2025/26 it stood at Level 2 on 43% of days, Level 3 on 36%, Level 1 on 14% and Level 4 on 12 days (9 of them consecutive); Level 5 was again never used. South Tyrol's provincial government counted 19 days at Level 4 and a 32-day run at Level 3 from 25 January 2026 in that season.\n\nThe bulletin for 8 January 2027 is issued at 17:00 CET on 7 January 2027, so at the moment this question opens for forecasting the rating for 8 January is not yet known; forecasters will have the bulletin valid for 7 January and the preceding danger-level sequence. The most useful inputs are multi-day weather and snowfall forecasts for the Ahrntal / Tauern main ridge, the recent danger-level trend, and the state of the weak basal layers.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-29T13:33:38+00:00",
+  "fine_print": "The option matching the resolution value resolves YES and all other options resolve NO. Wording describing the expected trend or tendency of the danger (e.g. \"rising\", \"falling\", \"increasing during the day\") is not a danger rating and is disregarded. If the page at the primary URL cannot be loaded, the same bulletin will be read from the avalanche.report archive at https://avalanche.report/more/archive (8 January 2027, region Upper Ahr Valley).",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-29T10:33:38+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Level 1 — Low",
+   "Level 2 — Moderate",
+   "Level 3 — Considerable",
+   "Level 4 — High",
+   "Level 5 — Very High",
+   "No danger rating published for the region for 8 January 2027"
+  ],
+  "post_id": 47395,
+  "qtype": "multiple_choice",
+  "question_id": 47640,
+  "resolution_criteria": "This question resolves according to the danger rating shown for the region \"Upper Ahr Valley\" (German: Hinteres Ahrntal; region ID IT-32-BZ-05-03) on the avalanche.report Euregio bulletin page dated 8 January 2027: https://avalanche.report/bulletin/2027-01-08?region=IT-32-BZ-05-03\n\nThe resolution value is the highest danger level listed for that region in the latest published version of that bulletin, on the European avalanche danger scale (1 = Low, 2 = Moderate, 3 = Considerable, 4 = High, 5 = Very High). Where the page gives separate ratings for different elevation bands (e.g. \"above 2,000 m\" and \"below 2,000 m\", or \"above treeline\" and \"below treeline\"), the higher of those ratings is the resolution value.\n\nThe bulletin for 8 January 2027 is the one whose validity period ends at 17:00 CET on 8 January 2027. Its final version is the one displayed for 8 January 2027 once that validity period has ended; if a morning update is published on 8 January 2027 it supersedes the 17:00 edition of 7 January 2027 and its rating is the resolution value, even if it is lower. Bulletins for later validity periods do not affect resolution.",
+  "scheduled_resolve_time": "2027-01-08T17:00:00+00:00",
+  "title": "Which danger level will the Euregio avalanche bulletin assign to the Upper Ahr Valley (Hinteres Ahrntal) for 8 January 2027?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47395",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://avalanche.report/bulletin/2026-12-29?region=IT-32-BZ-05-03",
+   "https://avalanche.report/bulletin/latest?region=IT-32-BZ-05-03",
+   "https://lawinensuedtirol.blogspot.com/feeds/posts/default?alt=rss"
+  ],
+  "fetches": [
+   {
+    "error": "url_not_in_prior_context",
+    "ok": false,
+    "url": "https://avalanche.report/bulletin/2026-12-29?region=IT-32-BZ-05-03"
+   },
+   {
+    "error": "url_not_in_prior_context",
+    "ok": false,
+    "url": "https://avalanche.report/bulletin/latest?region=IT-32-BZ-05-03"
+   },
+   {
+    "chars": 13958,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T10:47:49+00:00",
+    "url": "https://lawinensuedtirol.blogspot.com/feeds/posts/default?alt=rss"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 63,
+  "ok": true,
+  "queries": [
+   "Lawinenlage Südtirol Dezember 2026 Wetter Prognose Neujahr Schnee",
+   "Wetter Südtirol Prognose Anfang Januar 2027",
+   "Lawinenwarndienst Südtirol Lawinengefahr 29. Dezember 2026 Ahrntal",
+   "lawinen.report Hinteres Ahrntal Gefahrenstufe Entwicklung der Lawinengefahr",
+   "Wetter Südtirol Dreikönig Schnee Kaltfront Prognose Dreikönigstag 2027",
+   "Lawinenlagebericht Euregio 28. Dezember 2026 Gefahrenstufe Südtirol mäßig erheblich",
+   "Italientief 2. 3. Jänner Wintereinbruch Neuschnee Südalpen Prognose"
+  ],
+  "report": "**CURRENT STATE**\n- I could not open avalanche.report pages for the region. `web_fetch` refused the 29 December URL and the \"latest\" URL. I had only 3 fetches in total, and the one allowed fetch of the RSS feed was stale.\n- I found no bulletin for 29 December (valid 29 Dec) and no bulletin for 8 January 2027. The latest region-level facts come from the question text, plus the Euregio-wide figures below.\n- Euregio bulletin valid 28 Dec 2026 (published 27 Dec, 17:00): the top-line rating is \"3 erheblich\" (Considerable). Source: https://lawinen.report/bulletin/latest?lang=de. This is a cached snippet, so it is not region-specific.\n- Euregio bulletin valid 27 Dec (morning update published 26 Dec, 11:00): Level 3 above 2,200 m and Level 2 below (snippet for region IT-32-BZ-19, not the Ahrntal). Source: https://lawinen.report/bulletin/latest?region=IT-32-BZ-19\n- The neighbouring Carinthia/East Tyrol bulletin for 28 Dec is Level 3 above about 2,200 m (https://www.lawinen.report/simple/AT-02_de.html). Its problem is a persistent weak layer (\"Altschnee\") with poor stability and large avalanches. I read this as the same regional picture, not as Ahrntal data.\n- The Ahrntal rating history is from the question text: Level 4 on 26 Dec, Level 3 on 27 Dec, and mostly Level 3 before that.\n- Snowpack: Kasern measured 137 cm on 25 Dec, with new records in the inner Ahrntal. The Alpine main ridge in South Tyrol was at Level 4 on 26 Dec. Source: https://www.suedtirolnews.it/chronik/vorsicht-in-den-bergen-grosse-lawinengefahr-bleibt-bestehen\n- Other reports describe a persistent basal weak layer of faceted crystals on the main ridge. The 18 Dec blog (https://lawinensuedtirol.blogspot.com/feeds/posts/default?alt=rss) describes a connected but unfavourable snowpack with a weak base. A fatal avalanche occurred on 26 Dec at Zufrittspitze (Ultental) at Level 3 (https://www.kurierverlag.de/welt/lawinen-in-oesterreich-und-italien-fordern-ein-todesopfer-zr-94655387.html).\n\n**SCHEDULED / UPCOMING**\n- Weather forecasts from the South Tyrol weather service (https://weather.province.bz.it/en/south-tyrol-weather, read 29 Dec):\n  - Wed 30 Dec: clouds increase and precipitation starts overnight, snow line around 1,000 m.\n  - Thu 31 Dec: overcast with precipitation, snow line 800–1,000 m.\n  - Fri 1 Jan: sunny and colder.\n  - Overnight into Sat 2 Jan: a new front brings precipitation and the snow line drops further.\n- Tyrol on 31 Dec: 10–15 cm of new snow from 800–1,000 m, somewhat more in the mountains (https://nachrichten.jetzt/2026/12/tirol-koennte-zu-silvester-ab-800-metern-10-bis-15-cm-neuschnee-bekommen/).\n- ORF meteorologist Fink (via oe24, 29 Dec): a possible cold-air outbreak with an \"Italientief\" (low over Italy) around 2–3 Jan. The ECMWF model shows a fair amount of new snow down to low levels, while the US (GFS) model shows little. Source: https://www.oe24.at/a/der-ultimative-wetter-guide-so-wird-silvester-bei-dir-900145066\n- An Italy low is the pattern that usually brings southern-stau snow to South Tyrol, but the Ahrntal is more sensitive to northwest flow. I found no amount forecast for the Ahrntal.\n- No forecast beyond about 3 Jan was found. The 7 Jan bulletin will be issued 7 Jan at 17:00 CET. A morning update on 8 Jan, if issued, supersedes it.\n\n**HISTORY AND BASE RATES**\n- All figures are from the question text; I did not verify them.\n  - Winter 2024/25: Level 2 on about 66% of days, Level 3 on 28%, Level 1 on 4%, Level 4 on 2 days.\n  - Winter 2025/26: Level 2 on 43%, Level 3 on 36%, Level 1 on 14%, Level 4 on 12 days.\n  - Level 5 has never been used.\n- The resolution counts the higher elevation-band rating, so the effective distribution is shifted a little higher than the \"daily\" distribution.\n- This season is above average: the Ahrntal was repeatedly at Level 3 in December. Snowfall around 14–15 Dec reached Level 3 (a Monday report said Level 3 above treeline), and the 18–20 Dec event was another snowfall. The 24–26 Dec event reached Level 4.\n- Not found: any statistics on how fast the Ahrntal rating decays after a Level 4 event. Persistent weak layers typically keep Level 3 going for weeks. In winter 2025/26 there was a 32-day Level 3 run from 25 Jan (per the question).\n\n**MARKETS AND OTHER FORECASTS**\n- No prediction market or betting odds were found. No official multi-day avalanche tendency for 8 Jan exists yet.\n\n**EVIDENCE EACH WAY**\n- Toward Level 3 or higher:\n  - A very deep new snowpack (more than 1.3 m at Kasern) sits on a persistent faceted basal layer.\n  - The Euregio top rating was still 3 on 28 Dec.\n  - New snow and wind are expected around 30–31 Dec and possibly 2–3 Jan.\n  - A cold-air outbreak would keep the weak layer from consolidating.\n  - A Level 4 event after new loading is possible, but only if the 2–3 Jan snowfall is large.\n- Toward Level 2:\n  - The 27 Dec bulletin was already easing, with Level 2 below 2,200 m.\n  - A high-pressure phase on 1 Jan, and possibly 4–7 Jan, would let the rating settle by 8 Jan.\n  - Mild temperatures settled the snowpack after the earlier Level 3 episodes.\n  - Level 2 was the most common rating in both previous winters. The higher of the two elevation bands decides, so Level 2 would need both bands at 2 or lower.\n- Level 1 and Level 5 look very unlikely given the snow depth and the weak-layer problem.\n- \"No rating published\" is very unlikely. The bulletin is issued daily, though occasional season-end or special gaps exist; I did not check this.\n\n**RESOLUTION DETAILS TO WATCH**\n- Resolution uses the highest listed level for IT-32-BZ-05-03 in the latest version of the bulletin valid until 17:00 on 8 Jan. Elevation bands are combined by taking the higher one.\n- A morning update on 8 Jan supersedes the 7 Jan 17:00 edition, even if it is lower.\n- Wording on trend or tendency is ignored.\n- The region ID IT-32-BZ-05-03 is a micro-region within the South Tyrol Tauern main ridge. Euregio-wide or neighbouring-region ratings (for example IT-32-BZ-19 or Tyrol) are not the same thing. Check the region-specific page.\n- Time zone: CET, so the validity ends at 16:00 UTC on 8 Jan.\n\n**NOT FOUND**\n- Region-specific ratings for 28 Dec, 29 Dec and 30 Dec for IT-32-BZ-05-03. The question opened 29 Dec, so the 29 Dec bulletin should exist.\n- Any avalanche tendency text past 29 Dec.\n- Quantitative snow forecasts for the Ahrntal for 30 Dec–3 Jan, and any weather outlook for 4–8 Jan.\n- Prediction-market odds.",
+  "seconds": 30.5,
+  "usd": 0.33598
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 10 days. The deciding bulletin is issued on 7 January at 17:00 CET, with a possible morning update on 8 January, so the rating depends on weather that is only partly forecastable today.\n\n**(b) Status quo:** The region was at Level 3 above 2,200 m and Level 2 below on 27 December, after Level 4 on 26 December. The Euregio top rating was still Level 3 on 28 December. The driving problem is a persistent basal weak layer of faceted crystals under an exceptionally deep snowpack (137 cm at Kasern). If nothing changed, the answer would be Level 3, since the higher elevation band decides.\n\n**(c) Outside view:** Across the last two winters the region sat at Level 2 on 43–66% of days, Level 3 on 28–36%, Level 4 on 1–8% and never at Level 5. This season is running above that: December was mostly at Level 3. Persistent weak-layer problems on the main ridge tend to hold Level 3 for long stretches (a 32-day run in 2025/26). More snow is forecast for 30–31 December (roughly 10–15 cm or more) and possibly 2–3 January with a cold-air outbreak, which adds load and slows consolidation. Against that, the rating was already easing on 27 December, and a calm, settled spell from about 4–7 January could let forecasters drop to Level 2 by the 8th.\n\n**(d) Surprise scenarios:**\n- **Level 4:** a large, windy snowfall arriving around 6–7 January onto the weak base.\n- **Level 2:** the 2–3 January system largely misses the Ahrntal (the US model shows little snow) and a stable high follows, with the deep snowpack bridging the weak layer.\n- **Level 1 or Level 5:** both look implausible given the snow depth and the weak layer.\n- **No rating:** a publication gap in mid-season is very unlikely.\n\nLevel 1 — Low: 1%\nLevel 2 — Moderate: 35%\nLevel 3 — Considerable: 58%\nLevel 4 — High: 4%\nLevel 5 — Very High: 1%\nNo danger rating published for the region for 8 January 2027: 1%",
+   "repaired": false,
+   "seconds": 19.1,
+   "usd": 0.11918,
+   "value": {
+    "Level 1 — Low": 0.01,
+    "Level 2 — Moderate": 0.35,
+    "Level 3 — Considerable": 0.58,
+    "Level 4 — High": 0.04,
+    "Level 5 — Very High": 0.01,
+    "No danger rating published for the region for 8 January 2027": 0.01
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "Level 3 — Considerable: 58.0%; Level 2 — Moderate: 35.0%; Level 4 — High: 4.0%; Level 1 — Low: 1.0%; Level 5 — Very High: 1.0%; No danger rating published for the region for 8 January 2027: 1.0%",
+ "tier": "T2-single",
+ "title": "Which danger level will the Euregio avalanche bulletin assign to the Upper Ahr Valley (Hinteres Ahrntal) for 8 January 2027?",
+ "type": "multiple_choice"
+}

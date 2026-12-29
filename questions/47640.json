@@ -4,6 +4,22 @@
  "comment_posted": true,
  "cost_usd": 0.45515,
  "duration_s": 53.7,
+ "final": {
+  "Level 1 — Low": 0.010000000000000002,
+  "Level 2 — Moderate": 0.35000000000000003,
+  "Level 3 — Considerable": 0.58,
+  "Level 4 — High": 0.04000000000000001,
+  "Level 5 — Very High": 0.010000000000000002,
+  "No danger rating published for the region for 8 January 2027": 0.010000000000000002
+ },
+ "final_raw": {
+  "Level 1 — Low": 0.010000000000000002,
+  "Level 2 — Moderate": 0.35000000000000003,
+  "Level 3 — Considerable": 0.5800000000000001,
+  "Level 4 — High": 0.04000000000000001,
+  "Level 5 — Very High": 0.010000000000000002,
+  "No danger rating published for the region for 8 January 2027": 0.010000000000000002
+ },
  "first_seen": "2026-12-29T10:47:43+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T10:48:36+00:00",
@@ -30,10 +46,27 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.11918,
+   "value": {
+    "Level 1 — Low": 0.01,
+    "Level 2 — Moderate": 0.35,
+    "Level 3 — Considerable": 0.58,
+    "Level 4 — High": 0.04,
+    "Level 5 — Very High": 0.01,
+    "No danger rating published for the region for 8 January 2027": 0.01
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T17:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Level 3 — Considerable: 58.0%; Level 2 — Moderate: 35.0%; Level 4 — High: 4.0%; Level 1 — Low: 1.0%; Level 5 — Very High: 1.0%; No danger rating published for the region for 8 January 2027: 1.0%",
  "tier": "T2-single",
+ "title": "Which danger level will the Euregio avalanche bulletin assign to the Upper Ahr Valley (Hinteres Ahrntal) for 8 January 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47395"
