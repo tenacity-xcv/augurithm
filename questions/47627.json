@@ -4,6 +4,24 @@
  "comment_posted": true,
  "cost_usd": 0.46086,
  "duration_s": 61.1,
+ "final": {
+  "Any other nation": 0.06,
+  "Austria": 0.31000000000000005,
+  "Czechia": 0.09,
+  "Germany": 0.09,
+  "Italy": 0.29,
+  "Switzerland": 0.07,
+  "United States": 0.09
+ },
+ "final_raw": {
+  "Any other nation": 0.06,
+  "Austria": 0.31,
+  "Czechia": 0.09,
+  "Germany": 0.09,
+  "Italy": 0.29,
+  "Switzerland": 0.07,
+  "United States": 0.09
+ },
  "first_seen": "2026-12-29T02:16:38+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T02:17:39+00:00",
@@ -30,10 +48,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1265,
+   "value": {
+    "Any other nation": 0.06,
+    "Austria": 0.31,
+    "Czechia": 0.09,
+    "Germany": 0.09,
+    "Italy": 0.29,
+    "Switzerland": 0.07,
+    "United States": 0.09
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T15:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Austria: 31.0%; Italy: 29.0%; United States: 9.0%; Germany: 9.0%; Czechia: 9.0%; Switzerland: 7.0%; Any other nation: 6.0%",
  "tier": "T2-single",
+ "title": "Which nation will win the women's World Cup downhill in Val di Fassa on 9 January 2027?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47382"

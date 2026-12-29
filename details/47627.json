@@ -1,0 +1,136 @@
+{
+ "comment": "**Forecast: Austria: 31.0%; Italy: 29.0%; United States: 9.0%; Germany: 9.0%; Czechia: 9.0%; Switzerland: 7.0%; Any other nation: 6.0%**\n\nMethod: web research (sonnet-5-5, 8 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): Austria 31%, Italy 29%, United States 9%, Germany 9%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The race is on 9 January 2027, 11 days away. Training runs on 7–8 January will come after forecasts close, so there is no start list or training signal to use.\n\n**(b) Status quo:** Cornelia Hütter (Austria) has won both downhills this season and was second on this course in March 2026 by 0.01 s. If current form simply continues, Austria wins.\n\n**(c) Outside view:** Even a clear favourite in a women's World Cup downhill wins only about a quarter of the time, and three of the four La VolatA downhills were decided by 0.01–0.02 s. My rough per-athlete estimates:\n- **Austria (~31%):** Hütter about 23%, with a deep supporting team (Rädler, Haaser, Venier, Puchner, Ortlieb) adding about 8%. Her two wins both came at Beaver Creek, a hill she has always dominated, which tempers the form signal slightly.\n- **Italy (~29%):** Pirovano about 13% (won both races here in March, defending globe winner, but only 6th at Beaver Creek). Goggia about 12% (three straight podiums, but 11th and roughly 15th–17th here in March). Bassino, Curtoni and the Delagos add about 4%. Home snow and a training block on the course help.\n- **Czechia (~9%):** Ledecká alone, second in the standings and third here in March, but with few career downhill wins.\n- **United States (~9%):** Mollin, Wiles, Wright, Macuga, and possibly Johnson, who was on the podium here in March.\n- **Germany (~9%):** Aicher lost here by 0.01 s in March and was second in last season's downhill standings; Weidle-Winkelmann has past podiums on this course.\n- **Switzerland (~7%):** Suter has podiums here, but the team is thinner without Gut-Behrami.\n- **Any other nation (~6%):** Norway, France, Slovenia and others, none with recent results here.\n\n**(d) Surprise scenario:** Weather or changing light could favour an early or late start number and hand the win to an outsider, such as a Swiss, a Norwegian or a lower-ranked American. A shortened course would also compress margins and raise the chance of an upset. A Hütter mistake (she lost 0.34 s to a bobble here in March) would open the race to Aicher or Ledecká.\n\nAustria: 31%\nItaly: 29%\nSwitzerland: 7%\nUnited States: 9%\nGermany: 9%\nCzechia: 9%\nAny other nation: 6%\n\n**Research report**\n\n**CURRENT STATE** (as of 2026-12-29)\n\n- **The race has not been run.** I opened the FIS page (https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658). It lists \"Val di Fassa (ITA), Women's Downhill, Jan 09 2027, 1st run 11:30\" and codex 5023. It says \"No results found\". The TD report and race info are not yet received.\n- **Program per FIS:** downhill training on 7 and 8 January, the downhill on 9 January (WC), and the super-G on 10 January. The technical delegate is Stefanie Wild (GER).\n- **Women's downhills so far in 2026-27 (both Beaver Creek, both won by Cornelia Hütter, AUT):**\n  - 11 Dec: Hütter, then Mollin (USA), then Ledecká (CZE). Goggia was 4th, Pirovano 6th, Bassino 8th (https://www.fanpage.it/sport/live/coppa-mondo-sci-alpino-beaver-creek-femminile-diretta-11-dicembre-2026/).\n  - 12 Dec: Hütter 1:09.32, Ledecká +0.22, Goggia +0.37 (https://www.espn.com/olympics/skiing/story/_/id/50763493/cornelia-huetter-posts-downhill-sweep-mollin-ok-crash). This was on a shortened course after overnight snow.\n- **Downhill standings after two races:** Hütter 200, Ledecká 140, Goggia 110, Pirovano 85 (https://particle.news/story/huetter-wins-shortened-beaver-creek-downhill-as-goggia-reaches-70th-podium; https://it.wikipedia.org/wiki/Coppa_del_Mondo_di_sci_alpino_2027).\n- **Hütter** is 34 and has announced that this is her final season. She won her 12th career World Cup race on 12 Dec.\n- **Super-G results:**\n  - Beaver Creek, 13 Dec: Goggia won, Bassino 2nd, Rädler 3rd.\n  - St. Moritz, 18 Dec: Macuga (USA) won, Hütter 2nd, Goggia 3rd (https://it.wikipedia.org/wiki/Coppa_del_Mondo_di_sci_alpino_2027).\n  - Neveitalia says Goggia, Pirovano and Bassino finished 3rd, 4th and 7th at St. Moritz. It also mentions \"cancellazioni\" there, so other St. Moritz races were cancelled or disrupted.\n- **Italian preparation:** Goggia, Pirovano and Bassino trained on La VolatA until 23 Dec (https://www.fisi.org/goggia-bassino-e-pirovano-in-allenamento-a-passo-san-pellegrino/). Goggia said her season start was \"unexpectedly\" good (https://www.lavisioblog.it/le-azzurre-dello-sci-preparano-in-val-di-fassa-le-gare-di-coppa-del-mondo/).\n- **Course:** FIS passed the snow control (L'Adige, ~28 Dec, https://www.ladige.it/territori/fiemme-fassa/coppa-del-mondo-in-val-di-fassa-via-libera-della-fis-alla-pista-la-volata-d8s3przo).\n  - The downhill start is at 2,510 m and the course is 2,500 m long, with 630 m of vertical drop.\n  - Maximum gradient is 47%. The finish is at 1,880 m.\n  - Starts were raised and the jumps made less aggressive.\n- **Absences:**\n  - Vonn: not competing. Reports from late Dec say she has no comeback date and talk of 2027/28 or later (https://particle.news/story/lindsey-vonn-pursues-neartwoyear-recovery-after-cortina-crash-and-skincancer-surgery).\n  - Brignone and Gut-Behrami: retired, per the question background. I did not verify this independently.\n\n**SCHEDULED / UPCOMING**\n\n- 7 and 8 Jan: downhill training. Start-order and training times will be a useful signal.\n- 9 Jan: downhill, 11:30 CET. Peacock lists it at 10:30am (US time).\n- 10 Jan: super-G.\n- 15–17 Jan: Cortina speed races (two downhills and a super-G).\n- Other races before 9 Jan: a Gosau giant slalom on 28 Dec and a Flachau race on 4–5 Jan. These are not speed events.\n- Hütter is also a strong super-G skier. Her recent form (St. Moritz) is on record.\n\n**HISTORY AND BASE RATES**\n\nLa VolatA women's downhills so far (https://en.wikipedia.org/wiki/La_VolatA):\n- **26 Feb 2021:**\n  - 1st: Gut-Behrami (SUI), +0.00.\n  - 2nd: Siebenhofer (AUT), +0.02.\n  - 3rd: Suter (SUI).\n  - 4th: Weidle (GER).\n  - 5th: Johnson (USA).\n- **27 Feb 2021:**\n  - 1st: Gut-Behrami.\n  - 2nd: Suter (+0.32).\n  - 3rd: Weidle.\n  - Pirovano finished 5th in the first race.\n- **6 Mar 2026:** Pirovano (ITA) 1:21.40, Aicher (GER) +0.01, Johnson (USA) +0.29 (https://skiracing.com/laura-pirovano-wins-val-di-fassa-downhill/).\n- **7 Mar 2026:** Pirovano 1:20.91, Hütter +0.01, Ledecká 3rd (https://www.fl […]",
+ "final": {
+  "Any other nation": 0.06,
+  "Austria": 0.31000000000000005,
+  "Czechia": 0.09,
+  "Germany": 0.09,
+  "Italy": 0.29,
+  "Switzerland": 0.07,
+  "United States": 0.09
+ },
+ "final_raw": {
+  "Any other nation": 0.06,
+  "Austria": 0.31,
+  "Czechia": 0.09,
+  "Germany": 0.09,
+  "Italy": 0.29,
+  "Switzerland": 0.07,
+  "United States": 0.09
+ },
+ "method": "mean",
+ "options": [
+  "Austria",
+  "Italy",
+  "Switzerland",
+  "United States",
+  "Germany",
+  "Czechia",
+  "Any other nation"
+ ],
+ "plan": {
+  "allowance_usd": 0.8022,
+  "expected_cost_usd": 0.5311,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 16.0442,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 9.5
+ },
+ "question": {
+  "background": "The women's Audi FIS Ski World Cup returns to Val di Fassa on the weekend of 9–10 January 2027, with a downhill on Saturday 9 January (start 11:30 CET) and a super-G on Sunday 10 January, both on the La VolatA course at Passo San Pellegrino in the San Pellegrino Ski Area (Trentino, Italy). FIS lists two downhill training runs on 7 and 8 January; the technical delegate is Stefanie Wild (GER). La VolatA starts at about 2,510 m on the Col Margherita face and drops roughly 600–630 m over ~2,500 m, with an average gradient of 28.4% and pitches up to 47%; its northern exposure keeps the snow compact and grippy. The course was closed to the public from 27 December for preparation, the snowmaking system was upgraded, and the start was raised with jumps made less aggressive for early-January snow. Snow cover in the Dolomites is currently good after a Christmas storm brought 10–20 cm of new snow.\n\nThis is the third of nine scheduled women's downhills in 2026-27. The first two were held at Beaver Creek on 11 and 12 December 2026 and were both won by Cornelia Hütter (AUT): on 11 December ahead of Allison Mollin (USA) and Ester Ledecká (CZE), and on 12 December ahead of Ledecká and Sofia Goggia (ITA). Downhill standings after two races: Hütter 200, Ledecká 140, Goggia 110, Laura Pirovano (ITA) 85, Mollin 80, Ariane Rädler (AUT) 76, Isabella Wright (USA) 64, Jacqueline Wiles (USA) 62, Corinne Suter (SUI) 60, Ricarda Haaser (AUT) 59, Kira Weidle-Winkelmann (GER) 55, Marta Bassino (ITA) 54, Emma Aicher (GER) 50, Nicol Delago (ITA) 35. In the super-G races since then, Goggia won at Beaver Creek on 13 December (ahead of Bassino) and finished third at St. Moritz on 18 December, where she leads the super-G standings.\n\nVal di Fassa staged women's World Cup speed races in March 2026: Pirovano won both downhills by one hundredth of a second (ahead of Aicher, then Hütter), which launched her to the 2025-26 downhill crystal globe, and Elena Curtoni won the super-G. The 2024 edition was cancelled for weather reasons, and the venue's World Cup debut was in 2021.\n\nThe field is thinner than in recent seasons. Federica Brignone (ITA) retired on 25 November 2026 because of ongoing pain from the leg injury sustained in April 2025; Lara Gut-Behrami (SUI) has retired; and Lindsey Vonn (USA) is still recovering from November 2026 ACL surgery and has not returned to competition. Mikaela Shiffrin (USA) has started super-Gs but is not a downhill regular. That leaves Hütter, who has won both downhills so far and has a deep Austrian team behind her (Rädler, Haaser, Stephanie Venier, Mirjam Puchner, Nina Ortlieb), as the leading force, with an in-form Italian speed squad on home snow: Goggia (three straight World Cup podiums in December), Pirovano (defending downhill globe winner and winner of both Val di Fassa downhills last March), Bassino, Curtoni and the Delago sisters. Ledecká, Mollin, Suter, Aicher and Weidle-Winkelmann are the other realistic podium threats.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-29T05:13:31+00:00",
+  "fine_print": "\"Nation\" means the three-letter national ski association (NSA) code shown for the winning athlete in the official FIS results (e.g. AUT, ITA, SUI), regardless of dual citizenship or birthplace. If two or more athletes from different nations are classified first in a tie, the question resolves to the nation of the athlete with the lower bib number. Resolution uses the official classification as published on the FIS results page once the race is complete.",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-29T02:13:31+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Austria",
+   "Italy",
+   "Switzerland",
+   "United States",
+   "Germany",
+   "Czechia",
+   "Any other nation"
+  ],
+  "post_id": 47382,
+  "qtype": "multiple_choice",
+  "question_id": 47627,
+  "resolution_criteria": "This question resolves based on the official FIS results for the Audi FIS Ski World Cup women's downhill at Val di Fassa (La VolatA course, Passo San Pellegrino, Italy) scheduled for 9 January 2027 at 11:30 CET, published at https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658. The option matching the national ski association of the first-placed athlete in that classification resolves Yes, and all other options resolve No. If the race is not held and completed at Val di Fassa on 9 January 2027 — for example because it is cancelled, postponed to a later date, or moved to another venue — the question resolves as Annulled. If the FIS results page is unavailable, the official classification as reported by [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "scheduled_resolve_time": "2027-01-09T15:00:00+00:00",
+  "title": "Which nation will win the women's World Cup downhill in Val di Fassa on 9 January 2027?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47382",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658"
+  ],
+  "fetches": [
+   {
+    "chars": 5235,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T02:16:42+00:00",
+    "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 72,
+  "ok": true,
+  "queries": [
+   "Val di Fassa women's downhill January 2027 World Cup",
+   "women's World Cup downhill results December 2026 Hütter",
+   "Goggia Pirovano Hütter Val di Fassa discesa favorite gennaio 2027",
+   "Vonn comeback Val di Fassa Cortina January 2027",
+   "women's World Cup downhill odds winner Hütter Goggia Ledecká",
+   "Val di Fassa women's downhill 2021 winner Gut-Behrami Suter results La VolatA",
+   "sci alpino femminile Val di Fassa discesa 9 gennaio pronostico Pirovano Goggia Hütter La Volata allenamento",
+   "Val di Fassa women's downhill winner odds prediction market"
+  ],
+  "report": "**CURRENT STATE** (as of 2026-12-29)\n\n- **The race has not been run.** I opened the FIS page (https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658). It lists \"Val di Fassa (ITA), Women's Downhill, Jan 09 2027, 1st run 11:30\" and codex 5023. It says \"No results found\". The TD report and race info are not yet received.\n- **Program per FIS:** downhill training on 7 and 8 January, the downhill on 9 January (WC), and the super-G on 10 January. The technical delegate is Stefanie Wild (GER).\n- **Women's downhills so far in 2026-27 (both Beaver Creek, both won by Cornelia Hütter, AUT):**\n  - 11 Dec: Hütter, then Mollin (USA), then Ledecká (CZE). Goggia was 4th, Pirovano 6th, Bassino 8th (https://www.fanpage.it/sport/live/coppa-mondo-sci-alpino-beaver-creek-femminile-diretta-11-dicembre-2026/).\n  - 12 Dec: Hütter 1:09.32, Ledecká +0.22, Goggia +0.37 (https://www.espn.com/olympics/skiing/story/_/id/50763493/cornelia-huetter-posts-downhill-sweep-mollin-ok-crash). This was on a shortened course after overnight snow.\n- **Downhill standings after two races:** Hütter 200, Ledecká 140, Goggia 110, Pirovano 85 (https://particle.news/story/huetter-wins-shortened-beaver-creek-downhill-as-goggia-reaches-70th-podium; https://it.wikipedia.org/wiki/Coppa_del_Mondo_di_sci_alpino_2027).\n- **Hütter** is 34 and has announced that this is her final season. She won her 12th career World Cup race on 12 Dec.\n- **Super-G results:**\n  - Beaver Creek, 13 Dec: Goggia won, Bassino 2nd, Rädler 3rd.\n  - St. Moritz, 18 Dec: Macuga (USA) won, Hütter 2nd, Goggia 3rd (https://it.wikipedia.org/wiki/Coppa_del_Mondo_di_sci_alpino_2027).\n  - Neveitalia says Goggia, Pirovano and Bassino finished 3rd, 4th and 7th at St. Moritz. It also mentions \"cancellazioni\" there, so other St. Moritz races were cancelled or disrupted.\n- **Italian preparation:** Goggia, Pirovano and Bassino trained on La VolatA until 23 Dec (https://www.fisi.org/goggia-bassino-e-pirovano-in-allenamento-a-passo-san-pellegrino/). Goggia said her season start was \"unexpectedly\" good (https://www.lavisioblog.it/le-azzurre-dello-sci-preparano-in-val-di-fassa-le-gare-di-coppa-del-mondo/).\n- **Course:** FIS passed the snow control (L'Adige, ~28 Dec, https://www.ladige.it/territori/fiemme-fassa/coppa-del-mondo-in-val-di-fassa-via-libera-della-fis-alla-pista-la-volata-d8s3przo).\n  - The downhill start is at 2,510 m and the course is 2,500 m long, with 630 m of vertical drop.\n  - Maximum gradient is 47%. The finish is at 1,880 m.\n  - Starts were raised and the jumps made less aggressive.\n- **Absences:**\n  - Vonn: not competing. Reports from late Dec say she has no comeback date and talk of 2027/28 or later (https://particle.news/story/lindsey-vonn-pursues-neartwoyear-recovery-after-cortina-crash-and-skincancer-surgery).\n  - Brignone and Gut-Behrami: retired, per the question background. I did not verify this independently.\n\n**SCHEDULED / UPCOMING**\n\n- 7 and 8 Jan: downhill training. Start-order and training times will be a useful signal.\n- 9 Jan: downhill, 11:30 CET. Peacock lists it at 10:30am (US time).\n- 10 Jan: super-G.\n- 15–17 Jan: Cortina speed races (two downhills and a super-G).\n- Other races before 9 Jan: a Gosau giant slalom on 28 Dec and a Flachau race on 4–5 Jan. These are not speed events.\n- Hütter is also a strong super-G skier. Her recent form (St. Moritz) is on record.\n\n**HISTORY AND BASE RATES**\n\nLa VolatA women's downhills so far (https://en.wikipedia.org/wiki/La_VolatA):\n- **26 Feb 2021:**\n  - 1st: Gut-Behrami (SUI), +0.00.\n  - 2nd: Siebenhofer (AUT), +0.02.\n  - 3rd: Suter (SUI).\n  - 4th: Weidle (GER).\n  - 5th: Johnson (USA).\n- **27 Feb 2021:**\n  - 1st: Gut-Behrami.\n  - 2nd: Suter (+0.32).\n  - 3rd: Weidle.\n  - Pirovano finished 5th in the first race.\n- **6 Mar 2026:** Pirovano (ITA) 1:21.40, Aicher (GER) +0.01, Johnson (USA) +0.29 (https://skiracing.com/laura-pirovano-wins-val-di-fassa-downhill/).\n- **7 Mar 2026:** Pirovano 1:20.91, Hütter +0.01, Ledecká 3rd (https://www.flashscoreusa.com/alpine-skiing/downhill-women/val-di-fassa/). Goggia was 11th, +1.05, and she was 15th or 17th in the earlier race.\n- **Winning nations at Val di Fassa:** SUI twice, ITA twice. AUT has been 2nd twice by 0.01–0.02 s.\n- **Margins are tiny.** Three of the four races were decided by 0.01–0.02 s.\n- **The 2024 edition was cancelled for snow.** Only the super-Gs were cancelled; the downhill was not scheduled that year.\n- **Weather disruption in 2026-27:**\n  - The Dec 3 Beaver Creek downhill (men's) was cancelled.\n  - The Val Gardena men's races on 18–19 Dec were cancelled for snow.\n  - St. Moritz women's races were disrupted.\n  - A heavy-snow forecast for the Dolomites could affect this race.\n- **Past winners of a downhill, 2025-26 and earlier, from the sources:**\n  - Pirovano (ITA) won the 2026 downhill globe with 536 points, ahead of Aicher (453) and Johnson (413) (https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-goggia-e-pirovano-impegnate-in-gara-2/amp/).\n  - Hütter is the only woman to have won a downhill in each of the last three seasons.\n- **Base-rate points I could not source:** the share of women's downhills won by each nation across recent seasons, and how often a World Cup downhill winner repeats at the next race.\n\n**MARKETS AND OTHER FORECASTS**\n\n- I found no betting or prediction-market odds for this race. The Kalshi \"downhill\" page showed only older Olympic markets. The bookmaker pages checked (boomerang-bet1, pantherbet) listed no markets.\n- A user vote on the Italian site Neveitalia's \"Gioco dei podi\" for the Beaver Creek race of 12 Dec favoured Hütter (957 votes), then Goggia (688), then Pirovano (269). This is not a Val di Fassa poll, just a fan-game signal.\n- OA Sport (Dec 2026) preview of the downhill globe:\n  - It treats Pirovano as a favourite under new pressure.\n  - Goggia has four crystal globes and is a contender.\n  - Hütter is the main Austrian rival (https://www.oasport.it/2026/12/sci-alpino-le-favorite-per-la-coppa-del-mondo-di-discesa-sofia-goggia-tornera-ad-essere-della-partita/amp/).\n\n**EVIDENCE EACH WAY**\n\n- **Austria**\n  - For: Hütter has won both 2026-27 downhills, was 2nd at La VolatA in March 2026, and was 2nd in the St. Moritz super-G. Austria has a deep team (Rädler, Haaser, Venier, Puchner, Ortlieb).\n  - Against: Hütter's two wins came at Beaver Creek, a hill where she has won all three women's World Cup downhills held there. She also lost 0.34 s to a bobble on La VolatA in the first March race. In March 2026 Austria finished 2nd in the second race and 4th in the first.\n- **Italy**\n  - For: home snow, a pre-race training block on the piste (Goggia, Pirovano, Bassino), Pirovano won both March races, and Goggia is on a podium streak. The depth is Goggia, Pirovano, Bassino, Curtoni, N. Delago and others.\n  - Against: Goggia has historically struggled on La VolatA (11th and 15th/17th in March 2026). Pirovano was only 6th and 15th-ish in training at Beaver Creek and has no Beaver Creek podium this season.\n- **Czechia**\n  - For: Ledecká is 2nd in the standings, with 3rd and 2nd at Beaver Creek, and was 3rd on 7 Mar at Val di Fassa.\n  - Against: Ledecká has few career downhill wins.\n- **United States**\n  - For: Mollin was 2nd on 11 Dec, Johnson was on the March podium, and Macuga won the St. Moritz super-G.\n  - Against: Vonn is out. Mollin crashed after her podium (OK).\n- **Germany**\n  - For: Aicher was 2nd at La VolatA (Mar 2026) and Weidle-Winkelmann has past podiums there.\n  - Against: neither has a 2026-27 downhill podium so far.\n- **Switzerland**\n  - For: Suter was on the podium at La VolatA in 2021 and 3rd in March 2026.\n  - Against: Gut-Behrami has retired and Suter has had injuries.\n- **Any other nation:** Norway (Lie) and others are possible but have no recent results here.\n\n**RESOLUTION DETAILS TO WATCH**\n\n- The race must be held and completed at Val di Fassa on 9 January. A cancellation, a postponement to another day, or a move to another venue means \"Annulled\".\n- Weather risk is real (snow, wind, fog). Early-January snow could shorten or reschedule the race. A shortened course still counts as long as it is held on 9 January, since the criteria don't say otherwise.\n- Resolution is by the NSA code of the first-placed athlete in the official FIS results. A tie for first is settled by the lower bib number.\n- \"Any other nation\" covers every country not listed (e.g. Norway, France, Slovenia, Canada).\n- The question window is short (3 hours). The race is 11 days after the question opened.\n\n**NOT FOUND**\n\n- Any odds or prediction-market prices for this race.\n- Start lists, bib draws and training results (they only appear on 7–8 Jan).\n- A weather forecast for 9 Jan.\n- Injury news for the main contenders since the St. Moritz super-G (18 Dec).\n- A full list of nation-level base rates for women's downhills over the last few seasons.\n- The Goggia, Pirovano and Bassino claims about La VolatA come from Italian-language sources. The Brignone and Gut-Behrami retirements come from the question background.",
+  "seconds": 37.1,
+  "usd": 0.33435
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The race is on 9 January 2027, 11 days away. Training runs on 7–8 January will come after forecasts close, so there is no start list or training signal to use.\n\n**(b) Status quo:** Cornelia Hütter (Austria) has won both downhills this season and was second on this course in March 2026 by 0.01 s. If current form simply continues, Austria wins.\n\n**(c) Outside view:** Even a clear favourite in a women's World Cup downhill wins only about a quarter of the time, and three of the four La VolatA downhills were decided by 0.01–0.02 s. My rough per-athlete estimates:\n- **Austria (~31%):** Hütter about 23%, with a deep supporting team (Rädler, Haaser, Venier, Puchner, Ortlieb) adding about 8%. Her two wins both came at Beaver Creek, a hill she has always dominated, which tempers the form signal slightly.\n- **Italy (~29%):** Pirovano about 13% (won both races here in March, defending globe winner, but only 6th at Beaver Creek). Goggia about 12% (three straight podiums, but 11th and roughly 15th–17th here in March). Bassino, Curtoni and the Delagos add about 4%. Home snow and a training block on the course help.\n- **Czechia (~9%):** Ledecká alone, second in the standings and third here in March, but with few career downhill wins.\n- **United States (~9%):** Mollin, Wiles, Wright, Macuga, and possibly Johnson, who was on the podium here in March.\n- **Germany (~9%):** Aicher lost here by 0.01 s in March and was second in last season's downhill standings; Weidle-Winkelmann has past podiums on this course.\n- **Switzerland (~7%):** Suter has podiums here, but the team is thinner without Gut-Behrami.\n- **Any other nation (~6%):** Norway, France, Slovenia and others, none with recent results here.\n\n**(d) Surprise scenario:** Weather or changing light could favour an early or late start number and hand the win to an outsider, such as a Swiss, a Norwegian or a lower-ranked American. A shortened course would also compress margins and raise the chance of an upset. A Hütter mistake (she lost 0.34 s to a bobble here in March) would open the race to Aicher or Ledecká.\n\nAustria: 31%\nItaly: 29%\nSwitzerland: 7%\nUnited States: 9%\nGermany: 9%\nCzechia: 9%\nAny other nation: 6%",
+   "repaired": false,
+   "seconds": 19.4,
+   "usd": 0.1265,
+   "value": {
+    "Any other nation": 0.06,
+    "Austria": 0.31,
+    "Czechia": 0.09,
+    "Germany": 0.09,
+    "Italy": 0.29,
+    "Switzerland": 0.07,
+    "United States": 0.09
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "Austria: 31.0%; Italy: 29.0%; United States: 9.0%; Germany: 9.0%; Czechia: 9.0%; Switzerland: 7.0%; Any other nation: 6.0%",
+ "tier": "T2-single",
+ "title": "Which nation will win the women's World Cup downhill in Val di Fassa on 9 January 2027?",
+ "type": "multiple_choice"
+}
