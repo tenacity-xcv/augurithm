@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.47515,
  "duration_s": 72.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T10:28:31+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T10:29:44+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.19128,
+   "value": {
+    "1": 47.56505971543922,
+    "25": 54.47730324474491,
+    "5": 51.083244590586204,
+    "50": 56.29909633099076,
+    "75": 58.06795596728877,
+    "95": 61.06754348287548,
+    "99": 64.23006245164389
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T15:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 56.3, 50% interval 54.5 to 58.1, 90% interval 51.1 to 61.1",
  "tier": "T2-single",
+ "title": "What will the preliminary January 2027 University of Michigan Index of Consumer Sentiment be?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47394"
