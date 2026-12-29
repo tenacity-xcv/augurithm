@@ -1,0 +1,154 @@
+{
+ "comment": "**Forecast: median 41.9, 50% interval 40.7 to 43.1, 90% interval 38.8 to 45.0**\n\nMethod: web research (sonnet-5-5, 2 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): median 41.9 (90%: 38.8 to 45.0)\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** About 10 days, or roughly 7 polling days with a probable New Year's Day gap. The 7 January five-day window will not overlap the current one at all, so sampling noise is fully refreshed.\n\n**(b) Current value:** The latest reading is 41% on 28 December, after 41, 41 and 40 on 22-24 December. If nothing changed, the answer would be 41.\n\n**(c) Trend:** The drop from 44 (18 December) to 40 (24 December) has already stalled and ticked back to 41. Continuing the mid-December decline would give 39-40, but this series has tended to mean-revert within 40-44 rather than trend.\n\n**(d) Experts and markets:** There is no market on this number. National averages sit near 37.5-38.6% and are flat to slightly up over 30 days. With Rasmussen's roughly +6 house effect, that implies about 43, a bit above the current reading, which pulls modestly upward.\n\n**(e) Typical movement:** Over about 10 days the series commonly moves 1-3 points and occasionally 4-5 (44 to 40 in four polling days in December; 40 to 45 in a week in July). Every reading since July has been between 39 and 46, and October-December readings were mostly 41-43 with a median near 42. A rolling 1,500-person sample alone contributes about 1.3 points of standard error.\n\n**(f) Surprise scenarios:**\n- **Low:** a bad news cycle around the new Democratic Congress convening, veto fights, or a thin holiday sample pushes it to 38-39, a new low for the period.\n- **High:** a rally event or a favourable holiday sample pushes it to 45-46, matching the July and September highs.\n\nI centre the distribution slightly above the current value, at about 41.7, with a standard deviation near 1.6 points. The most likely outcomes are 41 and 42, with meaningful weight on 40, 43 and 44.\n\nPercentile 1: 37.8\nPercentile 5: 39.1\nPercentile 10: 39.7\nPercentile 20: 40.5\nPercentile 30: 40.95\nPercentile 40: 41.4\nPercentile 50: 41.85\nPercentile 60: 42.3\nPercentile 70: 42.8\nPercentile 80: 43.35\nPercentile 90: 44.15\nPercentile 95: 44.75\nPercentile 99: 45.9\n\n**Research report**\n\n**CURRENT STATE**\n- The history table was fetched live on 2026-12-28 (https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term). Its newest row is **28-Dec-26: Total Approve 41%**, Total Disapprove 57%, Strongly Approve 24%, Strongly Disapprove 46%, Index -22.\n- The Dec 28 release is confirmed at https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/prez_track_dec28. It also shows 41% approve, 57% disapprove, index -22.\n- Total Approve readings from the table:\n\n| Date | Total Approve |\n|---|---|\n| 07-Dec to 09-Dec | 43% |\n| 10-Dec | 43% |\n| 11-Dec to 18-Dec | 44% |\n| 21-Dec | 43% |\n| 22-Dec | 41% |\n| 23-Dec | 41% |\n| 24-Dec | 40% |\n| 28-Dec | 41% |\n\n- 25-Dec was marked \"No Polling - Christmas\". There was no 26-27 Dec row, because weekends are not published.\n- So the 24-Dec low of 40% has bounced back to 41%. The background's description of a continuing drift down is slightly outdated.\n- The 28-Dec reading is the latest and is dated today. Other readings were already given in the background.\n\n**SCHEDULED / UPCOMING**\n- Rasmussen publishes on weekdays and skips holidays. The table shows \"No Polling\" rows for Christmas and Thanksgiving, and one \"No Data\" row on 15-Sep-26.\n- Jan 1, 2027 (Friday) will probably be a no-polling day. Jan 7, 2027 is a Thursday, so a normal published row is likely.\n- The 5-day rolling window for Jan 7 will not overlap with the current window. It will cover roughly Jan 2/3 to Jan 6/7. The exact nights are not confirmed.\n- A holiday gap, such as no polling on Jan 1, could affect which nights the window includes. I could not verify how Rasmussen handles this.\n- I found no scheduled event that is specific to Jan 7.\n- Context: Trump vetoed \"Epstein Files Transparency Act II\" on Dec 16 (Yahoo, Dec 18). The same article says he faces low approval and veto battles.\n\n**HISTORY AND BASE RATES**\n- All table rows from Jul 2026 to 28 Dec 2026 have Total Approve between 39% and 46%. 39% appeared once, on 17-Nov, and 40% appeared several times.\n- Monthly pattern:\n  - Jul: 40-45%.\n  - Aug: 42-45%.\n  - Sep: 41-45%.\n  - Oct: 41-44%.\n  - Nov: 39-43%.\n  - Dec: 40-44%.\n- The late-Oct to Dec values were mostly 41-43%. The 44% readings came in Sep and in 7-18 Dec.\n- Typical movement is small. Day-to-day changes are mostly 0 to ±1 point. Over about 10 days, Rasmussen's approval has commonly moved about 1-3 points.\n  - The largest recent drop was 44% on 18-Dec to 40% on 24-Dec, a 4-point fall in 4 polling days.\n  - On 30-Jun the value was 44%, and by 3-Jul it was 40%.\n  - It then rose to 45% by 10-Jul.\n- The series has recently mean-reverted within about 40-44%.\n- Weekly snapshots from pollingforecast.com (Sundays) read 41, 40, 41, 42, 41, 44, 44, 41 from Nov 29 to Dec 27, which is consistent with this range.\n- The Dec 28 reading is 41%.\n- I did not compute a formal distribution from the full history.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction market on the Rasmussen daily value.\n- Other polls (not Rasmussen):\n  - The PollCheck average on Dec 28 is 37.5% approve and 60.3% disapprove (https://www.pollcheck.com/approval/). It shows Rasmussen's house effect as +6.0.\n  - Approve is up 1.0 over 30 days.\n  - Poliwave shows 38.6% through Dec 21.\n- Implied Rasmussen level if the national average stays near 37-38%: about 43-44% with a +6 house effect. Rasmussen currently reads 41%, below that.\n\n**EVIDENCE EACH WAY**\n- Higher than 41%:\n  - Rasmussen's Oct-Dec median is about 42%, and 7-18 Dec was 43-44%.\n  - The national average is flat to slightly up over 30 days.\n  - The house effect of +6 points implies a level around 43%.\n  - Late-December readings may be partly holiday-sample noise.\n- Lower than or equal to 41%:\n  - The last 4 rows (22-Dec to 28-Dec) are 40-41%.\n  - Strong disapproval has been 46%, and approval has been stuck at 41% for several days.\n  - The Nov lows were 39-41%.\n  - Trump's national approval h […]",
+ "final": [
+  0.00594,
+  0.0077555039,
+  0.0095710078,
+  0.0113865116,
+  0.0132020155,
+  0.0354933333,
+  0.0873333333,
+  0.2032666667,
+  0.4234888889,
+  0.63932,
+  0.8165916667,
+  0.92635,
+  0.973373913,
+  0.9889266667,
+  0.9914933333,
+  0.99406
+ ],
+ "final_raw": null,
+ "method": "mixture",
+ "options": null,
+ "plan": {
+  "allowance_usd": 0.7425,
+  "expected_cost_usd": 0.5393,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 17.0773,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 11.0
+ },
+ "question": {
+  "background": "Rasmussen Reports has published a daily presidential tracking poll since 2003. Each night it surveys 300 likely voters and reports the results as a five-day rolling average of 1,500 likely voters, with a stated margin of sampling error of ±2.5 percentage points. The firm maintains a running table, \"Trump Approval Index History - Second Term,\" that records each polling day's Approval Index, Strongly Approve, Strongly Disapprove, Total Approve and Total Disapprove. It does not publish weekend readings (the table skips 5-6 December 2026); 7 January 2027 is a Thursday.\n\nAs of the most recent published reading (24 December 2026), 40% of likely voters approved of Trump's job performance and 57% disapproved; 23% strongly approved and 46% strongly disapproved, giving an Approval Index of -23. The series drifted down through December: 44% on 10, 11, 17 and 18 December; 43% on 21 December; 41% on 23 December; 40% on 24 December. Earlier readings include 42% (4 December), 43% (24 November), 41% (25 and 30 November), 39% (17 November) and 41% (late October). Across October-December 2026 the series has stayed inside a 39-44% band, so the current 40% sits near the bottom of that band.\n\nRasmussen runs systematically higher than other national pollsters: PollCheck estimates a house effect of roughly +6 points, and Rasmussen's mid-December reading of 44% compared with a national polling average near 38%. For comparison, the RealClearPolling average (https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating) stood at 37.6% approve / 60.4% disapprove for the 30 November - 17 December field period, and individual December polls from other firms ranged from 29-30% (ARG, AP-NORC) to 42% (Morning Consult).\n\nPolitically, the November 2026 midterms are reported to have cost Republicans control of both chambers of Congress, and Trump's national approval has sat in the high 30s for months. Because Rasmussen's headline number is a five-day rolling average, single-day changes are usually small, but the average can still travel several points within a couple of weeks — it fell from 44% on 18 December to 40% on 24 December — so a multi-point move by 7 January 2027 is well within recent experience. The forecasting question is essentially whether December's decline continues through the holiday period or mean-reverts toward the 41-43% level that prevailed through most of the autumn.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": 16,
+  "close_time": "2026-12-29T02:02:27+00:00",
+  "fine_print": "",
+  "group_label": null,
+  "lower_bound": 33.5,
+  "nominal_lower_bound": 34.0,
+  "nominal_upper_bound": 48.0,
+  "open_lower_bound": true,
+  "open_time": "2026-12-28T23:02:27+00:00",
+  "open_upper_bound": true,
+  "options": null,
+  "post_id": 47379,
+  "qtype": "discrete",
+  "question_id": 47624,
+  "resolution_criteria": "This question resolves to the number in the \"Total Approve\" column of the row dated 07-Jan-27 in the \"Trump Approval Index History - Second Term\" table at https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term, with the percentage taken exactly as published there (an entry of \"41%\" resolves as 41). If that table does not contain a row dated 07-Jan-27, the value reported for 7 January 2027 in Rasmussen's dated \"Daily Presidential Tracking Poll\" release for that date is used instead. If Rasmussen published no 7 January 2027 tracking poll at all, the question resolves to the \"Total Approve\" value of the most recent dated row before 7 January 2027 that contains a polling result. If neither the history table nor a 7 January 2027 release can be located, [credible sources](https://www.metaculus.com/faq/#definitions) will be used.",
+  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
+  "title": "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?",
+  "tournament": "minibench",
+  "unit": "%",
+  "upper_bound": 48.5,
+  "url": "https://www.metaculus.com/questions/47379",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+  ],
+  "fetches": [
+   {
+    "chars": 19825,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-28T23:21:19+00:00",
+    "url": "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 18,
+  "ok": true,
+  "queries": [
+   "Rasmussen Reports Trump approval daily tracking poll December 2026",
+   "Rasmussen Trump approval December 28 2026"
+  ],
+  "report": "**CURRENT STATE**\n- The history table was fetched live on 2026-12-28 (https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term). Its newest row is **28-Dec-26: Total Approve 41%**, Total Disapprove 57%, Strongly Approve 24%, Strongly Disapprove 46%, Index -22.\n- The Dec 28 release is confirmed at https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/prez_track_dec28. It also shows 41% approve, 57% disapprove, index -22.\n- Total Approve readings from the table:\n\n| Date | Total Approve |\n|---|---|\n| 07-Dec to 09-Dec | 43% |\n| 10-Dec | 43% |\n| 11-Dec to 18-Dec | 44% |\n| 21-Dec | 43% |\n| 22-Dec | 41% |\n| 23-Dec | 41% |\n| 24-Dec | 40% |\n| 28-Dec | 41% |\n\n- 25-Dec was marked \"No Polling - Christmas\". There was no 26-27 Dec row, because weekends are not published.\n- So the 24-Dec low of 40% has bounced back to 41%. The background's description of a continuing drift down is slightly outdated.\n- The 28-Dec reading is the latest and is dated today. Other readings were already given in the background.\n\n**SCHEDULED / UPCOMING**\n- Rasmussen publishes on weekdays and skips holidays. The table shows \"No Polling\" rows for Christmas and Thanksgiving, and one \"No Data\" row on 15-Sep-26.\n- Jan 1, 2027 (Friday) will probably be a no-polling day. Jan 7, 2027 is a Thursday, so a normal published row is likely.\n- The 5-day rolling window for Jan 7 will not overlap with the current window. It will cover roughly Jan 2/3 to Jan 6/7. The exact nights are not confirmed.\n- A holiday gap, such as no polling on Jan 1, could affect which nights the window includes. I could not verify how Rasmussen handles this.\n- I found no scheduled event that is specific to Jan 7.\n- Context: Trump vetoed \"Epstein Files Transparency Act II\" on Dec 16 (Yahoo, Dec 18). The same article says he faces low approval and veto battles.\n\n**HISTORY AND BASE RATES**\n- All table rows from Jul 2026 to 28 Dec 2026 have Total Approve between 39% and 46%. 39% appeared once, on 17-Nov, and 40% appeared several times.\n- Monthly pattern:\n  - Jul: 40-45%.\n  - Aug: 42-45%.\n  - Sep: 41-45%.\n  - Oct: 41-44%.\n  - Nov: 39-43%.\n  - Dec: 40-44%.\n- The late-Oct to Dec values were mostly 41-43%. The 44% readings came in Sep and in 7-18 Dec.\n- Typical movement is small. Day-to-day changes are mostly 0 to ±1 point. Over about 10 days, Rasmussen's approval has commonly moved about 1-3 points.\n  - The largest recent drop was 44% on 18-Dec to 40% on 24-Dec, a 4-point fall in 4 polling days.\n  - On 30-Jun the value was 44%, and by 3-Jul it was 40%.\n  - It then rose to 45% by 10-Jul.\n- The series has recently mean-reverted within about 40-44%.\n- Weekly snapshots from pollingforecast.com (Sundays) read 41, 40, 41, 42, 41, 44, 44, 41 from Nov 29 to Dec 27, which is consistent with this range.\n- The Dec 28 reading is 41%.\n- I did not compute a formal distribution from the full history.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no prediction market on the Rasmussen daily value.\n- Other polls (not Rasmussen):\n  - The PollCheck average on Dec 28 is 37.5% approve and 60.3% disapprove (https://www.pollcheck.com/approval/). It shows Rasmussen's house effect as +6.0.\n  - Approve is up 1.0 over 30 days.\n  - Poliwave shows 38.6% through Dec 21.\n- Implied Rasmussen level if the national average stays near 37-38%: about 43-44% with a +6 house effect. Rasmussen currently reads 41%, below that.\n\n**EVIDENCE EACH WAY**\n- Higher than 41%:\n  - Rasmussen's Oct-Dec median is about 42%, and 7-18 Dec was 43-44%.\n  - The national average is flat to slightly up over 30 days.\n  - The house effect of +6 points implies a level around 43%.\n  - Late-December readings may be partly holiday-sample noise.\n- Lower than or equal to 41%:\n  - The last 4 rows (22-Dec to 28-Dec) are 40-41%.\n  - Strong disapproval has been 46%, and approval has been stuck at 41% for several days.\n  - The Nov lows were 39-41%.\n  - Trump's national approval has been in the high 30s for months.\n\n**RESOLUTION DETAILS TO WATCH**\n- The value is the \"Total Approve\" column for the row dated 07-Jan-27, taken exactly as published. Do not use the Approval Index or the Strongly Approve column.\n- The fallbacks apply if the row is missing:\n  - First, the value in the dated \"Daily Presidential Tracking Poll\" release for Jan 7.\n  - Second, the last dated row before Jan 7 that has a result.\n- The table can be edited after publication. The cached search snippet of the table is outdated and only reached 22-Dec.\n- The tracking poll's stated margin of error is ±2.5 points, with a sample of 1,500 likely voters (the page also says ±3%). Sampling noise of 300 new interviews per night adds to the movement.\n- Rasmussen does not publish weekend readings.\n- Rows are labeled by publication date, matching the table. For example, the Dec 28 release is the 28-Dec row.\n- The pollingforecast.com site labels the 28 Dec release with fieldwork ending 27 Dec. This is a different date convention, but the Rasmussen table's own dating is what counts.\n\n**NOT FOUND**\n- Any prediction market or analyst forecast for the Rasmussen number.\n- Any known news event scheduled for Jan 1-7, 2027 that would move approval.\n- Confirmation of whether Rasmussen will poll on Jan 1, 2027, or how it handles the holiday in its rolling window.\n- A computed historical distribution of 10-polling-day changes. The table lists only the readings.",
+  "seconds": 20.7,
+  "usd": 0.12
+ },
+ "runs": [
+  {
+   "cdf": [
+    0.00594,
+    0.0077555039,
+    0.0095710078,
+    0.0113865116,
+    0.0132020155,
+    0.0354933333,
+    0.0873333333,
+    0.2032666667,
+    0.4234888889,
+    0.63932,
+    0.8165916667,
+    0.92635,
+    0.973373913,
+    0.9889266667,
+    0.9914933333,
+    0.99406
+   ],
+   "declared": {
+    "1": 37.8,
+    "10": 39.7,
+    "20": 40.5,
+    "30": 40.95,
+    "40": 41.4,
+    "5": 39.1,
+    "50": 41.85,
+    "60": 42.3,
+    "70": 42.8,
+    "80": 43.35,
+    "90": 44.15,
+    "95": 44.75,
+    "99": 45.9
+   },
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** About 10 days, or roughly 7 polling days with a probable New Year's Day gap. The 7 January five-day window will not overlap the current one at all, so sampling noise is fully refreshed.\n\n**(b) Current value:** The latest reading is 41% on 28 December, after 41, 41 and 40 on 22-24 December. If nothing changed, the answer would be 41.\n\n**(c) Trend:** The drop from 44 (18 December) to 40 (24 December) has already stalled and ticked back to 41. Continuing the mid-December decline would give 39-40, but this series has tended to mean-revert within 40-44 rather than trend.\n\n**(d) Experts and markets:** There is no market on this number. National averages sit near 37.5-38.6% and are flat to slightly up over 30 days. With Rasmussen's roughly +6 house effect, that implies about 43, a bit above the current reading, which pulls modestly upward.\n\n**(e) Typical movement:** Over about 10 days the series commonly moves 1-3 points and occasionally 4-5 (44 to 40 in four polling days in December; 40 to 45 in a week in July). Every reading since July has been between 39 and 46, and October-December readings were mostly 41-43 with a median near 42. A rolling 1,500-person sample alone contributes about 1.3 points of standard error.\n\n**(f) Surprise scenarios:**\n- **Low:** a bad news cycle around the new Democratic Congress convening, veto fights, or a thin holiday sample pushes it to 38-39, a new low for the period.\n- **High:** a rally event or a favourable holiday sample pushes it to 45-46, matching the July and September highs.\n\nI centre the distribution slightly above the current value, at about 41.7, with a standard deviation near 1.6 points. The most likely outcomes are 41 and 42, with meaningful weight on 40, 43 and 44.\n\nPercentile 1: 37.8\nPercentile 5: 39.1\nPercentile 10: 39.7\nPercentile 20: 40.5\nPercentile 30: 40.95\nPercentile 40: 41.4\nPercentile 50: 41.85\nPercentile 60: 42.3\nPercentile 70: 42.8\nPercentile 80: 43.35\nPercentile 90: 44.15\nPercentile 95: 44.75\nPercentile 99: 45.9",
+   "repaired": false,
+   "seconds": 19.9,
+   "usd": 0.1183,
+   "value": {
+    "1": 35.736293749426466,
+    "25": 40.71220988887106,
+    "5": 38.77983539158951,
+    "50": 41.854495284345504,
+    "75": 43.124352453273346,
+    "95": 45.00293560214778,
+    "99": 46.91818181605667
+   }
+  }
+ ],
+ "scale": {
+  "cdf_size": 16,
+  "lower_bound": 33.5,
+  "open_lower_bound": true,
+  "open_upper_bound": true,
+  "unit": "%",
+  "upper_bound": 48.5,
+  "zero_point": null
+ },
+ "spread": null,
+ "summary": "median 41.9, 50% interval 40.7 to 43.1, 90% interval 38.8 to 45.0",
+ "tier": "T2-single",
+ "title": "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?",
+ "type": "discrete"
+}

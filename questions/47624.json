@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.2383,
  "duration_s": 44.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T23:21:16+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T23:22:01+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.1183,
+   "value": {
+    "1": 35.736293749426466,
+    "25": 40.71220988887106,
+    "5": 38.77983539158951,
+    "50": 41.854495284345504,
+    "75": 43.124352453273346,
+    "95": 45.00293560214778,
+    "99": 46.91818181605667
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 41.9, 50% interval 40.7 to 43.1, 90% interval 38.8 to 45.0",
  "tier": "T2-single",
+ "title": "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?",
  "tournament": "minibench",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/47379"
