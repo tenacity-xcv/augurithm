@@ -1,6 +1,6 @@
 # Bot status
 
-Updated: 2026-12-29T15:38:46+00:00
+Updated: 2026-12-29T16:50:00+00:00
 Last forecast submitted: 2026-12-29T14:41:36+00:00
 
 ## Budget (current billing cycle)
@@ -32,9 +32,9 @@ Last forecast submitted: 2026-12-29T14:41:36+00:00
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2026-12-29T12:24:38+00:00
+- Applications for free LLM credits (participation form): closed, read 2026-12-29T16:49:52+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-29T16:49:52+00:00)
 - News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-29T15:38:39+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 2, forecast now: 0, failed: 0, spend: $0.00, duration: 2s
+- Mode: forecast, open questions seen: 1, forecast now: 0, failed: 0, spend: $0.00, duration: 3s

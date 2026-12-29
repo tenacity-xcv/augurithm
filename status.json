@@ -44,12 +44,12 @@
   ]
  },
  "credit_notice": {
-  "as_recorded": true,
-  "checked": "2026-12-29T12:24:38+00:00",
-  "content": "a87c4cffb144c044",
-  "content_since": "2026-12-28T17:50:58+00:00",
+  "as_recorded": false,
+  "checked": "2026-12-29T16:49:52+00:00",
+  "content": "38fd98285631547f",
+  "content_since": "2026-12-29T16:49:52+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-29T12:24:38+00:00",
+  "definite_at": "2026-12-29T16:49:52+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -63,7 +63,8 @@
    "37913740eec57c6f",
    "7051cf55c61657ee",
    "d38deab6174c12bb",
-   "a87c4cffb144c044"
+   "a87c4cffb144c044",
+   "38fd98285631547f"
   ],
   "since": "2026-12-20T14:00:02+00:00",
   "state": "closed"
@@ -75,11 +76,11 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 2.5,
-  "seen": 2,
+  "seconds": 3.4,
+  "seen": 1,
   "to_forecast": 0,
-  "ts": "2026-12-29T15:38:43+00:00",
-  "unsealed": 0,
+  "ts": "2026-12-29T16:49:56+00:00",
+  "unsealed": 1,
   "usd": 0
  },
  "live": true,
@@ -1635,5 +1636,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-29T15:38:46+00:00"
+ "updated": "2026-12-29T16:50:00+00:00"
 }
