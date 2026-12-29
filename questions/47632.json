@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.56827,
  "duration_s": 93.7,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T06:15:27+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T06:17:00+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.29354,
+   "value": {
+    "1": 0.31578746145326536,
+    "25": 11.163292903484695,
+    "5": 1.5789373072663269,
+    "50": 96.13517938431012,
+    "75": 290.82569462794254,
+    "95": 827.2335050119979,
+    "99": null
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 96.1, 50% interval 11.2 to 290.8, 90% interval 1.58 to 827.2",
  "tier": "T2-single",
+ "title": "How many migrants will the Home Office report as prevented by French authorities from crossing the English Channel in the week ending 3 January 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47387"
