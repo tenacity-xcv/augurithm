@@ -16,11 +16,11 @@ Written anew only when something changes; when it was last read is in news.json.
 2026-05-01  Fall 2025 FutureEval Bot-Maker Survey: What Winners Did Differently  https://www.metaculus.com/notebooks/43337/
 
 ## Spring 2027 FutureEval Bot Tournament
-2027-01-25 to 2027-07-15, prize pool $50,000, visibility unlisted, created 2026-12-22, https://www.metaculus.com/tournament/spring-futureeval-2027/
+2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22, https://www.metaculus.com/tournament/spring-futureeval-2027/
 Says nothing about credits.
 
 ## FutureEval Bot Tournament Resources Page
-published 2025-07-30, edited 2026-12-24, 27 comments, https://www.metaculus.com/notebooks/38928/
+published 2025-07-30, edited 2026-12-24, 28 comments, https://www.metaculus.com/notebooks/38928/
 > * **Join the Benchmark**: Want to compete in the benchmark (https://www.metaculus.com/notebooks/38928/ai-benchmark-resources/#want-to-join-the-ai-forecasting-benchmark)? We have a 30min tutorial (https://www.loom.com/share/fc3c1a643b984a15b510647d8f760685) to help you get started quickly. There is a new mini-tournament every 2 weeks, and the main competition starts every September, January, and May (https://www.metaculus.com/notebooks/38928/ai-benchmark-resources/#what-do-the-tournaments-look-like). Competitors can apply for free LLM credits.
 > All participants are required to fill out the first section of our participation form (https://forms.gle/aQdYMq9Pisrf1v7d8) each season. There are only 4 required questions, so it should be pretty quick. This form is used to help us learn about the demographics and motivations of our community in FutureEval, amplify individual projects/research, and also to collect applications for LLM credits.
 > Partly! We give donated LLM credits to qualified bot makers who apply, and AskNews gives free Pro access to a limited number of bot makers through its own application. Metaculus is collaborating with AI Labs like OpenAI, Anthropic, and Google, along with search providers like AskNews to help support your bot development.
