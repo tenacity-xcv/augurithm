@@ -1,14 +1,14 @@
 # Bot status
 
-Updated: 2026-12-29T02:56:53+00:00
-Last forecast submitted: 2026-12-29T02:56:49+00:00
+Updated: 2026-12-29T03:35:30+00:00
+Last forecast submitted: 2026-12-29T03:35:26+00:00
 
 ## Budget (current billing cycle)
 
 - Cycle: 2026-12-09 to 2027-01-09 (10.9 days left)
-- Spent: $84.84 of $100.00 (remaining $15.16)
-- Calendar month 2026-12: spent $140.18 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
-- Expected further questions this cycle: minibench: 18.0, fall-futureeval-2026: 0.0
+- Spent: $85.27 of $100.00 (remaining $14.73)
+- Calendar month 2026-12: spent $140.61 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Expected further questions this cycle: minibench: 17.0, fall-futureeval-2026: 0.0
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.53, T3-deep $1.65
 
 ## Questions
@@ -16,7 +16,7 @@ Last forecast submitted: 2026-12-29T02:56:49+00:00
 | Tournament | Forecast | Missed | Failed/open | Resolved | Score sum | Score avg | Cost |
 |---|---|---|---|---|---|---|---|
 | fall-futureeval-2026 | 108 | 0 | 0 | 31 | 335.7 | 10.8 | $54.68 |
-| minibench | 162 | 0 | 0 | 116 | 771.2 | 6.7 | $101.43 |
+| minibench | 163 | 0 | 0 | 116 | 771.2 | 6.7 | $101.86 |
 | test | 7 | 0 | 6 | 0 | 0.0 | - | $8.19 |
 
 ## Alarms
@@ -37,4 +37,4 @@ None.
 
 ## Last run
 
-- Mode: forecast, open questions seen: 4, forecast now: 1, failed: 0, spend: $0.43, duration: 71s
+- Mode: forecast, open questions seen: 5, forecast now: 1, failed: 0, spend: $0.43, duration: 68s
