@@ -1134,3 +1134,5 @@
 {"model":"claude-sonnet-5-5","qid":47635,"stage":"research","tier":"T2-single","tournament":"minibench","ts":"2026-12-29T06:17:03+00:00","usage":{"cr":165318,"cw":72234,"fetch":3,"in":12,"out":4770,"search":7,"think":301},"usd":0.314841}
 {"model":"claude-fable-5-2","qid":47634,"stage":"forecast","tier":"T2-single","tournament":"minibench","ts":"2026-12-29T06:17:11+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":5557,"out":6504,"search":0,"think":5704},"usd":0.304616}
 {"model":"claude-fable-5-2","qid":47635,"stage":"forecast","tier":"T2-single","tournament":"minibench","ts":"2026-12-29T06:18:51+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":6219,"out":10254,"search":0,"think":9415},"usd":0.459912}
+{"model":"claude-sonnet-5-5","qid":47636,"stage":"research","tier":"T2-single","tournament":"minibench","ts":"2026-12-29T07:15:04+00:00","usage":{"cr":155537,"cw":76605,"fetch":3,"in":12,"out":4698,"search":7,"think":1261},"usd":0.32407}
+{"model":"claude-fable-5-2","qid":47636,"stage":"forecast","tier":"T2-single","tournament":"minibench","ts":"2026-12-29T07:16:02+00:00","usage":{"cr":0,"cw":0,"fetch":0,"in":4977,"out":5611,"search":0,"think":4762},"usd":0.264256}
