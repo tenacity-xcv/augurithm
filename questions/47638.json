@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.34645,
  "duration_s": 65.8,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-29T10:08:55+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T10:10:01+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.15631,
+   "value": {
+    "1": 117.02173900283556,
+    "25": 150.4593473141191,
+    "5": 136.38726849284686,
+    "50": 161.06508078994614,
+    "75": 173.77640864885095,
+    "95": 201.87859007832895,
+    "99": 251.4531250000002
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-09T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 161.1, 50% interval 150.5 to 173.8, 90% interval 136.4 to 201.9",
  "tier": "T2-single",
+ "title": "What will the snow depth at Rein i.T. Tristenboden, South Tyrol, be on 8 January 2027?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47393"
