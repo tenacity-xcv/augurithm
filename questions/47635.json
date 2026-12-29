@@ -4,6 +4,16 @@
  "comment_posted": true,
  "cost_usd": 0.77475,
  "duration_s": 146.9,
+ "final": {
+  "Above NT$221.8bn": 0.35,
+  "Below NT$210.1bn": 0.17,
+  "Within NT$210.1–221.8bn (inclusive)": 0.48
+ },
+ "final_raw": {
+  "Above NT$221.8bn": 0.35,
+  "Below NT$210.1bn": 0.17,
+  "Within NT$210.1–221.8bn (inclusive)": 0.48
+ },
  "first_seen": "2026-12-29T06:15:27+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-29T06:18:53+00:00",
@@ -30,10 +40,24 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.45991,
+   "value": {
+    "Above NT$221.8bn": 0.35,
+    "Below NT$210.1bn": 0.17,
+    "Within NT$210.1–221.8bn (inclusive)": 0.48
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "Within NT$210.1–221.8bn (inclusive): 48.0%; Above NT$221.8bn: 35.0%; Below NT$210.1bn: 17.0%",
  "tier": "T2-single",
+ "title": "Will MediaTek's Q4 2026 revenue land below, within, or above its NT$210.1–221.8bn guidance range?",
  "tournament": "minibench",
  "type": "multiple_choice",
  "url": "https://www.metaculus.com/questions/47390"

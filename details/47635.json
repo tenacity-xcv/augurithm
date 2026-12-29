@@ -1,0 +1,127 @@
+{
+ "comment": "**Forecast: Within NT$210.1–221.8bn (inclusive): 48.0%; Above NT$221.8bn: 35.0%; Below NT$210.1bn: 17.0%**\n\nMethod: web research (sonnet-5-5, 7 searches), then one forecast. Configuration: T2-single.\n\n**Individual forecasts**\n- fable-5-2 (xhigh): Within NT$210.1–221.8bn (inclusive) 48%, Above NT$221.8bn 35%, Below NT$210.1bn 17%\n\n**Reasoning** (fable-5-2)\n\n**(a) Time left:** The December 2026 monthly revenue is due 8 January 2027, about 10 days away. The month is essentially over, so the outcome is already determined but unpublished, and no leak was found.\n\n**(b) Status quo:** There is no neutral default here. A flat December (about NT$71.5bn) gives roughly NT$198bn, which is below the range. Reaching the range needs December at NT$83.6bn or more (+17% on November's record), and exceeding it needs more than NT$95.3bn (+33%). Management guided on 30 October already knowing October's weak NT$55bn, so a heavily back-loaded quarter was built into the guidance.\n\n**(c) Outside view:**\n- **Track record:** As I recall, MediaTek has not missed the low end of its guidance in recent years. It usually lands in the upper half or above, and both Q4 2025 and Q3 2026 were at or above the top.\n- **Currency:** The NT dollar is about 33.0 per US dollar against the 31.7 guidance rate. Assuming October was near the guidance rate and revenue is mostly dollar-denominated, I estimate this adds about NT$5bn to the quarter. That moves the \"Above\" threshold to roughly the midpoint of guidance in constant-currency terms, and means \"Below\" requires a miss of about 2.5% under the low end.\n- **Bottom-up:** If the accelerator programme delivers the US$2.5bn management said it was confident of, and the rest of the business tracks guidance, my rough decomposition puts December at about NT$90–97bn. That straddles the upper threshold.\n- **Analysts:** Estimates cluster at NT$220–226bn, also straddling the NT$221.8bn top. A local advisory has NT$220bn, while Bernstein's implied consensus is about NT$225bn.\n\n**(d) Surprise scenarios:**\n- **Below:** Accelerator shipments are lumpy and supply-constrained, and a few hundred million dollars slipping into January would be enough for a miss. The stock fell over 6% after the November release, and Third Moment gave only 70% to reaching the low end, which suggests real market doubt.\n- **Above:** A faster ramp plus the currency tailwind pushes December past NT$95.3bn.\n\nI centre December around NT$91–92bn with a standard deviation of about NT$7–8bn.\n\nBelow NT$210.1bn: 17%\nWithin NT$210.1–221.8bn (inclusive): 48%\nAbove NT$221.8bn: 35%\n\n**Research report**\n\n**CURRENT STATE**\n- The December 2026 figure has not been published yet. It is due 8 Jan 2027 (per the question). I found no leak or early report of it.\n- I could not read MediaTek's Financial Information page. The fetch returned only navigation and menu text, with no monthly-revenue table. I therefore could not verify the Oct and Nov figures at the primary source. The question's own figures (Oct 55,026; Nov 71,505) match multiple news reports, including the Nov release on 10 Dec 2026.\n- Oct + Nov = NT$126,531m.\n  - December needs ≥ NT$83,569m to reach the low end and ≤ NT$95,269m to stay within the range. The midpoint is NT$89,419m.\n  - These thresholds are confirmed by several outlets (https://www.vlsi.kr/en/mediatek-november-revenue-flash-en/, https://news.pchome.com.tw/living/nownews/20261210/index-79690226400280207009.html).\n- Guidance (30 Oct 2026) is NT$210.1–221.8bn, up 25–32% QoQ, at an assumed NT$31.7/US$ (https://www.jonpeddie.com/news/mediateks-q326-financial-results/).\n- Q3 2026 revenue was NT$168,058m (https://www.vlsi.kr/en/mediatek-nov-revenue-mb-en/).\n- **Exchange rate.** The NT$ has weakened well beyond the guidance assumption (https://www.cbc.gov.tw/app.asp?xdUrl=appKeyIndicatorsLp.asp&ctNode=645):\n\n| Period | NT$/US$ |\n|---|---|\n| Interbank close, 24 Dec 2026 | 33.043 |\n| December closes, 1–24 Dec | 32.94–33.12 |\n| Mid/late Nov closes | ~32.84–32.95 (one 33.126 on 25 Nov) |\n\n  - That is about 4% weaker than 31.7.\n  - Inference: for a given US$ performance, NT$-reported revenue is roughly 4% higher than the guidance arithmetic assumes.\n  - US$2.5bn of ASIC revenue is about NT$79.25bn at 31.7 but about NT$82.6bn at 33.0.\n  - Some Taiwanese outlets (SETN) quote NT$82.7bn, which implies a rate of about 33.1.\n\n**SCHEDULED / UPCOMING**\n- The December/Q4 monthly sales release is on 8 Jan 2027, 17:00–18:00 GMT+8. Taiwan rules require it by 10 Jan (https://www.teepr.com/1966351/teepr/mediatek-november-2026-revenue-record/).\n- Ex-dividend date is 5 Jan 2027 (NT$24.50). This is not relevant to revenue.\n- The audited Q4 results and conference are in late Jan/early Feb 2027. In 2026 the Q4 2025 call was on 4 Feb. This is outside the question window.\n\n**HISTORY AND BASE RATES**\n- Q4 2025: guidance NT$142.1–150.1bn at NT$30.6/US$. Actual was NT$150.188bn, a hair above the high end. Dec 2025 was NT$51.266bn, +9.32% MoM (https://m.cnyes.com/news/id/6305603).\n- Q3 2026 came in above its guidance range (company results, per the question and https://finance.biggo.com/news/TW_2454.TW_2026-10-30).\n- Q4 2022 came in at the low end of guidance, citing demand weakness (https://www.alphaspread.com/security/twse/2454/earnings-calls/q4-2022).\n- Nov→Dec moves (from the question): +1.4% (2023), −7.9% (2024), +9.3% (2025).\n- Required 2026 Dec MoM change: +16.9% (low end), +25.1% (midpoint), +33.2% (high end).\n- Even a flat December (NT$71.5bn) gives Q4 of about NT$198bn, NT$12bn below the low end (https://uanalyze.com.tw/articles/6705163698).\n- 2026 monthly revenue has been lumpy: Jan 47.0, Feb 39.0, Mar 63.2, Apr 46.7, May 47.4, Jun 58.0, Jul 48.5, Aug 64.2, Sep 55.4, Oct 55.0, Nov 71.5 (NT$bn). Months of +17% or more MoM have occurred (Feb→Mar, May→Jun, Jul→Aug, Oct→Nov).\n- Quarter-end months were often the largest in Q1 and Q2. They were not in Q3: Aug was the Q3 high and Sep fell.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no Polymarket, Kalshi or Manifold market on this. I did not find the Third Moment (22 Dec) or Bernstein (10 Dec) notes directly. Both are cited only in the question text, so treat them as unverified by me.\n- A \"veteran investment advisory\" (Yahoo TW, ~13 days before today) kept its Q4 revenue estimate at NT$220bn. It attributed the Nov jump to Google TPU v8t shipments and said the chance of reaching the target was high. That would be inside the range near the high end. Source: https://tw.stock.yahoo.com/news/...(truncated URL; I could not re-fetch it).\n- CTEE (22 Dec) said that by the guidance, December could \"chal […]",
+ "final": {
+  "Above NT$221.8bn": 0.35,
+  "Below NT$210.1bn": 0.17,
+  "Within NT$210.1–221.8bn (inclusive)": 0.48
+ },
+ "final_raw": {
+  "Above NT$221.8bn": 0.35,
+  "Below NT$210.1bn": 0.17,
+  "Within NT$210.1–221.8bn (inclusive)": 0.48
+ },
+ "method": "mean",
+ "options": [
+  "Below NT$210.1bn",
+  "Within NT$210.1–221.8bn (inclusive)",
+  "Above NT$221.8bn"
+ ],
+ "plan": {
+  "allowance_usd": 0.9468,
+  "expected_cost_usd": 0.5304,
+  "reason": "richest tier within allowance",
+  "remaining_usd": 11.3614,
+  "stop": false,
+  "tier": "T2-single",
+  "weighted_demand": 5.5
+ },
+ "question": {
+  "background": "MediaTek Inc. (TWSE: 2454) is Taiwan's largest fabless chip designer, best known for Dimensity smartphone SoCs, smart-edge platforms and power ICs. In 2026 it added a second growth engine: custom data-centre AI accelerator (ASIC) chips for a US hyperscaler, with first shipments beginning in September 2026. Management has said it is confident of roughly US$2.5bn of accelerator revenue in Q4 2026 (about NT$79bn at the guidance exchange rate) and sees the 2027 accelerator programme at the high end of a ~US$16bn range.\n\n2026 monthly consolidated revenue (NT$ million, unaudited): Jan 46,977; Feb 38,954; Mar 63,219; Apr 46,737; May 47,434; Jun 58,012; Jul 48,475; Aug 64,183; Sep 55,399; Oct 55,026; Nov 71,505. January–November totals NT$595,922m, up 9.40% year-on-year (2025 Jan–Nov: NT$544,700m; full-year 2025: NT$595,966m). November's NT$71,505m was an all-time single-month record — up 29.95% month-on-month and 52.48% year-on-year — surpassing the previous record of NT$64,183m set in August 2026, which MediaTek attributed to rapidly rising shipments of its data-centre AI accelerator.\n\nOn 30 October 2026, alongside Q3 2026 results (revenue NT$168,058m, +10.4% QoQ / +18.3% YoY and above its own guidance; gross margin 46.3%; EPS NT$17.50), MediaTek guided Q4 2026 consolidated revenue to NT$210.1bn–221.8bn at an assumed exchange rate of NT$31.7 per US dollar, i.e. +25% to +32% quarter-on-quarter and +40% to +48% year-on-year (Q4 2025 actual: NT$150,188m). Gross margin was guided to 45% ±1.5pp and the operating expense ratio to 26% ±2pp.\n\nBecause October and November together produced NT$126,531m, December 2026 must come in at NT$83,569m to reach the low end of guidance and no more than NT$95,269m to stay inside the range (midpoint: NT$89,419m). Relative to November's record, that implies +16.9% month-on-month at the low end and +33.2% at the high end, versus historical November-to-December moves of +1.4% (2023), −7.9% (2024) and +9.3% (2025) — although 2026's monthly pattern has already broken from history. Note also that guidance is struck at NT$31.7/US$, while the NT dollar averaged 31.99 in Q3 2026, so currency moves of a few percent shift NT$-reported revenue for a given US$ performance.\n\nPublished views differ sharply. Third Moment Research (22 December 2026) put 70% on Q4 revenue being at or above the NT$210.1bn low end, observing that December needs \"17% more than November\". Bernstein (10 December 2026) estimated that meeting Q4 consensus required roughly US$3bn (~NT$99bn) of December revenue and argued MediaTek \"could meet or exceed\" expectations, reading November's unusual intra-quarter revenue distribution as evidence that volume TPU v8t shipments had begun. Historically the company has met or beaten its quarterly ranges: it landed at the top of its Q4 2025 guidance (NT$150.19bn) and came in above its Q3 2026 range.\n\nMediaTek publishes monthly sales around the 8th–10th of the following month; the December 2026 release is scheduled for 8 January 2027 at 17:00–18:00 GMT+8 (09:00–10:00 UTC). The audited Q4/full-year results conference follows in late January 2027, outside this question's window, so the December monthly figure is the decisive data point.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.9.0\", \"rating\": {\"quality\": 4, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+  "cdf_size": null,
+  "close_time": "2026-12-29T09:07:44+00:00",
+  "fine_print": "All figures are used as MediaTek publishes them (unaudited consolidated net sales in NT$ million, covering MediaTek and its consolidated subsidiaries). The question resolves on those monthly figures and does not wait for MediaTek's audited Q4 2026 financial statements or its full-year results conference, scheduled for late January 2027.",
+  "group_label": null,
+  "lower_bound": null,
+  "nominal_lower_bound": null,
+  "nominal_upper_bound": null,
+  "open_lower_bound": null,
+  "open_time": "2026-12-29T06:07:44+00:00",
+  "open_upper_bound": null,
+  "options": [
+   "Below NT$210.1bn",
+   "Within NT$210.1–221.8bn (inclusive)",
+   "Above NT$221.8bn"
+  ],
+  "post_id": 47390,
+  "qtype": "multiple_choice",
+  "question_id": 47635,
+  "resolution_criteria": "This question resolves using MediaTek's published unaudited consolidated monthly revenue (NT$ million) for October 2026 (NT$55,026m), November 2026 (NT$71,505m) and December 2026, as listed in the monthly revenue table on MediaTek's Financial Information page (https://www.mediatek.com/investor-relations/financial-information) or, if that table is not updated, in the December 2026 monthly sales press release announced on MediaTek's investor calendar (https://www.mediatek.com/investor-relations/ir-events). Add the three monthly figures to obtain Q4 2026 consolidated revenue, then compare the total with the Q4 2026 guidance range of NT$210.1bn to NT$221.8bn issued on 30 October 2026: select \"Below NT$210.1bn\" if the total is less than NT$210,100m, \"Within NT$210.1–221.8bn (inclusive)\" if the total is at least NT$210,100m and at most NT$221,800m, and \"Above NT$221.8bn\" if the total exceeds NT$221,800m. MediaTek's investor calendar schedules the December 2026 monthly sales announcement for 8 January 2027, 17:00–18:00 GMT+8, and the question resolves once that figure is published.",
+  "scheduled_resolve_time": "2027-01-08T12:00:00+00:00",
+  "title": "Will MediaTek's Q4 2026 revenue land below, within, or above its NT$210.1–221.8bn guidance range?",
+  "tournament": "minibench",
+  "unit": "",
+  "upper_bound": null,
+  "url": "https://www.metaculus.com/questions/47390",
+  "weight": 1.0,
+  "zero_point": null
+ },
+ "research": {
+  "error": null,
+  "fetched": [
+   "https://www.mediatek.com/investor-relations/financial-information",
+   "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%9111%E6%9C%88%E7%87%9F%E6%94%B6%E6%9C%88%E5%A2%9E%E9%80%BE52-%E5%89%B5%E5%96%AE%E6%9C%88%E6%96%B0%E9%AB%98-%E4%BB%8A%E9%96%8B%E7%9B%A4%E5%8D%BB%E5%A4%A7%E8%B7%8C%E9%80%BE6-010600552.html",
+   "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%91%E6%93%81ai%E7%8D%A8%E5%AE%B6%E5%B0%88%E5%88%A9-%E6%94%B6%E6%9C%8D4%E5%A4%A7%E5%B7%A8%E9%A0%AD-%E8%80%81%E7%89%8C%E6%B3%95%E4%BA%BA%E5%96%8A%E5%B9%B4%E8%B3%BA%E8%BF%91300%E5%85%83-%E8%B6%81%E5%9B%9E%E6%AA%94%E6%92%BF%E7%9C%8B%E6%BC%B277-220030707.html"
+  ],
+  "fetches": [
+   {
+    "chars": 17134,
+    "media_type": "text/plain",
+    "ok": true,
+    "retrieved_at": "2026-12-29T06:16:30+00:00",
+    "url": "https://www.mediatek.com/investor-relations/financial-information"
+   },
+   {
+    "error": "too_many_requests",
+    "ok": false,
+    "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%9111%E6%9C%88%E7%87%9F%E6%94%B6%E6%9C%88%E5%A2%9E%E9%80%BE52-%E5%89%B5%E5%96%AE%E6%9C%88%E6%96%B0%E9%AB%98-%E4%BB%8A%E9%96%8B%E7%9B%A4%E5%8D%BB%E5%A4%A7%E8%B7%8C%E9%80%BE6-010600552.html"
+   },
+   {
+    "error": "url_too_long",
+    "ok": false,
+    "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%91%E6%93%81ai%E7%8D%A8%E5%AE%B6%E5%B0%88%E5%88%A9-%E6%94%B6%E6%9C%8D4%E5%A4%A7%E5%B7%A8%E9%A0%AD-%E8%80%81%E7%89%8C%E6%B3%95%E4%BA%BA%E5%96%8A%E5%B9%B4%E8%B3%BA%E8%BF%91300%E5%85%83-%E8%B6%81%E5%9B%9E%E6%AA%94%E6%92%BF%E7%9C%8B%E6%BC%B277-220030707.html"
+   }
+  ],
+  "fresh_pages": true,
+  "model": "claude-sonnet-5-5",
+  "n_sources": 65,
+  "ok": true,
+  "queries": [
+   "MediaTek December 2026 revenue Q4 guidance",
+   "聯發科 12月營收 第四季 財測 2026",
+   "聯發科 第四季營收 法人預估 12月 ASIC 出貨 財測高標",
+   "MediaTek Bernstein December revenue TPU Q4 consensus",
+   "新台幣 匯率 12月 收盤 美元 2026年12月",
+   "聯發科 12月營收 公布 第四季 達財測 2027年1月",
+   "MediaTek Third Moment Research Q4 revenue 70% low end guidance"
+  ],
+  "report": "**CURRENT STATE**\n- The December 2026 figure has not been published yet. It is due 8 Jan 2027 (per the question). I found no leak or early report of it.\n- I could not read MediaTek's Financial Information page. The fetch returned only navigation and menu text, with no monthly-revenue table. I therefore could not verify the Oct and Nov figures at the primary source. The question's own figures (Oct 55,026; Nov 71,505) match multiple news reports, including the Nov release on 10 Dec 2026.\n- Oct + Nov = NT$126,531m.\n  - December needs ≥ NT$83,569m to reach the low end and ≤ NT$95,269m to stay within the range. The midpoint is NT$89,419m.\n  - These thresholds are confirmed by several outlets (https://www.vlsi.kr/en/mediatek-november-revenue-flash-en/, https://news.pchome.com.tw/living/nownews/20261210/index-79690226400280207009.html).\n- Guidance (30 Oct 2026) is NT$210.1–221.8bn, up 25–32% QoQ, at an assumed NT$31.7/US$ (https://www.jonpeddie.com/news/mediateks-q326-financial-results/).\n- Q3 2026 revenue was NT$168,058m (https://www.vlsi.kr/en/mediatek-nov-revenue-mb-en/).\n- **Exchange rate.** The NT$ has weakened well beyond the guidance assumption (https://www.cbc.gov.tw/app.asp?xdUrl=appKeyIndicatorsLp.asp&ctNode=645):\n\n| Period | NT$/US$ |\n|---|---|\n| Interbank close, 24 Dec 2026 | 33.043 |\n| December closes, 1–24 Dec | 32.94–33.12 |\n| Mid/late Nov closes | ~32.84–32.95 (one 33.126 on 25 Nov) |\n\n  - That is about 4% weaker than 31.7.\n  - Inference: for a given US$ performance, NT$-reported revenue is roughly 4% higher than the guidance arithmetic assumes.\n  - US$2.5bn of ASIC revenue is about NT$79.25bn at 31.7 but about NT$82.6bn at 33.0.\n  - Some Taiwanese outlets (SETN) quote NT$82.7bn, which implies a rate of about 33.1.\n\n**SCHEDULED / UPCOMING**\n- The December/Q4 monthly sales release is on 8 Jan 2027, 17:00–18:00 GMT+8. Taiwan rules require it by 10 Jan (https://www.teepr.com/1966351/teepr/mediatek-november-2026-revenue-record/).\n- Ex-dividend date is 5 Jan 2027 (NT$24.50). This is not relevant to revenue.\n- The audited Q4 results and conference are in late Jan/early Feb 2027. In 2026 the Q4 2025 call was on 4 Feb. This is outside the question window.\n\n**HISTORY AND BASE RATES**\n- Q4 2025: guidance NT$142.1–150.1bn at NT$30.6/US$. Actual was NT$150.188bn, a hair above the high end. Dec 2025 was NT$51.266bn, +9.32% MoM (https://m.cnyes.com/news/id/6305603).\n- Q3 2026 came in above its guidance range (company results, per the question and https://finance.biggo.com/news/TW_2454.TW_2026-10-30).\n- Q4 2022 came in at the low end of guidance, citing demand weakness (https://www.alphaspread.com/security/twse/2454/earnings-calls/q4-2022).\n- Nov→Dec moves (from the question): +1.4% (2023), −7.9% (2024), +9.3% (2025).\n- Required 2026 Dec MoM change: +16.9% (low end), +25.1% (midpoint), +33.2% (high end).\n- Even a flat December (NT$71.5bn) gives Q4 of about NT$198bn, NT$12bn below the low end (https://uanalyze.com.tw/articles/6705163698).\n- 2026 monthly revenue has been lumpy: Jan 47.0, Feb 39.0, Mar 63.2, Apr 46.7, May 47.4, Jun 58.0, Jul 48.5, Aug 64.2, Sep 55.4, Oct 55.0, Nov 71.5 (NT$bn). Months of +17% or more MoM have occurred (Feb→Mar, May→Jun, Jul→Aug, Oct→Nov).\n- Quarter-end months were often the largest in Q1 and Q2. They were not in Q3: Aug was the Q3 high and Sep fell.\n\n**MARKETS AND OTHER FORECASTS**\n- I found no Polymarket, Kalshi or Manifold market on this. I did not find the Third Moment (22 Dec) or Bernstein (10 Dec) notes directly. Both are cited only in the question text, so treat them as unverified by me.\n- A \"veteran investment advisory\" (Yahoo TW, ~13 days before today) kept its Q4 revenue estimate at NT$220bn. It attributed the Nov jump to Google TPU v8t shipments and said the chance of reaching the target was high. That would be inside the range near the high end. Source: https://tw.stock.yahoo.com/news/...(truncated URL; I could not re-fetch it).\n- CTEE (22 Dec) said that by the guidance, December could \"challenge NT$95bn\". This is arithmetic from guidance, not an independent estimate (https://www.ctee.com.tw/news/20261222701544-430201).\n- Morgan Stanley (pre-Q3 call, ~30 Oct) expected non-AI revenue to fall 10–20% QoQ and Q4 revenue to rise 30–40% QoQ, citing ~US$2bn of TPU. Later (~late Nov) it cited US$2.5bn for Q4 (https://finance.biggo.com/news/52d88181-98bb-4cae-88a1-aa5f58dc5b02). 30–40% QoQ would be NT$218–235bn.\n- The Nov release reaction: the stock fell more than 6% at the open the next day, despite the record month (Yahoo TW snippet). The CFO reiterated the US$16bn 2027 target.\n\n**EVIDENCE EACH WAY**\n- Toward Within/Above:\n  - Management said it is \"confident of delivering\" US$2.5bn of ASIC revenue in Q4, up from \"slightly higher than US$2bn\" earlier (https://finance.biggo.com/news/TW_2454.TW_2026-10-30).\n  - Management has a pattern of meeting or beating ranges (Q4 2025 top end, Q3 2026 above).\n  - The NT$ is ~4% weaker than the guidance rate, which lifts NT$ revenue. This pushes toward the high end or above.\n  - ASIC revenue is lumpy and delivery-driven, so a large December is plausible if shipments were back-loaded.\n  - Non-ASIC business (phones, consumer) is seasonally weak in Q4.\n- Toward Below:\n  - Nov was already a record, and a further +17% would be another record.\n  - Oct+Nov is only 60% of the low end.\n  - Q4 historically has smooth monthly patterns, with December usually within about ±10% of November.\n  - Supply-chain constraints (TSMC, OSAT, memory) were flagged as risks.\n  - Some of the Nov ASIC revenue may have pulled forward.\n  - Hitting the top end or above requires December of ≥NT$95.3bn, i.e. +33% MoM.\n- Arithmetic inference: if the Q4 ASIC total is US$2.5bn (~NT$82.6bn at 33.0), and the non-ASIC business follows the Morgan Stanley estimate (down 10–20% from Q3's ~NT$168bn, i.e. ~NT$134–151bn), the sum is ~NT$217–234bn. This is my calculation, not a published forecast.\n- Missing information: I could not find the ASIC revenue recognised in Oct/Nov. MediaTek does not break it out monthly.\n\n**RESOLUTION DETAILS TO WATCH**\n- The sum uses the unaudited monthly figures (Oct 55,026 + Nov 71,505 + Dec). The thresholds are inclusive at 210,100 and 221,800 (NT$ million).\n  - Low-end check: Dec ≥ 83,569 gives \"Within\".\n  - High-end check: Dec > 95,269 gives \"Above\" (221,800 − 126,531 = 95,269 is still \"Within\").\n  - Rounding: monthly figures are in NT$ million. Press \"億\" figures are rounded (e.g. 835.69億).\n- Revisions: the monthly figures may differ slightly from the later audited quarterly total. The question uses the monthly ones.\n- Guidance is at NT$31.7/US$ while spot is ~33.0, so a \"within guidance\" US$ result can translate to a higher NT$ number.\n- Source of record: the Financial Information page monthly table, or the Dec press release as a fallback. I could not view the table.\n- Whether Oct/Nov are restated is not known. The question fixes them at the stated values.\n\n**NOT FOUND**\n- The Dec 2026 revenue figure, which is not yet published.\n- Any prediction-market odds.\n- The primary Third Moment and Bernstein notes.\n- Any official MediaTek commentary on December shipments.\n- The ASIC revenue recognised to date.\n- A functioning view of MediaTek's financial-information table.\n- Consensus estimates for Q4 revenue (beyond the ~NT$220bn advisory estimate and the Morgan Stanley 30–40% QoQ range).",
+  "seconds": 35.3,
+  "usd": 0.31484
+ },
+ "runs": [
+  {
+   "cdf": null,
+   "declared": null,
+   "effort": "xhigh",
+   "error": null,
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "parse_path": "regex",
+   "rationale": "**(a) Time left:** The December 2026 monthly revenue is due 8 January 2027, about 10 days away. The month is essentially over, so the outcome is already determined but unpublished, and no leak was found.\n\n**(b) Status quo:** There is no neutral default here. A flat December (about NT$71.5bn) gives roughly NT$198bn, which is below the range. Reaching the range needs December at NT$83.6bn or more (+17% on November's record), and exceeding it needs more than NT$95.3bn (+33%). Management guided on 30 October already knowing October's weak NT$55bn, so a heavily back-loaded quarter was built into the guidance.\n\n**(c) Outside view:**\n- **Track record:** As I recall, MediaTek has not missed the low end of its guidance in recent years. It usually lands in the upper half or above, and both Q4 2025 and Q3 2026 were at or above the top.\n- **Currency:** The NT dollar is about 33.0 per US dollar against the 31.7 guidance rate. Assuming October was near the guidance rate and revenue is mostly dollar-denominated, I estimate this adds about NT$5bn to the quarter. That moves the \"Above\" threshold to roughly the midpoint of guidance in constant-currency terms, and means \"Below\" requires a miss of about 2.5% under the low end.\n- **Bottom-up:** If the accelerator programme delivers the US$2.5bn management said it was confident of, and the rest of the business tracks guidance, my rough decomposition puts December at about NT$90–97bn. That straddles the upper threshold.\n- **Analysts:** Estimates cluster at NT$220–226bn, also straddling the NT$221.8bn top. A local advisory has NT$220bn, while Bernstein's implied consensus is about NT$225bn.\n\n**(d) Surprise scenarios:**\n- **Below:** Accelerator shipments are lumpy and supply-constrained, and a few hundred million dollars slipping into January would be enough for a miss. The stock fell over 6% after the November release, and Third Moment gave only 70% to reaching the low end, which suggests real market doubt.\n- **Above:** A faster ramp plus the currency tailwind pushes December past NT$95.3bn.\n\nI centre December around NT$91–92bn with a standard deviation of about NT$7–8bn.\n\nBelow NT$210.1bn: 17%\nWithin NT$210.1–221.8bn (inclusive): 48%\nAbove NT$221.8bn: 35%",
+   "repaired": false,
+   "seconds": 107.9,
+   "usd": 0.45991,
+   "value": {
+    "Above NT$221.8bn": 0.35,
+    "Below NT$210.1bn": 0.17,
+    "Within NT$210.1–221.8bn (inclusive)": 0.48
+   }
+  }
+ ],
+ "scale": null,
+ "spread": null,
+ "summary": "Within NT$210.1–221.8bn (inclusive): 48.0%; Above NT$221.8bn: 35.0%; Below NT$210.1bn: 17.0%",
+ "tier": "T2-single",
+ "title": "Will MediaTek's Q4 2026 revenue land below, within, or above its NT$210.1–221.8bn guidance range?",
+ "type": "multiple_choice"
+}
