@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.37602,
  "duration_s": 77.0,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-12-28T22:23:02+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-28T22:24:18+00:00",
@@ -30,10 +32,28 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.20679,
+   "value": {
+    "1": 179232899.47382995,
+    "25": 380748990.36968005,
+    "5": 297244205.97161895,
+    "50": 408083359.2534992,
+    "75": 435584032.30817026,
+    "95": 520716197.091126,
+    "99": 703533886.1400245
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T06:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 408,083,359, 50% interval 380,748,990 to 435,584,032, 90% interval 297,244,206 to 520,716,197",
  "tier": "T2-single",
+ "title": "What will Stable's total DeFi TVL be on January 7, 2027, according to DefiLlama?",
  "tournament": "minibench",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/47378"
