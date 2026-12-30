@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 1.05431,
  "duration_s": 205.3,
+ "final": 0.53,
+ "final_raw": 0.53,
  "first_seen": "2026-12-30T09:08:25+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-30T09:11:50+00:00",
@@ -30,10 +32,20 @@
  "run_models": [
   "claude-fable-5-2"
  ],
+ "runs": [
+  {
+   "model": "claude-fable-5-2",
+   "ok": true,
+   "usd": 0.67328,
+   "value": 0.53
+  }
+ ],
  "scheduled_resolve_time": "2027-01-08T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "53.0% Yes",
  "tier": "T2-single",
+ "title": "Will the Ram brand outsell the Jeep brand in the US in Q4 2026 (October–December), according to Stellantis?",
  "tournament": "fall-futureeval-2026",
  "type": "binary",
  "url": "https://www.metaculus.com/questions/47261"
