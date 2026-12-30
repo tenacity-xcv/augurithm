@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T10:06:42+00:00",
+ "checked": "2026-12-30T13:20:56+00:00",
  "entries": [
   {
    "id": 46789,
@@ -64,7 +64,7 @@
  ],
  "pages": {
   "38928": {
-   "facts": "published 2025-07-30, edited 2026-12-29, 28 comments",
+   "facts": "published 2025-07-30, edited 2026-12-30, 28 comments",
    "name": "FutureEval Bot Tournament Resources Page",
    "says": [
     "* **Join the Benchmark**: Want to compete in the benchmark (https://www.metaculus.com/notebooks/38928/ai-benchmark-resources/#want-to-join-the-ai-forecasting-benchmark)? We have a 30min tutorial (https://www.loom.com/share/fc3c1a643b984a15b510647d8f760685) to help you get started quickly. There is a new mini-tournament every 2 weeks, and the main competition starts every September, January, and May (https://www.metaculus.com/notebooks/38928/ai-benchmark-resources/#what-do-the-tournaments-look-like). Competitors can apply for free LLM credits.",
