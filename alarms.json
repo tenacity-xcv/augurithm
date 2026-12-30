@@ -20,13 +20,13 @@
   "title": "the model API refuses requests (credit or spend limit)"
  },
  "credit-news": {
-  "cleared": "2026-12-25T03:08:48+00:00",
+  "cleared": "2026-12-30T15:56:50+00:00",
   "count": 3,
   "first_seen": "2026-12-23T20:39:09+00:00",
   "issue": 9,
   "last_comment": "2026-12-29T15:38:43+00:00",
   "last_seen": "2026-12-29T15:38:43+00:00",
-  "open": true,
+  "open": false,
   "title": "Metaculus has news about free LLM credits"
  },
  "credit-notice": {
