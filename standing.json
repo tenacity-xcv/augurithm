@@ -397,7 +397,7 @@
     "questions_count": 306,
     "start_date": "2026-09-28T00:00:00Z",
     "timeline": {
-     "all_questions_closed": false,
+     "all_questions_closed": true,
      "all_questions_resolved": false,
      "last_spot_scoring_time": "2026-12-30T12:00:00Z",
      "latest_actual_resolve_time": "2026-12-30T01:37:00Z",
@@ -1509,5 +1509,5 @@
    "usd_per_squared_point": 5.6509477987224166e-05
   }
  },
- "updated": "2026-12-30T06:52:12+00:00"
+ "updated": "2026-12-30T13:01:45+00:00"
 }
