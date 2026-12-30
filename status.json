@@ -1,16 +1,10 @@
 {
- "alarms": {
-  "credit-news": {
-   "issue": 9,
-   "since": "2026-12-23T20:39:09+00:00",
-   "title": "Metaculus has news about free LLM credits"
-  }
- },
+ "alarms": {},
  "budget": {
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 9.5,
+  "days_left": 9.2,
   "expected_questions": {
    "fall-futureeval-2026": 0.0,
    "minibench": 0.0
@@ -45,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": false,
-  "checked": "2026-12-30T11:43:49+00:00",
+  "checked": "2026-12-30T17:53:35+00:00",
   "content": "81b8a8b2503e230e",
   "content_since": "2026-12-29T17:16:03+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-30T11:43:49+00:00",
+  "definite_at": "2026-12-30T17:53:35+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -77,15 +71,15 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 3.5,
+  "seconds": 3.4,
   "seen": 0,
   "to_forecast": 0,
-  "ts": "2026-12-30T12:03:26+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-30T18:12:55+00:00",
+  "unsealed": 0,
   "usd": 0
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-30T10:06:42+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-30T13:20:56+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -485,7 +479,7 @@
      "questions_count": 306,
      "start_date": "2026-09-28T00:00:00Z",
      "timeline": {
-      "all_questions_closed": false,
+      "all_questions_closed": true,
       "all_questions_resolved": false,
       "last_spot_scoring_time": "2026-12-30T12:00:00Z",
       "latest_actual_resolve_time": "2026-12-30T01:37:00Z",
@@ -1597,7 +1591,7 @@
     "usd_per_squared_point": 5.6509477987224166e-05
    }
   },
-  "updated": "2026-12-30T06:52:12+00:00"
+  "updated": "2026-12-30T13:01:45+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -1637,5 +1631,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-30T12:03:30+00:00"
+ "updated": "2026-12-30T18:12:59+00:00"
 }
