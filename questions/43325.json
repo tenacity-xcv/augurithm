@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.70112,
  "duration_s": 77.9,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-29T23:04:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-13T10:53:47+00:00",
@@ -32,10 +34,56 @@
   "claude-sonnet-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.01933,
+   "value": {
+    "1": -31.5706450225623,
+    "25": -24.907155222158107,
+    "5": -27.630889621087313,
+    "50": -23.391481374530752,
+    "75": -21.865608770917483,
+    "95": -19.034085069706453,
+    "99": -7.147887323943654
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.00702,
+   "value": {
+    "1": -31.812471960520412,
+    "25": -24.957917508196086,
+    "5": -28.119726339794756,
+    "50": -23.391481374530752,
+    "75": -21.865608770917483,
+    "95": -19.034085069706453,
+    "99": -7.147887323943654
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.0406,
+   "value": {
+    "1": -31.3392013764193,
+    "25": -24.656767676969697,
+    "5": -27.133979475484608,
+    "50": -23.39318313113807,
+    "75": -22.11939393929293,
+    "95": -19.854145225843343,
+    "99": -7.3452082452442395
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T00:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median -23.4, 50% interval -24.8 to -22.0, 90% interval -27.7 to -19.3",
  "tier": "T1-lean",
+ "title": "What will be Donald Trump's net approval on December 31, 2026?",
  "tournament": "test",
  "type": "numeric",
  "url": "https://www.metaculus.com/questions/43323"
