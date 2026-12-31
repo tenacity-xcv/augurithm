@@ -4,7 +4,7 @@
   "budget_usd": 100.0,
   "cycle_end": "2027-01-09",
   "cycle_start": "2026-12-09",
-  "days_left": 9.0,
+  "days_left": 8.7,
   "expected_questions": {
    "fall-futureeval-2026": 0.0,
    "minibench": 0.0
@@ -39,11 +39,11 @@
  },
  "credit_notice": {
   "as_recorded": false,
-  "checked": "2026-12-31T00:01:38+00:00",
+  "checked": "2026-12-31T06:10:25+00:00",
   "content": "81b8a8b2503e230e",
   "content_since": "2026-12-29T17:16:03+00:00",
   "definite": "closed",
-  "definite_at": "2026-12-31T00:01:38+00:00",
+  "definite_at": "2026-12-31T06:10:25+00:00",
   "excerpt": null,
   "passages": [
    "UPDATE: Credit requests are now closed for the Fall season. We plan to reopen applications a few weeks before the next season starts."
@@ -71,15 +71,15 @@
   "forecasted": 0,
   "mode": "forecast",
   "scores_updated": 0,
-  "seconds": 3.3,
+  "seconds": 3.4,
   "seen": 0,
   "to_forecast": 0,
-  "ts": "2026-12-31T00:01:42+00:00",
-  "unsealed": 1,
+  "ts": "2026-12-31T06:10:29+00:00",
+  "unsealed": 0,
   "usd": 0
  },
  "live": true,
- "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-30T19:30:25+00:00",
+ "news": "- News of the tournament: newest entry \"Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)\" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-31T01:38:49+00:00",
  "standing": {
   "boards": {
    "fall-futureeval-2026": {
@@ -1591,7 +1591,7 @@
     "usd_per_squared_point": 5.6509477987224166e-05
    }
   },
-  "updated": "2026-12-30T19:11:12+00:00"
+  "updated": "2026-12-31T01:19:18+00:00"
  },
  "tournaments": {
   "fall-futureeval-2026": {
@@ -1631,5 +1631,5 @@
    "unsupported": 0
   }
  },
- "updated": "2026-12-31T00:01:46+00:00"
+ "updated": "2026-12-31T06:10:33+00:00"
 }
