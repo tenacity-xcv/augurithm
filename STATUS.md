@@ -1,13 +1,13 @@
 # Bot status
 
-Updated: 2026-12-31T19:46:00+00:00
+Updated: 2027-01-01T00:04:56+00:00
 Last forecast submitted: 2026-12-30T09:11:50+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (8.2 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (8.0 days left)
 - Spent: $95.11 of $100.00 (remaining $4.89)
-- Calendar month 2026-12: spent $150.45 of the provider's limit of $200.00 per calendar month; the provider refused requests in this month, first at 2026-12-20T11:37:01+00:00, last at 2026-12-20T13:50:21+00:00
+- Calendar month 2027-01: spent $0.00 of the provider's limit of $200.00 per calendar month
 - Expected further questions this cycle: minibench: 0.0, fall-futureeval-2026: 0.0
 - Average cost per question by tier: T0-minimal $0.09, T1-lean $0.26, T2-single $0.53, T3-deep $1.65
 
@@ -33,8 +33,8 @@ None.
 ## Notices
 
 - Applications for free LLM credits (participation form): closed, read 2026-12-31T18:27:29+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-29T17:16:03+00:00)
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-31T13:56:17+00:00
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-31T20:04:06+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 55s
+- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 4s

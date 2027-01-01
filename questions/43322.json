@@ -4,6 +4,8 @@
  "comment_posted": true,
  "cost_usd": 0.65954,
  "duration_s": 118.3,
+ "final": null,
+ "final_raw": null,
  "first_seen": "2026-11-29T23:04:48+00:00",
  "forecast_posted": true,
  "forecast_ts": "2026-12-13T10:20:58+00:00",
@@ -32,10 +34,56 @@
   "claude-sonnet-5-5",
   "claude-opus-5-5"
  ],
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.03746,
+   "value": {
+    "1": 1.512396335555444,
+    "25": 3.749605948129671,
+    "5": 2.109812328576335,
+    "50": 4.379924251089496,
+    "75": 5.044201622471175,
+    "95": 6.175152167966362,
+    "99": 9.91248972806089
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "ok": true,
+   "usd": 0.02038,
+   "value": {
+    "1": 1.5071271874413898,
+    "25": 3.6576850760342925,
+    "5": 1.8506073831572984,
+    "50": 4.1886115497093535,
+    "75": 5.020453005690065,
+    "95": 7.16131710016602,
+    "99": 10.358611825192787
+   }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "ok": true,
+   "usd": 0.06759,
+   "value": {
+    "1": 1.3729097040077853,
+    "25": 3.350659962358398,
+    "5": 1.831876413082667,
+    "50": 4.201988932126372,
+    "75": 4.9997956681651,
+    "95": 6.262059181191731,
+    "99": 9.91248972806089
+   }
+  }
+ ],
  "scheduled_resolve_time": "2027-01-01T18:00:00+00:00",
- "sealed": true,
+ "sealed": false,
  "status": "forecasted",
+ "summary": "median 4.26, 50% interval 3.63 to 5.02, 90% interval 1.9 to 6.51",
  "tier": "T1-lean",
+ "title": "How many of these 15 top US executive branch officials will be out before 2027?",
  "tournament": "test",
  "type": "discrete",
  "url": "https://www.metaculus.com/questions/43321"
