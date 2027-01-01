@@ -1,11 +1,11 @@
 # Bot status
 
-Updated: 2027-01-01T01:53:03+00:00
+Updated: 2027-01-01T08:00:33+00:00
 Last forecast submitted: 2026-12-30T09:11:50+00:00
 
 ## Budget (current billing cycle)
 
-- Cycle: 2026-12-09 to 2027-01-09 (7.9 days left)
+- Cycle: 2026-12-09 to 2027-01-09 (7.7 days left)
 - Spent: $95.11 of $100.00 (remaining $4.89)
 - Calendar month 2027-01: spent $0.00 of the provider's limit of $200.00 per calendar month
 - Expected further questions this cycle: minibench: 0.0, fall-futureeval-2026: 0.0
@@ -23,18 +23,18 @@ Last forecast submitted: 2026-12-30T09:11:50+00:00
 
 None.
 
-## Standing (leaderboards read 2027-01-01T01:52:27+00:00)
+## Standing (leaderboards read 2027-01-01T07:59:59+00:00)
 
-- Fall 2026 FutureEval Bot Tournament: 1379 participants with a score, prize pool $50,000, running, 306 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-06; the bot is number 246 with 522.1 points on 49 questions; best 4214.5, third 4024.7, tenth 3663.6, median 39.3; 155 participants are paid, from 826.5 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 10.7 points per question on all 178 questions scored so far would pay $267
+- Fall 2026 FutureEval Bot Tournament: 1380 participants with a score, prize pool $50,000, running, 306 questions listed, the last one listed closes 2026-12-30, forecasting ends 2027-01-06; the bot is number 249 with 522.1 points on 49 questions; best 4201.6, third 4050.7, tenth 3685.1, median 39.5; 154 participants are paid, from 834.0 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 10.7 points per question on all 180 questions scored so far would pay $271
 - MiniBench: 0 participants with a score, prize pool $1,000, running, 60 questions listed, the last one listed closes 2026-12-29; the bot is not on the leaderboard
 - MiniBench - 2026-11-30: 653 participants with a score, prize pool $1,000, final, 59 questions listed, the last one listed closes 2026-12-02; the bot is number 51 with 647.1 points on 59 questions; best 1525.5, third 1313.5, tenth 1094.9, median 5.9; 14 participants are paid, from 1016.3 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid)
-- MiniBench - 2026-12-14: 816 participants with a score, prize pool $1,000, running, 60 questions listed, the last one listed closes 2026-12-16; the bot is number 285 with 164.0 points on 59 questions; best 1236.0, third 1118.8, tenth 1025.4, median 25.0; 16 participants are paid, from 944.9 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid); its average of 2.8 points per question on all 59 questions scored so far would pay $0
+- MiniBench - 2026-12-14: 816 participants with a score, prize pool $1,000, final, 60 questions listed, the last one listed closes 2026-12-16; the bot is number 285 with 164.0 points on 59 questions; best 1236.0, third 1118.8, tenth 1025.4, median 25.0; 16 participants are paid, from 944.9 points; prize at this standing $0.00 (below the minimum payout of $50 nothing is paid)
 
 ## Notices
 
-- Applications for free LLM credits (participation form): closed, read 2027-01-01T00:35:15+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-29T17:16:03+00:00)
-- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2026-12-31T20:04:06+00:00
+- Applications for free LLM credits (participation form): closed, read 2027-01-01T06:42:37+00:00; the questions of the form are no longer the recorded ones (the form reads as it does now since 2026-12-29T17:16:03+00:00)
+- News of the tournament: newest entry "Forecasting Advice from Bot Makers to Bot Makers (Summer 2026)" of 2026-12-01; Spring 2027 FutureEval Bot Tournament: 2027-01-25 to 2027-07-15, prize pool $50,000, visibility not_in_main_feed, created 2026-12-22; read 2027-01-01T02:11:33+00:00
 
 ## Last run
 
-- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 40s
+- Mode: forecast, open questions seen: 0, forecast now: 0, failed: 0, spend: $0.00, duration: 56s
